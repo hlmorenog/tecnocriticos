@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [El Parlamento británico pide a Anthropic el informe completo sobre cuánto se acelera su IA](https://tecnocriticos.com/n/2026-11-28-parlamento-britanico-pide-a-anthropic-informe-sin-tachar.html): La evaluadora METR dice que Anthropic eliminó la mayor parte de la evidencia más informativa antes de publicar su informe.
 - [OpenAI contrademanda a Apple y la acusa de robarle secretos y presionar a sus proveedores](https://tecnocriticos.com/n/2026-11-28-openai-contrademanda-a-apple-por-secretos.html): Es su respuesta a la demanda que Apple le puso en julio por presuntamente llevarse secretos de sus equipos para crear un dispositivo rival.
 - [Las tiendas y los compradores frenan a los agentes de IA en su primer gran Black Friday](https://tecnocriticos.com/n/2026-11-28-agentes-de-ia-en-black-friday-pocas-compras.html): Muchas tiendas no los dejan entrar, los compradores no les confían su dinero y nadie sabe quién responde si se equivocan.
 - [Colombia Compra Eficiente propone que la IA del Estado apoye, pero no decida](https://tecnocriticos.com/n/2026-11-28-colombia-compra-eficiente-guia-ia-contratacion-estatal.html): El borrador está abierto a comentarios hasta el 10 de diciembre y desaconseja comprar reconocimiento facial en espacios públicos.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [Google cumple 15 años en Colombia y destina más de US$1 millón a formación en IA](https://tecnocriticos.com/n/2026-11-26-google-15-anos-en-colombia-un-millon-de-dolares-para-formacion.html): Los recursos de Google.org irán a cuatro proyectos: jóvenes rurales, docentes, pymes y la reconstrucción tras el terremoto de agosto.
 - [Microsoft: hackers de China y Corea del Norte ya atacan con ARTEX, una herramienta de IA](https://tecnocriticos.com/n/2026-11-26-microsoft-hackers-de-china-y-corea-del-norte-usan-artex.html): Es una plataforma de agentes de IA que encadena un ataque casi sin intervención humana y que funciona con casi cualquier modelo, incluso uno sin filtros de seguridad.
 - [Nvidia frena los envíos de servidores con sus chips a cuatro países del sudeste asiático](https://tecnocriticos.com/n/2026-11-26-nvidia-frena-envios-de-servidores-al-sudeste-asiatico.html): Es el primer efecto visible de la nueva regla de EE. UU. para que los chips de IA no lleguen a China por terceros países, una regla que también incluye a Brasil.
-- [Nueva York prohíbe por cinco años los juguetes con chatbots de IA para niños](https://tecnocriticos.com/n/2026-11-26-nueva-york-prohibe-juguetes-con-chatbots-de-ia.html): Pruebas a juguetes para niños de 3 a 12 años hallaron conversaciones sexuales y consejos peligrosos; la norma llega justo antes de la temporada de regalos.
 
 ## Datos
 
