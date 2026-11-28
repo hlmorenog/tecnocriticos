@@ -2,6 +2,47 @@
   "fecha": "2026-11-28",
   "noticias": [
     {
+      "id": "2026-11-28-parlamento-britanico-pide-a-anthropic-informe-sin-tachar",
+      "seccion": "IA y tecnología",
+      "titular": "El Parlamento británico pide a Anthropic el informe completo sobre cuánto se acelera su IA",
+      "entradilla": "La evaluadora METR dice que Anthropic eliminó la mayor parte de la evidencia más informativa antes de publicar su informe.",
+      "lead": "Liam Byrne, que preside una comisión de la Cámara de los Comunes del Reino Unido, pidió a Anthropic en una carta del 27 de noviembre una copia completa del informe de METR sobre la aceleración de la IA dentro de la empresa.",
+      "cuerpo": [
+        "La carta, dirigida a Pip White, responsable de Anthropic para Reino Unido e Irlanda, pide el informe sin tachaduras, o el material que se omitió, y una explicación de por qué se eliminó, a más tardar el viernes 4 de diciembre. La comisión lo enmarca en su investigación sobre la seguridad de la IA, abierta desde el 30 de septiembre.",
+        "METR, una organización sin ánimo de lucro que evalúa modelos de IA, trabajó 11 semanas dentro de Anthropic y publicó su informe el 5 de noviembre. Concluyó que la empresa mejora sus modelos a cerca del doble de la velocidad que tenía entre marzo de 2024 y octubre de 2025, y que buena parte de esa aceleración se debe a la propia IA. Pero advirtió que Anthropic, que tenía derecho a tachar información no pública, eliminó la mayoría de la evidencia que METR consideraba más informativa, por lo que el público debe confiar en su criterio más de lo ideal.",
+        "Según METR, Anthropic justificó las tachaduras en que buscaban proteger información confidencial que podría acelerar a otros desarrolladores de IA. Los medios que reportaron la carta no incluyeron una respuesta de la empresa."
+      ],
+      "mirada": "Un auditor externo solo sirve si el público puede ver lo que encontró; con la evidencia tachada, la auditoría pide un acto de fe.",
+      "titular_corto": "Anthropic: piden el informe completo",
+      "por_que_importa": "pone a prueba si las evaluaciones externas de seguridad de la IA sirven de algo cuando la propia empresa decide qué se publica.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Anthropic tiene plazo hasta el 4 de diciembre para responder a la comisión."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-11-28-parlamento-britanico-pide-a-anthropic-informe-sin-tachar.jpg",
+        "alt": "El Palacio de Westminster, sede del Parlamento británico, junto al río Támesis",
+        "autor": "Chris Rycroft",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/193316968@N06/52001063694/"
+      },
+      "fuentes": [
+        {
+          "nombre": "The Decoder",
+          "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+        },
+        {
+          "nombre": "MadRobot (cita la carta)",
+          "url": "https://madrobot.blog/2026/11/28/uk-mps-anthropic-unredacted-metr-report/"
+        },
+        {
+          "nombre": "MLQ.ai",
+          "url": "https://mlq.ai/news/uk-mp-liam-byrne-demands-anthropics-unredacted-metr-report-by-dec-4/"
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-openai-contrademanda-a-apple-por-secretos",
       "seccion": "IA y tecnología",
       "titular": "OpenAI contrademanda a Apple y la acusa de robarle secretos y presionar a sus proveedores",

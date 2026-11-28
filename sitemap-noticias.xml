@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-11-28-parlamento-britanico-pide-a-anthropic-informe-sin-tachar.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-11-28</news:publication_date><news:title>El Parlamento británico pide a Anthropic el informe completo sobre cuánto se acelera su IA</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-11-28-openai-contrademanda-a-apple-por-secretos.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-11-28</news:publication_date><news:title>OpenAI contrademanda a Apple y la acusa de robarle secretos y presionar a sus proveedores</news:title>

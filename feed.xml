@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>El Parlamento británico pide a Anthropic el informe completo sobre cuánto se acelera su IA</title>
+   <link>https://tecnocriticos.com/n/2026-11-28-parlamento-britanico-pide-a-anthropic-informe-sin-tachar.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-28-parlamento-britanico-pide-a-anthropic-informe-sin-tachar.html</guid>
+   <pubDate>Sat, 28 Nov 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>La evaluadora METR dice que Anthropic eliminó la mayor parte de la evidencia más informativa antes de publicar su informe. Por qué importa: pone a prueba si las evaluaciones externas de seguridad de la IA sirven de algo cuando la propia empresa decide qué se publica.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-28-parlamento-britanico-pide-a-anthropic-informe-sin-tachar.jpg" length="129877" type="image/jpeg"/>
+  </item>
+  <item>
    <title>OpenAI contrademanda a Apple y la acusa de robarle secretos y presionar a sus proveedores</title>
    <link>https://tecnocriticos.com/n/2026-11-28-openai-contrademanda-a-apple-por-secretos.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-28-openai-contrademanda-a-apple-por-secretos.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Mon, 23 Nov 2026 06:00:00 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>La precuela demostró que un gran estreno de cine y el videojuego más esperado de la década pueden convivir el mismo fin de semana. Por qué importa: el estreno coincidió con el lanzamiento de GTA VI, y la taquilla muestra que el videojuego no le quitó público al cine.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-23-hunger-games-amanecer-en-la-cosecha-taquilla.jpg" length="128373" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Las startups de Medellín ya captaron en 2026 más capital que en todo 2025</title>
-   <link>https://tecnocriticos.com/n/2026-11-23-startups-de-medellin-superan-capital-de-2025.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-23-startups-de-medellin-superan-capital-de-2025.html</guid>
-   <pubDate>Mon, 23 Nov 2026 06:00:00 -0500</pubDate>
-   <category>Colombia</category>
-   <description>El informe del Distrito de Ciencia, Tecnología e Innovación muestra más inversión y más empleo, pero también una brecha en la colaboración científica. Por qué importa: Medellín gana terreno como polo de startups, aunque Bogotá sigue concentrando la mayor parte de la inversión del país.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-23-startups-de-medellin-superan-capital-de-2025.jpg" length="134070" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
