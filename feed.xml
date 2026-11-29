@@ -5,9 +5,33 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Sat, 28 Nov 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>Hackers entraron a Cloud One, la nube insignia de la Fuerza Aérea de EE. UU.</title>
+   <link>https://tecnocriticos.com/n/2026-11-29-hackers-entraron-a-cloud-one-nube-fuerza-aerea-eeuu.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-29-hackers-entraron-a-cloud-one-nube-fuerza-aerea-eeuu.html</guid>
+   <pubDate>Sun, 29 Nov 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>La intrusión, descubierta hace cerca de un mes, frenó actualizaciones y migraciones en una plataforma que guarda datos de personal, logística y armamento. Por qué importa: muestra que concentrar sistemas militares en una sola nube también concentra el riesgo cuando alguien logra entrar.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-29-hackers-entraron-a-cloud-one-nube-fuerza-aerea-eeuu.jpg" length="55114" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Los colombianos compran más por internet, pero cada compra es más pequeña</title>
+   <link>https://tecnocriticos.com/n/2026-11-29-colombianos-compran-mas-en-linea-pero-compras-mas-pequenas.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-29-colombianos-compran-mas-en-linea-pero-compras-mas-pequenas.html</guid>
+   <pubDate>Sun, 29 Nov 2026 06:00:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>Las compras en línea crecieron 27,4 % en el tercer trimestre, el doble que el valor de las ventas, según la Cámara Colombiana de Comercio Electrónico. Por qué importa: muestra que comprar por internet ya es parte del día a día de los colombianos, no solo de las grandes fechas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-29-colombianos-compran-mas-en-linea-pero-compras-mas-pequenas.jpg" length="66741" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Black Friday en EE. UU.: compras en línea récord de US$13.100 millones, según Adobe</title>
+   <link>https://tecnocriticos.com/n/2026-11-29-black-friday-eeuu-compras-en-linea-record-adobe.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-29-black-friday-eeuu-compras-en-linea-record-adobe.html</guid>
+   <pubDate>Sun, 29 Nov 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>El gasto subió 11,1 % pese a la inflación, y el tráfico que llega desde chatbots y navegadores con IA convirtió mejor en compras que hace un año. Por qué importa: es el primer termómetro de la temporada navideña y muestra que la IA ya pesa en cómo se compara antes de comprar.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-29-black-friday-eeuu-compras-en-linea-record-adobe.jpg" length="69024" type="image/jpeg"/>
+  </item>
   <item>
    <title>Anthropic niega que Claude sabotee el trabajo de quienes investigan en IA</title>
    <link>https://tecnocriticos.com/n/2026-11-28-anthropic-niega-que-claude-sabotee-trabajo.html</link>
@@ -383,30 +407,6 @@
    <pubDate>Tue, 24 Nov 2026 06:00:00 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>Los problemas empezaron hacia las 6:30 a. m. y afectaron sobre todo el ingreso a las cuentas. Por qué importa: es una nueva interrupción en un servicio digital masivo, en semanas con varias caídas de plataformas usadas a diario.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-24-spotify-caida-inicio-de-sesion.jpg" length="76878" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Nvidia devuelve a Jensen Huang la dirección, dos semanas después de su renuncia</title>
-   <link>https://tecnocriticos.com/n/2026-11-23-nvidia-restituye-a-jensen-huang.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-23-nvidia-restituye-a-jensen-huang.html</guid>
-   <pubDate>Mon, 23 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>La empresa que domina los chips de inteligencia artificial recupera a su fundador tras una salida rodeada de preguntas sobre seguridad nacional, y su acción se disparó. Por qué importa: Nvidia es la empresa clave de la industria de la IA, y su liderazgo pesa en los mercados y en la disputa tecnológica entre Estados Unidos y China.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-23-nvidia-restituye-a-jensen-huang.jpg" length="153260" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Arranca en Bogotá el CIIRAS 2026, congreso sobre IA e innovación en la gestión de la salud</title>
-   <link>https://tecnocriticos.com/n/2026-11-23-ciiras-2026-congreso-ia-administracion-en-salud.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-23-ciiras-2026-congreso-ia-administracion-en-salud.html</guid>
-   <pubDate>Mon, 23 Nov 2026 06:00:00 -0500</pubDate>
-   <category>Colombia</category>
-   <description>Durante tres noches, académicos de Colombia, Costa Rica y Brasil discuten cómo la inteligencia artificial, los datos y la innovación cambian la forma de gestionar la salud. Por qué importa: la inteligencia artificial y el análisis de datos ya hacen parte de la formación de quienes administran hospitales y servicios de salud.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-23-ciiras-2026-congreso-ia-administracion-en-salud.jpg" length="58051" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Un matemático de Anthropic dice haber demostrado con Claude la hipótesis de Riemann</title>
-   <link>https://tecnocriticos.com/n/2026-11-23-claude-y-la-hipotesis-de-riemann.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-23-claude-y-la-hipotesis-de-riemann.html</guid>
-   <pubDate>Mon, 23 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Es el problema abierto más famoso de las matemáticas, y el anuncio llega con aplausos, dudas sobre su redacción y una demostración rival escrita solo por humanos. Por qué importa: si la demostración se confirma, una IA habría ayudado a resolver el problema que muchos matemáticos consideran el más importante de su campo.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-23-claude-y-la-hipotesis-de-riemann.jpg" length="121980" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
