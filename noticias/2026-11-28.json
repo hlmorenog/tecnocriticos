@@ -2,6 +2,47 @@
   "fecha": "2026-11-28",
   "noticias": [
     {
+      "id": "2026-11-28-senadora-pide-retirar-iva-al-internet-y-celulares-baratos",
+      "seccion": "Colombia",
+      "titular": "Una senadora pide retirar el IVA al internet de estratos bajos y a los celulares baratos",
+      "entradilla": "El proyecto de Ley de Rescate Económico gravaría con el 19 % el internet fijo de los hogares más pobres y, desde 2028, los equipos de bajo costo.",
+      "lead": "La senadora María Lucía Villalba, del Nuevo Liberalismo, pidió al Gobierno retirar del proyecto de Ley de Rescate Económico el IVA del 19 % al internet fijo de los estratos bajos y a los celulares, tabletas y computadores baratos, según El Olfato y El Universal.",
+      "cuerpo": [
+        "El proyecto, radicado el 29 de octubre, cobraría IVA al internet fijo de los hogares de estratos 1 y 2 desde que entre en vigor la ley, y al del estrato 3 desde 2028, según El Olfato. Desde el 1 de enero de 2028 también quedarían gravados los celulares y tabletas de hasta 1,15 millones de pesos y los computadores de hasta 2,62 millones, que hoy están excluidos, según el análisis del proyecto de Actualícese. Las medidas se debaten en el Congreso y no están vigentes.",
+        "Villalba puso ejemplos: un plan de internet de 60.000 pesos al mes pasaría a 71.400, y un celular de un millón, a 1,19 millones. Recordó que el 26 % de los hogares no tiene internet, y el 43 % en las zonas rurales, cifras que coinciden con la Encuesta Nacional de Calidad de Vida 2025 del Dane, según El Olfato. Como alternativa, propuso recortar gastos del sector, entre otras cosas suprimiendo la Agencia Nacional del Espectro, liquidando la Agencia Nacional Digital y pasando sus funciones al MinTIC.",
+        "El Gobierno busca que el proyecto pase su primer debate en las comisiones económicas en la primera semana de diciembre, y el debate final podría darse en la semana del 14 de diciembre, según El Universal."
+      ],
+      "mirada": "Un impuesto a la conexión de los estratos 1 y 2 cobra más, en proporción, a los hogares que el Estado lleva años intentando conectar.",
+      "titular_corto": "IVA al internet: piden retirarlo",
+      "por_que_importa": "de aprobarse, el internet de los hogares más pobres y los equipos más baratos subirían un 19 %, justo donde la brecha digital es mayor.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "Un plan de internet de 60.000 pesos pasaría a 71.400 con el IVA del 19 %."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-11-28-senadora-pide-retirar-iva-al-internet-y-celulares-baratos.jpg",
+        "alt": "Un módem y un router de internet en el piso de una casa, con sus cables (imagen ilustrativa)",
+        "autor": "Dennis Sylvester Hurd",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/dennissylvesterhurd/52102124404/"
+      },
+      "fuentes": [
+        {
+          "nombre": "El Olfato",
+          "url": "https://elolfato.com/nacion/el-internet-no-debe-ser-un-lujo-senadora-pide-frenar-el-iva"
+        },
+        {
+          "nombre": "El Universal",
+          "url": "https://www.eluniversal.com.co/colombia/2026/11/28/advierten-por-posible-alza-en-los-precios-de-internet-y-celulares-por-iva/"
+        },
+        {
+          "nombre": "Actualícese: los cambios del proyecto",
+          "url": "https://actualicese.com/iva-tecnologia-y-negocios-digitales-ley-rescate-economico/"
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-parlamento-britanico-pide-a-anthropic-informe-sin-tachar",
       "seccion": "IA y tecnología",
       "titular": "El Parlamento británico pide a Anthropic el informe completo sobre cuánto se acelera su IA",
