@@ -1,0 +1,118 @@
+{
+  "fecha": "2026-11-29",
+  "noticias": [
+    {
+      "id": "2026-11-29-hackers-entraron-a-cloud-one-nube-fuerza-aerea-eeuu",
+      "seccion": "IA y tecnología",
+      "titular": "Hackers entraron a Cloud One, la nube insignia de la Fuerza Aérea de EE. UU.",
+      "entradilla": "La intrusión, descubierta hace cerca de un mes, frenó actualizaciones y migraciones en una plataforma que guarda datos de personal, logística y armamento.",
+      "lead": "Piratas informáticos vulneraron Cloud One, la plataforma de computación en la nube insignia de la Fuerza Aérea de Estados Unidos, según dijeron a Reuters tres personas familiarizadas con el caso; la agencia no pudo establecer quién fue ni si se robaron datos.",
+      "cuerpo": [
+        "La intrusión se descubrió hace aproximadamente un mes, durante trabajos de actualización del sistema, según dos de las fuentes. Una de ellas dijo que los atacantes aprovecharon una vulnerabilidad de software para llegar al plano de control, la capa desde la que se administra la plataforma, y que los investigadores pidieron al Comando Cibernético de las fuerzas armadas estadounidenses que evalúe los daños.",
+        "Cloud One nació en 2017 para concentrar los servicios informáticos de la Fuerza Aérea y combina las nubes de Microsoft, Amazon, Oracle y Alphabet. Allí funcionan aplicaciones de personal y pagos, de logística y mantenimiento, y sistemas como el que rastrea bombas y misiles en más de 200 sitios de la Fuerza Aérea. Tras el hallazgo se suspendió la migración de aplicaciones administrativas, se bloquearon las actualizaciones de las que ya estaban allí y a algunos usuarios se les quitaron los permisos de administrador.",
+        "La Fuerza Aérea respondió a Reuters que no comenta la seguridad ni el estado de sus redes. Según la agencia, el caso se suma a al menos otros seis incidentes recientes en el gobierno de Estados Unidos, entre ellos dos en el FBI y uno en el Departamento del Tesoro."
+      ],
+      "mirada": "Concentrar todo en una sola nube facilita administrarla y también atacarla: llegar a su plano de control es tener a mano el control remoto.",
+      "titular_corto": "Hackean la nube de la Fuerza Aérea",
+      "por_que_importa": "muestra que concentrar sistemas militares en una sola nube también concentra el riesgo cuando alguien logra entrar.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Reuters no pudo determinar quién entró ni si se robaron datos."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-11-29-hackers-entraron-a-cloud-one-nube-fuerza-aerea-eeuu.jpg",
+        "alt": "Un aviador de la Fuerza Aérea de Estados Unidos trabaja frente a un computador en un escuadrón de ciberespacio (imagen ilustrativa)",
+        "autor": "Staff Sgt. Timothy R. Kirchner, Fuerza Aérea de EE. UU.",
+        "licencia": "Dominio público",
+        "fuente": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Pioneering_Cyberspace_Squadron_hosts_Mission_Defense_Team_Conference_(2002503726).jpg"
+      },
+      "fuentes": [
+        {
+          "nombre": "Reuters, vía La República",
+          "url": "https://www.larepublica.co/globoeconomia/hackers-vulneran-la-plataforma-informatica-insignia-de-la-fuerza-aerea-de-ee-uu-4535419"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-colombianos-compran-mas-en-linea-pero-compras-mas-pequenas",
+      "seccion": "Colombia",
+      "titular": "Los colombianos compran más por internet, pero cada compra es más pequeña",
+      "entradilla": "Las compras en línea crecieron 27,4 % en el tercer trimestre, el doble que el valor de las ventas, según la Cámara Colombiana de Comercio Electrónico.",
+      "lead": "En el tercer trimestre de 2026 se hicieron en Colombia 239,2 millones de compras en línea, 27,4 % más que un año antes, por 42,53 billones de pesos, según el informe que publicó la Cámara Colombiana de Comercio Electrónico (CCCE).",
+      "cuerpo": [
+        "El valor de las ventas creció 13,6 % en términos nominales y 7,13 % al descontar la inflación. Para la CCCE, que el número de compras crezca mucho más rápido que su valor muestra que el tiquete promedio está bajando: los colombianos usan el canal digital con más frecuencia, pero para compras de menor valor. Si se suman las operaciones de recaudo, hubo 345,8 millones de transacciones digitales entre julio y septiembre, 17,5 % más que un año atrás.",
+        "La presidenta del gremio, María Fernanda Quiñones, dijo a Portafolio que el tiquete promedio pasó de cerca de 250.000 pesos antes de la pandemia a unos 120.000 hoy. Para el fin de semana de Black Friday y Cyber Monday, del 27 al 30 de noviembre, la CCCE proyecta 12,8 millones de transacciones en línea por unos 2,46 billones de pesos."
+      ],
+      "mirada": "Que el comercio electrónico se vuelva cotidiano es buena noticia, pero un tiquete que se encoge también puede hablar de bolsillos más apretados.",
+      "titular_corto": "Más compras en línea, más pequeñas",
+      "por_que_importa": "muestra que comprar por internet ya es parte del día a día de los colombianos, no solo de las grandes fechas.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "239,2 millones de compras en línea entre julio y septiembre."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-11-29-colombianos-compran-mas-en-linea-pero-compras-mas-pequenas.jpg",
+        "alt": "Una persona hace una compra en línea en un computador portátil con una tarjeta en la mano (imagen ilustrativa)",
+        "autor": "Shixart1985",
+        "licencia": "CC BY 2.0",
+        "fuente": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Business_professional_engages_in_online_shopping_from_home_workspace_while_using_credit_card.jpg"
+      },
+      "fuentes": [
+        {
+          "nombre": "Cámara Colombiana de Comercio Electrónico",
+          "url": "https://ccce.org.co/noticias/informe-publico-de-ecommerce-3er-trimestre-2026/"
+        },
+        {
+          "nombre": "La República",
+          "url": "https://www.larepublica.co/finanzas/colombianos-compran-mas-en-linea-y-gastan-menos-por-pedido-asi-llega-el-black-friday-4536154"
+        },
+        {
+          "nombre": "Prensa Latina",
+          "url": "https://www.prensa-latina.cu/2026/11/27/comercio-electronico-aumento-en-colombia-en-tercer-trimestre/"
+        },
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/tecnologia/cobrar-iva-a-todos-los-paquetes-que-ingresen-al-pais-la-propuesta-de-la-ccce-frente-a-las-plataformas-chinas-507016"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-black-friday-eeuu-compras-en-linea-record-adobe",
+      "seccion": "IA y tecnología",
+      "titular": "Black Friday en EE. UU.: compras en línea récord de US$13.100 millones, según Adobe",
+      "entradilla": "El gasto subió 11,1 % pese a la inflación, y el tráfico que llega desde chatbots y navegadores con IA convirtió mejor en compras que hace un año.",
+      "lead": "Los estadounidenses gastaron 13.100 millones de dólares en compras por internet durante el Black Friday del 27 de noviembre, 11,1 % más que en 2025 y por encima de lo previsto, según datos de Adobe Analytics citados por Reuters.",
+      "cuerpo": [
+        "Adobe había pronosticado unos 12.900 millones. Electrónica y videojuegos estuvieron entre las categorías más vendidas, pero los compradores también aprovecharon los descuentos para abastecerse de productos de aseo, cuidado de mascotas e higiene personal, con una inflación del 3,8 %, según Reuters. Las visitas a tiendas físicas cayeron 2,2 % frente al año anterior, a cerca de 930 millones, según la firma PassBy.",
+        "Adobe también reportó que el tráfico que llega a las tiendas desde chatbots y navegadores con IA se convirtió en compras un 68 % más que hace un año, y Reuters señala que los consumidores usan cada vez más esas herramientas para comparar precios. Para el Cyber Monday, Adobe espera 15.100 millones de dólares, 6,2 % más, y unos 47.500 millones en los cinco días de la temporada de Acción de Gracias."
+      ],
+      "mirada": "El récord es en dólares, no necesariamente en unidades: con inflación del 3,8 %, gastar más no siempre significa comprar más.",
+      "titular_corto": "Black Friday en línea: récord en EE. UU.",
+      "por_que_importa": "es el primer termómetro de la temporada navideña y muestra que la IA ya pesa en cómo se compara antes de comprar.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "11,1 % más que en el Black Friday de 2025."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-11-29-black-friday-eeuu-compras-en-linea-record-adobe.jpg",
+        "alt": "Una mujer mira una tarjeta de crédito mientras usa un computador portátil (imagen ilustrativa)",
+        "autor": "Shixart1985",
+        "licencia": "CC BY 2.0",
+        "fuente": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_woman_looking_at_a_credit_card_while_working_on_her_laptop.jpg"
+      },
+      "fuentes": [
+        {
+          "nombre": "Reuters, vía Internazionale",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows"
+        },
+        {
+          "nombre": "La República",
+          "url": "https://www.larepublica.co/globoeconomia/compras-online-del-black-friday-llegaron-a-us-13-100-millones-en-estados-unidos-4536103"
+        }
+      ]
+    }
+  ]
+}
