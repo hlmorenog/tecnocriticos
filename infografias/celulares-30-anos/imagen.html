@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>30 años de celulares — versión en imagen</title>
+<!-- Plantilla para generar la imagen descargable con Playwright. No se publica como página. -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root { --tinta:#111; --tinta2:#3d3d3a; --suave:#6b6b66; --linea:#E4E4E0; --papel:#F4F4F1; --acento:#00875A; --menta:#7FD1B0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1080px; background: #fff; font-family: Inter, sans-serif; color: var(--tinta); }
+.lienzo { padding: 52px 56px 36px; }
+.top { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--tinta); padding-bottom: 16px; }
+.logo { font: 900 34px 'Inter Tight'; letter-spacing: -.04em; display: flex; align-items: center; gap: 10px; }
+.logo i { width: 18px; height: 18px; border-radius: 50%; background: var(--acento); display: inline-block; }
+.tag { font: 700 15px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; color: var(--acento); }
+.kicker { font: 700 15px 'JetBrains Mono'; letter-spacing: .12em; text-transform: uppercase; color: var(--suave); margin: 26px 0 10px; }
+h1 { font: 900 58px/1 'Inter Tight'; letter-spacing: -.04em; } h1 em { font-style: normal; color: var(--acento); }
+.sub { font: 400 20px/1.45 Inter; color: var(--tinta2); margin-top: 12px; }
+h2 { font: 800 24px 'Inter Tight'; letter-spacing: -.02em; margin: 28px 0 4px; display: flex; gap: 12px; align-items: baseline; }
+h2 span { font: 700 14px 'JetBrains Mono'; color: var(--acento); }
+.nota { font: 400 13px/1.45 Inter; color: var(--suave); margin-top: 4px; }
+.ley { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 10px 0 6px; font: 700 15px 'Inter Tight'; }
+.ley span { display: inline-flex; align-items: center; gap: 6px; } .ley i { width: 13px; height: 13px; border-radius: 3px; }
+svg { display: block; width: 100%; height: auto; }
+.eje { font: 500 13px 'JetBrains Mono'; fill: #8a8a85; } .etq { font: 800 22px 'Inter Tight'; fill: #fff; } .etq-s { font-size: 15px; }
+.vf { display: grid; grid-template-columns: 130px 1fr; gap: 14px; align-items: center; margin-top: 8px; }
+.vf b { font: 900 20px 'Inter Tight'; } .vf small { display: block; font: 500 12px Inter; color: var(--suave); }
+.vb { display: flex; gap: 2px; height: 30px; } .vb i { position: relative; } .vb i:first-child { border-radius: 4px 0 0 4px; } .vb i:last-child { border-radius: 0 4px 4px 0; }
+.vb em { position: absolute; left: 5px; top: 5px; padding: 0 5px; border-radius: 4px; background: rgba(255,255,255,.92); font: 800 12.5px/20px 'Inter Tight'; font-style: normal; white-space: nowrap; }
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.br { display: grid; grid-template-columns: 90px 1fr 62px; gap: 10px; align-items: center; margin-top: 8px; font: 800 16px 'Inter Tight'; }
+.br span:nth-child(2) { height: 18px; background: #F1F1EE; border-radius: 0 5px 5px 0; overflow: hidden; } .br i { display: block; height: 100%; border-radius: 0 5px 5px 0; }
+.br b { text-align: right; font: 900 18px 'Inter Tight'; }
+.du { margin-top: 12px; } .du h3 { font: 700 12px 'JetBrains Mono'; letter-spacing: .08em; text-transform: uppercase; color: var(--suave); margin-bottom: 6px; }
+.dub { display: flex; gap: 2px; height: 36px; } .dub i { position: relative; } .dub em { position: absolute; left: 8px; top: 8px; font: 800 14px 'Inter Tight'; font-style: normal; color: #fff; white-space: nowrap; }
+.dun { display: flex; justify-content: space-between; margin-top: 5px; font: 500 14px Inter; } .dun b { font: 800 14px 'Inter Tight'; }
+.mirada { margin-top: 26px; background: var(--tinta); color: #fff; border-radius: 10px; padding: 20px 26px; display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: center; }
+.mirada .lab { font: 700 14px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; color: var(--menta); }
+.mirada p { font: 700 21px/1.35 'Inter Tight'; }
+.ver { margin-top: 16px; font: 700 17px 'Inter Tight'; color: var(--acento); }
+.pie { margin-top: 18px; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; padding-top: 14px; border-top: 1px solid var(--linea); }
+.pie .fuentes { font: 400 12.5px/1.5 Inter; color: var(--suave); max-width: 800px; }
+.pie .url { font: 700 16px 'JetBrains Mono'; white-space: nowrap; }
+</style>
+<script src="datos.js"></script>
+</head>
+<body>
+<div class="lienzo">
+  <div class="top"><div class="logo"><i></i>tecnocríticos</div><div class="tag">Infografía · Celulares</div></div>
+  <div class="kicker">De 1996 a 2026 · Sistemas, marcas y tiendas</div>
+  <h1>30 años de celulares: <em>de Palm al duopolio</em></h1>
+  <p class="sub">Palm, Symbian y BlackBerry dominaron y desaparecieron. Hoy Android e iOS suman el 99,9 % del uso.</p>
+
+  <h2><span>01</span> Quién se vendía antes del smartphone moderno</h2>
+  <div id="ventas"></div>
+  <p class="nota">Cuota de ventas. 2000: agendas electrónicas (IDC). 2006: smartphones (Canalys). 2010: smartphones (Gartner). Cada barra es una fuente y un periodo distintos.</p>
+
+  <h2><span>02</span> Quién se usa: 2009 a 2026</h2>
+  <div class="ley" id="ley"></div>
+  <div id="area"></div>
+  <p class="nota">Cuota de uso en la web en celulares, mundial, promedio anual (StatCounter; 2026 hasta noviembre). Mide uso, no ventas.</p>
+
+  <div class="dos">
+    <div><h2><span>03</span> Quién vende hoy</h2><p class="nota">Envíos de smartphones, tercer trimestre de 2026 (IDC, preliminar): 255,3 millones, −22 %.</p><div id="idc"></div></div>
+    <div><h2><span>04</span> Las tiendas de apps</h2><p class="nota">Cuarto trimestre de 2025, App Store frente a Google Play (Sensor Tower).</p><div id="duelo"></div></div>
+  </div>
+
+  <div class="mirada"><div class="lab">La mirada<br>crítica</div><p>En 30 años el celular pasó de varios sistemas a dos, y quien controla el sistema controla la tienda, sus reglas y su cobro.</p></div>
+  <p class="ver">La versión interactiva, con las marcas año por año y la seguridad de las tiendas, está en tecnocriticos.com/infografias</p>
+  <div class="pie">
+    <div class="fuentes">Fuentes: StatCounter Global Stats; IDC; Gartner, vía Music Ally; Canalys, vía All About Symbian; IDC 2000, vía The Register; Sensor Tower, Digital Market Index del cuarto trimestre de 2025.</div>
+    <div class="url">tecnocriticos.com</div>
+  </div>
+</div>
+<script>
+const C = window.CEL, S = C.so, n = (v, d = 1) => Number(v).toFixed(d).replace(".", ",");
+document.getElementById("ventas").innerHTML = C.ventas.filter((v) => ["2000", "2006", "2010"].includes(v.p)).map((v) => `<div class="vf"><div><b>${v.p}</b><small>${v.p === "2000" ? "agendas electrónicas" : "smartphones"}</small></div><div class="vb">${v.d.map(([k, p]) => `<i style="flex:${p} 1 0;background:${S[k].c}">${p >= 9 ? `<em>${S[k].n.replace(" OS", "")} ${n(p, p % 1 ? 1 : 0)} %</em>` : ""}</i>`).join("")}</div></div>`).join("");
+document.getElementById("ley").innerHTML = [...C.uso.series, "otros"].map((k) => `<span><i style="background:${S[k].c}"></i>${S[k].n}</span>`).join("");
+(() => { const A = C.uso.anios, W = 968, H = 300, L = 44, R = 6, T = 8, B = 26, m = A.length;
+  const x = (i) => L + i * (W - L - R) / (m - 1), y = (v) => T + (100 - v) * (H - T - B) / 100;
+  const ac = A.map(() => 0); let p = "";
+  [...C.uso.series, "otros"].forEach((k, j) => { const bajo = ac.slice(); const alto = A.map((r, i) => (ac[i] = j < C.uso.series.length ? ac[i] + r[j + 1] : 100));
+    p += `<path d="M${alto.map((v, i) => `${x(i)},${y(v)}`).join("L")}L${bajo.map((v, i) => `${x(m - 1 - i)},${y(bajo[m - 1 - i])}`).join("L")}Z" fill="${S[k].c}" stroke="#fff" stroke-width="1.5"/>`; });
+  const g = [0, 50, 100].map((v) => `<text x="${L - 6}" y="${y(v) + 4}" class="eje" text-anchor="end">${v}%</text>`).join("");
+  const ex = A.map((r, i) => (i % 2 === 0 && i < m - 2) || i === m - 1 ? `<text x="${x(i)}" y="${H - 6}" class="eje" text-anchor="${i === m - 1 ? "end" : "middle"}">${r[0]}</text>` : "").join("");
+  document.getElementById("area").innerHTML = `<svg viewBox="0 0 ${W} ${H}">${p}${g}${ex}<text x="${x(13)}" y="${y(40)}" class="etq">Android 69 %</text><text x="${x(13)}" y="${y(86)}" class="etq">iOS 31 %</text><text x="${x(0.15)}" y="${y(52)}" class="etq">Symbian</text><text x="${x(0.15)}" y="${y(22)}" class="etq">iOS</text><text x="${x(0.4)}" y="${y(80)}" class="etq etq-s">BlackBerry</text><text x="${x(3.1)}" y="${y(84)}" class="etq etq-s" style="fill:#111">Series 40</text></svg>`; })();
+document.getElementById("idc").innerHTML = C.idc.filas.map(([mk, u, s, v, c]) => `<div class="br"><span>${mk}</span><span><i style="width:${s / 25.4 * 100}%;background:${c}"></i></span><b>${n(s)} %</b></div>`).join("");
+const t = C.tiendas, du = (tt, a, b, u) => `<div class="du"><h3>${tt}</h3><div class="dub"><i style="flex:${a} 1 0;background:#257de0;border-radius:5px 0 0 5px"><em>${n(a / (a + b) * 100, 0)} %</em></i><i style="flex:${b} 1 0;background:#00a86b;border-radius:0 5px 5px 0"><em>${n(b / (a + b) * 100, 0)} %</em></i></div><div class="dun"><span><b>App Store</b> ${n(a)} ${u}</span><span><b>Google Play</b> ${n(b)} ${u}</span></div></div>`;
+document.getElementById("duelo").innerHTML = du("Descargas", t.descargas.ios, t.descargas.gp, "mil M") + du("Gasto en las apps", t.gasto.ios, t.gasto.gp, "mil M US$") + `<p class="nota" style="margin-top:12px;font-size:15px;color:#111"><b>La App Store tiene el 24 % de las descargas y el 67 % del gasto.</b></p>`;
+</script>
+</body>
+</html>

@@ -93,6 +93,98 @@
       }
     },
     {
+      "id": "2026-11-29-celulares-30-anos",
+      "fecha": "2026-11-29",
+      "seccion": "IA y tecnología",
+      "titulo": "30 años de celulares: de Palm y Symbian al duopolio de Android e iOS",
+      "entradilla": "La cuota de los sistemas operativos y de las marcas desde 1996, de Palm, BlackBerry, Symbian y Windows Phone a Android, iOS y HarmonyOS, y App Store frente a Google Play en descargas, gasto y seguridad.",
+      "archivo": "img/infografias/2026-11-29-celulares-30-anos.jpg",
+      "alt": "Infografía sobre 30 años de celulares. Barras de cuota de ventas: Palm con el 74 % de las agendas electrónicas en 2000, Symbian con el 67 % de los smartphones en 2006 y el 37,6 % en 2010. Gráfico de áreas de 2009 a 2026 con la cuota de uso en la web: Symbian, iOS y BlackBerry dominaban en 2009 y hoy Android tiene el 69 % e iOS el 31 %. Envíos del tercer trimestre de 2026: Samsung 22,6 %, Apple 22,4 %, Xiaomi 12 %, OPPO 10 % y vivo 7,5 %. Tiendas de apps en el cuarto trimestre de 2025: la App Store tiene el 24 % de las descargas y el 67 % del gasto.",
+      "ancho": 1080,
+      "alto": 1571,
+      "interactiva": {
+        "html": "infografias/celulares-30-anos/app.html",
+        "css": [
+          "infografias/drones-2026/app.css",
+          "infografias/electricos-2026/app.css",
+          "infografias/celulares-30-anos/app.css"
+        ],
+        "js": [
+          "infografias/celulares-30-anos/datos.js",
+          "infografias/celulares-30-anos/app.js"
+        ]
+      },
+      "texto": [
+        "## Cómo leer esta infografía",
+        "Usamos dos medidas que no se deben mezclar. La cuota de ventas, de Gartner, IDC y Canalys, cuenta los celulares que se vendieron en un periodo. La cuota de uso, de StatCounter, cuenta los celulares que navegan en la web, nuevos o viejos. Antes de 2009 no hay datos de uso, así que la era de Palm y Symbian se ve con fotos de ventas de cada época, de fuentes distintas.",
+        "Palm dominó las agendas electrónicas: en 2000 tenía el 74 % de ese mercado, según IDC. Symbian llegó al 67 % de los smartphones vendidos en 2006, según Canalys, y todavía era el más vendido en 2010. Desde 2012 Android es el sistema más usado, y desde 2017 Android e iOS suman casi todo el uso.",
+        "## Las marcas",
+        "Nokia y BlackBerry pasaron de liderar a desaparecer de las cifras. En los envíos del tercer trimestre de 2026 Samsung tuvo el 22,6 % y Apple el 22,4 %, según datos preliminares de IDC, en un mercado que cayó un 22 % por el alza del precio de la memoria.",
+        "## Las tiendas",
+        "En el cuarto trimestre de 2025 Google Play tuvo el 76 % de las descargas y la App Store el 67 % del gasto dentro de las apps, según Sensor Tower. Las cifras de seguridad son las que publica cada empresa sobre sí misma; no hay un auditor independiente que las compare.",
+        "## La mirada crítica",
+        "En 30 años el celular pasó de varios sistemas a dos, y quien controla el sistema controla la tienda, sus reglas y su cobro."
+      ],
+      "fuentes": [
+        {
+          "nombre": "StatCounter: cuota de uso de sistemas operativos en celulares",
+          "url": "https://gs.statcounter.com/os-market-share/mobile/worldwide/"
+        },
+        {
+          "nombre": "StatCounter: cuota de uso por fabricante en celulares",
+          "url": "https://gs.statcounter.com/vendor-market-share/mobile/worldwide/"
+        },
+        {
+          "nombre": "IDC: envíos de smartphones del tercer trimestre de 2026",
+          "url": "https://www.idc.com/resource-center/press-releases/smartphone-shipments-decline-3q26/"
+        },
+        {
+          "nombre": "The Register: IDC, Palm y Pocket PC en 2000",
+          "url": "https://www.theregister.com/2000/11/29/pocketpc_takes_marketshare_from_palm/"
+        },
+        {
+          "nombre": "All About Symbian: Canalys, smartphones en 2006",
+          "url": "https://allaboutsymbian.com/news/item/4887_Symbian_worldwide_smartphone_s.php"
+        },
+        {
+          "nombre": "Hexus: Gartner, smartphones en el tercer trimestre de 2008",
+          "url": "https://hexus.net/business/items/economic-indicators/16515-gartner-says-worldwide-smartphone-sales-reached-its-lowest-growth-rate-with-115-per-cent-increase-third-quarter-2008/"
+        },
+        {
+          "nombre": "Music Ally: Gartner, smartphones en 2010",
+          "url": "https://musically.com/2011/02/10/gartner-breaks-down-2010-smartphone-sales-by-os/"
+        },
+        {
+          "nombre": "Silicon UK: Gartner, smartphones en 2013",
+          "url": "https://www.silicon.co.uk/workspace/gartner-smartphones-android-ios-139065"
+        },
+        {
+          "nombre": "GSMArena: Gartner, cuarto trimestre de 2016",
+          "url": "https://www.gsmarena.com/gartner_apple_topped_smartphone_market_in_q4_2016_blackberry_os_market_share_reduced_to_00-news-23446.php"
+        },
+        {
+          "nombre": "Sensor Tower: Digital Market Index, cuarto trimestre de 2025 (PDF)",
+          "url": "https://investgame.net/wp-content/uploads/2026/02/2026-02-21-sensortower_digital_market_index_q42025_56_pgs_wp.pdf"
+        },
+        {
+          "nombre": "Sensor Tower: State of Mobile 2026",
+          "url": "https://sensortower.com/press/press-release-boosted-by-gen-ai-services-consumers-spent-more-money-in-apps-than-games-for-first-time"
+        },
+        {
+          "nombre": "TechCrunch: Appfigures, descargas y gasto en 2025",
+          "url": "https://techcrunch.com/2026/01/14/app-downloads-declined-again-in-2025-but-consumer-spending-soared-to-nearly-156b/"
+        },
+        {
+          "nombre": "Apple: la App Store frenó 2.200 millones de dólares en fraude en 2025",
+          "url": "https://www.apple.com/newsroom/2026/05/the-app-store-stopped-over-2-point-2-billion-usd-in-fraudulent-transactions-in-2025/"
+        },
+        {
+          "nombre": "Google: seguridad de Google Play en 2025",
+          "url": "https://blog.google/security/keeping-google-play-android-app-ecosystem-safe-2025/"
+        }
+      ]
+    },
+    {
       "id": "2026-11-27-carros-electricos-frente-a-frente",
       "fecha": "2026-11-27",
       "seccion": "IA y tecnología",
