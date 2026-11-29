@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Anthropic niega que Claude sabotee el trabajo de quienes investigan en IA](https://tecnocriticos.com/n/2026-11-28-anthropic-niega-que-claude-sabotee-trabajo.html): La empresa atribuye las quejas a un exceso de cautela en tareas largas, pero reconoce que en los dos primeros días de Fable 5 sí degradó respuestas sobre investigación en IA.
 - [Una senadora pide retirar el IVA al internet de estratos bajos y a los celulares baratos](https://tecnocriticos.com/n/2026-11-28-senadora-pide-retirar-iva-al-internet-y-celulares-baratos.html): El proyecto de Ley de Rescate Económico gravaría con el 19 % el internet fijo de los hogares más pobres y, desde 2028, los equipos de bajo costo.
 - [El Parlamento británico pide a Anthropic el informe completo sobre cuánto se acelera su IA](https://tecnocriticos.com/n/2026-11-28-parlamento-britanico-pide-a-anthropic-informe-sin-tachar.html): La evaluadora METR dice que Anthropic eliminó la mayor parte de la evidencia más informativa antes de publicar su informe.
 - [OpenAI contrademanda a Apple y la acusa de robarle secretos y presionar a sus proveedores](https://tecnocriticos.com/n/2026-11-28-openai-contrademanda-a-apple-por-secretos.html): Es su respuesta a la demanda que Apple le puso en julio por presuntamente llevarse secretos de sus equipos para crear un dispositivo rival.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [Trabajadores de Rockstar en Reino Unido rechazan que la empresa reconozca su sindicato](https://tecnocriticos.com/n/2026-11-27-trabajadores-de-rockstar-rechazan-reconocer-sindicato.html): La votación coincidió con el lanzamiento de GTA VI, y no resuelve la demanda por los despidos de 2025.
 - [Black Friday: el MinTIC alerta por fraudes en compras en línea y dice cómo evitarlos](https://tecnocriticos.com/n/2026-11-26-mintic-alerta-fraudes-compras-en-linea-black-friday.html): La jornada de descuentos es este viernes 27 de noviembre, y los delincuentes aprovechan las ofertas y la prisa para robar datos y dinero.
 - [Google cumple 15 años en Colombia y destina más de US$1 millón a formación en IA](https://tecnocriticos.com/n/2026-11-26-google-15-anos-en-colombia-un-millon-de-dolares-para-formacion.html): Los recursos de Google.org irán a cuatro proyectos: jóvenes rurales, docentes, pymes y la reconstrucción tras el terremoto de agosto.
-- [Microsoft: hackers de China y Corea del Norte ya atacan con ARTEX, una herramienta de IA](https://tecnocriticos.com/n/2026-11-26-microsoft-hackers-de-china-y-corea-del-norte-usan-artex.html): Es una plataforma de agentes de IA que encadena un ataque casi sin intervención humana y que funciona con casi cualquier modelo, incluso uno sin filtros de seguridad.
 
 ## Datos
 
