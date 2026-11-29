@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>SpaceX niega que Irán usara Starlink contra EE. UU., como afirmó The Washington Post</title>
+   <link>https://tecnocriticos.com/n/2026-11-29-iran-habria-usado-starlink-contra-fuerzas-de-eeuu.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-29-iran-habria-usado-starlink-contra-fuerzas-de-eeuu.html</guid>
+   <pubDate>Sun, 29 Nov 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>El diario citó un informe clasificado según el cual el ejército iraní recurrió a la red satelital cuando Estados Unidos atacó sus comunicaciones; el Pentágono dice no conocerlo. Por qué importa: una red satelital privada ya es infraestructura de guerra, y hoy no hay quien verifique de forma independiente cómo se usa.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-29-iran-habria-usado-starlink-contra-fuerzas-de-eeuu.jpg" length="69733" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Hackers entraron a Cloud One, la nube insignia de la Fuerza Aérea de EE. UU.</title>
    <link>https://tecnocriticos.com/n/2026-11-29-hackers-entraron-a-cloud-one-nube-fuerza-aerea-eeuu.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-29-hackers-entraron-a-cloud-one-nube-fuerza-aerea-eeuu.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Tue, 24 Nov 2026 06:00:00 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>El sistema grabaría fragmentos de las conversaciones de voz y texto en las partidas para que los personajes reaccionen como humanos. Por qué importa: convertir las conversaciones de los jugadores en material de entrenamiento abre preguntas sobre privacidad y consentimiento.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-24-activision-patente-ia-voz-jugadores.jpg" length="64383" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Spotify tuvo fallas para iniciar sesión este martes en la mañana y ya las solucionó</title>
-   <link>https://tecnocriticos.com/n/2026-11-24-spotify-caida-inicio-de-sesion.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-24-spotify-caida-inicio-de-sesion.html</guid>
-   <pubDate>Tue, 24 Nov 2026 06:00:00 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>Los problemas empezaron hacia las 6:30 a. m. y afectaron sobre todo el ingreso a las cuentas. Por qué importa: es una nueva interrupción en un servicio digital masivo, en semanas con varias caídas de plataformas usadas a diario.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-24-spotify-caida-inicio-de-sesion.jpg" length="76878" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

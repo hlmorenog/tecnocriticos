@@ -2,6 +2,43 @@
   "fecha": "2026-11-29",
   "noticias": [
     {
+      "id": "2026-11-29-iran-habria-usado-starlink-contra-fuerzas-de-eeuu",
+      "seccion": "IA y tecnología",
+      "titular": "SpaceX niega que Irán usara Starlink contra EE. UU., como afirmó The Washington Post",
+      "entradilla": "El diario citó un informe clasificado según el cual el ejército iraní recurrió a la red satelital cuando Estados Unidos atacó sus comunicaciones; el Pentágono dice no conocerlo.",
+      "lead": "SpaceX negó el 29 de noviembre un reportaje de The Washington Post según el cual las fuerzas iraníes usaron su internet satelital Starlink en operaciones militares contra Estados Unidos, y calificó la historia de falsa.",
+      "cuerpo": [
+        "Según la Post, un informe clasificado entregado al secretario de Defensa, Pete Hegseth, describe que Irán usó Starlink como vía de comunicación alternativa después de que Estados Unidos atacara sus sistemas tradicionales, entre otras cosas para supervisar operaciones con drones de ataque. El diario también reportó que Elon Musk se enfureció al saberlo y que, poco después, SpaceX restringió las ventas de Starlink. El Departamento de Defensa dijo a Reuters que no tiene conocimiento de un informe sobre ese tema.",
+        "En una publicación en X, SpaceX dijo que no tiene evidencia, ni propia ni del Pentágono, de que fuerzas iraníes hayan usado Starlink, porque según la empresa eso nunca ocurrió, y pidió a la Post retractarse y disculparse.",
+        "El congresista demócrata Jim Himes, que asumirá la presidencia del Comité de Inteligencia de la Cámara, dijo en CNN que el tema está en la lista de cosas que SpaceX debe responder, y recordó que la empresa pareció limitar el mes pasado el servicio Starshield en Ucrania, restricción que luego se levantó. Starlink no tiene licencia para operar en Irán, aunque Musk ha dicho que el servicio está activo allí."
+      ],
+      "mirada": "Una red que usan ejércitos y civiles en guerra no puede depender de que su dueño desmienta en X: hace falta quien la audite.",
+      "titular_corto": "SpaceX niega lo de Irán",
+      "por_que_importa": "una red satelital privada ya es infraestructura de guerra, y hoy no hay quien verifique de forma independiente cómo se usa.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "El Pentágono dice no conocer el informe y SpaceX lo niega."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-11-29-iran-habria-usado-starlink-contra-fuerzas-de-eeuu.jpg",
+        "alt": "Una antena de Starlink sobre su soporte, al aire libre (imagen ilustrativa)",
+        "autor": "Tony Webster",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/diversey/52429820283/"
+      },
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+        },
+        {
+          "nombre": "RTÉ",
+          "url": "https://www.rte.ie/news/2026/1129/1601026-iran-starlink-musk/"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-hackers-entraron-a-cloud-one-nube-fuerza-aerea-eeuu",
       "seccion": "IA y tecnología",
       "titular": "Hackers entraron a Cloud One, la nube insignia de la Fuerza Aérea de EE. UU.",
