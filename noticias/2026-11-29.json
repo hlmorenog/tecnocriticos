@@ -2,6 +2,43 @@
   "fecha": "2026-11-29",
   "noticias": [
     {
+      "id": "2026-11-29-india-dispersa-protesta-contra-meta-por-censura",
+      "seccion": "IA y tecnología",
+      "titular": "Policía de India dispersa con cañones de agua una protesta contra Meta por censura",
+      "entradilla": "La oposición acusa a la dueña de Facebook e Instagram de restringir sus cuentas para favorecer al partido de Modi; Meta dice que solo cumple la ley local.",
+      "lead": "La policía del estado indio de Haryana dispersó con cañones de agua a activistas del Partido del Congreso, el principal de la oposición, que protestaban frente a las oficinas de Meta en Gurugram por presunta censura de sus cuentas, informó Reuters.",
+      "cuerpo": [
+        "Las juventudes del partido llevan días protestando frente a oficinas de Meta y acusan a la empresa de actuar en favor del Partido Popular Indio (BJP) del primer ministro Narendra Modi y de restringir cuentas y publicaciones de la oposición. En X denunciaron que la policía los empapó con agua sucia; algunos simpatizantes fueron detenidos y luego liberados, según un testigo de Reuters.",
+        "El ala juvenil demandó a Meta y al gobierno indio para tumbar una norma que amplió las restricciones de contenido, porque exige barridos automáticos para retirar copias de publicaciones señaladas en órdenes de retiro individuales. Según The Verge, uno de sus representantes, Manu Jain, dijo a Reuters que miles de cuentas siguen restringidas, aunque algunas fueron restablecidas.",
+        "Meta asegura que restringe contenido en India conforme a la ley local y no ha comentado públicamente las protestas; según personas al tanto, en una reunión privada le dijo al Congreso que es neutral frente a todos los partidos. El partido sostiene que las restricciones lo dejan en desventaja ante las elecciones estatales del próximo año. India es el mayor mercado de Meta por número de usuarios."
+      ],
+      "mirada": "Si la ley exige borrar en automático y la plataforma obedece en silencio, nadie responde por lo que desaparece del debate político.",
+      "titular_corto": "India: protesta contra Meta",
+      "por_que_importa": "en el mayor mercado de Meta, una norma de borrado automático pone a la plataforma en medio de la pelea electoral.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Meta no ha comentado públicamente las protestas."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-11-29-india-dispersa-protesta-contra-meta-por-censura.jpg",
+        "alt": "Antiguo letrero de Facebook en la sede de Meta, en el 1 de Hacker Way, Menlo Park, California (imagen ilustrativa)",
+        "autor": "Anthony Quintano",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/quintanomedia/34066751192/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Reuters, vía Geo News",
+          "url": "https://www.geo.tv/latest/693024-indian-police-disperse-protest-outside-meta-offices-with-water-cannon"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-iran-habria-usado-starlink-contra-fuerzas-de-eeuu",
       "seccion": "IA y tecnología",
       "titular": "SpaceX niega que Irán usara Starlink contra EE. UU., como afirmó The Washington Post",

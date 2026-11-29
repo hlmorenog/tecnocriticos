@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Policía de India dispersa con cañones de agua una protesta contra Meta por censura](https://tecnocriticos.com/n/2026-11-29-india-dispersa-protesta-contra-meta-por-censura.html): La oposición acusa a la dueña de Facebook e Instagram de restringir sus cuentas para favorecer al partido de Modi; Meta dice que solo cumple la ley local.
 - [SpaceX niega que Irán usara Starlink contra EE. UU., como afirmó The Washington Post](https://tecnocriticos.com/n/2026-11-29-iran-habria-usado-starlink-contra-fuerzas-de-eeuu.html): El diario citó un informe clasificado según el cual el ejército iraní recurrió a la red satelital cuando Estados Unidos atacó sus comunicaciones; el Pentágono dice no conocerlo.
 - [Hackers entraron a Cloud One, la nube insignia de la Fuerza Aérea de EE. UU.](https://tecnocriticos.com/n/2026-11-29-hackers-entraron-a-cloud-one-nube-fuerza-aerea-eeuu.html): La intrusión, descubierta hace cerca de un mes, frenó actualizaciones y migraciones en una plataforma que guarda datos de personal, logística y armamento.
 - [Los colombianos compran más por internet, pero cada compra es más pequeña](https://tecnocriticos.com/n/2026-11-29-colombianos-compran-mas-en-linea-pero-compras-mas-pequenas.html): Las compras en línea crecieron 27,4 % en el tercer trimestre, el doble que el valor de las ventas, según la Cámara Colombiana de Comercio Electrónico.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [OpenAI corrige un error y los usuarios pagos de ChatGPT agotarán antes su cuota](https://tecnocriticos.com/n/2026-11-27-openai-corrige-error-y-chatgpt-agota-antes-la-cuota.html): El descuento que hacía rendir más los nuevos modelos era un error: ahora la misma tarea consume hasta un 40 % más del plan.
 - [Suiza confirma sus primeros ciberataques hechos con agentes de IA, y todos lograron entrar](https://tecnocriticos.com/n/2026-11-27-suiza-confirma-ciberataques-con-agentes-de-ia.html): Los agentes buscan fallas y deciden el siguiente paso por su cuenta, y las herramientas para usarlos casi se duplicaron desde octubre.
 - [Consumidores de Países Bajos piden a un juez frenar la venta de las gafas de Meta](https://tecnocriticos.com/n/2026-11-27-paises-bajos-piden-frenar-venta-de-gafas-de-meta.html): Alegan que permiten grabar a cualquiera sin que lo sepa; Meta responde que una luz en el marco avisa cuando están grabando.
-- [EPM y ETB convertirán el alumbrado de Bogotá en una red inteligente con sensores y cámaras](https://tecnocriticos.com/n/2026-11-27-epm-y-etb-alumbrado-inteligente-en-bogota.html): Desde el 1 de diciembre, las luminarias empezarán a pasar a un sistema que reporta fallas solo y que también puede vigilar.
 
 ## Datos
 
