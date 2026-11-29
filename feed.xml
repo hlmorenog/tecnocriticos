@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>RuneScape confirma un hackeo y pide a todos sus jugadores cambiar la contraseña</title>
+   <link>https://tecnocriticos.com/n/2026-11-29-runescape-confirma-hackeo-y-pide-cambiar-contrasenas.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-29-runescape-confirma-hackeo-y-pide-cambiar-contrasenas.html</guid>
+   <pubDate>Sun, 29 Nov 2026 06:00:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>Jagex dice que los atacantes pudieron ver correos, contraseñas cifradas y datos del autenticador, pero no información de pago. Por qué importa: los datos filtrados de un juego sirven para atacar otras cuentas de quien reutiliza la misma contraseña.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-29-runescape-confirma-hackeo-y-pide-cambiar-contrasenas.jpg" length="118711" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Policía de India dispersa con cañones de agua una protesta contra Meta por censura</title>
    <link>https://tecnocriticos.com/n/2026-11-29-india-dispersa-protesta-contra-meta-por-censura.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-29-india-dispersa-protesta-contra-meta-por-censura.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Tue, 24 Nov 2026 06:00:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>La verificación por computador respalda la demostración, aunque ningún matemático entiende todavía cómo funciona. Por qué importa: la prueba superó la revisión más exigente que existe para una demostración, pero los matemáticos aún deben explicar las ideas que contiene.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-24-prueba-de-riemann-verificada.jpg" length="121980" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>El 5G llega al 30,6 % del área de las cabeceras municipales de Colombia, según la CRC</title>
-   <link>https://tecnocriticos.com/n/2026-11-24-cobertura-5g-colombia-crc.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-24-cobertura-5g-colombia-crc.html</guid>
-   <pubDate>Tue, 24 Nov 2026 06:00:00 -0500</pubDate>
-   <category>Colombia</category>
-   <description>Las antenas 5G se multiplicaron por 2,6 en año y medio, pero la cobertura se concentra en Bogotá y las ciudades grandes. Por qué importa: fuera de las grandes ciudades, el 4G sigue siendo la red que sostiene casi todas las conexiones móviles del país.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-24-cobertura-5g-colombia-crc.jpg" length="92966" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

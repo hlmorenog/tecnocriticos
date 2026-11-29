@@ -2,6 +2,42 @@
   "fecha": "2026-11-29",
   "noticias": [
     {
+      "id": "2026-11-29-runescape-confirma-hackeo-y-pide-cambiar-contrasenas",
+      "seccion": "Videojuegos y series",
+      "titular": "RuneScape confirma un hackeo y pide a todos sus jugadores cambiar la contraseña",
+      "entradilla": "Jagex dice que los atacantes pudieron ver correos, contraseñas cifradas y datos del autenticador, pero no información de pago.",
+      "lead": "Jagex, el estudio de RuneScape y Old School RuneScape, confirmó el 29 de noviembre un acceso no autorizado a sus sistemas que pudo exponer los correos de los jugadores, contraseñas cifradas y datos de su aplicación de autenticación.",
+      "cuerpo": [
+        "Los servidores de inicio de sesión de los dos juegos se apagaron el sábado 28 de noviembre, poco después de que el estudio detectara la intrusión, y ya volvieron a funcionar. Jagex reinició todos los códigos de autenticación de dos pasos, así que quien vuelva a entrar debe verificar su identidad por correo y luego activar de nuevo su método preferido.",
+        "El estudio pide cambiar la contraseña de RuneScape y la de cualquier otra cuenta que use la misma o una parecida con el mismo correo. Aunque sus contraseñas cifradas son difíciles de revertir, recomienda no correr riesgos y desconfiar de mensajes que pidan datos. Según su revisión inicial, no se expusieron datos del juego ni de pago; no ha dicho cuántas cuentas se afectaron ni cómo entraron los atacantes."
+      ],
+      "mirada": "Un correo y una contraseña filtrados no se quedan en el juego: la amenaza real es quien repite la misma clave en el banco.",
+      "titular_corto": "RuneScape confirma un hackeo",
+      "por_que_importa": "los datos filtrados de un juego sirven para atacar otras cuentas de quien reutiliza la misma contraseña.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Jagex no ha dicho cuántas cuentas resultaron afectadas."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-11-29-runescape-confirma-hackeo-y-pide-cambiar-contrasenas.jpg",
+        "alt": "Un computador para videojuegos con dos monitores, teclado y mouse (imagen ilustrativa)",
+        "autor": "Tom Paton",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/192169799@N02/50951938888/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Gamereactor",
+          "url": "https://www.gamereactor.eu/runescape-data-breach-jagex-password-change/"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-india-dispersa-protesta-contra-meta-por-censura",
       "seccion": "IA y tecnología",
       "titular": "Policía de India dispersa con cañones de agua una protesta contra Meta por censura",
