@@ -2,6 +2,43 @@
   "fecha": "2026-11-29",
   "noticias": [
     {
+      "id": "2026-11-29-jensen-huang-respondera-ante-el-congreso-por-chips-de-nvidia",
+      "seccion": "IA y tecnología",
+      "titular": "Jensen Huang responderá ante el Congreso de EE. UU. esta semana por los chips de Nvidia",
+      "entradilla": "Los legisladores quieren saber qué compartió con una ejecutiva señalada de espía china y si los chips más avanzados llegaron a China; la Casa Blanca minimiza el riesgo.",
+      "lead": "Jensen Huang, presidente de Nvidia, tendrá entrevistas a puerta cerrada con tres comités de la Cámara de Representantes el martes 1 de diciembre y declarará en público ante el Comité Bancario del Senado el jueves 3, según AP.",
+      "cuerpo": [
+        "Los congresistas quieren saber qué información compartió con Alice Huang, ejecutiva de la empresa Megaspeed, con sede en Singapur, a quien funcionarios estadounidenses señalan de ser espía china, algo que Pekín niega, y si Nvidia vendió chips a intermediarios que pudieron llevarlos a China, según The Verge. La junta de Nvidia sacó a Huang de la dirección tras conocerse su relación con ella y luego lo restituyó tras una intervención inusual del presidente Donald Trump. El miércoles también responderá preguntas el abogado general de la empresa, Tim Teter.",
+        "El asesor económico de la Casa Blanca, Kevin Hassett, minimizó el domingo el riesgo: dijo que si algunos de los chips más avanzados llegaron a malas manos habría que corregirlo, pero que Estados Unidos todavía puede ganar la carrera de la IA. No confirmó si China tiene acceso a esa tecnología.",
+        "Legisladores de ambos partidos piden respuestas. El demócrata Jim Himes, que presidirá el Comité de Inteligencia de la Cámara desde enero, quiere saber qué le contó Huang a Alice Huang y si ella lo presionó para vender chips a empresas que los pasan a China. El senador republicano Pete Ricketts, del Comité Bancario, dijo que Huang no tiene credibilidad y que debió ser despedido de forma definitiva."
+      ],
+      "mirada": "En la audiencia del jueves Huang tendrá que responder en público; hasta ahora, quien más lo ha defendido es la Casa Blanca.",
+      "titular_corto": "Huang irá al Congreso",
+      "por_que_importa": "lo que diga Huang puede definir si Washington endurece el control sobre los chips de IA que terminan en China.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Solo la audiencia del Senado, el jueves, será pública."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-11-29-jensen-huang-respondera-ante-el-congreso-por-chips-de-nvidia.jpg",
+        "alt": "Jensen Huang, presidente de Nvidia, habla frente a un fondo con los logos de Nvidia y CES",
+        "autor": "Maurizio Pesce",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/pestoverde/34072594183/"
+      },
+      "fuentes": [
+        {
+          "nombre": "AP, vía ABC7",
+          "url": "https://abc7ny.com/post/jensen-huang-congressional-testimony-expected-trump-administration-downplays-nvidia-ceos-affair-megaspeeds-alice/20100470/"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-runescape-confirma-hackeo-y-pide-cambiar-contrasenas",
       "seccion": "Videojuegos y series",
       "titular": "RuneScape confirma un hackeo y pide a todos sus jugadores cambiar la contraseña",
