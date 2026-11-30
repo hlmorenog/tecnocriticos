@@ -2,6 +2,43 @@
   "fecha": "2026-11-30",
   "noticias": [
     {
+      "id": "2026-11-30-meta-debera-dejar-denunciar-contenido-ilegal-en-dos-clics",
+      "seccion": "IA y tecnología",
+      "titular": "La UE obliga a Meta a simplificar a dos clics las denuncias en Facebook e Instagram",
+      "entradilla": "La Comisión Europea volvió obligatorios los compromisos de Meta para simplificar las denuncias y las apelaciones; la empresa tiene cuatro meses para cumplir.",
+      "lead": "La Comisión Europea hizo legalmente obligatorios el 30 de noviembre los compromisos de Meta para que los usuarios de Facebook e Instagram en la Unión Europea denuncien contenido ilegal en dos clics y apelen mejor las decisiones de moderación.",
+      "cuerpo": [
+        "Según la Comisión, hasta ahora denunciar contenido ilegal en esas redes exigía entre 11 y 20 clics. Meta se comprometió a reducirlo a dos, a llenar solos datos como el enlace y el nombre de quien denuncia, a ofrecer categorías comunes como fraude, estafa o productos ilegales en lugar de pedir una explicación legal, y a quitar mensajes que desanimaban la denuncia, como la sugerencia de consultar a un abogado.",
+        "En las apelaciones, los usuarios podrán explicar por qué reclaman en un cuadro de texto y adjuntar hasta tres archivos como prueba. La Comisión había señalado estas fallas en sus conclusiones preliminares de octubre de 2025, dentro de la investigación formal que abrió en abril de 2024 bajo la Ley de Servicios Digitales (DSA). Meta tiene cuatro meses para aplicar los cambios, y la Comisión vigilará que los cumpla.",
+        "La Comisión no anunció una multa. La investigación sigue abierta en otros frentes: publicidad engañosa y desinformación, la visibilidad del contenido político y la falta de una herramienta eficaz para que terceros vigilen el debate público en elecciones."
+      ],
+      "mirada": "Si denunciar puede tomar dos clics en vez de hasta 20, el laberinto era una decisión de diseño; fuera de Europa, nada obliga a cambiarlo.",
+      "titular_corto": "Meta simplifica denuncias en Europa",
+      "por_que_importa": "la Unión Europea obliga a Meta a rediseñar cómo se denuncia y se apela en sus redes, y vigilará que lo cumpla.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "De 11 a 20 clics a solo 2 para denunciar contenido ilegal, según la Comisión Europea."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-11-30-meta-debera-dejar-denunciar-contenido-ilegal-en-dos-clics.jpg",
+        "alt": "Escultura del logo de Instagram frente a la sede de la red social en Menlo Park, California (imagen ilustrativa)",
+        "autor": "Anthony Quintano",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/quintanomedia/52338846088/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Comisión Europea (comunicado)",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616"
+        },
+        {
+          "nombre": "Comisión Europea · Estrategia Digital",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-amazon-lanza-quick-docs-sheets-y-slides",
       "seccion": "IA y tecnología",
       "titular": "Amazon lanza sus propios Docs, Sheets y Slides para pelear con Microsoft y Google",
