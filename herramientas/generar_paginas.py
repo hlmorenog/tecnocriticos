@@ -14,6 +14,7 @@ import html as _html
 import json
 from pathlib import Path
 import hashlib
+from datetime import datetime, timezone
 
 # Versión de estilos y scripts: cambia cuando cambia el archivo, para que los navegadores
 # (sobre todo Safari) no sigan usando una copia vieja.
@@ -25,13 +26,22 @@ VERSION_JS = _version("main.js")
 RAIZ = Path(__file__).resolve().parent.parent
 
 # ---------------------------------------------------------------- Contenido editable
-DEBATE = {
-    "id": "2026-s47",
-    "pregunta": "¿Pagarías por una red social sin algoritmo ni publicidad?",
-    "texto": "¿El modelo «gratis a cambio de tus datos» tiene alternativa? Vota y defiende tu argumento: los mejores se leerán en el podcast.",
-    "cierre": "dom. 29 nov.",
-    "opciones": ["Sí, sin dudarlo", "Sí, si fuera barata", "No, prefiero lo gratuito", "Ya no uso redes sociales"],
+# La Mesa: la pregunta de la semana sobre un tema (admite más de una), con votos Sí / No / Tal vez y contador público.
+# El contador vive en Cloudflare (herramientas/mesa-worker); cada semana se agrega el debate allí y se despliega.
+MESA = {
+    "id": "2026-s49",
+    "tema": "Ofimática con IA",
+    "intro": "Amazon lanzó sus propios Docs, Sheets y Slides para competir con Microsoft 365 y Google Workspace. ¿Te cambiarías?",
+    "noticia": "n/2026-11-30-amazon-lanza-quick-docs-sheets-y-slides.html",
+    "cierra": "2026-12-07T04:59:59Z",   # domingo 6 de diciembre, 11:59 p. m. (Colombia)
+    "cierre": "dom. 6 dic.",
+    "preguntas": [
+        "¿Usarías la ofimática de una empresa de IA, como la nueva de Amazon, en lugar de Microsoft 365?",
+    ],
 }
+MESA_API = "https://tecnocriticos-mesa.tecnocriticos.workers.dev/mesa/"
+MESA_OPCIONES = [("si", "Sí"), ("no", "No"), ("tv", "Tal vez")]
+
 # Columnas de opinión, de la más reciente a la más antigua. La primera se publica en columna.html;
 # las anteriores quedan en c/<slug>.html. El cuerpo de cada una está en herramientas/columnas/<slug>.html.
 COLUMNAS = [
@@ -187,16 +197,25 @@ def bloque_minuto():
 
 
 def bloque_mesa():
-    ops = "".join(f'<button class="opcion" type="button" aria-pressed="false">{o}</button>' for o in DEBATE["opciones"])
-    return f"""<section class="mesa" id="mesa" data-debate="{DEBATE['id']}">
-  <span class="mesa__tag">🗳 La Mesa · Debate de la semana</span>
-  <h2>{DEBATE['pregunta']}</h2>
-  <p>{DEBATE['texto']}</p>
-  <div class="mesa__cierre"><span>Cierra: <b>{DEBATE['cierre']}</b></span><span>Un voto por persona</span></div>
-  {ops}
-  <p class="mesa__gracias" hidden>Gracias por votar. Publicaremos los resultados al cierre del debate.</p>
-  <p class="mesa__args">Argumentos destacados</p>
-  <p class="mesa__nota">Los argumentos de los lectores aparecerán aquí cuando abramos la conversación.</p>
+    cerrado = datetime.now(timezone.utc) >= datetime.fromisoformat(MESA["cierra"].replace("Z", "+00:00"))
+    preguntas = ""
+    for i, q in enumerate(MESA["preguntas"]):
+        botones = "".join(f'<button class="mesa__op mesa__op--{c}" type="button" data-o="{k}" aria-pressed="false"{" disabled" if cerrado else ""}>{t}</button>'
+                          for k, (c, t) in enumerate(MESA_OPCIONES))
+        preguntas += f"""<div class="mesa__q" data-p="{i}">
+   <h3>{f"<span>{i + 1}</span>" if len(MESA["preguntas"]) > 1 else ""}{esc(q)}</h3>
+   <div class="mesa__ops" role="group" aria-label="Tu respuesta">{botones}</div>
+   <div class="mesa__barra" aria-hidden="true"><i class="si"></i><i class="no"></i><i class="tv"></i></div>
+   <p class="mesa__res" aria-live="polite"><span>Cargando votos…</span></p>
+  </div>"""
+    estado = "Debate cerrado: resultado final" if cerrado else f"Vota hasta el {MESA['cierre']}"
+    return f"""<section class="mesa{' mesa--una' if len(MESA['preguntas']) == 1 else ''}" id="mesa" data-mesa="{MESA['id']}" data-api="{MESA_API}{MESA['id']}"{' data-cerrado' if cerrado else ''}>
+  <div class="mesa__cab"><span class="mesa__tag">🗳 La Mesa</span><span class="mesa__sem">Debate de la semana</span></div>
+  <h2>{esc(MESA['tema'])}</h2>
+  <p class="mesa__intro">{esc(MESA['intro'])} <a href="{MESA['noticia']}">Lee la noticia →</a></p>
+  {preguntas}
+  <div class="mesa__pie"><span data-mesa-estado>{estado}</span><span data-mesa-total></span></div>
+  <p class="mesa__nota">Resultados en vivo de quienes votan aquí. Es una encuesta abierta, no un sondeo representativo.</p>
 </section>"""
 
 
