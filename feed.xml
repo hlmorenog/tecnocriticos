@@ -5,9 +5,25 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Sun, 29 Nov 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>Criptógrafos piden calma ante rumores sin pruebas de que la IA ya rompe el cifrado</title>
+   <link>https://tecnocriticos.com/n/2026-11-30-criptografos-rumores-ia-rompio-cifrado.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-30-criptografos-rumores-ia-rompio-cifrado.html</guid>
+   <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Veintiún expertos crearon un grupo para revisar avances que amenacen el cifrado; nadie ha mostrado en público una ruptura de los sistemas que se usan hoy. Por qué importa: el cifrado protege la banca, los chats y las criptomonedas, y un rumor sin pruebas basta para generar pánico.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-30-criptografos-rumores-ia-rompio-cifrado.jpg" length="60434" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>OPPO y OnePlus pondrán límite a parte de su IA y cobrarán por usarla más</title>
+   <link>https://tecnocriticos.com/n/2026-11-30-oppo-oneplus-limitaran-y-cobraran-ia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-30-oppo-oneplus-limitaran-y-cobraran-ia.html</guid>
+   <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>La edición de fotos con instrucciones, la traducción y la transcripción tendrían un cupo gratis en ColorOS 17; superarlo costaría dinero. Por qué importa: las funciones de IA que vienen en el celular empiezan a tener costo extra según cuánto se usen.</description>
+  </item>
   <item>
    <title>Jensen Huang responderá ante el Congreso de EE. UU. esta semana por los chips de Nvidia</title>
    <link>https://tecnocriticos.com/n/2026-11-29-jensen-huang-respondera-ante-el-congreso-por-chips-de-nvidia.html</link>
@@ -391,22 +407,6 @@
    <pubDate>Tue, 24 Nov 2026 06:00:00 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>Es el primer servicio de música por suscripción que prohíbe del todo esas canciones: casi la mitad de lo que le llegaba en los últimos meses estaba hecho con IA. Por qué importa: la música generada con IA ya es una parte enorme de lo que llega a las plataformas, y Tidal es la primera que decide sacarla en vez de solo etiquetarla.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-24-tidal-eliminara-la-musica-hecha-por-ia.jpg" length="68439" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>CrowdStrike comprará Zscaler por 43.900 millones de dólares para sumar la seguridad de red</title>
-   <link>https://tecnocriticos.com/n/2026-11-24-crowdstrike-comprara-zscaler.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-24-crowdstrike-comprara-zscaler.html</guid>
-   <pubDate>Tue, 24 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Es una de las compras más grandes de la historia de la ciberseguridad: supera los 32.000 millones que pagó Google por Wiz y deja la protección de equipos y de conexiones en una sola empresa. Por qué importa: dos de las mayores empresas de ciberseguridad se unen y dejan menos opciones a las organizaciones que contratan protección.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-24-crowdstrike-comprara-zscaler.jpg" length="154212" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>MinTIC le pide a X suspender la cuenta de Petro por presunta incitación a la violencia</title>
-   <link>https://tecnocriticos.com/n/2026-11-24-mintic-pide-a-x-suspender-cuenta-de-petro.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-24-mintic-pide-a-x-suspender-cuenta-de-petro.html</guid>
-   <pubDate>Tue, 24 Nov 2026 06:00:00 -0500</pubDate>
-   <category>Colombia</category>
-   <description>La decisión es de la red social: el Ministerio solo puede pedirlo. El partido del expresidente lo califica de censura. Por qué importa: un gobierno le pide a una plataforma privada silenciar a un expresidente de la oposición, lo que pone a prueba los límites de la libertad de expresión en las redes.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-24-mintic-pide-a-x-suspender-cuenta-de-petro.jpg" length="187152" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

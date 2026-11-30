@@ -1,0 +1,70 @@
+{
+  "fecha": "2026-11-30",
+  "noticias": [
+    {
+      "id": "2026-11-30-criptografos-rumores-ia-rompio-cifrado",
+      "seccion": "IA y tecnología",
+      "titular": "Criptógrafos piden calma ante rumores sin pruebas de que la IA ya rompe el cifrado",
+      "entradilla": "Veintiún expertos crearon un grupo para revisar avances que amenacen el cifrado; nadie ha mostrado en público una ruptura de los sistemas que se usan hoy.",
+      "lead": "Veintiún criptógrafos, entre ellos Dan Boneh, de Stanford, y Matthew Green, de Johns Hopkins, crearon un grupo para revisar avances contra el cifrado, mientras crecen en redes rumores sin pruebas de que laboratorios de IA rompieron la seguridad de internet.",
+      "cuerpo": [
+        "Los rumores empezaron hacia el 15 de noviembre con una publicación en X que atribuía la caída de las criptomonedas a que un laboratorio de IA habría roto las firmas digitales que protegen a bitcoin, según rastreó el investigador Alex Thorn, citado por SiliconANGLE. Luego crecieron hasta afirmar que se podía romper el cifrado RSA. La mayoría señala a Anthropic, que no ha comentado, y Elon Musk dijo haber oído lo mismo de varias personas, sin aportar pruebas.",
+        "El nuevo grupo, llamado Cryptography Incident Review Group, dice que asesorará sobre cómo divulgar una ruptura y avisar a los afectados, pero no ha identificado ningún sistema comprometido. Uno de sus miembros, Vinod Vaikuntanathan, del MIT, escribió que algunos rumores están inflados y otros son falsos. El científico Scott Aaronson aseguró el 27 de noviembre que los laboratorios publicarán pronto un avance teórico en criptoanálisis, pero que no pondrá en peligro inmediato los sistemas en uso, según Notebookcheck.",
+        "La plataforma Coinbase dijo el 28 de noviembre que no cree que exista un avance de IA que amenace de forma inmediata la criptografía actual. Lo publicado hasta ahora es una mejora leve en factorización, que afecta a RSA, y una debilidad en un esquema poscuántico que nunca se usó. Bitcoin no usa RSA, y los usuarios no tienen que hacer nada por ahora."
+      ],
+      "mirada": "Sin pruebas públicas, el rumor es ruido; lo valioso es que exista un grupo serio para cuando una ruptura sea real.",
+      "titular_corto": "Rumores sobre el cifrado y la IA",
+      "por_que_importa": "el cifrado protege la banca, los chats y las criptomonedas, y un rumor sin pruebas basta para generar pánico.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Nadie ha demostrado en público una ruptura del cifrado que se usa hoy."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-11-30-criptografos-rumores-ia-rompio-cifrado.jpg",
+        "alt": "Un candado cerrado en una puerta metálica (imagen ilustrativa)",
+        "autor": "Tom Shockey",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/shock399/33885005763/"
+      },
+      "fuentes": [
+        {
+          "nombre": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/11/29/cryptography-researchers-form-new-group-amid-rising-speculation-about-ais-ability-to-break-encryption"
+        },
+        {
+          "nombre": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Anthropic-encryption-rumors-What-they-mean-for-your-online-banking.1463174.0.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-oppo-oneplus-limitaran-y-cobraran-ia",
+      "seccion": "IA y tecnología",
+      "titular": "OPPO y OnePlus pondrán límite a parte de su IA y cobrarán por usarla más",
+      "entradilla": "La edición de fotos con instrucciones, la traducción y la transcripción tendrían un cupo gratis en ColorOS 17; superarlo costaría dinero.",
+      "lead": "OnePlus confirmó en su foro oficial que algunas funciones de IA de ColorOS 17, el sistema de sus celulares y los de OPPO, tendrán un límite de uso gratis; quien lo agote podrá pagar por más o esperar a que se renueve, según Android Authority.",
+      "cuerpo": [
+        "La empresa no dijo cuánto costará ni cada cuánto se renovará el cupo, y anunció que la edición de fotos con instrucciones escritas, AI Photo Agent, llegará en una actualización futura. Otras funciones de IA seguirán siendo gratis.",
+        "Capturas filtradas por el usuario Ashok Mor en X muestran tres planes mensuales para India, basados en créditos que se reparten entre la edición de fotos, la traducción en tiempo real y la transcripción, y una promoción de 10.000 créditos gratis al mes durante un año, según Enter.co. Ni OPPO ni OnePlus han confirmado esos precios ni su llegada a otros países. Según filtraciones citadas por el mismo medio, Samsung evalúa un plan similar para Galaxy AI."
+      ],
+      "mirada": "Comprar el celular ya no garantiza usar todo lo que trae: la IA empieza a venderse por cuotas, como los datos móviles.",
+      "titular_corto": "IA por cuotas en OPPO y OnePlus",
+      "por_que_importa": "las funciones de IA que vienen en el celular empiezan a tener costo extra según cuánto se usen.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Los precios filtrados no están confirmados por OPPO ni por OnePlus."
+      },
+      "fuentes": [
+        {
+          "nombre": "Android Authority",
+          "url": "https://www.androidauthority.com/oneplus-coloros-17-ama-native-apps-ai-features-3740647/"
+        },
+        {
+          "nombre": "Enter.co",
+          "url": "https://www.enter.co/smartphones/ia-oppo-oneplus-planes-precios/"
+        }
+      ]
+    }
+  ]
+}
