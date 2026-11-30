@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Nvidia exigirá a nubes extranjeras probar dónde están sus chips antes de que Huang declare</title>
+   <link>https://tecnocriticos.com/n/2026-11-30-nvidia-obligara-a-nubes-extranjeras-a-probar-donde-estan-sus-chips.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-30-nvidia-obligara-a-nubes-extranjeras-a-probar-donde-estan-sus-chips.html</guid>
+   <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>La empresa crea un cargo de jefe de cumplimiento y aplica en todo el mundo las nuevas reglas de acceso remoto, en la semana en que su presidente responde ante el Congreso. Por qué importa: el control de adónde van los chips de IA ya no termina en la venta: Nvidia pasa a vigilarlos después de entregarlos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-30-nvidia-obligara-a-nubes-extranjeras-a-probar-donde-estan-sus-chips.jpg" length="288839" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Anthropic aplaza seis semanas su próximo modelo de IA y pide leyes que frenen la carrera</title>
    <link>https://tecnocriticos.com/n/2026-11-30-anthropic-aplaza-su-proximo-modelo-y-pide-leyes.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-30-anthropic-aplaza-su-proximo-modelo-y-pide-leyes.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Wed, 25 Nov 2026 06:00:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Son demandas civiles de protección al consumidor: acusan a xAI y a X de vender como seguro un chatbot que creó imágenes sexualizadas de personas reales, incluidos menores. Por qué importa: es una de las primeras ofensivas judiciales de gobiernos contra una empresa de IA por las imágenes que su chatbot crea de personas reales.</description>
-  </item>
-  <item>
-   <title>Blade Runner 2099 llega a Prime Video con sus 8 episodios y Michelle Yeoh al frente</title>
-   <link>https://tecnocriticos.com/n/2026-11-25-blade-runner-2099-llega-a-prime-video.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-25-blade-runner-2099-llega-a-prime-video.html</guid>
-   <pubDate>Wed, 25 Nov 2026 06:00:00 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>La miniserie retoma la saga 50 años después de Blade Runner 2049, tras un rodaje retrasado por las huelgas de Hollywood. Por qué importa: vuelve una de las sagas que mejor anticiparon el debate sobre máquinas que parecen humanas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-25-blade-runner-2099-llega-a-prime-video.jpg" length="99811" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
