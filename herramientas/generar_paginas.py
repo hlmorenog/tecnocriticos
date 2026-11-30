@@ -177,13 +177,14 @@ def cabecera(activo=""):
     def m(href, txt, clave=""):
         return f'<a href="{href}"{" aria-current=\"page\"" if clave and activo == clave else ""}>{txt}</a>'
     movil = (m("index.html", "Hoy", "hoy") + m("multimedia.html", "▶ Videos", "multimedia") + m("infografias.html", "▦ Infografías", "infografias") + "".join(m(f"noticias.html?seccion={q}", s, s) for s, q in SEC)
-             + m("noticias.html", "Todas las noticias", "noticias") + m("columna.html", "La Columna", "columna"))
+             + m("noticias.html", "Todas las noticias", "noticias") + m("archivo.html", "🔎 Archivo y buscador", "archivo") + m("columna.html", "La Columna", "columna"))
     movil2 = (m("hype.html", "⚡ Hype-ómetro") + m("index.html#mesa", "🗳 La Mesa")
               + m("quienes-somos.html", "Quiénes somos") + m("rss.html", "RSS"))
     return f"""<header class="cab"><div class="w">
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil" data-menu-btn><span class="menu-btn__icono" aria-hidden="true"></span><span class="sr-only">Abrir el menú</span></button>
   <a class="logo" href="index.html" aria-label="Tecnocríticos, inicio"><span class="logo__punto"></span>tecnocríticos</a>
   <nav class="menu" aria-label="Secciones">{menu}</nav>
+  <a class="buscar-btn" href="archivo.html" aria-label="Buscar en el archivo"{' aria-current="page"' if activo == "archivo" else ""}><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 16l5.5 5.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>
   <a class="cta" href="index.html#boletin">Boletín<span class="cta__extra"> gratis</span></a>
 </div>
 <nav class="menu-movil" id="menu-movil" aria-label="Menú" hidden><div class="w">
@@ -358,7 +359,7 @@ def pie():
   <div class="pie__marca"><a class="logo" href="index.html" aria-label="Tecnocríticos, inicio"><span class="logo__punto"></span>tecnocríticos</a>
    <p>La tecnología, sin fanatismo. Periodismo de tecnología potenciado por IA, con noticias y análisis cada día.</p></div>
   <nav class="pie__cols" aria-label="Pie de página">
-   <div><h4>Noticias</h4><ul><li><a href="index.html">Hoy</a></li>{secciones}<li><a href="noticias.html">Todas las noticias</a></li></ul></div>
+   <div><h4>Noticias</h4><ul><li><a href="index.html">Hoy</a></li>{secciones}<li><a href="noticias.html">Todas las noticias</a></li><li><a href="archivo.html">Archivo y buscador</a></li></ul></div>
    <div><h4>Tecnocríticos</h4><ul><li><a href="quienes-somos.html">Quiénes somos</a></li><li><a href="columna.html">La Columna</a></li><li><a href="index.html#mesa">La Mesa</a></li><li><a href="hype.html">Hype-ómetro</a></li><li><a href="multimedia.html">Videos</a></li><li><a href="infografias.html">Infografías</a></li></ul></div>
    <div><h4>Recíbelo</h4><ul><li><a href="index.html#boletin">Boletín Tecnocríticos</a></li><li><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube</a></li><li><a href="{X_URL}" target="_blank" rel="noopener">X (Twitter)</a></li><li><a href="rss.html">RSS</a></li><li><a href="privacidad.html">Privacidad</a></li><li><a href="privacidad.html#cookies" data-cookies>Preferencias de cookies</a></li></ul></div>
   </nav>
@@ -740,6 +741,91 @@ def pagina_infografia(i):
 """ + pie())
 
 
+def _texto_busqueda(*partes):
+    out = []
+    for p in partes:
+        if isinstance(p, list):
+            out.extend(str(x) for x in p)
+        elif p:
+            out.append(str(p))
+    return " ".join(out)
+
+
+def indice_archivo():
+    """Todo lo publicado (noticias, infografías, videos y columnas), para el buscador de archivo.html.
+    Campos cortos para que el archivo pese poco: t tipo, ti título, e entradilla, f fecha, s sección, u enlace, i imagen, x texto."""
+    noticias = cargar_noticias()
+    res = []
+    for n in noticias:
+        res.append({"t": "noticia", "ti": n["titular"], "e": n.get("entradilla", ""), "f": n["fecha"], "s": n["seccion"],
+                    "u": url_noticia(n), "i": (n.get("imagen") or {}).get("archivo", ""),
+                    "x": _texto_busqueda(n.get("lead"), n.get("cuerpo"), n.get("mirada"), n.get("titular_corto"),
+                                         [f.get("nombre", "") for f in n.get("fuentes", [])])})
+    for i in todas_infografias(noticias):
+        if i.get("origen") == "De una noticia":
+            continue  # ya está como noticia
+        res.append({"t": "infografia", "ti": i["titulo"], "e": i.get("entradilla", ""), "f": i["fecha"], "s": i["seccion"],
+                    "u": i["url"], "i": i.get("archivo", ""), "x": _texto_busqueda(i.get("alt"), i.get("texto"))})
+    for v in piezas_multimedia(noticias):
+        if v["tipo"] != "video" or not v["url"].startswith("m/"):
+            continue
+        res.append({"t": "video", "ti": v["titulo"], "e": v.get("entradilla", ""), "f": v["fecha"], "s": v["seccion"],
+                    "u": v["url"], "i": v.get("poster", ""), "x": _texto_busqueda(v.get("alt"), v.get("descripcion"))})
+    for c in COLUMNAS:
+        res.append({"t": "columna", "ti": c["titulo"], "e": c.get("resumen", ""), "f": c["fecha"], "s": "La Columna",
+                    "u": url_columna(c), "i": "", "x": ""})
+    # Sin duplicar enlaces (un video y su infografía comparten página)
+    vistos, unicos = set(), []
+    for r in sorted(res, key=lambda r: r["f"], reverse=True):
+        if r["u"] not in vistos:
+            vistos.add(r["u"])
+            unicos.append(r)
+    return unicos
+
+
+TIPOS_ARCHIVO = [("todo", "Todo"), ("noticia", "Noticias"), ("infografia", "Infografías"), ("video", "Videos"), ("columna", "Columnas")]
+
+
+INDICE_JSON = ""
+
+
+def pagina_archivo():
+    global INDICE_JSON
+    items = indice_archivo()
+    INDICE_JSON = json.dumps(items, ensure_ascii=False, separators=(",", ":"))
+    VERSION_ARCHIVO = hashlib.sha1(INDICE_JSON.encode("utf-8")).hexdigest()[:8]
+    tipos = "".join(f'<button type="button" data-tipo="{k}" aria-pressed="{str(k == "todo").lower()}">{t}</button>' for k, t in TIPOS_ARCHIVO)
+    secciones = '<option value="">Todas las secciones</option>' + "".join(f'<option>{s}</option>' for s, _ in SEC) + '<option>La Columna</option>'
+    meses = sorted({r["f"][:7] for r in items}, reverse=True)
+    opc_meses = '<option value="">Todas las fechas</option>' + "".join(
+        f'<option value="{m}">{MESES[int(m[5:7]) - 1].capitalize()} de {m[:4]}</option>' for m in meses)
+    nombre = {"noticia": "Noticia", "infografia": "Infografía", "video": "Video", "columna": "Columna"}
+    estatico = "".join(f'<li><a href="{esc(r["u"])}">{esc(r["ti"])}</a> <span>{nombre[r["t"]]} · {fecha_larga(r["f"])}</span></li>' for r in items)
+    return (cabeza("Archivo y buscador — Tecnocríticos",
+                   "Busca todo lo que ha publicado Tecnocríticos: noticias, infografías, videos y columnas sobre tecnología en Colombia, IA y videojuegos.",
+                   ruta="archivo.html")
+            + cabecera("archivo")
+            + f"""<section class="w titulo-pag arc-cab"><span class="lab">Archivo</span><h1>Todo lo que hemos publicado</h1>
+  <p>Busca entre {len(items)} noticias, infografías, videos y columnas desde el primer día de Tecnocríticos.</p>
+  <form class="arc-buscar" role="search" data-archivo-form>
+   <label class="sr-only" for="arc-q">Buscar en el archivo</label>
+   <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 16l5.5 5.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+   <input id="arc-q" name="q" type="search" placeholder="Busca un tema, una marca, una persona…" autocomplete="off" enterkeyhint="search">
+   <button type="button" class="arc-limpiar" data-archivo-limpiar hidden aria-label="Borrar la búsqueda">×</button>
+  </form>
+  <div class="arc-filtros">
+   <div class="filtros" role="group" aria-label="Tipo de contenido" data-archivo-tipos>{tipos}</div>
+   <div class="arc-selects"><label class="sr-only" for="arc-sec">Sección</label><select id="arc-sec" data-archivo-sec>{secciones}</select>
+    <label class="sr-only" for="arc-mes">Mes</label><select id="arc-mes" data-archivo-mes>{opc_meses}</select></div>
+  </div></section>
+<main class="w arc">
+ <p class="arc-cuenta" aria-live="polite" data-archivo-cuenta></p>
+ <div data-archivo data-indice="archivo.json?v={VERSION_ARCHIVO}"><ul class="arc-estatico">{estatico}</ul></div>
+</main>
+{boletin()}
+""" + pie())
+
+
 def portada():
     noticias = cargar_noticias()
     hoy = [n for n in noticias if noticias and n["fecha"] == noticias[0]["fecha"]]
@@ -779,7 +865,8 @@ def pagina_noticias():
             + cabecera("noticias")
             + f"""<section class="w titulo-pag"><span class="lab">Edición diaria</span><h1>Noticias, sin fanatismo</h1>
   <p>Lo que pasó en tecnología en Colombia, inteligencia artificial, videojuegos y series. Cada nota cita sus fuentes y cierra con nuestra mirada crítica.</p>
-  <div class="filtros" data-filtros role="group" aria-label="Filtrar por sección">{botones}</div></section>
+  <div class="filtros" data-filtros role="group" aria-label="Filtrar por sección">{botones}</div>
+  <a class="arc-aviso" href="archivo.html">🔎 ¿Buscas algo en particular o más antiguo? Busca en el archivo →</a></section>
 <main class="w grid">
  <div class="principal"><div class="feed" data-noticias-archivo style="margin-top:0">{lista}</div></div>
  <aside class="rail">{bloque_minuto()}{bloque_mesa()}{bloque_columna()}{bloque_hype()}{bloque_podcast()}{bloque_explora()}</aside>
@@ -842,9 +929,11 @@ if __name__ == "__main__":
                          ("rss.html", generar_noticias.pagina_rss()),
                          ("privacidad.html", generar_noticias.pagina_privacidad()),
                          ("multimedia.html", pagina_multimedia()), ("infografias.html", pagina_infografias()),
-                         ("hype.html", pagina_hype())]:
+                         ("hype.html", pagina_hype()), ("archivo.html", pagina_archivo())]:
         (RAIZ / nombre).write_text(html, encoding="utf-8")
         print("generado", nombre)
+    (RAIZ / "archivo.json").write_text(INDICE_JSON, encoding="utf-8")
+    print("generado archivo.json")
     (RAIZ / "c").mkdir(exist_ok=True)
     for c in COLUMNAS[1:]:
         (RAIZ / url_columna(c)).write_text(pagina_columna(c), encoding="utf-8")
