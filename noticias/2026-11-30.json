@@ -2,6 +2,47 @@
   "fecha": "2026-11-30",
   "noticias": [
     {
+      "id": "2026-11-30-nvidia-obligara-a-nubes-extranjeras-a-probar-donde-estan-sus-chips",
+      "seccion": "IA y tecnología",
+      "titular": "Nvidia exigirá a nubes extranjeras probar dónde están sus chips antes de que Huang declare",
+      "entradilla": "La empresa crea un cargo de jefe de cumplimiento y aplica en todo el mundo las nuevas reglas de acceso remoto, en la semana en que su presidente responde ante el Congreso.",
+      "lead": "Nvidia anunció el 30 de noviembre que exigirá a los proveedores de nube fuera de Estados Unidos usar una herramienta que verifica la identidad y la ubicación de sus chips, para combatir el contrabando, a un día de que Jensen Huang comparezca ante el Congreso.",
+      "cuerpo": [
+        "La herramienta, Fleet Intelligence, existe desde 2025 y, según Nvidia, ya cubre más de 100.000 GPU de centros de datos. Servirá para que los clientes demuestren dónde están sus productos en las auditorías de la Oficina de Industria y Seguridad (BIS), la agencia del Departamento de Comercio que vigila las exportaciones. La empresa dijo que seguirá haciendo verificaciones en las instalaciones de sus clientes después de cada envío.",
+        "Nvidia también aplicará en todo el mundo la regla de acceso remoto que el Departamento de Comercio anunció el 16 de noviembre, pensada para que empresas de países restringidos no usen chips avanzados alquilando capacidad en centros de datos de terceros países, y pidió al Congreso darle rango de ley. Además creó el cargo de jefe de cumplimiento, que responderá al presidente de la empresa y a la junta, y una vicepresidencia de inteligencia y seguridad nacional.",
+        "El anuncio llega en la semana en que Huang responderá preguntas de tres comités de la Cámara de Representantes, el martes, y del Comité Bancario del Senado, el jueves, por su relación con Alice Huang, ejecutiva de Megaspeed, a quien funcionarios estadounidenses señalan de ser espía china, algo que Pekín niega. Una semana antes, el Departamento de Comercio incluyó a Megaspeed en su lista negra de exportaciones, según How-To Geek."
+      ],
+      "mirada": "Que Nvidia ofrezca rastrear sus chips justo antes de que Huang declare dice más de la presión del Congreso que de un cambio de cultura.",
+      "titular_corto": "Nvidia rastreará sus chips",
+      "por_que_importa": "el control de adónde van los chips de IA ya no termina en la venta: Nvidia pasa a vigilarlos después de entregarlos.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "Más de 100.000 GPU de centros de datos ya están cubiertas por Fleet Intelligence, según Nvidia."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-11-30-nvidia-obligara-a-nubes-extranjeras-a-probar-donde-estan-sus-chips.jpg",
+        "alt": "Letrero de Nvidia frente a su sede en Santa Clara, California",
+        "autor": "Will Buckner",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/willbuckner/50591924966/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Nvidia (comunicado)",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        },
+        {
+          "nombre": "How-To Geek",
+          "url": "https://www.howtogeek.com/nvidia-will-make-overseas-ai-cloud-providers-prove-where-their-gpus-go/"
+        },
+        {
+          "nombre": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/11/30/nvidia-expands-national-security-export-controls/6431796064559"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-anthropic-aplaza-su-proximo-modelo-y-pide-leyes",
       "seccion": "IA y tecnología",
       "titular": "Anthropic aplaza seis semanas su próximo modelo de IA y pide leyes que frenen la carrera",
