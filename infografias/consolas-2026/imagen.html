@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Nintendo, PlayStation y Xbox — versión en imagen</title>
+<!-- Plantilla para generar la imagen descargable con Playwright. No se publica como página. -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root { --tinta:#111; --tinta2:#3d3d3a; --suave:#6b6b66; --linea:#E4E4E0; --papel:#F4F4F1; --acento:#00875A; --menta:#7FD1B0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1080px; background: #fff; font-family: Inter, sans-serif; color: var(--tinta); }
+.lienzo { padding: 52px 56px 36px; }
+.top { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--tinta); padding-bottom: 16px; }
+.logo { font: 900 34px 'Inter Tight'; letter-spacing: -.04em; display: flex; align-items: center; gap: 10px; }
+.logo i { width: 18px; height: 18px; border-radius: 50%; background: var(--acento); display: inline-block; }
+.tag { font: 700 15px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; color: var(--acento); }
+.kicker { font: 700 15px 'JetBrains Mono'; letter-spacing: .12em; text-transform: uppercase; color: var(--suave); margin: 26px 0 10px; }
+h1 { font: 900 56px/1 'Inter Tight'; letter-spacing: -.04em; } h1 em { font-style: normal; color: var(--acento); }
+.sub { font: 400 20px/1.45 Inter; color: var(--tinta2); margin-top: 12px; }
+h2 { font: 800 24px 'Inter Tight'; letter-spacing: -.02em; margin: 26px 0 8px; display: flex; gap: 12px; align-items: baseline; }
+h2 span { font: 700 14px 'JetBrains Mono'; color: var(--acento); }
+.nota { font: 400 12.5px/1.45 Inter; color: var(--suave); margin-top: 6px; }
+.nac { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
+.nac div { border-top: 6px solid var(--c); background: var(--papel); border-radius: 0 0 10px 10px; padding: 12px 14px; }
+.nac b { font: 900 34px/1 'Inter Tight'; color: var(--c); } .nac p { font: 700 16px 'Inter Tight'; margin-top: 4px; } .nac small { font: 500 13px Inter; color: var(--suave); }
+.vb { display: grid; grid-template-columns: 190px 1fr 80px; gap: 10px; align-items: center; margin-top: 6px; font: 700 15px 'Inter Tight'; }
+.vb span:nth-child(2) { height: 16px; background: #F1F1EE; border-radius: 0 5px 5px 0; overflow: hidden; } .vb i { display: block; height: 100%; border-radius: 0 5px 5px 0; }
+.vb b { text-align: right; font: 900 17px 'Inter Tight'; } .vb small { font: 500 11px 'JetBrains Mono'; color: var(--suave); }
+.fa { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; }
+.fa div { border-left: 5px solid var(--c); background: var(--papel); border-radius: 0 8px 8px 0; padding: 9px 12px; }
+.fa b { font: 800 15.5px/1.25 'Inter Tight'; display: block; } .fa p { font: 400 13px/1.4 Inter; color: var(--tinta2); margin-top: 3px; }
+.ley { display: flex; gap: 18px; font: 700 15px 'Inter Tight'; margin-top: 6px; } .ley span { display: inline-flex; gap: 6px; align-items: center; } .ley i { width: 13px; height: 13px; border-radius: 3px; }
+.mirada { margin-top: 24px; background: var(--tinta); color: #fff; border-radius: 10px; padding: 20px 26px; display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: center; }
+.mirada .lab { font: 700 14px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; color: var(--menta); }
+.mirada p { font: 700 21px/1.35 'Inter Tight'; }
+.ver { margin-top: 16px; font: 700 17px 'Inter Tight'; color: var(--acento); }
+.pie { margin-top: 18px; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; padding-top: 14px; border-top: 1px solid var(--linea); }
+.pie .fuentes { font: 400 12.5px/1.5 Inter; color: var(--suave); max-width: 800px; }
+.pie .url { font: 700 16px 'JetBrains Mono'; white-space: nowrap; }
+</style>
+<script src="datos.js"></script>
+</head>
+<body>
+<div class="lienzo">
+  <div class="top"><div class="logo"><i></i>tecnocríticos</div><div class="tag">Infografía · Videojuegos</div></div>
+  <div class="kicker">De 1983 a 2026 · Ventas, negocio y errores</div>
+  <h1>Nintendo, PlayStation y Xbox: <em>43 años de guerra de consolas</em></h1>
+  <p class="sub">Cuánto vendió cada consola, cuánto duró y en qué se equivocaron las tres.</p>
+  <div class="nac" id="nac"></div>
+  <h2><span>01</span> Las consolas que pasaron los 20 millones</h2>
+  <div class="ley" id="ley"></div>
+  <div id="ventas"></div>
+  <p class="nota">Millones de unidades según cada empresa (Sony da algunas como «más de»). * Xbox One: cifra no oficial. Microsoft no publica las ventas de Xbox Series X|S.</p>
+  <h2><span>02</span> Los errores más caros</h2>
+  <div class="fa" id="fallas"></div>
+  <div class="mirada"><div class="lab">La mirada<br>crítica</div><p>Ganar una generación nunca aseguró la siguiente: a la Wii, la PS2 y la Xbox 360 les siguieron la Wii U, la PS3 y la Xbox One.</p></div>
+  <p class="ver">La versión interactiva, con controles, nube, vida útil y los 17 errores en detalle, está en tecnocriticos.com/infografias</p>
+  <div class="pie">
+    <div class="fuentes">Fuentes: Sony Interactive Entertainment, Nintendo (información para inversionistas), Microsoft, y Wikipedia y sus referencias para los hechos históricos.</div>
+    <div class="url">tecnocriticos.com</div>
+  </div>
+</div>
+<script>
+const D = window.CON, M = D.marcas, n = (v, d = 1) => Number(v).toFixed(d).replace(".", ",");
+document.getElementById("nac").innerHTML = ["nintendo", "playstation", "xbox"].map((m) => `<div style="--c:${M[m].c}"><b>${M[m].nace}</b><p>${M[m].n}</p><small>${M[m].primera}</small></div>`).join("");
+document.getElementById("ley").innerHTML = ["nintendo", "playstation", "xbox"].map((m) => `<span><i style="background:${M[m].c}"></i>${M[m].n}</span>`).join("");
+const L = D.consolas.filter((c) => c.u && c.u >= 20).sort((a, b) => b.u - a.u), mx = L[0].u;
+document.getElementById("ventas").innerHTML = L.map((c) => `<div class="vb"><span>${c.n} <small>${c.ini}</small></span><span><i style="width:${c.u / mx * 100}%;background:${M[c.m].c}${c.ofi ? "" : ";opacity:.45"}"></i></span><b>${c.mas ? "+" : ""}${n(c.u, c.u % 1 ? 1 : 0)} M${c.ofi ? "" : "*"}</b></div>`).join("");
+const TOPF = ["Le dio la espalda a Sony… y creó a su rival", "Virtual Boy", "Wii U, el fracaso más grande en sobremesa", "El hackeo de la PlayStation Network", "Concord, el fracaso de dos semanas", "PlayStation 3: 599 dólares", "El anillo rojo de la muerte", "El anuncio de la Xbox One"];
+const corto = { "Le dio la espalda a Sony… y creó a su rival": "1991: Nintendo abandona su proyecto con Sony, que lanza PlayStation en 1994.", "Virtual Boy": "1995: 770.000 unidades; retirada en Japón el mismo año.", "Wii U, el fracaso más grande en sobremesa": "2012: 13,56 millones; fuera de producción en 2017.", "El hackeo de la PlayStation Network": "2011: datos de unos 77 millones de cuentas; 23 días sin servicio.", "Concord, el fracaso de dos semanas": "2024: cerrado a las dos semanas, reembolsos y estudio cerrado.", "PlayStation 3: 599 dólares": "2006: Sony la vendió con pérdidas durante varios años.", "El anillo rojo de la muerte": "2007: Microsoft anuncia un cargo de hasta 1.150 millones de dólares.", "El anuncio de la Xbox One": "2013: internet obligatorio y Kinect a 499 dólares; marcha atrás en junio." };
+document.getElementById("fallas").innerHTML = TOPF.map((t) => { const f = D.fallas.find((x) => x.t === t); return `<div style="--c:${M[f.m].c}"><b>${f.t}</b><p>${corto[t]}</p></div>`; }).join("");
+</script>
+</body>
+</html>

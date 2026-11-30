@@ -93,6 +93,89 @@
       }
     },
     {
+      "id": "2026-11-30-nintendo-playstation-xbox",
+      "fecha": "2026-11-30",
+      "seccion": "Videojuegos y series",
+      "titulo": "Nintendo, PlayStation y Xbox: 43 años de consolas, ventas, negocio y errores",
+      "entradilla": "Cuánto vendió y cuánto duró cada consola desde la Famicom de 1983, cómo cambiaron los controles, qué ofrece cada una en la nube, cómo gana dinero y, en detalle, sus 17 errores más caros.",
+      "archivo": "img/infografias/2026-11-30-nintendo-playstation-xbox.jpg",
+      "alt": "Infografía que compara Nintendo, PlayStation y Xbox. Nacieron en 1983, 1994 y 2001. Barras con las ventas de cada consola: PlayStation 2, más de 160 millones; Nintendo Switch, 157,2 millones; PlayStation 4, 117,2 millones; PlayStation, más de 102,4 millones; Wii, 101,6 millones; PlayStation 5, más de 100 millones; PlayStation 3, más de 87,4 millones; Xbox 360, 84 millones. Debajo, los errores más caros: el proyecto abandonado con Sony, Virtual Boy, Wii U, el hackeo de la PlayStation Network, Concord, el precio de la PS3, el anillo rojo de la Xbox 360 y el anuncio de la Xbox One.",
+      "ancho": 1080,
+      "alto": 1546,
+      "interactiva": {
+        "html": "infografias/consolas-2026/app.html",
+        "css": [
+          "infografias/drones-2026/app.css",
+          "infografias/electricos-2026/app.css",
+          "infografias/celulares-30-anos/app.css",
+          "infografias/consolas-2026/app.css"
+        ],
+        "js": [
+          "infografias/consolas-2026/datos.js",
+          "infografias/consolas-2026/app.js"
+        ]
+      },
+      "texto": [
+        "## Cómo leer esta infografía",
+        "Las ventas son las unidades acumuladas en el mundo que reporta cada empresa. Sony y Nintendo publican sus cifras; Microsoft dejó de hacerlo: la de la Xbox One no es oficial y la de las Xbox Series X|S no se conoce. Por eso la cuota de la novena generación no incluye a Xbox.",
+        "La cuota por generación es un cálculo de Tecnocríticos con esas cifras y solo incluye a las tres marcas. La vida útil va desde el lanzamiento hasta que la consola se dejó de fabricar en su último gran mercado.",
+        "## Las fallas",
+        "Reunimos 17 errores documentados, del proyecto abandonado entre Nintendo y Sony en 1991 a las alzas de precio de 2025 y 2026. En cada uno contamos qué pasó, cuánto costó y qué dejó, con su fuente.",
+        "## La mirada crítica",
+        "Ganar una generación nunca aseguró la siguiente: a la Wii, la PS2 y la Xbox 360 les siguieron la Wii U, la PS3 y la Xbox One."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Sony Interactive Entertainment: datos de ventas de PlayStation",
+          "url": "https://sonyinteractive.com/en/our-company/business-data-sales/"
+        },
+        {
+          "nombre": "Nintendo: ventas de consolas y juegos",
+          "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html"
+        },
+        {
+          "nombre": "Nintendo: resultados del primer semestre del año fiscal 2027 (PDF)",
+          "url": "https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf"
+        },
+        {
+          "nombre": "Microsoft: resultados de juegos, tercer trimestre del año fiscal 2026",
+          "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q3/more-personal-computing-performance"
+        },
+        {
+          "nombre": "Microsoft: ampliación de la garantía de la Xbox 360 (2007)",
+          "url": "https://news.microsoft.com/2007/07/05/microsoft-expands-xbox-360-warranty-coverage/"
+        },
+        {
+          "nombre": "Wikipedia: consolas más vendidas",
+          "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles"
+        },
+        {
+          "nombre": "Wikipedia: hackeo de la PlayStation Network de 2011",
+          "url": "https://en.wikipedia.org/wiki/2011_PlayStation_Network_outage"
+        },
+        {
+          "nombre": "Wikipedia: problemas técnicos de la Xbox 360",
+          "url": "https://en.wikipedia.org/wiki/Xbox_360_technical_problems"
+        },
+        {
+          "nombre": "Wikipedia: Concord",
+          "url": "https://en.wikipedia.org/wiki/Concord_(video_game)"
+        },
+        {
+          "nombre": "Wikipedia: Joy-Con",
+          "url": "https://en.wikipedia.org/wiki/Joy-Con"
+        },
+        {
+          "nombre": "Wikipedia: Xbox (división)",
+          "url": "https://en.wikipedia.org/wiki/Xbox_(division)"
+        },
+        {
+          "nombre": "Wikipedia: Super NES CD-ROM",
+          "url": "https://en.wikipedia.org/wiki/Super_NES_CD-ROM"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-celulares-30-anos",
       "fecha": "2026-11-29",
       "seccion": "IA y tecnología",
