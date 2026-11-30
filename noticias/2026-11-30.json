@@ -2,6 +2,43 @@
   "fecha": "2026-11-30",
   "noticias": [
     {
+      "id": "2026-11-30-amazon-lanza-quick-docs-sheets-y-slides",
+      "seccion": "IA y tecnología",
+      "titular": "Amazon lanza sus propios Docs, Sheets y Slides para pelear con Microsoft y Google",
+      "entradilla": "Las nuevas aplicaciones de AWS Quick están hechas para que agentes de IA editen los archivos junto a las personas; la vista previa empieza en diciembre.",
+      "lead": "Amazon Web Services anunció el 30 de noviembre Quick Docs, Quick Sheets y Quick Slides, tres aplicaciones de oficina con IA para empresas con las que compite con Microsoft 365 y Google Workspace, según The Verge y Notebookcheck.",
+      "cuerpo": [
+        "Las aplicaciones hacen parte de AWS Quick, el espacio de trabajo con IA de Amazon para empresas, y permiten que agentes de IA trabajen dentro de los archivos: tienen un cursor visible, dejan y responden comentarios y hacen cambios que quedan registrados. Los documentos pueden traer datos en vivo de bases de datos y servicios de AWS. Quick Docs entra en vista previa en diciembre, y Sheets y Slides en enero de 2027.",
+        "Amazon sostiene que Microsoft y Google añadieron la IA a programas diseñados antes de que existieran los agentes. Los archivos se pueden importar y exportar en formatos de Microsoft. La directora de marketing de AWS, Julia White, le dijo a Bloomberg que las aplicaciones se construyeron con ayuda de agentes de programación, lo que acortó el desarrollo, según The Verge. AWS Quick tiene un plan gratuito y planes de equipo desde 20 dólares por usuario al mes, según Notebookcheck.",
+        "No es el primer intento de Amazon: en abril de 2025 dejó de dar soporte a WorkDocs, su anterior alternativa a Word."
+      ],
+      "mirada": "La pelea ya no es por quién escribe mejor un documento, sino por cuál IA trabaja dentro de los archivos de las empresas.",
+      "titular_corto": "Amazon reta a Office y Google",
+      "por_que_importa": "los documentos de trabajo se vuelven el lugar donde compiten los agentes de IA de las grandes tecnológicas.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "Más de 150.000 empleados de Amazon ya usan cada mes la tecnología de Quick Docs, según AWS."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-11-30-amazon-lanza-quick-docs-sheets-y-slides.jpg",
+        "alt": "Vitrina del AWS Loft de Nueva York con un mural de edificios y nubes (imagen ilustrativa)",
+        "autor": "Ajay Suresh",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/ajay_suresh/48129116982/"
+      },
+      "fuentes": [
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+        },
+        {
+          "nombre": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Amazon-takes-on-Microsoft-Office-and-Google-Docs-with-its-own-Docs-Sheets-and-Slides.1463235.0.html"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-criptografos-rumores-ia-rompio-cifrado",
       "seccion": "IA y tecnología",
       "titular": "Criptógrafos piden calma ante rumores sin pruebas de que la IA ya rompe el cifrado",
