@@ -365,6 +365,94 @@
     cargarNoticias(60).then((eds) => { ediciones = eds; llenarMinuto(eds.flatMap((e) => e.noticias)); pintar(); });
   }
 
+  /* ---------- Archivo y buscador (archivo.html) ----------
+     Lee archivo.json (todo lo publicado) y filtra en el navegador: texto, tipo, sección y mes.
+     La búsqueda ignora tildes y mayúsculas; con texto, ordena por relevancia y luego por fecha. */
+  const arc = $("[data-archivo]");
+  if (arc) {
+    const input = $("#arc-q"), limpiar = $("[data-archivo-limpiar]"), cuenta = $("[data-archivo-cuenta]");
+    const selSec = $("[data-archivo-sec]"), selMes = $("[data-archivo-mes]"), tiposEl = $("[data-archivo-tipos]");
+    const NOMBRE = { noticia: "Noticia", infografia: "Infografía", video: "Video", columna: "Columna" };
+    const MES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+    const norm = (t) => String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+    const params = new URLSearchParams(location.search);
+    let items = [], tipo = params.get("tipo") || "todo";
+    input.value = params.get("q") || "";
+    if (params.get("seccion")) selSec.value = params.get("seccion");
+    if (params.get("mes")) selMes.value = params.get("mes");
+
+    // Resalta en el texto original las palabras buscadas (sin tildes)
+    const resaltar = (texto, palabras) => {
+      const t = String(texto || "");
+      if (!palabras.length) return esc(t);
+      const n = norm(t), marcas = new Array(t.length).fill(false);
+      palabras.forEach((p) => { let i = n.indexOf(p); while (i >= 0 && p) { for (let k = i; k < i + p.length; k++) marcas[k] = true; i = n.indexOf(p, i + p.length); } });
+      let out = "", abierto = false;
+      for (let i = 0; i < t.length; i++) {
+        if (marcas[i] && !abierto) { out += "<mark>"; abierto = true; }
+        if (!marcas[i] && abierto) { out += "</mark>"; abierto = false; }
+        out += esc(t[i]);
+      }
+      return out + (abierto ? "</mark>" : "");
+    };
+    const fecha = (f) => `${Number(f.slice(8, 10))} de ${MES[Number(f.slice(5, 7)) - 1]} de ${f.slice(0, 4)}`;
+    const tarjeta = (r, palabras) => `<article class="arc-item arc-item--${r.t}">
+        <a class="arc-item__img" href="${esc(r.u)}" tabindex="-1" aria-hidden="true">${r.i ? `<img src="${esc(r.i)}" alt="" loading="lazy">` : `<span>${r.t === "columna" ? "✦" : "▦"}</span>`}</a>
+        <div><span class="arc-item__meta"><b>${NOMBRE[r.t]}</b> · ${esc(r.s)} · ${fecha(r.f)}</span>
+        <h3><a href="${esc(r.u)}">${resaltar(r.ti, palabras)}</a></h3>
+        <p>${resaltar(r.e, palabras)}</p></div></article>`;
+
+    const pintar = () => {
+      const q = input.value.trim(), palabras = norm(q).split(/\s+/).filter((p) => p.length > 1);
+      const sec = selSec.value, mes = selMes.value;
+      limpiar.hidden = !q;
+      $$("button", tiposEl).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.tipo === tipo)));
+      let lista = items.filter((r) => (tipo === "todo" || r.t === tipo) && (!sec || r.s === sec) && (!mes || r.f.startsWith(mes)));
+      if (palabras.length) {
+        lista = lista.map((r) => {
+          const ti = norm(r.ti), e = norm(r.e), x = norm(r.x);
+          let pts = 0;
+          for (const p of palabras) {
+            const v = (ti.includes(p) ? 6 : 0) + (e.includes(p) ? 3 : 0) + (x.includes(p) ? 1 : 0);
+            if (!v) return null; // todas las palabras deben aparecer
+            pts += v;
+          }
+          return { r, pts };
+        }).filter(Boolean).sort((a, b) => b.pts - a.pts || b.r.f.localeCompare(a.r.f)).map((o) => o.r);
+      }
+      cuenta.textContent = q || sec || mes || tipo !== "todo"
+        ? (lista.length ? `${lista.length} ${lista.length === 1 ? "resultado" : "resultados"}${q ? ` para «${q}»` : ""}` : "")
+        : `${items.length} publicaciones, de la más reciente a la más antigua`;
+      if (!lista.length) {
+        arc.innerHTML = `<div class="arc-vacio"><b>No encontramos nada${q ? ` con «${esc(q)}»` : ""}.</b><p>Prueba con otra palabra, revisa la ortografía o quita los filtros de tipo, sección o fecha.</p></div>`;
+        return;
+      }
+      if (palabras.length) { arc.innerHTML = lista.map((r) => tarjeta(r, palabras)).join(""); return; }
+      // Sin texto: agrupado por mes
+      let html = "", actual = "";
+      lista.forEach((r) => {
+        const m = r.f.slice(0, 7);
+        if (m !== actual) { html += `${actual ? "</section>" : ""}<section class="arc-mes"><h2>${MES[Number(m.slice(5, 7)) - 1]} de ${m.slice(0, 4)}</h2>`; actual = m; }
+        html += tarjeta(r, []);
+      });
+      arc.innerHTML = html + "</section>";
+    };
+    const actualizarUrl = () => {
+      const u = new URL(location.href);
+      [["q", input.value.trim()], ["tipo", tipo === "todo" ? "" : tipo], ["seccion", selSec.value], ["mes", selMes.value]]
+        .forEach(([k, v]) => (v ? u.searchParams.set(k, v) : u.searchParams.delete(k)));
+      history.replaceState(null, "", u);
+    };
+    let espera;
+    input.addEventListener("input", () => { clearTimeout(espera); espera = setTimeout(() => { pintar(); actualizarUrl(); }, 120); });
+    $("[data-archivo-form]").addEventListener("submit", (ev) => { ev.preventDefault(); input.blur(); pintar(); actualizarUrl(); });
+    limpiar.addEventListener("click", () => { input.value = ""; input.focus(); pintar(); actualizarUrl(); });
+    tiposEl.addEventListener("click", (ev) => { const b = ev.target.closest("button[data-tipo]"); if (!b) return; tipo = b.dataset.tipo; pintar(); actualizarUrl(); });
+    [selSec, selMes].forEach((s) => s.addEventListener("change", () => { pintar(); actualizarUrl(); }));
+    fetch(arc.dataset.indice).then((r) => r.json()).then((d) => { items = d; pintar(); })
+      .catch(() => { cuenta.textContent = "No pudimos cargar el buscador. Abajo está la lista completa."; });
+  }
+
   /* ---------- Página de una noticia ---------- */
   const detalle = $("[data-noticia]");
   if (detalle) {
