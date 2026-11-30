@@ -78,6 +78,8 @@ SITIO = "https://tecnocriticos.com"
 NOMBRE = "Tecnocríticos"
 LOGO = f"{SITIO}/img/logo-tecnocriticos.png"
 YOUTUBE = "https://www.youtube.com/@tecnocriticos"  # canal de Shorts de Tecnocríticos
+X_USUARIO = "TecnocriticosCo"  # cuenta de Tecnocríticos en X
+X_URL = f"https://x.com/{X_USUARIO}"
 
 ORGANIZACION = {
     "@type": "NewsMediaOrganization",
@@ -86,7 +88,7 @@ ORGANIZACION = {
     "url": f"{SITIO}/",
     "logo": {"@type": "ImageObject", "url": LOGO, "width": 512, "height": 512},
     "slogan": "La tecnología, sin fanatismo",
-    "sameAs": [YOUTUBE],
+    "sameAs": [YOUTUBE, X_URL],
     "description": "Medio de comunicación de periodismo de tecnología potenciado por IA: noticias y análisis diarios del sector, con opiniones editoriales que fijan posición frente a productos, servicios y organizaciones del mundo tech.",
     "foundingLocation": {"@type": "Place", "name": "Colombia"},
     "publishingPrinciples": f"{SITIO}/quienes-somos.html",
@@ -151,6 +153,7 @@ def cabeza(titulo, descripcion, tipo="website", ruta="", titulo_social=None, ima
   <meta property="og:image" content="{SITIO}/{img}">{medidas}
   <meta property="og:image:alt" content="{img_alt}">{extra}
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@{X_USUARIO}">
   <meta name="twitter:title" content="{titulo_social}">
   <meta name="twitter:description" content="{descripcion}">
   <meta name="twitter:image" content="{SITIO}/{img}">
@@ -357,7 +360,7 @@ def pie():
   <nav class="pie__cols" aria-label="Pie de página">
    <div><h4>Noticias</h4><ul><li><a href="index.html">Hoy</a></li>{secciones}<li><a href="noticias.html">Todas las noticias</a></li></ul></div>
    <div><h4>Tecnocríticos</h4><ul><li><a href="quienes-somos.html">Quiénes somos</a></li><li><a href="columna.html">La Columna</a></li><li><a href="index.html#mesa">La Mesa</a></li><li><a href="hype.html">Hype-ómetro</a></li><li><a href="multimedia.html">Videos</a></li><li><a href="infografias.html">Infografías</a></li></ul></div>
-   <div><h4>Recíbelo</h4><ul><li><a href="index.html#boletin">Boletín Tecnocríticos</a></li><li><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube</a></li><li><a href="rss.html">RSS</a></li><li><a href="privacidad.html">Privacidad</a></li><li><a href="privacidad.html#cookies" data-cookies>Preferencias de cookies</a></li></ul></div>
+   <div><h4>Recíbelo</h4><ul><li><a href="index.html#boletin">Boletín Tecnocríticos</a></li><li><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube</a></li><li><a href="{X_URL}" target="_blank" rel="noopener">X (Twitter)</a></li><li><a href="rss.html">RSS</a></li><li><a href="privacidad.html">Privacidad</a></li><li><a href="privacidad.html#cookies" data-cookies>Preferencias de cookies</a></li></ul></div>
   </nav>
  </div>
  <div class="pie__base"><span>© <span data-anio>2026</span> tecnocriticos.com</span><span>Hecho en Colombia</span></div>
