@@ -3,12 +3,12 @@
    que suma los votos de forma atómica. No guarda IP: solo un hash con sal para limitar abusos.
 
    GET  /mesa/<debate>                  -> { debate, abierto, cierra, votos: [[sí, no, tal vez], ...] }
-   POST /mesa/<debate>  {p: 0-2, o: 0-2} -> lo mismo, con el voto ya sumado
+   POST /mesa/<debate>  {p: 0, o: 0-2}   -> lo mismo, con el voto ya sumado
 
    Cada semana se agrega el debate nuevo en DEBATES y se vuelve a desplegar (desplegar.py). */
 
 const DEBATES = {
-  "2026-s49": { preguntas: 3, cierra: "2026-12-07T04:59:59Z" }, // domingo 6 de diciembre, 11:59 p. m. (Colombia)
+  "2026-s49": { preguntas: 1, cierra: "2026-12-07T04:59:59Z" }, // domingo 6 de diciembre, 11:59 p. m. (Colombia)
 };
 const ORIGENES = ["https://tecnocriticos.com", "https://www.tecnocriticos.com", "https://hlmorenog.github.io"];
 const OPCIONES = 3;            // sí, no, tal vez
@@ -60,7 +60,7 @@ export class Mesa {
   constructor(state) { this.st = state.storage; }
   async fetch(req) {
     const { preguntas, voto } = await req.json();
-    let votos = (await this.st.get("votos")) || [];
+    let votos = ((await this.st.get("votos")) || []).slice(0, preguntas);
     for (let i = 0; i < preguntas; i++) votos[i] = votos[i] || Array(OPCIONES).fill(0);
     if (voto) {
       const k = `c:${voto.p}:${voto.huella}`;

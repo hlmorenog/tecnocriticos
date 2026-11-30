@@ -104,7 +104,7 @@ button { font: inherit; }
 .esencial li::marker { color: var(--acento); font-weight: 800; }
 .esencial a:hover { color: var(--acento); }
 
-/* La Mesa: bloque oscuro con tres preguntas, botones Sí / No / Tal vez y resultados en vivo */
+/* La Mesa: bloque oscuro con la pregunta de la semana, botones Sí / No / Tal vez y resultados en vivo */
 .mesa { --m-si: #2FD08A; --m-no: #FF6B5E; --m-tv: #F5B83D; background: #0E1512; color: #fff; padding: 22px 20px 18px; margin-top: 4px !important; scroll-margin-top: 24px; border-top: 5px solid var(--acento); position: relative; overflow: hidden; }
 .mesa::before { content: ""; position: absolute; right: -60px; top: -60px; width: 180px; height: 180px; border-radius: 50%; background: radial-gradient(circle, rgba(47,208,138,.28), transparent 70%); pointer-events: none; }
 .mesa__cab { display: flex; justify-content: space-between; align-items: center; gap: 10px; position: relative; }
@@ -138,6 +138,10 @@ button { font: inherit; }
 .mesa__pie [data-mesa-total] { color: var(--m-si); }
 .mesa__nota { font: 400 11.5px/1.45 var(--f-texto); color: #8DA39A; margin: 8px 0 0; }
 .mesa[data-cerrado] .mesa__pie [data-mesa-estado] { color: var(--m-tv); }
+.mesa--una .mesa__q h3 { font: 800 21px/1.22 var(--f-titular); letter-spacing: -.02em; margin-bottom: 16px; }
+.mesa--una .mesa__op { padding: 12px 4px; font-size: 16px; }
+.mesa--una .mesa__barra { height: 14px; margin-top: 18px; }
+.mesa--una .mesa__res b { font-size: 20px; }
 @media (prefers-reduced-motion: reduce) { .mesa__barra i, .mesa__op { transition: none; } }
 
 .colum { border: 1px solid var(--linea); padding: 20px; }

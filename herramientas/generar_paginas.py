@@ -26,7 +26,7 @@ VERSION_JS = _version("main.js")
 RAIZ = Path(__file__).resolve().parent.parent
 
 # ---------------------------------------------------------------- Contenido editable
-# La Mesa: tres preguntas de la semana sobre un tema, con votos Sí / No / Tal vez y contador público.
+# La Mesa: la pregunta de la semana sobre un tema (admite más de una), con votos Sí / No / Tal vez y contador público.
 # El contador vive en Cloudflare (herramientas/mesa-worker); cada semana se agrega el debate allí y se despliega.
 MESA = {
     "id": "2026-s49",
@@ -37,8 +37,6 @@ MESA = {
     "cierre": "dom. 6 dic.",
     "preguntas": [
         "¿Usarías la ofimática de una empresa de IA, como la nueva de Amazon, en lugar de Microsoft 365?",
-        "¿Dejarías que un agente de IA escriba y corrija dentro de tus documentos?",
-        "¿Confiarías los archivos de tu trabajo a una empresa de IA?",
     ],
 }
 MESA_API = "https://tecnocriticos-mesa.tecnocriticos.workers.dev/mesa/"
@@ -205,13 +203,13 @@ def bloque_mesa():
         botones = "".join(f'<button class="mesa__op mesa__op--{c}" type="button" data-o="{k}" aria-pressed="false"{" disabled" if cerrado else ""}>{t}</button>'
                           for k, (c, t) in enumerate(MESA_OPCIONES))
         preguntas += f"""<div class="mesa__q" data-p="{i}">
-   <h3><span>{i + 1}</span>{esc(q)}</h3>
-   <div class="mesa__ops" role="group" aria-label="Tu respuesta a la pregunta {i + 1}">{botones}</div>
+   <h3>{f"<span>{i + 1}</span>" if len(MESA["preguntas"]) > 1 else ""}{esc(q)}</h3>
+   <div class="mesa__ops" role="group" aria-label="Tu respuesta">{botones}</div>
    <div class="mesa__barra" aria-hidden="true"><i class="si"></i><i class="no"></i><i class="tv"></i></div>
    <p class="mesa__res" aria-live="polite"><span>Cargando votos…</span></p>
   </div>"""
     estado = "Debate cerrado: resultado final" if cerrado else f"Vota hasta el {MESA['cierre']}"
-    return f"""<section class="mesa" id="mesa" data-mesa="{MESA['id']}" data-api="{MESA_API}{MESA['id']}"{' data-cerrado' if cerrado else ''}>
+    return f"""<section class="mesa{' mesa--una' if len(MESA['preguntas']) == 1 else ''}" id="mesa" data-mesa="{MESA['id']}" data-api="{MESA_API}{MESA['id']}"{' data-cerrado' if cerrado else ''}>
   <div class="mesa__cab"><span class="mesa__tag">🗳 La Mesa</span><span class="mesa__sem">Debate de la semana</span></div>
   <h2>{esc(MESA['tema'])}</h2>
   <p class="mesa__intro">{esc(MESA['intro'])} <a href="{MESA['noticia']}">Lee la noticia →</a></p>

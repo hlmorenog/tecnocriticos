@@ -27,7 +27,7 @@
     el.textContent = f.charAt(0).toUpperCase() + f.slice(1);
   });
 
-  /* ---------- La Mesa: tres preguntas, votos Sí / No / Tal vez y contador público ----------
+  /* ---------- La Mesa: pregunta de la semana, votos Sí / No / Tal vez y contador público ----------
      Los votos se suman en Cloudflare (herramientas/mesa-worker). El navegador solo recuerda
      qué respondiste para marcar tu voto y no dejarte votar dos veces la misma pregunta. */
   const mesa = $("[data-mesa]");
@@ -54,7 +54,7 @@
           ? nombres.map((n, k) => `<span class="${clases[k]}"><b>${pct[k]} %</b> ${n}</span>`).join("") + `<small>${fmt(t)} ${t === 1 ? "voto" : "votos"}</small>`
           : "<span>Aún no hay votos. Sé el primero.</span>";
       });
-      if (totalEl) totalEl.textContent = suma ? `${fmt(suma)} ${suma === 1 ? "voto" : "votos"} en total` : "";
+      if (totalEl && preguntas.length > 1) totalEl.textContent = suma ? `${fmt(suma)} ${suma === 1 ? "voto" : "votos"} en total` : "";
     };
     const marcar = (q, o) => {
       $$(".mesa__op", q).forEach((b, k) => { b.setAttribute("aria-pressed", String(k === o)); b.disabled = true; });
