@@ -27,23 +27,62 @@
     el.textContent = f.charAt(0).toUpperCase() + f.slice(1);
   });
 
-  /* ---------- La Mesa: el voto se guarda solo en este navegador ---------- */
-  const mesa = $("[data-debate]");
+  /* ---------- La Mesa: tres preguntas, votos Sí / No / Tal vez y contador público ----------
+     Los votos se suman en Cloudflare (herramientas/mesa-worker). El navegador solo recuerda
+     qué respondiste para marcar tu voto y no dejarte votar dos veces la misma pregunta. */
+  const mesa = $("[data-mesa]");
   if (mesa) {
-    const clave = "tc-voto-" + mesa.dataset.debate;
-    const opciones = $$(".opcion", mesa);
-    const gracias = $(".mesa__gracias", mesa);
-    const marcar = (i) => {
-      opciones.forEach((o, j) => { o.setAttribute("aria-pressed", String(i === j)); o.disabled = true; });
-      if (gracias) gracias.hidden = false;
+    const api = mesa.dataset.api;
+    const clave = (p) => `tc-mesa-${mesa.dataset.mesa}-${p}`;
+    const leer = (p) => { try { return localStorage.getItem(clave(p)); } catch (e) { return null; } };
+    const guardar = (p, o) => { try { localStorage.setItem(clave(p), String(o)); } catch (e) {} };
+    const preguntas = $$(".mesa__q", mesa);
+    const estado = $("[data-mesa-estado]", mesa), totalEl = $("[data-mesa-total]", mesa);
+    let abierto = !mesa.hasAttribute("data-cerrado");
+    const nombres = ["Sí", "No", "Tal vez"], clases = ["si", "no", "tv"];
+    const fmt = (n) => n.toLocaleString("es-CO");
+
+    const pintar = (votos) => {
+      let suma = 0;
+      preguntas.forEach((q, p) => {
+        const v = votos[p] || [0, 0, 0], t = v[0] + v[1] + v[2];
+        suma += t;
+        const pct = v.map((x) => (t ? Math.round((x / t) * 100) : 0));
+        $$(".mesa__barra i", q).forEach((b, k) => (b.style.flexGrow = t ? v[k] : 1));
+        q.classList.toggle("mesa__q--vacia", !t);
+        $(".mesa__res", q).innerHTML = t
+          ? nombres.map((n, k) => `<span class="${clases[k]}"><b>${pct[k]} %</b> ${n}</span>`).join("") + `<small>${fmt(t)} ${t === 1 ? "voto" : "votos"}</small>`
+          : "<span>Aún no hay votos. Sé el primero.</span>";
+      });
+      if (totalEl) totalEl.textContent = suma ? `${fmt(suma)} ${suma === 1 ? "voto" : "votos"} en total` : "";
     };
-    let previo = null;
-    try { previo = localStorage.getItem(clave); } catch (e) {}
-    if (previo !== null && opciones[Number(previo)]) marcar(Number(previo));
-    opciones.forEach((o, i) => o.addEventListener("click", () => {
-      marcar(i);
-      try { localStorage.setItem(clave, String(i)); } catch (e) {}
-    }));
+    const marcar = (q, o) => {
+      $$(".mesa__op", q).forEach((b, k) => { b.setAttribute("aria-pressed", String(k === o)); b.disabled = true; });
+      q.classList.add("mesa__q--votada");
+    };
+    const cerrar = () => {
+      abierto = false;
+      mesa.setAttribute("data-cerrado", "");
+      $$(".mesa__op", mesa).forEach((b) => (b.disabled = true));
+      if (estado) estado.textContent = "Debate cerrado: resultado final";
+    };
+    preguntas.forEach((q, p) => { const o = leer(p); if (o !== null) marcar(q, Number(o)); });
+
+    fetch(api, { cache: "no-store" })
+      .then((r) => r.json())
+      .then((d) => { if (d.votos) pintar(d.votos); if (d.abierto === false) cerrar(); })
+      .catch(() => $$(".mesa__res", mesa).forEach((e) => (e.innerHTML = "<span>No pudimos cargar los votos. Intenta más tarde.</span>")));
+
+    preguntas.forEach((q, p) => $$(".mesa__op", q).forEach((b) => b.addEventListener("click", () => {
+      if (!abierto || leer(p) !== null) return;
+      const o = Number(b.dataset.o);
+      marcar(q, o);
+      guardar(p, o);
+      fetch(api, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ p, o }) })
+        .then((r) => r.json())
+        .then((d) => { if (d.votos) pintar(d.votos); if (d.abierto === false) cerrar(); })
+        .catch(() => {});
+    })));
   }
 
   /* ---------- Boletín Tecnocríticos (MailerLite) ----------
