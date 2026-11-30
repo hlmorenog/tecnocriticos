@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://tecnocriticos.com/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://tecnocriticos.com/noticias.html</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tecnocriticos.com/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://tecnocriticos.com/noticias.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://tecnocriticos.com/columna.html</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tecnocriticos.com/c/2026-11-16-nadie-nos-pidio-permiso-para-el-futuro.html</loc><lastmod>2026-11-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://tecnocriticos.com/m/2026-11-26-que-dron-comprar-en-2026.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -24,6 +24,8 @@
   <url><loc>https://tecnocriticos.com/i/2026-11-26-colombia-digital-2027.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-26-iphone-duo-vs-galaxy-z-fold-8-interactiva.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-26-plataformas-de-streaming.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://tecnocriticos.com/n/2026-11-30-criptografos-rumores-ia-rompio-cifrado.html</loc><lastmod>2026-11-30</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-11-30-criptografos-rumores-ia-rompio-cifrado.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-11-30-oppo-oneplus-limitaran-y-cobraran-ia.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://tecnocriticos.com/n/2026-11-29-jensen-huang-respondera-ante-el-congreso-por-chips-de-nvidia.html</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-11-29-jensen-huang-respondera-ante-el-congreso-por-chips-de-nvidia.jpg</image:loc></image:image></url>
   <url><loc>https://tecnocriticos.com/n/2026-11-29-runescape-confirma-hackeo-y-pide-cambiar-contrasenas.html</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-11-29-runescape-confirma-hackeo-y-pide-cambiar-contrasenas.jpg</image:loc></image:image></url>
   <url><loc>https://tecnocriticos.com/n/2026-11-29-india-dispersa-protesta-contra-meta-por-censura.html</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-11-29-india-dispersa-protesta-contra-meta-por-censura.jpg</image:loc></image:image></url>
