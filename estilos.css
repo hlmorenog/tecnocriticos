@@ -721,3 +721,5 @@ button[data-enviar-video]:disabled { opacity: .7; cursor: progress; }
   .buscar-btn { width: 36px; height: 36px; }
 }
 @media (max-width: 1180px) { .cta__extra { display: none; } .menu { gap: 12px; } .cab > .w { gap: 16px; } }
+.bol__wa { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font: 700 14px var(--f-titular); color: #128C4A; border: 1.5px solid #25D366; border-radius: 999px; padding: 8px 14px; }
+.bol__wa:hover { background: #25D366; color: #fff; }
