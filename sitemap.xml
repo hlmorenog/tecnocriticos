@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://tecnocriticos.com/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://tecnocriticos.com/noticias.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tecnocriticos.com/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://tecnocriticos.com/noticias.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://tecnocriticos.com/columna.html</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tecnocriticos.com/c/2026-11-16-nadie-nos-pidio-permiso-para-el-futuro.html</loc><lastmod>2026-11-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://tecnocriticos.com/m/2026-11-26-que-dron-comprar-en-2026.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -16,7 +16,7 @@
   <url><loc>https://tecnocriticos.com/privacidad.html</loc><lastmod>2026-12-01</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://tecnocriticos.com/multimedia.html</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/infografias.html</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://tecnocriticos.com/archivo.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://tecnocriticos.com/archivo.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://tecnocriticos.com/hype.html</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-26-los-10-drones-que-importan.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-30-nintendo-playstation-xbox.html</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -25,6 +25,11 @@
   <url><loc>https://tecnocriticos.com/i/2026-11-26-colombia-digital-2027.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-26-iphone-duo-vs-galaxy-z-fold-8-interactiva.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-26-plataformas-de-streaming.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-01-google-permitira-excluir-tus-busquedas-del-entrenamiento-de-su-ia.html</loc><lastmod>2026-12-01</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-01-google-permitira-excluir-tus-busquedas-del-entrenamiento-de-su-ia.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-01-openai-propone-topes-a-la-superinteligencia.html</loc><lastmod>2026-12-01</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-01-openai-propone-topes-a-la-superinteligencia.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-01-iran-amenaza-centros-de-datos-de-ia-de-ee-uu.html</loc><lastmod>2026-12-01</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-01-iran-amenaza-centros-de-datos-de-ia-de-ee-uu.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-01-valve-cancela-el-steam-next-fest-de-febrero.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-01-yager-estudio-de-spec-ops-entra-en-insolvencia.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://tecnocriticos.com/n/2026-11-30-apple-firma-acuerdos-con-medios-para-que-siri-responda-con-noticias.html</loc><lastmod>2026-11-30</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-11-30-apple-firma-acuerdos-con-medios-para-que-siri-responda-con-noticias.jpg</image:loc></image:image></url>
   <url><loc>https://tecnocriticos.com/n/2026-11-30-nvidia-obligara-a-nubes-extranjeras-a-probar-donde-estan-sus-chips.html</loc><lastmod>2026-11-30</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-11-30-nvidia-obligara-a-nubes-extranjeras-a-probar-donde-estan-sus-chips.jpg</image:loc></image:image></url>
   <url><loc>https://tecnocriticos.com/n/2026-11-30-anthropic-aplaza-su-proximo-modelo-y-pide-leyes.html</loc><lastmod>2026-11-30</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-11-30-anthropic-aplaza-su-proximo-modelo-y-pide-leyes.jpg</image:loc></image:image></url>
