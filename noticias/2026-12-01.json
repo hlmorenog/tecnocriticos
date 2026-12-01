@@ -1,0 +1,174 @@
+{
+  "fecha": "2026-12-01",
+  "noticias": [
+    {
+      "id": "2026-12-01-google-permitira-excluir-tus-busquedas-del-entrenamiento-de-su-ia",
+      "seccion": "IA y tecnología",
+      "titular": "Google dejará que tus búsquedas no entrenen su IA sin tener que apagar el historial",
+      "entradilla": "La opción llegará a todo el mundo en los próximos meses; hasta ahora, la única salida era desactivar el historial por completo.",
+      "lead": "Google anunció el 30 de noviembre una opción para que los usuarios mantengan activo el historial de sus servicios de búsqueda y, aun así, eviten que su actividad futura en Búsqueda, Maps y Shopping se use para entrenar sus modelos de IA generativa.",
+      "cuerpo": [
+        "Hasta ahora, la única forma de impedir que Google entrenara su IA con ese historial era desactivarlo por completo, lo que también quitaba las recomendaciones personalizadas. El historial puede incluir búsquedas, respuestas del Modo IA, grabaciones de búsquedas por voz, imágenes subidas a Google Lens, lugares vistos en Maps y artículos leídos en Google News, según The Hacker News.",
+        "La opción aparecerá en la página del historial de los servicios de búsqueda, dentro de la cuenta de Google, y llegará a todo el mundo en los próximos meses, así que muchos usuarios todavía no la verán. Solo aplica a la actividad futura. Según la página de ayuda de Google, los datos con los que entrena sus modelos se desvinculan de la cuenta y se guardan hasta cuatro años.",
+        "La opción no viene activada: si el usuario no hace nada, Google seguirá usando su actividad. El cambio llega después de críticas a la política que la empresa aplicó en junio, cuando empezó a usar también imágenes, archivos y grabaciones subidas a la búsqueda para mejorar sus servicios, incluida su IA, según The Hacker News."
+      ],
+      "mirada": "Separar el historial del entrenamiento es un avance, pero que la IA siga aprendiendo de ti por defecto deja la carga en el usuario.",
+      "titular_corto": "Tus búsquedas, fuera de la IA",
+      "por_que_importa": "por primera vez se podrá conservar el historial de búsqueda en Google sin cederlo para entrenar su IA, aunque hay que pedirlo.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "La opción no viene activada: hay que desactivar el entrenamiento en la página del historial de búsquedas de la cuenta de Google."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-01-google-permitira-excluir-tus-busquedas-del-entrenamiento-de-su-ia.jpg",
+        "alt": "Letrero de Google frente a una de sus oficinas en Mountain View, California (imagen ilustrativa)",
+        "autor": "Drew Tarvin",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/drewtarvin/22968426513/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Google (blog)",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        },
+        {
+          "nombre": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+        },
+        {
+          "nombre": "Android Authority",
+          "url": "https://www.androidauthority.com/google-search-ai-training-opt-out-3741373/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-openai-propone-topes-a-la-superinteligencia",
+      "seccion": "IA y tecnología",
+      "titular": "OpenAI propone un tope a cuánto más inteligente que las personas puede llegar a ser la IA",
+      "entradilla": "Pide estándares de seguridad compartidos entre laboratorios y dice que preferiría no construir una superinteligencia antes que perder el control sobre ella.",
+      "lead": "OpenAI propuso el 30 de noviembre límites cambiantes a cuánto puede superar la superinteligencia a las personas y estándares de seguridad compartidos entre los laboratorios de IA, el mismo día en que Anthropic anunció el aplazamiento de su próximo modelo.",
+      "cuerpo": [
+        "En el texto, la empresa plantea que esos límites se relajen a medida que mejoren las técnicas de seguridad y alineación, y que superar cada umbral de capacidad exija demostrar antes que hay salvaguardas suficientes. Propone medir el avance con la perplejidad, una métrica de qué tan bien predice un modelo el texto, que OpenAI llama su mejor aproximación al coeficiente intelectual de una IA, junto con otras evaluaciones.",
+        "OpenAI contó que en septiembre pausó el entrenamiento y la evaluación de sus modelos más capaces para hacer trabajo de seguridad, con un costo competitivo, y que publicará cómo avanza su perplejidad para ayudar a crear una medida común. Afirmó que preferiría no construir nunca una superinteligencia antes que hacerlo a costa de que la humanidad pierda el control de su futuro.",
+        "La propuesta llega el mismo día del ensayo en el que Dario Amodei, director de Anthropic, pidió leyes para el sector. OpenAI no detalla quién fijaría esos estándares ni quién los haría cumplir, y dice que determinar cuánto debe superar la superinteligencia a las personas es una pregunta que debe responder la sociedad."
+      ],
+      "mirada": "Que quien más acelera proponga los límites es una buena noticia a medias: sin alguien externo que los haga cumplir, siguen siendo promesas.",
+      "titular_corto": "OpenAI pide topes a la IA",
+      "por_que_importa": "las empresas que construyen la IA más avanzada empiezan a proponer cómo frenarla, pero todavía en sus propios términos.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "OpenAI dice que en septiembre pausó el entrenamiento de sus modelos más capaces para trabajar en seguridad."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-01-openai-propone-topes-a-la-superinteligencia.jpg",
+        "alt": "Logo de OpenAI en una pantalla (imagen ilustrativa)",
+        "autor": "ishmael daro",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/93280928@N02/53155491091/"
+      },
+      "fuentes": [
+        {
+          "nombre": "OpenAI: People must remain in control of the future",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-iran-amenaza-centros-de-datos-de-ia-de-ee-uu",
+      "seccion": "IA y tecnología",
+      "titular": "Irán amenaza con atacar centros de datos de IA de empresas de EE. UU. en Oriente Próximo",
+      "entradilla": "El secretario del Consejo Supremo de Seguridad Nacional iraní advirtió que lo hará si Donald Trump reanuda la guerra.",
+      "lead": "Mohsen Rezaei, secretario del Consejo Supremo de Seguridad Nacional de Irán, amenazó en una entrevista con CNN, publicada el 30 de noviembre, con atacar los centros de datos de IA que empresas estadounidenses construyen en Oriente Próximo si Estados Unidos reanuda la guerra.",
+      "cuerpo": [
+        "Rezaei aseguró que esos centros de datos son hoy el corazón de la economía estadounidense y que un ataque desataría una crisis económica peor que la de 1929, con un colapso de los mercados, según ENTER.CO y Gulf News.",
+        "No es la primera advertencia: en octubre, Rezaei dijo a la cadena estatal Press TV que más de dos billones de dólares en infraestructura tecnológica vinculada a Estados Unidos en la región estaban en riesgo, incluidos cables y centros de datos, según Al Arabiya, citado por ENTER.CO.",
+        "La amenaza llega en medio de un alto el fuego frágil, negociaciones estancadas y un bloqueo naval de Estados Unidos sobre los puertos iraníes. Rezaei dijo que no respondió una carta del vicepresidente J. D. Vance para retomar las conversaciones. El domingo, el Comando Central de Estados Unidos informó que destruyó una embarcación no tripulada iraní sospechosa de sembrar minas en el estrecho de Ormuz."
+      ],
+      "mirada": "La carrera de la IA levantó en el golfo infraestructura que vale billones; ahora esos edificios también son blancos en una guerra.",
+      "titular_corto": "Irán apunta a centros de datos",
+      "por_que_importa": "los centros de datos de IA dejaron de ser solo infraestructura económica y entraron al mapa de los conflictos armados.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "En octubre, Rezaei ya había dicho que más de dos billones de dólares en infraestructura tecnológica vinculada a EE. UU. estaban en riesgo."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-01-iran-amenaza-centros-de-datos-de-ia-de-ee-uu.jpg",
+        "alt": "Servidores en un centro de datos (imagen ilustrativa)",
+        "autor": "Open Grid Scheduler / Grid Engine",
+        "licencia": "CC0 1.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/opengridscheduler/26655728191/"
+      },
+      "fuentes": [
+        {
+          "nombre": "ENTER.CO",
+          "url": "https://www.enter.co/especiales/dev/inteligencia-artificial/iran-amenaza-data-centers-ia-ee-uu/"
+        },
+        {
+          "nombre": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/irans-stark-warning-to-us-ai-data-centres-could-be-targeted-if-war-resumes-1.500765748"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-valve-cancela-el-steam-next-fest-de-febrero",
+      "seccion": "Videojuegos y series",
+      "titular": "Valve cancela el Steam Next Fest de febrero porque no da abasto para revisar tantos juegos",
+      "entradilla": "La feria de demos, clave para los estudios pequeños, vuelve en junio; Valve no dijo de dónde salió la avalancha de juegos.",
+      "lead": "Valve canceló la edición de febrero de 2027 del Steam Next Fest, la feria de demos prevista del 22 de febrero al 1 de marzo, porque su proceso de revisión no da abasto con tantos juegos y demos, anunció el 30 de noviembre.",
+      "cuerpo": [
+        "La empresa dio tres razones: el aumento de juegos, demos y contenido adicional retrasó mucho la revisión, sobre todo antes de cada Next Fest; la feria necesita otro formato porque participan cada vez más juegos, y los registros de nuevos desarrolladores por Steam Direct tardan más de lo normal. No habrá fecha de reemplazo: la próxima edición será del 14 al 21 de junio de 2027.",
+        "Los juegos inscritos para febrero quedan desinscritos y pueden registrarse para junio, pero solo si para entonces no han salido a la venta. Valve también aplazó una sesión de preguntas para desarrolladores prevista para el 8 de diciembre y dijo que contratará más personal y creará herramientas nuevas para sus revisores.",
+        "El anuncio no menciona la inteligencia artificial, aunque Heise señala que las herramientas de IA permiten armar juegos en poco tiempo y que en la edición de octubre muchos jugadores se quejaron de juegos de baja calidad hechos con ella. Desde 2024, Steam exige declarar el uso de IA, pero no la prohíbe."
+      ],
+      "mirada": "Si una tienda tan grande como Steam no da abasto, el problema ya no es encontrar buenos juegos, sino que no queden enterrados.",
+      "titular_corto": "Steam cancela su feria de febrero",
+      "por_que_importa": "los estudios pequeños pierden una de sus grandes vitrinas del año, y la avalancha de lanzamientos ya desborda a la tienda más grande de PC.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "La próxima edición del Steam Next Fest será del 14 al 21 de junio de 2027."
+      },
+      "fuentes": [
+        {
+          "nombre": "Heise",
+          "url": "https://www.heise.de/en/news/Steam-Next-Fest-Valve-cancels-February-edition-amid-review-backlog-11543807.html"
+        },
+        {
+          "nombre": "Hardware Busters",
+          "url": "https://hwbusters.com/news/valve-cancels-februarys-steam-next-fest-as-demo-reviews-and-developer-sign-ups-pile-up/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-yager-estudio-de-spec-ops-entra-en-insolvencia",
+      "seccion": "Videojuegos y series",
+      "titular": "El estudio de Spec Ops: The Line, propiedad de Tencent, entra en insolvencia en Alemania",
+      "entradilla": "Yager Development tenía unos 80 empleados en Berlín; no explicó la causa y no está claro qué pasará con su trabajo en Dune: Awakening.",
+      "lead": "Yager Development, el estudio berlinés que creó Spec Ops: The Line y que pertenece en su mayoría a Tencent, entró en un procedimiento preliminar de insolvencia, que un juzgado de Charlottenburg abrió con fecha del 26 de noviembre a petición de la propia empresa.",
+      "cuerpo": [
+        "Según la revista GamesWirtschaft, citada por Heise, la solicitud afecta a la matriz, Yager Development GmbH, que tenía unos 80 empleados en Berlín, después de llegar a cerca de 150. En esta etapa, un administrador provisional protege los bienes de la empresa mientras se decide su futuro, así que no equivale a un cierre. No se informó la causa.",
+        "Yager, fundado en 1999, es uno de los estudios más grandes de Alemania. Spec Ops: The Line, de 2012, fue elogiado por su historia, pero no fue un éxito comercial y salió de las tiendas digitales en 2024 por el vencimiento de sus licencias. Después, el estudio perdió el desarrollo de Dead Island 2 y en 2023 cerró su juego en línea The Cycle: Frontier.",
+        "Su trabajo más reciente fue como codesarrollador de Dune: Awakening, de Funcom, otra empresa de Tencent, y del shooter Exoborne, de Sharkmob. No está claro qué pasará con esos proyectos."
+      ],
+      "mirada": "Ni un dueño como Tencent salva a un estudio que vive de encargos: el prestigio de un clásico no paga nóminas.",
+      "titular_corto": "Quiebra el estudio de Spec Ops",
+      "por_que_importa": "otro estudio europeo con historia cae en la ola de recortes de la industria, y unos 80 empleos quedan en el aire.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "Tencent es accionista de Yager desde 2020 y tiene la mayoría desde 2021."
+      },
+      "fuentes": [
+        {
+          "nombre": "Heise",
+          "url": "https://www.heise.de/news/Yager-Berliner-Spec-Ops-Studio-stellt-Insolvenzantrag-11543784.html"
+        },
+        {
+          "nombre": "GINX TV",
+          "url": "https://www.ginx.tv/en/yager-development-insolvency-spec-ops-line-studio"
+        }
+      ]
+    }
+  ]
+}

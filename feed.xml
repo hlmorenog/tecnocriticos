@@ -5,9 +5,49 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Mon, 30 Nov 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>Google dejará que tus búsquedas no entrenen su IA sin tener que apagar el historial</title>
+   <link>https://tecnocriticos.com/n/2026-12-01-google-permitira-excluir-tus-busquedas-del-entrenamiento-de-su-ia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-google-permitira-excluir-tus-busquedas-del-entrenamiento-de-su-ia.html</guid>
+   <pubDate>Tue, 01 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>La opción llegará a todo el mundo en los próximos meses; hasta ahora, la única salida era desactivar el historial por completo. Por qué importa: por primera vez se podrá conservar el historial de búsqueda en Google sin cederlo para entrenar su IA, aunque hay que pedirlo.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-01-google-permitira-excluir-tus-busquedas-del-entrenamiento-de-su-ia.jpg" length="120467" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>OpenAI propone un tope a cuánto más inteligente que las personas puede llegar a ser la IA</title>
+   <link>https://tecnocriticos.com/n/2026-12-01-openai-propone-topes-a-la-superinteligencia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-openai-propone-topes-a-la-superinteligencia.html</guid>
+   <pubDate>Tue, 01 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Pide estándares de seguridad compartidos entre laboratorios y dice que preferiría no construir una superinteligencia antes que perder el control sobre ella. Por qué importa: las empresas que construyen la IA más avanzada empiezan a proponer cómo frenarla, pero todavía en sus propios términos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-01-openai-propone-topes-a-la-superinteligencia.jpg" length="76233" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Irán amenaza con atacar centros de datos de IA de empresas de EE. UU. en Oriente Próximo</title>
+   <link>https://tecnocriticos.com/n/2026-12-01-iran-amenaza-centros-de-datos-de-ia-de-ee-uu.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-iran-amenaza-centros-de-datos-de-ia-de-ee-uu.html</guid>
+   <pubDate>Tue, 01 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>El secretario del Consejo Supremo de Seguridad Nacional iraní advirtió que lo hará si Donald Trump reanuda la guerra. Por qué importa: los centros de datos de IA dejaron de ser solo infraestructura económica y entraron al mapa de los conflictos armados.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-01-iran-amenaza-centros-de-datos-de-ia-de-ee-uu.jpg" length="170487" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Valve cancela el Steam Next Fest de febrero porque no da abasto para revisar tantos juegos</title>
+   <link>https://tecnocriticos.com/n/2026-12-01-valve-cancela-el-steam-next-fest-de-febrero.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-valve-cancela-el-steam-next-fest-de-febrero.html</guid>
+   <pubDate>Tue, 01 Dec 2026 06:00:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>La feria de demos, clave para los estudios pequeños, vuelve en junio; Valve no dijo de dónde salió la avalancha de juegos. Por qué importa: los estudios pequeños pierden una de sus grandes vitrinas del año, y la avalancha de lanzamientos ya desborda a la tienda más grande de PC.</description>
+  </item>
+  <item>
+   <title>El estudio de Spec Ops: The Line, propiedad de Tencent, entra en insolvencia en Alemania</title>
+   <link>https://tecnocriticos.com/n/2026-12-01-yager-estudio-de-spec-ops-entra-en-insolvencia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-yager-estudio-de-spec-ops-entra-en-insolvencia.html</guid>
+   <pubDate>Tue, 01 Dec 2026 06:00:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>Yager Development tenía unos 80 empleados en Berlín; no explicó la causa y no está claro qué pasará con su trabajo en Dune: Awakening. Por qué importa: otro estudio europeo con historia cae en la ola de recortes de la industria, y unos 80 empleos quedan en el aire.</description>
+  </item>
   <item>
    <title>Apple firma con la BBC, CNN, AP y otros medios para que Siri responda con sus noticias</title>
    <link>https://tecnocriticos.com/n/2026-11-30-apple-firma-acuerdos-con-medios-para-que-siri-responda-con-noticias.html</link>
@@ -367,46 +407,6 @@
    <pubDate>Wed, 25 Nov 2026 06:00:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Las bóvedas con las contraseñas no fueron tocadas, pero quien tenga cuenta debe desconfiar de correos inesperados que digan venir de 1Password. Por qué importa: con nombres y correos reales, los atacantes pueden enviar mensajes falsos muy creíbles a usuarios que confían su seguridad a 1Password.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-25-1password-confirma-robo-de-datos-de-clientes.jpg" length="38695" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Wall Street vuelve a castigar a la IA: el Nasdaq cae cerca de 4 % y Nvidia más de 8 %</title>
-   <link>https://tecnocriticos.com/n/2026-11-25-wall-street-vuelve-a-castigar-a-la-ia.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-25-wall-street-vuelve-a-castigar-a-la-ia.html</guid>
-   <pubDate>Wed, 25 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Dos días después del rebote por el regreso de Jensen Huang, los inversionistas vuelven a vender tecnológicas por dudas sobre el auge de la IA, nuevos aranceles y tasas de interés más altas. Por qué importa: las empresas de IA pesan tanto en la bolsa que sus caídas arrastran a los mercados de todo el mundo, como mostró Corea del Sur.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-25-wall-street-vuelve-a-castigar-a-la-ia.jpg" length="77325" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>OpenAI afirma haber resuelto cuánto cuesta multiplicar matrices, un problema abierto desde 1969</title>
-   <link>https://tecnocriticos.com/n/2026-11-25-openai-prueba-exponente-multiplicacion-de-matrices.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-25-openai-prueba-exponente-multiplicacion-de-matrices.html</guid>
-   <pubDate>Wed, 25 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Es un preprint, todavía sin revisión de otros matemáticos: si se confirma, fijaría el límite exacto de la operación que más repiten los computadores de la inteligencia artificial. Por qué importa: multiplicar matrices es la operación que más repiten los computadores que entrenan y ejecutan la inteligencia artificial.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-25-openai-prueba-exponente-multiplicacion-de-matrices.jpg" length="62908" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Anthropic cae por debajo de su precio de salida a bolsa cinco días después de su debut récord</title>
-   <link>https://tecnocriticos.com/n/2026-11-25-anthropic-cae-bajo-su-precio-de-salida-a-bolsa.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-25-anthropic-cae-bajo-su-precio-de-salida-a-bolsa.html</guid>
-   <pubDate>Wed, 25 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>La euforia de la mayor salida a bolsa de la historia duró menos de una semana, y en medio se supo que Dario y Daniela Amodei vendieron acciones por más de 280 millones de dólares cada uno. Por qué importa: la mayor salida a bolsa de la historia es un termómetro de cuánto cree el mercado en el negocio de la inteligencia artificial.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-25-anthropic-cae-bajo-su-precio-de-salida-a-bolsa.jpg" length="55970" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Starlink y Claro pasan a la fase de pruebas del sandbox de internet satelital rural del MinTIC</title>
-   <link>https://tecnocriticos.com/n/2026-11-25-starlink-y-claro-pasan-al-sandbox-satelital-del-mintic.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-25-starlink-y-claro-pasan-al-sandbox-satelital-del-mintic.html</guid>
-   <pubDate>Wed, 25 Nov 2026 06:00:00 -0500</pubDate>
-   <category>Colombia</category>
-   <description>Probarán soluciones de conectividad satelital para zonas rurales y apartadas, en la misma semana en que el ministerio investiga a Starlink por la señal en las cárceles. Por qué importa: el internet satelital es la apuesta más rápida para conectar las zonas rurales, y estas pruebas definirán cómo se regula en Colombia.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-25-starlink-y-claro-pasan-al-sandbox-satelital-del-mintic.jpg" length="82586" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Tenjo tendrá el mayor centro de datos del país, y sus vecinos dicen que nadie les explicó nada</title>
-   <link>https://tecnocriticos.com/n/2026-11-25-tenjo-centro-de-datos-odata-vecinos.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-25-tenjo-centro-de-datos-odata-vecinos.html</guid>
-   <pubDate>Wed, 25 Nov 2026 06:00:00 -0500</pubDate>
-   <category>Colombia</category>
-   <description>Es un proyecto de 120 megavatios para la nube y la inteligencia artificial, en un momento en que Bogotá pide ahorrar energía y el país no tiene reglas propias para estos centros. Por qué importa: la llegada de grandes centros de datos para inteligencia artificial pone a prueba un sistema eléctrico que ya pide ahorro.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-25-tenjo-centro-de-datos-odata-vecinos.jpg" length="84269" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
