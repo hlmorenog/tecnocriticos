@@ -2,6 +2,43 @@
   "fecha": "2026-12-01",
   "noticias": [
     {
+      "id": "2026-12-01-college-board-ciberataque-con-ia",
+      "seccion": "IA y tecnología",
+      "titular": "El College Board, organizador del SAT, sufre un ciberataque que pudo hacerse con IA",
+      "entradilla": "Los intrusos vieron nombres y correos y pidieron cambios de contraseña; la organización suspendió el registro de cuentas y el formulario de ayudas financieras.",
+      "lead": "El College Board, que organiza los exámenes SAT y AP, investiga un ciberataque en el que intrusos vieron nombres y correos de algunos usuarios y que, según la organización, tiene las marcas de ARTEX, una herramienta de IA que automatiza ataques.",
+      "cuerpo": [
+        "Según la organización, los atacantes entraron a los sistemas con los que estudiantes y profesionales crean cuentas y presentan el CSS Profile, el formulario para pedir ayudas financieras a universidades, y en algunos casos solicitaron cambios de contraseña. Algunos usuarios recibieron avisos de restablecimiento que no habían pedido durante el fin de semana festivo de Acción de Gracias. No hay evidencia de acceso a los puntajes ni a las preguntas de los exámenes.",
+        "El College Board suspendió la creación de cuentas nuevas y el CSS Profile, desactivó temporalmente las cuentas afectadas y avisó a las autoridades federales; los usuarios deberán crear una nueva contraseña. Todavía no sabe cuántas cuentas fueron afectadas. La organización atiende a unos 7 millones de estudiantes al año en el mundo, según The Washington Post, citado por University Herald.",
+        "ARTEX es una plataforma de código abierto que automatiza varias etapas de una intrusión. El FBI advirtió que con ella algunos ataques pasan del primer objetivo al acceso privilegiado en menos de tres horas, según The Brief. En noviembre, Microsoft reportó que hackers de China y Corea del Norte ya la usan."
+      ],
+      "mirada": "Cuando una herramienta de IA abarata los ataques, quien guarda datos de millones de estudiantes ya no puede defenderse al ritmo de antes.",
+      "titular_corto": "Hackean al organizador del SAT",
+      "por_que_importa": "los ataques automatizados con IA ya alcanzan a organizaciones que guardan datos de millones de estudiantes y sus familias.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Con nombres y correos expuestos, crece el riesgo de correos falsos: si tienes cuenta del College Board, cambia tu contraseña solo desde su página oficial."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-01-college-board-ciberataque-con-ia.jpg",
+        "alt": "Manos escribiendo en el teclado de un portátil (imagen ilustrativa)",
+        "autor": "Image Catalog",
+        "licencia": "CC0 1.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/image-catalog/21713977623/"
+      },
+      "fuentes": [
+        {
+          "nombre": "University Herald",
+          "url": "https://www.universityherald.com/articles/80735/20261201/sat-administrator-college-board-hit-ai-assisted-cyberattack-affecting-student-accounts.htm"
+        },
+        {
+          "nombre": "The Brief",
+          "url": "https://www.thebrief.news/en/standard/article/48774/college-board-discloses-breach-exposing-sat-and-ap-contact-data"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-google-permitira-excluir-tus-busquedas-del-entrenamiento-de-su-ia",
       "seccion": "IA y tecnología",
       "titular": "Google dejará que tus búsquedas no entrenen su IA sin tener que apagar el historial",
