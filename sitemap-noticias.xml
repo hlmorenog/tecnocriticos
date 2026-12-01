@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-11-30-apple-firma-acuerdos-con-medios-para-que-siri-responda-con-noticias.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-11-30</news:publication_date><news:title>Apple firma con la BBC, CNN, AP y otros medios para que Siri responda con sus noticias</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-11-30-nvidia-obligara-a-nubes-extranjeras-a-probar-donde-estan-sus-chips.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-11-30</news:publication_date><news:title>Nvidia exigirá a nubes extranjeras probar dónde están sus chips antes de que Huang declare</news:title>
@@ -51,41 +55,5 @@
   <url><loc>https://tecnocriticos.com/n/2026-11-29-black-friday-eeuu-compras-en-linea-record-adobe.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-11-29</news:publication_date><news:title>Black Friday en EE. UU.: compras en línea récord de US$13.100 millones, según Adobe</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-11-28-anthropic-niega-que-claude-sabotee-trabajo.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-11-28</news:publication_date><news:title>Anthropic niega que Claude sabotee el trabajo de quienes investigan en IA</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-11-28-senadora-pide-retirar-iva-al-internet-y-celulares-baratos.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-11-28</news:publication_date><news:title>Una senadora pide retirar el IVA al internet de estratos bajos y a los celulares baratos</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-11-28-parlamento-britanico-pide-a-anthropic-informe-sin-tachar.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-11-28</news:publication_date><news:title>El Parlamento británico pide a Anthropic el informe completo sobre cuánto se acelera su IA</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-11-28-openai-contrademanda-a-apple-por-secretos.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-11-28</news:publication_date><news:title>OpenAI contrademanda a Apple y la acusa de robarle secretos y presionar a sus proveedores</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-11-28-agentes-de-ia-en-black-friday-pocas-compras.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-11-28</news:publication_date><news:title>Las tiendas y los compradores frenan a los agentes de IA en su primer gran Black Friday</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-11-28-colombia-compra-eficiente-guia-ia-contratacion-estatal.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-11-28</news:publication_date><news:title>Colombia Compra Eficiente propone que la IA del Estado apoye, pero no decida</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-11-28-banco-de-la-republica-brecha-digital-usos.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-11-28</news:publication_date><news:title>Los colombianos usan más internet, pero poco para estudiar, comprar o hacer trámites</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-11-28-binance-reabre-todos-los-retiros-tras-el-hackeo.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-11-28</news:publication_date><news:title>Binance reabre todos los retiros tras el mayor robo de criptomonedas de la historia</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-11-28-silksong-sea-of-sorrow-llega-el-11-de-diciembre.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-11-28</news:publication_date><news:title>Hollow Knight: Silksong recibe el 11 de diciembre su primera expansión, gratis</news:title>
   </news:news></url>
 </urlset>
