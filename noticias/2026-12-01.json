@@ -2,6 +2,47 @@
   "fecha": "2026-12-01",
   "noticias": [
     {
+      "id": "2026-12-01-huang-dice-al-congreso-que-no-creia-que-alice-huang-fuera-espia",
+      "seccion": "IA y tecnología",
+      "titular": "Huang dice al Congreso que no creyó que Alice Huang fuera espía ni le pasó secretos",
+      "entradilla": "En una sesión a puerta cerrada de más de tres horas también defendió que Nvidia no desvió chips a China; el jueves declarará en público ante el Senado.",
+      "lead": "Jensen Huang, presidente de Nvidia, dijo el 1 de diciembre ante dos comités de la Cámara de Representantes de Estados Unidos que no creía que Alice Huang, con quien tuvo una relación, fuera espía de China, y que no le entregó información confidencial.",
+      "cuerpo": [
+        "En una declaración preparada de cinco páginas, Huang aseguró que nunca recibió del gobierno una advertencia de inteligencia sobre ella y que, hasta donde sabe, Megaspeed, la empresa de Singapur donde ella era ejecutiva, no desvió chips a China. Afirmó que Nvidia cumplió las leyes de control de exportaciones y que no vendió chips a clientes que creyera que los desviaban. También pidió disculpas por sus relaciones extramatrimoniales, según AP y CBC.",
+        "La sesión, con los comités de Asuntos Exteriores y de China, duró más de tres horas; según AP, la transcripción podría publicarse desde el miércoles. El Comité de Inteligencia ya no participó, algo que criticaron los demócratas. Ro Khanna, demócrata del comité de China, dijo que preguntaría si los chips Blackwell llegaron a centros de datos chinos, según TIME. El abogado general de Nvidia, Tim Teter, comparece el miércoles, y Huang declarará en público ante el Comité Bancario del Senado el jueves.",
+        "Funcionarios estadounidenses creen que Alice Huang era espía de China, según AP. El presidente Donald Trump, que tenía entre 12,5 y 58 millones de dólares en acciones de Nvidia a finales de 2025 según su declaración financiera, intervino para que la junta restituyera a Huang, según CBC."
+      ],
+      "mirada": "Huang lo niega todo a puerta cerrada; la prueba de verdad llega el jueves en público, con la pregunta de dónde terminaron los Blackwell.",
+      "titular_corto": "Huang lo niega ante el Congreso",
+      "por_que_importa": "de lo que revele esta investigación depende si Washington endurece los controles a los chips más avanzados de IA.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "Trump tenía entre 12,5 y 58 millones de dólares en acciones de Nvidia a finales de 2025, según su declaración financiera."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-01-huang-dice-al-congreso-que-no-creia-que-alice-huang-fuera-espia.jpg",
+        "alt": "Jensen Huang, presidente de Nvidia, durante una entrevista en el CES",
+        "autor": "Maurizio Pesce",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/pestoverde/34072594183/"
+      },
+      "fuentes": [
+        {
+          "nombre": "AP (vía PBS NewsHour)",
+          "url": "https://www.pbs.org/newshour/politics/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill"
+        },
+        {
+          "nombre": "CBC News",
+          "url": "https://www.cbc.ca/news/world/jensen-huang-nvidia-congress-9.7442890"
+        },
+        {
+          "nombre": "TIME",
+          "url": "https://time.com/article/2026/12/01/jensen-huang-spy-chinese-testimony-congress/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-college-board-ciberataque-con-ia",
       "seccion": "IA y tecnología",
       "titular": "El College Board, organizador del SAT, sufre un ciberataque que pudo hacerse con IA",

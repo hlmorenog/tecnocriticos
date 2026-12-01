@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Huang dice al Congreso que no creyó que Alice Huang fuera espía ni le pasó secretos](https://tecnocriticos.com/n/2026-12-01-huang-dice-al-congreso-que-no-creia-que-alice-huang-fuera-espia.html): En una sesión a puerta cerrada de más de tres horas también defendió que Nvidia no desvió chips a China; el jueves declarará en público ante el Senado.
 - [El College Board, organizador del SAT, sufre un ciberataque que pudo hacerse con IA](https://tecnocriticos.com/n/2026-12-01-college-board-ciberataque-con-ia.html): Los intrusos vieron nombres y correos y pidieron cambios de contraseña; la organización suspendió el registro de cuentas y el formulario de ayudas financieras.
 - [Google dejará que tus búsquedas no entrenen su IA sin tener que apagar el historial](https://tecnocriticos.com/n/2026-12-01-google-permitira-excluir-tus-busquedas-del-entrenamiento-de-su-ia.html): La opción llegará a todo el mundo en los próximos meses; hasta ahora, la única salida era desactivar el historial por completo.
 - [OpenAI propone un tope a cuánto más inteligente que las personas puede llegar a ser la IA](https://tecnocriticos.com/n/2026-12-01-openai-propone-topes-a-la-superinteligencia.html): Pide estándares de seguridad compartidos entre laboratorios y dice que preferiría no construir una superinteligencia antes que perder el control sobre ella.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [SpaceX niega que Irán usara Starlink contra EE. UU., como afirmó The Washington Post](https://tecnocriticos.com/n/2026-11-29-iran-habria-usado-starlink-contra-fuerzas-de-eeuu.html): El diario citó un informe clasificado según el cual el ejército iraní recurrió a la red satelital cuando Estados Unidos atacó sus comunicaciones; el Pentágono dice no conocerlo.
 - [Hackers entraron a Cloud One, la nube insignia de la Fuerza Aérea de EE. UU.](https://tecnocriticos.com/n/2026-11-29-hackers-entraron-a-cloud-one-nube-fuerza-aerea-eeuu.html): La intrusión, descubierta hace cerca de un mes, frenó actualizaciones y migraciones en una plataforma que guarda datos de personal, logística y armamento.
 - [Los colombianos compran más por internet, pero cada compra es más pequeña](https://tecnocriticos.com/n/2026-11-29-colombianos-compran-mas-en-linea-pero-compras-mas-pequenas.html): Las compras en línea crecieron 27,4 % en el tercer trimestre, el doble que el valor de las ventas, según la Cámara Colombiana de Comercio Electrónico.
-- [Black Friday en EE. UU.: compras en línea récord de US$13.100 millones, según Adobe](https://tecnocriticos.com/n/2026-11-29-black-friday-eeuu-compras-en-linea-record-adobe.html): El gasto subió 11,1 % pese a la inflación, y el tráfico que llega desde chatbots y navegadores con IA convirtió mejor en compras que hace un año.
 
 ## Datos
 
