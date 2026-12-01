@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>El College Board, organizador del SAT, sufre un ciberataque que pudo hacerse con IA</title>
+   <link>https://tecnocriticos.com/n/2026-12-01-college-board-ciberataque-con-ia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-college-board-ciberataque-con-ia.html</guid>
+   <pubDate>Tue, 01 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Los intrusos vieron nombres y correos y pidieron cambios de contraseña; la organización suspendió el registro de cuentas y el formulario de ayudas financieras. Por qué importa: los ataques automatizados con IA ya alcanzan a organizaciones que guardan datos de millones de estudiantes y sus familias.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-01-college-board-ciberataque-con-ia.jpg" length="44142" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Google dejará que tus búsquedas no entrenen su IA sin tener que apagar el historial</title>
    <link>https://tecnocriticos.com/n/2026-12-01-google-permitira-excluir-tus-busquedas-del-entrenamiento-de-su-ia.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-google-permitira-excluir-tus-busquedas-del-entrenamiento-de-su-ia.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Wed, 25 Nov 2026 06:00:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Es la primera autorización de su tipo: multiplicaría unas 50 veces los satélites que hay en órbita, pese a las objeciones de Amazon y de los astrónomos. Por qué importa: la órbita baja es un espacio que comparten todos los países, y esta autorización le reserva a una sola empresa una parte enorme.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-25-fcc-autoriza-a-spacex-un-millon-de-satelites.jpg" length="42040" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>1Password confirma que le robaron nombres y correos de clientes, pero no sus contraseñas</title>
-   <link>https://tecnocriticos.com/n/2026-11-25-1password-confirma-robo-de-datos-de-clientes.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-25-1password-confirma-robo-de-datos-de-clientes.html</guid>
-   <pubDate>Wed, 25 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Las bóvedas con las contraseñas no fueron tocadas, pero quien tenga cuenta debe desconfiar de correos inesperados que digan venir de 1Password. Por qué importa: con nombres y correos reales, los atacantes pueden enviar mensajes falsos muy creíbles a usuarios que confían su seguridad a 1Password.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-25-1password-confirma-robo-de-datos-de-clientes.jpg" length="38695" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
