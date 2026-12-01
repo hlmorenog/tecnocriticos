@@ -80,6 +80,7 @@ LOGO = f"{SITIO}/img/logo-tecnocriticos.png"
 YOUTUBE = "https://www.youtube.com/@tecnocriticos"  # canal de Shorts de Tecnocríticos
 X_USUARIO = "TecnocriticosCo"  # cuenta de Tecnocríticos en X
 X_URL = f"https://x.com/{X_USUARIO}"
+WHATSAPP = "https://whatsapp.com/channel/0029Vb9HpWT4CrfpUXQlLy3W"  # canal de WhatsApp de Tecnocríticos
 
 ORGANIZACION = {
     "@type": "NewsMediaOrganization",
@@ -88,7 +89,7 @@ ORGANIZACION = {
     "url": f"{SITIO}/",
     "logo": {"@type": "ImageObject", "url": LOGO, "width": 512, "height": 512},
     "slogan": "La tecnología, sin fanatismo",
-    "sameAs": [YOUTUBE, X_URL],
+    "sameAs": [YOUTUBE, X_URL, WHATSAPP],
     "description": "Medio de comunicación de periodismo de tecnología potenciado por IA: noticias y análisis diarios del sector, con opiniones editoriales que fijan posición frente a productos, servicios y organizaciones del mundo tech.",
     "foundingLocation": {"@type": "Place", "name": "Colombia"},
     "publishingPrinciples": f"{SITIO}/quienes-somos.html",
@@ -332,7 +333,8 @@ ML_ACCION = "https://assets.mailerlite.com/jsonp/2817036/forms/20488315142878187
 
 def boletin():
     return f"""<section class="bol" id="boletin"><div class="w"><div>
-  <div><span class="lab">Boletín Tecnocríticos</span><h3>Lo esencial de la tecnología en 5 minutos. Cada lunes.</h3><p>Más la columna de la semana. Sin relleno.</p></div>
+  <div><span class="lab">Boletín Tecnocríticos</span><h3>Lo esencial de la tecnología en 5 minutos. Cada lunes.</h3><p>Más la columna de la semana. Sin relleno.</p>
+   <a class="bol__wa" href="{WHATSAPP}" target="_blank" rel="noopener"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Síguenos en nuestro canal de WhatsApp</a></div>
   <div id="mlb2-{ML_FORM_ID}" class="ml-subscribe-form ml-subscribe-form-{ML_FORM_ID} bol__caja" data-boletin="{ML_FORM_ID}">
    <form class="ml-block-form row-form" action="{ML_ACCION}" method="post" target="_blank" novalidate>
     <div class="bol__fila">
@@ -361,7 +363,7 @@ def pie():
   <nav class="pie__cols" aria-label="Pie de página">
    <div><h4>Noticias</h4><ul><li><a href="index.html">Hoy</a></li>{secciones}<li><a href="noticias.html">Todas las noticias</a></li><li><a href="archivo.html">Archivo y buscador</a></li></ul></div>
    <div><h4>Tecnocríticos</h4><ul><li><a href="quienes-somos.html">Quiénes somos</a></li><li><a href="columna.html">La Columna</a></li><li><a href="index.html#mesa">La Mesa</a></li><li><a href="hype.html">Hype-ómetro</a></li><li><a href="multimedia.html">Videos</a></li><li><a href="infografias.html">Infografías</a></li></ul></div>
-   <div><h4>Recíbelo</h4><ul><li><a href="index.html#boletin">Boletín Tecnocríticos</a></li><li><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube</a></li><li><a href="{X_URL}" target="_blank" rel="noopener">X (Twitter)</a></li><li><a href="rss.html">RSS</a></li><li><a href="privacidad.html">Privacidad</a></li><li><a href="privacidad.html#cookies" data-cookies>Preferencias de cookies</a></li></ul></div>
+   <div><h4>Recíbelo</h4><ul><li><a href="index.html#boletin">Boletín Tecnocríticos</a></li><li><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube</a></li><li><a href="{WHATSAPP}" target="_blank" rel="noopener">Canal de WhatsApp</a></li><li><a href="{X_URL}" target="_blank" rel="noopener">X (Twitter)</a></li><li><a href="rss.html">RSS</a></li><li><a href="privacidad.html">Privacidad</a></li><li><a href="privacidad.html#cookies" data-cookies>Preferencias de cookies</a></li></ul></div>
   </nav>
  </div>
  <div class="pie__base"><span>© <span data-anio>2026</span> tecnocriticos.com</span><span>Hecho en Colombia</span></div>
