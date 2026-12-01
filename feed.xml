@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Huang dice al Congreso que no creyó que Alice Huang fuera espía ni le pasó secretos</title>
+   <link>https://tecnocriticos.com/n/2026-12-01-huang-dice-al-congreso-que-no-creia-que-alice-huang-fuera-espia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-huang-dice-al-congreso-que-no-creia-que-alice-huang-fuera-espia.html</guid>
+   <pubDate>Tue, 01 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>En una sesión a puerta cerrada de más de tres horas también defendió que Nvidia no desvió chips a China; el jueves declarará en público ante el Senado. Por qué importa: de lo que revele esta investigación depende si Washington endurece los controles a los chips más avanzados de IA.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-01-huang-dice-al-congreso-que-no-creia-que-alice-huang-fuera-espia.jpg" length="76035" type="image/jpeg"/>
+  </item>
+  <item>
    <title>El College Board, organizador del SAT, sufre un ciberataque que pudo hacerse con IA</title>
    <link>https://tecnocriticos.com/n/2026-12-01-college-board-ciberataque-con-ia.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-college-board-ciberataque-con-ia.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Wed, 25 Nov 2026 06:00:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Era una de las funciones más pedidas y llega tarde frente a Telegram y Signal: sirve para chats individuales y de grupo, con texto, fotos y videos. Por qué importa: WhatsApp es la aplicación de mensajería más usada en Colombia, tanto para la vida personal como para el trabajo.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-25-whatsapp-permite-programar-mensajes.jpg" length="38687" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>EE. UU. autoriza a SpaceX a poner hasta un millón de satélites con centros de datos en órbita</title>
-   <link>https://tecnocriticos.com/n/2026-11-25-fcc-autoriza-a-spacex-un-millon-de-satelites.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-25-fcc-autoriza-a-spacex-un-millon-de-satelites.html</guid>
-   <pubDate>Wed, 25 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Es la primera autorización de su tipo: multiplicaría unas 50 veces los satélites que hay en órbita, pese a las objeciones de Amazon y de los astrónomos. Por qué importa: la órbita baja es un espacio que comparten todos los países, y esta autorización le reserva a una sola empresa una parte enorme.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-25-fcc-autoriza-a-spacex-un-millon-de-satelites.jpg" length="42040" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
