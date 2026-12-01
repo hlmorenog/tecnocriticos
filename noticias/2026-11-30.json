@@ -2,6 +2,43 @@
   "fecha": "2026-11-30",
   "noticias": [
     {
+      "id": "2026-11-30-apple-firma-acuerdos-con-medios-para-que-siri-responda-con-noticias",
+      "seccion": "IA y tecnología",
+      "titular": "Apple firma con la BBC, CNN, AP y otros medios para que Siri responda con sus noticias",
+      "entradilla": "No reveló las condiciones, y en la primera lista de más de 20 medios no aparece ninguno de América Latina.",
+      "lead": "Apple anunció el 30 de noviembre acuerdos comerciales con más de 20 medios, entre ellos AP, la BBC, CNN, The Guardian y The Washington Post, para que su asistente Siri AI use su periodismo al responder preguntas de actualidad.",
+      "cuerpo": [
+        "Siri AI usará reportajes recientes y de archivo de estos medios para responder preguntas generales, e incluirá enlaces para leer la nota completa en el sitio de cada uno. Apple dijo que sumará socios globales y regionales a medida que el asistente llegue a más países.",
+        "La empresa no reveló las condiciones. Según The Information, citado por TechCrunch, los medios reciben pagos de un fondo de ingresos; en agosto, The Wall Street Journal había reportado que Apple quería pagar cada vez que Siri usara su trabajo, según The Next Web.",
+        "El modelo contrasta con las demandas que enfrentan otras empresas de IA por usar contenido periodístico sin permiso, como la de The New York Times y otros diarios contra OpenAI y Microsoft, aunque OpenAI, Google y Meta también tienen acuerdos con medios. La nueva Siri AI, lanzada en septiembre, sigue en fase beta y no está disponible en iPhones de la Unión Europea."
+      ],
+      "mirada": "Licenciar el periodismo es mejor que tomarlo sin permiso, pero sin medios latinoamericanos en la lista, Siri nos contará el mundo desde afuera.",
+      "titular_corto": "Siri responderá con noticias",
+      "por_que_importa": "lo que responden los asistentes de IA empieza a depender de qué medios firman acuerdos con las grandes tecnológicas.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "En la primera lista de socios que publicó Apple no figura ningún medio de América Latina."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-11-30-apple-firma-acuerdos-con-medios-para-que-siri-responda-con-noticias.jpg",
+        "alt": "Centro de visitantes de Apple Park, la sede de Apple en Cupertino, California (imagen ilustrativa)",
+        "autor": "prayitnophotography",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/prayitnophotography/52016221978/"
+      },
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful"
+        },
+        {
+          "nombre": "The Next Web",
+          "url": "https://thenextweb.com/news/apple-siri-ai-news-publishers-partnerships"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-nvidia-obligara-a-nubes-extranjeras-a-probar-donde-estan-sus-chips",
       "seccion": "IA y tecnología",
       "titular": "Nvidia exigirá a nubes extranjeras probar dónde están sus chips antes de que Huang declare",
