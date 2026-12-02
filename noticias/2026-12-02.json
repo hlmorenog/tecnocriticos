@@ -2,6 +2,47 @@
   "fecha": "2026-12-02",
   "noticias": [
     {
+      "id": "2026-12-02-ee-uu-dice-que-empresas-de-ia-revelaron-hallazgos-que-afectan-el-cifrado",
+      "seccion": "IA y tecnología",
+      "titular": "EE. UU. dice que empresas de IA le revelaron hallazgos que afectan parte del cifrado",
+      "entradilla": "La NSA pide acelerar el paso a la criptografía poscuántica, aunque las agencias aclaran que no hay una amenaza inmediata ni generalizada.",
+      "lead": "La NSA, la agencia de ciberseguridad CISA y la Oficina del Director Nacional de Ciberseguridad de Estados Unidos dijeron el 2 de diciembre que empresas de IA les revelaron descubrimientos que afectan la seguridad de algunos sistemas de cifrado en uso.",
+      "cuerpo": [
+        "Según su declaración conjunta, esos hallazgos no representan una amenaza inmediata ni generalizada para el cifrado. Aun así, la NSA pidió a quienes operan y abastecen los sistemas de seguridad nacional acelerar de inmediato el paso a la criptografía poscuántica, diseñada para resistir ataques de computadores cuánticos, porque los adversarios ya recolectan información cifrada para descifrarla cuando puedan.",
+        "La guía de la NSA pide inventariar los algoritmos en uso, dar prioridad a las firmas del firmware y del hardware, que son difíciles de cambiar después de comprar los equipos, y exigir en los contratos su conjunto de algoritmos aprobados, conocido como CNSA 2.0. Según The Record, la guía no dice que los algoritmos actuales estén rotos y deja sin cambios los estándares poscuánticos basados en retículos.",
+        "Las agencias no nombraron a las empresas. El anuncio llega días después de que Anthropic publicara una investigación según la cual una versión no lanzada de su modelo Claude encontró una debilidad teórica en las matemáticas de esos estándares; la empresa aseguró que no tiene consecuencias prácticas para la seguridad actual. No está claro si la advertencia se refiere a ese trabajo, señaló The Record."
+      ],
+      "mirada": "Que la NSA hable de hallazgos de empresas privadas sin nombrarlas ni explicarlos deja a todos los demás asegurando su cifrado a ciegas.",
+      "titular_corto": "La IA pone a prueba el cifrado",
+      "por_que_importa": "el cifrado protege desde pagos hasta mensajes, y el gobierno de EE. UU. ya pone a la IA junto a la computación cuántica como riesgo para él.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Las agencias aclararon que los hallazgos no son una amenaza inmediata ni generalizada para el cifrado en uso."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-02-ee-uu-dice-que-empresas-de-ia-revelaron-hallazgos-que-afectan-el-cifrado.jpg",
+        "alt": "Vista aérea nocturna de la sede de la Agencia de Seguridad Nacional (NSA) en Fort Meade, Maryland",
+        "autor": "Trevor Paglen / Creative Time Reports",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/116850025@N07/12388639744/"
+      },
+      "fuentes": [
+        {
+          "nombre": "NSA (comunicado oficial)",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        },
+        {
+          "nombre": "The Record",
+          "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+        },
+        {
+          "nombre": "Nextgov/FCW",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption-national-security-systems/417516/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips",
       "seccion": "IA y tecnología",
       "titular": "EE. UU. cita a Nvidia como testigo en investigaciones por contrabando de chips a China",
