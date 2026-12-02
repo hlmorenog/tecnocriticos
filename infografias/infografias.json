@@ -1,6 +1,98 @@
 {
   "infografias": [
     {
+      "id": "2026-12-02-buffett-y-la-tecnologia",
+      "fecha": "2026-12-02",
+      "seccion": "IA y tecnología",
+      "titulo": "Warren Buffett y la tecnología: el escéptico que terminó apostando",
+      "entradilla": "De burlarse de la burbuja de internet y llamar veneno al bitcoin a comprar IBM, BYD, Apple, Amazon y Alphabet: los hitos de la relación de Buffett con la tecnología, en una línea de tiempo.",
+      "archivo": "img/infografias/2026-12-02-buffett-y-la-tecnologia.jpg",
+      "alt": "Infografía sobre Warren Buffett (1930-2026) y la tecnología. Línea de tiempo con 20 hitos: su advertencia contra la euforia de internet en 1999, la compra del 10 % de BYD en 2008, la inversión de cerca de 11.000 millones de dólares en IBM en 2011, la entrada a Apple en 2016, su reconocimiento en 2017 de que se equivocó con Google y Amazon, sus críticas al bitcoin en 2018 y 2022, la comparación de la IA con la bomba atómica en 2023, el deepfake de sí mismo en 2024, la salida de BYD y la entrada a Alphabet en 2025, y su muerte el 1 de diciembre de 2026 a los 96 años. Abajo, sus cinco apuestas tecnológicas y cómo le fue con cada una.",
+      "ancho": 1080,
+      "alto": 1556,
+      "interactiva": {
+        "html": "infografias/buffett-tecnologia/app.html",
+        "css": [
+          "infografias/drones-2026/app.css",
+          "infografias/buffett-tecnologia/app.css"
+        ],
+        "js": [
+          "infografias/buffett-tecnologia/datos.js",
+          "infografias/buffett-tecnologia/app.js"
+        ]
+      },
+      "texto": [
+        "## Cómo leer esta infografía",
+        "Warren Buffett murió el 1 de diciembre de 2026, a los 96 años, según confirmó Berkshire Hathaway. Durante décadas evitó invertir en tecnología porque decía que no la entendía, y su relación con ella mezcló escepticismo, apuestas tardías y errores que reconoció en público. La línea de tiempo marca en verde sus apuestas, en naranja su escepticismo, en morado los errores que admitió y en gris los hitos de su vida.",
+        "## Sus apuestas",
+        "Su primera gran apuesta tecnológica fue IBM, en 2011, con cerca de 11.000 millones de dólares; él mismo la reconoció como un error y vendió casi todo entre 2017 y 2018. Le fue mejor con BYD, comprada en 2008 por unos 230 millones de dólares y vendida por completo en 2025 tras multiplicar su valor más de 20 veces, y con Apple, que desde 2016 se convirtió en la mayor inversión en bolsa de Berkshire. Amazon (2019) y Alphabet (2025) llegaron años después de que él admitiera que se equivocó al no comprarlas.",
+        "## La mirada crítica",
+        "Buffett no le tuvo miedo a la tecnología: desconfió de lo que no producía caja y compró cuando vio clientes cautivos. Por eso llegó tarde a casi todo, aunque dos de sus apuestas, Apple y BYD, le salieron muy bien."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Yahoo Finanzas: muerte de Buffett y homenajes de Greg Abel y Tim Cook",
+          "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html"
+        },
+        {
+          "nombre": "ABC News: muere Warren Buffett a los 96 años",
+          "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"
+        },
+        {
+          "nombre": "Fortune: Mr. Buffett on the Stock Market (1999)",
+          "url": "https://fortune.com/1999/11/22/warren-buffett-on-stock-market/"
+        },
+        {
+          "nombre": "Berkshire Hathaway: carta a los accionistas de 2000",
+          "url": "https://berkshirehathaway.com/2000ar/2000letter.html"
+        },
+        {
+          "nombre": "Fortune: Berkshire sale de BYD (2025)",
+          "url": "https://fortune.com/2025/09/22/warren-buffett-sold-stake-byd-tesla/"
+        },
+        {
+          "nombre": "Bloomberg: Berkshire vende casi todo IBM (2018)",
+          "url": "https://www.bloomberg.com/news/articles/2018-02-14/warren-buffett-s-berkshire-cuts-almost-its-entire-stake-in-ibm"
+        },
+        {
+          "nombre": "CNBC: Buffett admite su error con Google y Amazon (2017)",
+          "url": "https://www.cnbc.com/amp/2017/05/06/warren-buffett-admits-he-made-a-mistake-on-google.html"
+        },
+        {
+          "nombre": "CNBC: Buffett explica por qué no cree en el bitcoin (2022)",
+          "url": "https://www.cnbc.com/2022/04/30/warren-buffett-gives-his-most-expansive-explanation-for-why-he-doesnt-believe-in-bitcoin.html"
+        },
+        {
+          "nombre": "Fortune: Berkshire compra Amazon (2019)",
+          "url": "https://fortune.com/2019/05/03/warren-buffett-amazon/"
+        },
+        {
+          "nombre": "Axios: Buffett y la IA en la asamblea de 2024",
+          "url": "https://www.axios.com/2024/05/04/warren-buffett-berkshire-meeting-ai"
+        },
+        {
+          "nombre": "Fortune: el deepfake de Buffett (2024)",
+          "url": "https://fortune.com/2024/05/06/warren-buffett-ai-deepfake-video-tricking-him-sending-money-overseas/"
+        },
+        {
+          "nombre": "Nasdaq: Berkshire vende Apple y compra Alphabet (13F)",
+          "url": "https://www.nasdaq.com/articles/berkshire-selling-apple-stock-and-buying-other-magnificent-artificial-intelligence-ai"
+        },
+        {
+          "nombre": "Yahoo Finanzas: Berkshire revela su participación en Alphabet (2025)",
+          "url": "https://finance.yahoo.com/news/warren-buffett-berkshire-snaps-major-212300418.html"
+        },
+        {
+          "nombre": "CNBC: la década en que Buffett salió de IBM y entró a Apple",
+          "url": "https://www.cnbc.com/2019/12/31/this-decade-saw-warren-buffett-finally-exit-ibm-jump-big-into-apple.html"
+        },
+        {
+          "nombre": "Wikipedia: Warren Buffett",
+          "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+        }
+      ]
+    },
+    {
       "id": "2026-11-26-los-10-drones-que-importan",
       "fecha": "2026-11-26",
       "seccion": "IA y tecnología",
