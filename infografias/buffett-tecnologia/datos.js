@@ -40,6 +40,26 @@ window.BUF = {
     { n: "Alphabet", s: "Google", e: "2025", sal: "—", txt: "Unos 4.340 millones de dólares, ocho años después de admitir que se equivocó al no comprar Google.", ok: null }
   ],
 
+
+  /* Juego «¿Apostó o desconfió?»: r es la respuesta correcta (apuesta o duda). */
+  juego: [
+    { q: "Las acciones de internet, en plena burbuja de 1999", r: "duda", ex: "Desconfió. Dijo que las acciones no podrían cumplir lo que el público esperaba y no compró empresas de internet." },
+    { q: "Un fabricante chino de carros eléctricos, en 2008", r: "apuesta", ex: "Apostó. Compró el 10 % de BYD por unos 230 millones de dólares y lo vendió todo en 2025, tras multiplicar su valor más de 20 veces." },
+    { q: "IBM, en 2011", r: "apuesta", ex: "Apostó cerca de 11.000 millones de dólares. Años después lo reconoció como un error y vendió casi todo." },
+    { q: "El bitcoin", r: "duda", ex: "Desconfió. Lo llamó veneno para ratas al cuadrado y dijo que no pagaría 25 dólares por todo el bitcoin del mundo." },
+    { q: "Apple, en 2016", r: "apuesta", ex: "Apostó. Berkshire empezó a comprar y Apple llegó a ser su mayor inversión en bolsa." },
+    { q: "La inteligencia artificial", r: "duda", ex: "Desconfió. La comparó con la bomba atómica y advirtió que disparará las estafas." }
+  ],
+
+  /* Cuánto tiempo mantuvo cada inversión. h: año de salida; null = la mantenía según los últimos registros consultados; "?" = sin dato de venta confirmado. */
+  tenencias: [
+    { n: "BYD", d: 2008, h: 2025, ok: true, nota: "Lo vendió todo tras multiplicar su valor más de 20 veces." },
+    { n: "IBM", d: 2011, h: 2018, ok: false, nota: "Vendió casi todo entre 2017 y 2018 y lo reconoció como error." },
+    { n: "Apple", d: 2016, h: null, ok: true, nota: "Sigue siendo la mayor inversión en bolsa de Berkshire, aunque vendió cerca de tres cuartas partes." },
+    { n: "Amazon", d: 2019, h: "?", ok: null, nota: "La compró uno de sus gestores. No encontramos un dato confirmado de venta total." },
+    { n: "Alphabet", d: 2025, h: null, ok: null, nota: "La mantenía en los registros de fin de 2025." }
+  ],
+
   cifras: [
     { b: "96", s: "años" },
     { b: "2011", s: "primera apuesta tech" },
