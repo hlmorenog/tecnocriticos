@@ -2,6 +2,51 @@
   "fecha": "2026-12-01",
   "noticias": [
     {
+      "id": "2026-12-01-trump-evalua-que-el-gobierno-de-ee-uu-sea-accionista-de-nvidia",
+      "seccion": "IA y tecnología",
+      "titular": "Trump evalúa que el gobierno de EE. UU. compre acciones de Nvidia, como hizo con Intel",
+      "entradilla": "Funcionarios de la Casa Blanca dicen que la idea va en serio, aunque Trump aún no la ha planteado a la empresa; llega en la semana en que Huang responde ante el Congreso.",
+      "lead": "El presidente Donald Trump ha planteado que el gobierno de Estados Unidos tome una participación accionaria en Nvidia, y varios altos funcionarios y asesores de la Casa Blanca dijeron a Semafor el 1 de diciembre que la idea debe tomarse en serio.",
+      "cuerpo": [
+        "Según Semafor, Trump suele buscar formas de obtener retornos para los contribuyentes de empresas privadas que piden apoyo del gobierno, pero sus comentarios sobre Nvidia van en serio. Aún no le ha propuesto la idea a la empresa, y no se han conocido el tamaño de la participación ni sus condiciones. Las acciones de Nvidia llegaron a subir 5 % el 1 de diciembre tras el reporte, según The Motley Fool.",
+        "La idea la lanzó el propio Trump en una entrevista con el New York Post publicada el 24 de noviembre, según Bloomberg: dijo que lo había pensado, que no lo había planteado y que probablemente no era tarde. Tomó como modelo a Intel, de la que el gobierno compró cerca del 10 % en agosto de 2025 por 8.900 millones de dólares, pagados en buena parte con subsidios que la empresa ya tenía asignados. A diferencia de Intel, Nvidia no necesita dinero del gobierno.",
+        "Trump ha dudado: según The Motley Fool, en algún momento dijo que prefería evitar preguntas sobre uso de información privilegiada por sus propias acciones de Nvidia, que sumaban entre 12,5 y 58 millones de dólares a finales de 2025, según su declaración financiera. La noticia llega en la semana en que Jensen Huang responde ante el Congreso, después de que la junta de Nvidia lo restituyera como presidente el 23 de noviembre tras la intervención de Trump."
+      ],
+      "mirada": "Que el presidente que defiende a Huang y tiene acciones de Nvidia quiera al Estado como socio mezcla demasiados intereses en una sola empresa.",
+      "titular_corto": "Trump mira acciones de Nvidia",
+      "por_que_importa": "si el gobierno se vuelve socio de Nvidia, quien regula las exportaciones de sus chips también se beneficiaría de sus ventas.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "El gobierno de EE. UU. pagó 8.900 millones de dólares por cerca del 10 % de Intel en agosto de 2025."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-01-trump-evalua-que-el-gobierno-de-ee-uu-sea-accionista-de-nvidia.jpg",
+        "alt": "La Casa Blanca, en Washington (imagen ilustrativa)",
+        "autor": "Pierre-Selim",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/pierre-selim/7543756986/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Semafor",
+          "url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang"
+        },
+        {
+          "nombre": "Bloomberg Law (entrevista del New York Post)",
+          "url": "https://news.bloomberglaw.com/artificial-intelligence/trump-tells-new-york-post-hes-thought-about-us-stake-in-nvidia"
+        },
+        {
+          "nombre": "The Motley Fool",
+          "url": "https://fool.com/investing/2026/12/01/did-president-trump-just-give-another-reason-to-buy-nvidia-stock"
+        },
+        {
+          "nombre": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-probably-not-too-180823159.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-canada-confirma-ciberataque-con-ia-a-su-gobierno",
       "seccion": "IA y tecnología",
       "titular": "Canadá confirma que un ciberataque hecho con IA comprometió información de su gobierno",
