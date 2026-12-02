@@ -45,9 +45,10 @@ button { font: inherit; }
 /* ---------- Cabecera ---------- */
 .cab { border-bottom: 1px solid var(--linea); }
 .cab > .w { display: flex; align-items: center; gap: 20px; height: 68px; }
-.logo { font: 900 26px var(--f-titular); letter-spacing: -.04em; display: flex; align-items: center; gap: 8px; flex: none; }
+.logo { font: 900 26px var(--f-titular); letter-spacing: -.02em; display: flex; align-items: baseline; gap: 8px; flex: none; }
 .logo__punto { width: 14px; height: 14px; border-radius: 50%; background: var(--acento); }
-.logo__simbolo { width: 34px; height: 34px; flex: none; display: block; margin-right: 2px; }
+/* El chip va exactamente del borde superior de la «t» (0,676 em sobre la línea base) al borde inferior de las letras (0,01 em bajo la línea base), en Inter Tight 900. */
+.logo__simbolo { height: .686em; width: .554em; flex: none; display: block; align-self: baseline; transform: translateY(.02em); } /* bajada óptica medida al píxel: el borde del chip coincide con la «t» arriba y abajo */
 .logo small { font: 600 9px var(--f-mono); letter-spacing: .1em; color: var(--gris); text-transform: uppercase; margin-left: 6px; }
 .menu { display: flex; gap: 16px; font: 600 14px var(--f-titular); flex: 1; white-space: nowrap; }
 .menu a:hover, .menu a.on { color: var(--acento); }
@@ -291,7 +292,7 @@ button { font: inherit; }
   .menu-movil a.menu-movil__cta { margin-top: 20px; border: 0; text-align: center; background: var(--acento); color: #fff; border-radius: 999px; padding: 14px; font-size: 16px; }
   html.menu-abierto { overflow: hidden; }
 }
-@media (max-width: 480px) { .cta__extra { display: none; } .cab > .w { height: 60px; } .menu-movil { max-height: calc(100vh - 60px); } .logo { font-size: 21px; gap: 6px; } .logo__simbolo { width: 26px; height: 26px; } }
+@media (max-width: 480px) { .cta__extra { display: none; } .cab > .w { height: 60px; } .menu-movil { max-height: calc(100vh - 60px); } .logo { font-size: 23px; } }
 @media (max-width: 860px) {
   .w { padding: 0 16px; }
   .logo small { display: none; }
@@ -721,6 +722,6 @@ button[data-enviar-video]:disabled { opacity: .7; cursor: progress; }
   .arc-buscar input { font-size: 17px; padding: 13px 0; }
   .buscar-btn { width: 36px; height: 36px; }
 }
-@media (max-width: 1180px) { .cta__extra { display: none; } .menu { gap: 12px; } .cab > .w { gap: 16px; } }
+@media (max-width: 1230px) { .cta__extra { display: none; } .menu { gap: 12px; } .cab > .w { gap: 16px; } }
 .bol__wa { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font: 700 14px var(--f-titular); color: #128C4A; border: 1.5px solid #25D366; border-radius: 999px; padding: 8px 14px; }
 .bol__wa:hover { background: #25D366; color: #fff; }

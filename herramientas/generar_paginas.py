@@ -79,7 +79,8 @@ NOMBRE = "Tecnocríticos"
 LOGO = f"{SITIO}/img/logo-tecnocriticos.png"
 
 # Símbolo de la marca: el chip del pectoral (12 piedras de Shemot 28:17-20 en engastes de oro, borde verde). Ver el manual de identidad.
-SIMBOLO = ('<svg class="logo__simbolo" viewBox="0 0 100 100" aria-hidden="true" focusable="false">'
+# El viewBox se ajusta al borde exterior del chip para que su alto sea exactamente el de las letras (ver .logo__simbolo en estilos.css).
+SIMBOLO = ('<svg class="logo__simbolo" viewBox="14.25 5.75 71.5 88.5" aria-hidden="true" focusable="false">'
            '<rect x="16.75" y="8.25" width="66.50" height="83.50" rx="16.25" fill="none" stroke="#00875A" stroke-width="5"/><circle cx="33" cy="24.5" r="5.9" fill="#C8553D" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="24.5" r="5.9" fill="#E3B23C" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="24.5" r="5.9" fill="#8E1B2C" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="41.5" r="5.9" fill="#1E9E5A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="41.5" r="5.9" fill="#2F5DBA" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="41.5" r="5.9" fill="#E9EEF2" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="58.5" r="5.9" fill="#E07B2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="58.5" r="5.9" fill="#9A8878" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="58.5" r="5.9" fill="#8A4FB5" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="75.5" r="5.9" fill="#6FC3C9" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="75.5" r="5.9" fill="#2A2A2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="75.5" r="5.9" fill="#A0522D" stroke="#C9A227" stroke-width="1.7"/>'
            '</svg>')
 YOUTUBE = "https://www.youtube.com/@tecnocriticos"  # canal de Shorts de Tecnocríticos
