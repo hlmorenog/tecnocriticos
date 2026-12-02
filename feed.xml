@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>EE. UU. dice que empresas de IA le revelaron hallazgos que afectan parte del cifrado</title>
+   <link>https://tecnocriticos.com/n/2026-12-02-ee-uu-dice-que-empresas-de-ia-revelaron-hallazgos-que-afectan-el-cifrado.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-ee-uu-dice-que-empresas-de-ia-revelaron-hallazgos-que-afectan-el-cifrado.html</guid>
+   <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>La NSA pide acelerar el paso a la criptografía poscuántica, aunque las agencias aclaran que no hay una amenaza inmediata ni generalizada. Por qué importa: el cifrado protege desde pagos hasta mensajes, y el gobierno de EE. UU. ya pone a la IA junto a la computación cuántica como riesgo para él.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-ee-uu-dice-que-empresas-de-ia-revelaron-hallazgos-que-afectan-el-cifrado.jpg" length="153947" type="image/jpeg"/>
+  </item>
+  <item>
    <title>EE. UU. cita a Nvidia como testigo en investigaciones por contrabando de chips a China</title>
    <link>https://tecnocriticos.com/n/2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Thu, 26 Nov 2026 06:00:00 -0500</pubDate>
    <category>Colombia</category>
    <description>La jornada de descuentos es este viernes 27 de noviembre, y los delincuentes aprovechan las ofertas y la prisa para robar datos y dinero. Por qué importa: en las jornadas de descuentos crecen las tiendas falsas y los engaños para robar datos de tarjetas, y un clic apurado puede salir caro.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-26-mintic-alerta-fraudes-compras-en-linea-black-friday.jpg" length="51276" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Google cumple 15 años en Colombia y destina más de US$1 millón a formación en IA</title>
-   <link>https://tecnocriticos.com/n/2026-11-26-google-15-anos-en-colombia-un-millon-de-dolares-para-formacion.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-26-google-15-anos-en-colombia-un-millon-de-dolares-para-formacion.html</guid>
-   <pubDate>Thu, 26 Nov 2026 06:00:00 -0500</pubDate>
-   <category>Colombia</category>
-   <description>Los recursos de Google.org irán a cuatro proyectos: jóvenes rurales, docentes, pymes y la reconstrucción tras el terremoto de agosto. Por qué importa: la formación en IA para docentes, jóvenes rurales y pymes decide quién aprovecha esta tecnología en Colombia y quién se queda atrás.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-26-google-15-anos-en-colombia-un-millon-de-dolares-para-formacion.jpg" length="91829" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
