@@ -2,6 +2,43 @@
   "fecha": "2026-12-01",
   "noticias": [
     {
+      "id": "2026-12-01-canada-confirma-ciberataque-con-ia-a-su-gobierno",
+      "seccion": "IA y tecnología",
+      "titular": "Canadá confirma que un ciberataque hecho con IA comprometió información de su gobierno",
+      "entradilla": "El primer ministro Mark Carney advirtió que estas amenazas crecerán; el gobierno podría suspender algunos servicios en línea mientras refuerza su seguridad.",
+      "lead": "El primer ministro de Canadá, Mark Carney, confirmó el 1 de diciembre que un ciberataque hecho con herramientas de inteligencia artificial comprometió información del gobierno, un día después de que la oficina de informática federal revelara actividad no autorizada en sus redes.",
+      "cuerpo": [
+        "La Oficina del Director de Información, que depende de la Secretaría del Consejo del Tesoro, dijo el lunes que había detectado en las últimas semanas actividad no autorizada que parecía obra de atacantes con herramientas asistidas por IA, y advirtió que podría suspender por precaución algunos servicios públicos en internet, según EFE. No identificó a los responsables ni dijo qué departamentos fueron afectados.",
+        "Según AFP, la ministra de Asuntos Exteriores, Anita Anand, dijo que un portal de control de exportaciones estaba entre los servicios atacados, y Carney advirtió que esta amenaza a la seguridad nacional solo se intensificará con los avances de la IA. El gobierno dijo que avisará a las personas y organizaciones si sus datos resultan afectados.",
+        "Es el más reciente de una serie de ataques asistidos por IA: la Comisión Europea reportó uno a mediados de octubre. En Canadá, Bell Canada reveló que el 17 de noviembre sufrió otro ataque en el que le robaron datos de clientes. El Centro Canadiense de Ciberseguridad ha advertido que la IA reduce el tiempo que tienen las organizaciones para responder."
+      ],
+      "mirada": "Si un gobierno del G7 admite que la IA ya burla sus defensas, los países con menos recursos tienen todavía menos tiempo para prepararse.",
+      "titular_corto": "Ciberataque con IA a Canadá",
+      "por_que_importa": "un gobierno del G7 reconoce que una intrusión hecha con IA llegó a su información, y advierte que estos ataques van a aumentar.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Canadá no ha dicho qué departamentos fueron afectados ni cuánta información se robaron."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-01-canada-confirma-ciberataque-con-ia-a-su-gobierno.jpg",
+        "alt": "Vista del Parlamento de Canadá en Ottawa, junto al río Ottawa (imagen ilustrativa)",
+        "autor": "G. Yancy",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/geewhypics/51050179976/"
+      },
+      "fuentes": [
+        {
+          "nombre": "AFP (vía swissinfo.ch)",
+          "url": "https://www.swissinfo.ch/spa/un-ciberataque-asistido-por-ia-vulnera-datos-del-gobierno-de-canad%C3%A1/92467031"
+        },
+        {
+          "nombre": "EFE (vía El Financiero)",
+          "url": "https://www.elfinanciero.com.mx/mundo/2026/12/01/ahora-ocurre-en-canada-denuncian-ciberataque-con-uso-de-ia-a-sistemas-gubernamentales/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-huang-dice-al-congreso-que-no-creia-que-alice-huang-fuera-espia",
       "seccion": "IA y tecnología",
       "titular": "Huang dice al Congreso que no creyó que Alice Huang fuera espía ni le pasó secretos",
