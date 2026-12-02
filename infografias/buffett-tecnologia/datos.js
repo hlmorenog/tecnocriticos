@@ -63,6 +63,6 @@ window.BUF = {
   cifras: [
     { b: "96", s: "años" },
     { b: "2011", s: "primera apuesta tech" },
-    { b: "25 USD", s: "ni eso por el bitcoin" }
+    { b: "25 USD", s: "no los pagaría por todo el bitcoin del mundo" }
   ]
 };
