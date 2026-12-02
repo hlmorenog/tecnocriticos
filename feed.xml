@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Trump evalúa que el gobierno de EE. UU. compre acciones de Nvidia, como hizo con Intel</title>
+   <link>https://tecnocriticos.com/n/2026-12-01-trump-evalua-que-el-gobierno-de-ee-uu-sea-accionista-de-nvidia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-trump-evalua-que-el-gobierno-de-ee-uu-sea-accionista-de-nvidia.html</guid>
+   <pubDate>Tue, 01 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Funcionarios de la Casa Blanca dicen que la idea va en serio, aunque Trump aún no la ha planteado a la empresa; llega en la semana en que Huang responde ante el Congreso. Por qué importa: si el gobierno se vuelve socio de Nvidia, quien regula las exportaciones de sus chips también se beneficiaría de sus ventas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-01-trump-evalua-que-el-gobierno-de-ee-uu-sea-accionista-de-nvidia.jpg" length="154324" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Canadá confirma que un ciberataque hecho con IA comprometió información de su gobierno</title>
    <link>https://tecnocriticos.com/n/2026-12-01-canada-confirma-ciberataque-con-ia-a-su-gobierno.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-canada-confirma-ciberataque-con-ia-a-su-gobierno.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Thu, 26 Nov 2026 06:00:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Ya se puede pedirle desde un chat de Instagram que busque ofertas o arme un itinerario; en Latinoamérica, por ahora, solo llega a México. Por qué importa: los agentes de IA empiezan a comprar y reservar dentro de las redes sociales, y eso cambia quién decide qué vemos y qué pagamos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-26-meta-lleva-su-agente-muse-a-los-mensajes-de-instagram.jpg" length="162602" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>The Witcher 4 tendrá alianza con PlayStation, pero saldrá el mismo día en Xbox y PC</title>
-   <link>https://tecnocriticos.com/n/2026-11-26-the-witcher-4-saldra-el-mismo-dia-en-ps5-xbox-y-pc.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-26-the-witcher-4-saldra-el-mismo-dia-en-ps5-xbox-y-pc.html</guid>
-   <pubDate>Thu, 26 Nov 2026 06:00:00 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>CD Projekt Red despejó el temor a una exclusividad: el acuerdo con Sony es solo de promoción. Por qué importa: quien tenga Xbox o PC no tendrá que esperar ni cambiar de consola para jugar uno de los lanzamientos más esperados.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-26-the-witcher-4-saldra-el-mismo-dia-en-ps5-xbox-y-pc.jpg" length="155982" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
