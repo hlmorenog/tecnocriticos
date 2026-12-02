@@ -1,0 +1,272 @@
+{
+  "fecha": "2026-12-02",
+  "noticias": [
+    {
+      "id": "2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips",
+      "seccion": "IA y tecnología",
+      "titular": "EE. UU. cita a Nvidia como testigo en investigaciones por contrabando de chips a China",
+      "entradilla": "Nvidia no es investigada, pero la citación llega el mismo día en que, según un congresista, Huang reconoció que algunos de sus chips sí terminaron en China.",
+      "lead": "El Departamento de Justicia de Estados Unidos envió citaciones a Nvidia para que aporte información, como testigo, en investigaciones penales por el presunto desvío de chips avanzados a China, informaron Bloomberg y NBC News el 2 de diciembre.",
+      "cuerpo": [
+        "Una citación de este tipo obliga a entregar documentos o información, y en este caso Nvidia no es objeto de las investigaciones. Los fiscales pidieron material sobre el presunto desvío de productos de Super Micro Computer y sobre Megaspeed, una empresa de Singapur señalada de servir de canal para que capacidad de cómputo de Nvidia llegara a China, según Quartz. Nvidia dijo que coopera con todas las solicitudes del gobierno, y Megaspeed niega haber actuado mal.",
+        "El fiscal general, Todd Blanche, dijo que no tenía razones para considerar a Nvidia algo distinto de un buen ciudadano corporativo. Estas investigaciones pueden terminar sin cargos. El caso más conocido es el de un cofundador de Super Micro, acusado formalmente en marzo por un plan para enviar servidores con chips de Nvidia que luego habrían llegado a China; se declaró no culpable.",
+        "La noticia llega después de que Jensen Huang respondiera a puerta cerrada ante comités de la Cámara de Representantes el 1 de diciembre. Según el congresista demócrata Gregory Meeks, Huang reconoció allí que algunos chips de Nvidia fueron desviados a China, aunque en su declaración escrita sostuvo que la empresa cumplió las reglas de exportación. Meeks anunció una investigación más amplia desde enero, cuando los demócratas tendrán la mayoría."
+      ],
+      "mirada": "Nvidia figura como testigo, no como acusada, pero el presunto contrabando de sus chips ya es asunto de fiscales y no solo de reguladores.",
+      "titular_corto": "Justicia de EE. UU. cita a Nvidia",
+      "por_que_importa": "las investigaciones penales podrían terminar en cargos contra quienes desviaron chips y ponen a prueba los controles de exportación de EE. UU.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Nvidia es testigo, no investigada: la citación la obliga a entregar información, pero no implica cargos contra la empresa."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips.jpg",
+        "alt": "Edificio Robert F. Kennedy, sede del Departamento de Justicia de Estados Unidos, en Washington",
+        "autor": "Ajay Suresh",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/ajay_suresh/53840386529/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Quartz (con Bloomberg y NBC News)",
+          "url": "https://qz.com/doj-subpoenas-nvidia-witness-china-chip-smuggling-probe-120226"
+        },
+        {
+          "nombre": "Yahoo Finanzas",
+          "url": "https://finance.yahoo.com/technology/articles/nvidia-shares-fall-report-doj-111557195.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-tencent-alibaba-y-bytedance-mueven-presupuesto-de-nvidia-a-chips-chinos",
+      "seccion": "IA y tecnología",
+      "titular": "Tencent, Alibaba y ByteDance mueven parte de su presupuesto de Nvidia a chips chinos",
+      "entradilla": "Las nuevas restricciones de EE. UU. empujan a las grandes tecnológicas chinas hacia Huawei y sus propios chips, aunque estos todavía no alcanzan a Nvidia.",
+      "lead": "Tencent, Alibaba y ByteDance están pasando parte de sus presupuestos de 2027 para chips y servicios de Nvidia a proveedores chinos, tras las nuevas restricciones de Estados Unidos, informó Reuters el 2 de diciembre con base en cuatro fuentes.",
+      "cuerpo": [
+        "Según dos de las fuentes, Tencent evalúa llevar hasta la mitad de su presupuesto para comprar y alquilar chips de Nvidia a proveedores locales. La empresa tenía previsto gastar al menos 30.000 millones de yuanes (unos 4.200 millones de dólares) en chips de Nvidia el próximo año, y Huawei seguiría siendo su mayor proveedor chino. Las acciones de Enflame, fabricante de chips respaldado por Tencent, subieron 20 % tras el reporte.",
+        "Alibaba, cuyo gasto previsto en Nvidia fuera de China supera al de Tencent, invertirá más en T-Head, su unidad de chips propios, y ByteDance hará algo parecido con sus chips mientras sigue comprando a Huawei y Cambricon. Ninguna de las tres ha fijado cifras finales: esperan ver con cuánta dureza aplica Washington las nuevas reglas, según The Next Web.",
+        "En noviembre, EE. UU. endureció el acceso de empresas chinas a la computación avanzada de Nvidia en centros de datos en el extranjero, sobre todo en el sudeste asiático, un atajo clave para entrenar sus modelos. Ejecutivos y analistas citados por Reuters advierten que depender de chips chinos podría frenar el desarrollo de la IA en ese país. Las tres empresas no respondieron a Reuters y Nvidia no quiso comentar."
+      ],
+      "mirada": "Cada restricción de Washington le quita clientes a Nvidia en China y acelera justo la autosuficiencia que Pekín busca.",
+      "titular_corto": "China se aleja de Nvidia",
+      "por_que_importa": "las restricciones de EE. UU. pueden terminar fortaleciendo a los fabricantes chinos de chips que buscaban frenar.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "Tencent pensaba gastar al menos 30.000 millones de yuanes en chips de Nvidia en 2027, según una fuente de Reuters."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-02-tencent-alibaba-y-bytedance-mueven-presupuesto-de-nvidia-a-chips-chinos.jpg",
+        "alt": "Vestíbulo de las oficinas de Tencent en Shenzhen, China, con el logo de la empresa",
+        "autor": "Chris Yunker",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/chris-yunker/31551687773/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Reuters (vía Yahoo Finanzas)",
+          "url": "https://uk.finance.yahoo.com/news/exclusive-tencent-alibaba-bytedance-shift-041900551.html"
+        },
+        {
+          "nombre": "The Next Web",
+          "url": "https://thenextweb.com/news/tencent-alibaba-bytedance-nvidia-budgets-chinese-chips"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-nvidia-y-spacex-llevaran-un-supercomputador-de-ia-a-la-orbita",
+      "seccion": "IA y tecnología",
+      "titular": "Nvidia y SpaceX llevarán un supercomputador de IA a la órbita en 2027",
+      "entradilla": "La idea de centros de datos en el espacio pasa de la promesa al hardware, aunque el sistema aún no ha volado y sus mayores retos se resolverán allá arriba.",
+      "lead": "Nvidia presentó el 1 de diciembre, en su conferencia GTC de Washington, Kyber Galaxy, un sistema Vera Rubin NVL72 rediseñado con SpaceX para operar en órbita, cuyo primer lanzamiento está previsto para 2027.",
+      "cuerpo": [
+        "Según Nvidia, el sistema reúne 72 GPU Rubin y 36 CPU Vera con la misma densidad de cómputo que su versión terrestre, en un tercio del tamaño. Para que cupiera en un cohete, las dos empresas cambiaron el cableado pesado del rack por una sola placa de circuito y usaron materiales resistentes a la radiación, explicó Ian Buck, vicepresidente de la compañía.",
+        "Kyber Galaxy hace parte de la nueva plataforma Nvidia Space Computing, con herramientas para procesar en órbita los datos de los satélites, por ejemplo para detectar incendios forestales a tiempo. Buck defendió que en el espacio hay energía solar ilimitada y lugar para crecer. Los equipos irán en satélites de SpaceX en órbita baja, según Europa Press, citada por El Tiempo.",
+        "El anuncio llega una semana después de que Estados Unidos autorizara a SpaceX a poner hasta un millón de satélites con centros de datos. Kyber Galaxy aún no ha volado: la refrigeración en el vacío y la radiación son los retos que el lanzamiento de 2027 tendrá que superar en la práctica."
+      ],
+      "mirada": "Nvidia vende la órbita como energía ilimitada, pero su supercomputador espacial aún no ha despegado: hasta 2027, todo son cifras de la propia empresa.",
+      "titular_corto": "Nvidia lleva su IA a la órbita",
+      "por_que_importa": "la carrera por la energía que consume la IA empieza a buscar lugar fuera de la Tierra, con SpaceX como socio.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "Kyber Galaxy reúne 72 GPU Rubin y 36 CPU Vera en un tercio del tamaño de su versión terrestre, según Nvidia."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-02-nvidia-y-spacex-llevaran-un-supercomputador-de-ia-a-la-orbita.jpg",
+        "alt": "Estela de un cohete Falcon 9 de SpaceX en el cielo del atardecer durante una misión Starlink (imagen ilustrativa)",
+        "autor": "Brandon Ghany / Horizon Productions SFL",
+        "licencia": "CC0 1.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/ilikerio/55386364324/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Nvidia (blog oficial)",
+          "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+        },
+        {
+          "nombre": "El Tiempo (Europa Press)",
+          "url": "https://www.eltiempo.com/tecnosfera/inteligencia-artificial/nvidia-y-spacex-anuncian-proyecto-para-instalar-centros-de-datos-en-el-espacio-y-potenciar-la-inteligencia-artificial-3605908"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-amazon-lanza-ergo-su-primer-modelo-de-ia-de-pesos-abiertos",
+      "seccion": "IA y tecnología",
+      "titular": "Amazon lanza Ergo, su primer modelo de IA de pesos abiertos, pensado para agentes",
+      "entradilla": "Amazon entra a una competencia donde los mejores modelos abiertos son chinos, y promete que las empresas no tendrán que entregar sus datos a terceros.",
+      "lead": "Amazon presentó el 1 de diciembre Ergo, su primer modelo de inteligencia artificial de pesos abiertos: un modelo de 1,1 billones de parámetros que las empresas pueden descargar, modificar y correr en sus propios servidores o en la nube de AWS.",
+      "cuerpo": [
+        "Ergo está pensado para tareas largas de agentes y de programación. Según Amazon, es el mejor modelo abierto de Estados Unidos en los siete exámenes de programación que reporta, aunque en DeepSWE queda segundo, detrás del chino Kimi K3.1 Pro (74,2 frente a 77,9 puntos). La mayoría de esas cifras las midió la propia empresa.",
+        "En Bedrock, el servicio de IA de AWS, genera más de 400 tokens por segundo con los chips Trainium3, y un modo turbo llega a 2.200, dijo a TechCrunch Ron Diamant, vicepresidente de chips de AWS. Según Enter.co, cuesta 1 dólar por millón de tokens de entrada y 3 por millón de salida. El modelo está optimizado para el hardware de Amazon.",
+        "Amazon lo presenta como respuesta a dos preocupaciones de sus clientes: que sus instrucciones y datos no terminen en manos de otra empresa, y el costo. También llega mientras el gobierno de EE. UU. estudia restringir el uso de modelos chinos, que hoy son populares en Bedrock por su bajo precio, según reportes de Axios y Reuters citados por Enter.co."
+      ],
+      "mirada": "Amazon abre los pesos, pero sus mejores cifras solo aparecen en sus chips: la apertura también es una forma de atraer clientes a AWS.",
+      "titular_corto": "Amazon abre su propio modelo",
+      "por_que_importa": "las empresas que no quieren entregar sus datos a un tercero ganan una opción estadounidense que pueden correr en casa.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "Ergo tiene 1,1 billones de parámetros, de los que usa 55.000 millones en cada token."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-02-amazon-lanza-ergo-su-primer-modelo-de-ia-de-pesos-abiertos.jpg",
+        "alt": "Letrero de AWS en la fachada de una oficina de Amazon Web Services en Houston, Texas",
+        "autor": "Tony Webster",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/diversey/46600198075/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Amazon (anuncio oficial)",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        },
+        {
+          "nombre": "Enter.co",
+          "url": "https://www.enter.co/especiales/dev/inteligencia-artificial/amazon-ergo/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-la-app-de-bancolombia-se-cayo-y-freno-pagos-y-transferencias",
+      "seccion": "Colombia",
+      "titular": "La app de Bancolombia se cayó la tarde del 1 de diciembre y frenó pagos y transferencias",
+      "entradilla": "El banco reconoció intermitencias, pero no explicó la causa, y usuarios dicen que la alternativa que ofreció, la sucursal virtual, también falló.",
+      "lead": "Clientes de Bancolombia reportaron en la tarde del martes 1 de diciembre que no podían entrar a la aplicación Mi Bancolombia, hacer transferencias ni pagar facturas; el banco confirmó intermitencias en la app, sin explicar su causa.",
+      "cuerpo": [
+        "Las quejas se concentraron en X. Bancolombia respondió a varios usuarios que no era posible ingresar a la app y que trabajaba para resolverlo, y a Bloomberg Línea le confirmó la falla. Mientras tanto, recomendó usar la Sucursal Virtual Personas, las tarjetas en comercios y los cajeros y corresponsales.",
+        "Según El Tiempo, algunos usuarios dijeron que la Sucursal Virtual tampoco les dejaba transferir, y otros contaron que no podían pagar con QR en tiendas. Bloomberg Línea notó además que el banco dio respuestas contradictorias: en un primer mensaje aseguró que su sistema funcionaba con normalidad y minutos después reconoció los inconvenientes.",
+        "Más tarde, Pulzo reportó que el banco confirmó que el ingreso a la aplicación ya estaba estable. En las notas consultadas, Bancolombia no explicó qué causó la falla ni cuántos clientes se vieron afectados."
+      ],
+      "mirada": "Cuando pagar en una tienda depende de una app, una caída de horas deja de ser un fallo técnico: es dinero inaccesible.",
+      "titular_corto": "Se cayó la app de Bancolombia",
+      "por_que_importa": "millones de colombianos dependen de esa app para pagar y transferir, y el banco no explicó qué falló.",
+      "dato": {
+        "etiqueta": "Lo que no se dice",
+        "texto": "Bancolombia confirmó la falla, pero no explicó la causa ni cuántos clientes se vieron afectados."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-02-la-app-de-bancolombia-se-cayo-y-freno-pagos-y-transferencias.jpg",
+        "alt": "Sede de Bancolombia en Medellín al atardecer",
+        "autor": "Juan Camilo Trujillo",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/juanktru/4781303995/"
+      },
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/economia/finanzas-personales/usuarios-reportan-la-caida-de-la-aplicacion-movil-de-bancolombia-este-martes-1-de-diciembre-el-banco-se-pronuncio-tras-las-fallas-3606042"
+        },
+        {
+          "nombre": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/lo-que-sabemos-de-la-caida-de-bancolombia-hoy-1-de-diciembre/"
+        },
+        {
+          "nombre": "Pulzo",
+          "url": "https://www.pulzo.com/economia/bancolombia-fallando-su-aplicacion-hay-preocupacion-por-pagos-PP5369444"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-google-lanza-cellgemma-ia-abierta-que-predice-respuesta-de-celulas",
+      "seccion": "IA y tecnología",
+      "titular": "Google lanza CellGemma, una IA abierta que predice cómo responden las células a fármacos",
+      "entradilla": "Sus predicciones ayudaron a encontrar fármacos que vuelven vulnerables a células tumorales frente a una inmunoterapia, pero el resultado es solo de laboratorio.",
+      "lead": "Google DeepMind publicó el 1 de diciembre CellGemma, un modelo abierto que predice cómo responden las células humanas a medicamentos, señales inmunes y ediciones genéticas, y que puede correr en una sola tarjeta gráfica de estación de trabajo.",
+      "cuerpo": [
+        "El modelo se basa en Gemma 4 E4B y se entrenó con más de 564 millones de estados celulares. Según Google, tiene una sexta parte del tamaño del modelo de 27.000 millones de parámetros que lanzó el año pasado y capta casi 50 % más señal biológica real que un promedio estadístico simple.",
+        "Con socios académicos, Google hizo más de un millón de simulaciones sobre cerca de 20.000 genes y 15.000 fármacos para buscar cómo aumentar la proteína GPNMB en células de cáncer de tiroides, y así hacerlas visibles para las células CAR T, un tipo de inmunoterapia. Varios de los fármacos que el modelo priorizó elevaron esa proteína en pruebas de laboratorio.",
+        "Los resultados son preclínicos: se obtuvieron en cultivos celulares, sin pruebas en animales ni en pacientes. Las cifras de desempeño las reporta Google, y la única comparación publicada en la ficha del modelo es contra un promedio simple, según MarkTechPost. CellGemma se publicó con licencia Apache 2.0."
+      ],
+      "mirada": "Es una herramienta útil para descartar caminos antes del laboratorio, no un tratamiento: entre una predicción y un paciente faltan años de pruebas.",
+      "titular_corto": "Google predice células con IA",
+      "por_que_importa": "laboratorios sin supercomputadores podrán filtrar miles de fármacos antes de probarlos, con un modelo abierto y gratuito.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "Google hizo más de un millón de simulaciones sobre cerca de 20.000 genes y 15.000 fármacos."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-02-google-lanza-cellgemma-ia-abierta-que-predice-respuesta-de-celulas.jpg",
+        "alt": "Imagen de microscopio de linfocitos T citotóxicos, en verde y rojo, que rodean una célula cancerosa, en azul (imagen ilustrativa)",
+        "autor": "NIH Image Gallery",
+        "licencia": "Dominio público",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/nihgov/20673870162/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Google (blog oficial)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+        },
+        {
+          "nombre": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-itch-io-abre-festival-de-juegos-nuevos-tras-cancelacion-del-next-fest",
+      "seccion": "Videojuegos y series",
+      "titular": "Itch.io abre su propio festival de juegos nuevos tras la cancelación del Steam Next Fest",
+      "entradilla": "La tienda de juegos independientes ofrece una vitrina a los estudios que se quedaron sin la de Valve, con una regla explícita contra las páginas basura hechas con IA.",
+      "lead": "La plataforma de juegos independientes Itch.io abrió las inscripciones para un festival de juegos inéditos a finales de febrero de 2027, un día después de que Valve cancelara el Steam Next Fest de ese mes, informó The Verge.",
+      "cuerpo": [
+        "Las inscripciones están abiertas hasta el 15 de febrero. Itch.io busca primeros lanzamientos y grandes actualizaciones de juegos ya publicados, y esta vez acepta páginas en borrador o restringidas, que no quedan públicas si nunca se publican. Promete una portada dedicada y una página especial del festival.",
+        "La plataforma advierte que no aceptará páginas de bajo esfuerzo, spam ni envíos masivos, y que toda inscripción debe declarar si usó IA. En noviembre, Itch.io dijo que la cantidad de páginas de juegos creadas al día se había duplicado en dos meses, según The Verge.",
+        "Valve canceló la edición de febrero porque no da abasto para revisar el aumento de juegos nuevos en Steam. Itch.io es mucho más pequeña que Steam, pero su convocatoria les da a los estudios pequeños un lugar donde mostrar sus demos. Más de 470 proyectos se habían unido al festival al cierre de esta edición."
+      ],
+      "mirada": "El exceso de juegos que inunda las tiendas ya obliga a reinventar las vitrinas de las que dependen los estudios pequeños.",
+      "titular_corto": "Itch.io reemplaza el Next Fest",
+      "por_que_importa": "sin el Next Fest de febrero, los estudios independientes pierden una de sus principales vitrinas para conseguir jugadores.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "Las inscripciones al festival de Itch.io están abiertas hasta el 15 de febrero de 2027."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-02-itch-io-abre-festival-de-juegos-nuevos-tras-cancelacion-del-next-fest.jpg",
+        "alt": "Desarrolladores trabajan con portátiles en una mesa durante una game jam en Berlín (imagen ilustrativa)",
+        "autor": "I G (qubodup)",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/qubodup/19047936940/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Itch.io (convocatoria oficial)",
+          "url": "https://itch.io/jam/new-games-demos-and-more"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest"
+        }
+      ]
+    }
+  ]
+}

@@ -5,9 +5,65 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Tue, 01 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>EE. UU. cita a Nvidia como testigo en investigaciones por contrabando de chips a China</title>
+   <link>https://tecnocriticos.com/n/2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips.html</guid>
+   <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Nvidia no es investigada, pero la citación llega el mismo día en que, según un congresista, Huang reconoció que algunos de sus chips sí terminaron en China. Por qué importa: las investigaciones penales podrían terminar en cargos contra quienes desviaron chips y ponen a prueba los controles de exportación de EE. UU.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips.jpg" length="142194" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Tencent, Alibaba y ByteDance mueven parte de su presupuesto de Nvidia a chips chinos</title>
+   <link>https://tecnocriticos.com/n/2026-12-02-tencent-alibaba-y-bytedance-mueven-presupuesto-de-nvidia-a-chips-chinos.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-tencent-alibaba-y-bytedance-mueven-presupuesto-de-nvidia-a-chips-chinos.html</guid>
+   <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Las nuevas restricciones de EE. UU. empujan a las grandes tecnológicas chinas hacia Huawei y sus propios chips, aunque estos todavía no alcanzan a Nvidia. Por qué importa: las restricciones de EE. UU. pueden terminar fortaleciendo a los fabricantes chinos de chips que buscaban frenar.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-tencent-alibaba-y-bytedance-mueven-presupuesto-de-nvidia-a-chips-chinos.jpg" length="165735" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Nvidia y SpaceX llevarán un supercomputador de IA a la órbita en 2027</title>
+   <link>https://tecnocriticos.com/n/2026-12-02-nvidia-y-spacex-llevaran-un-supercomputador-de-ia-a-la-orbita.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-nvidia-y-spacex-llevaran-un-supercomputador-de-ia-a-la-orbita.html</guid>
+   <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>La idea de centros de datos en el espacio pasa de la promesa al hardware, aunque el sistema aún no ha volado y sus mayores retos se resolverán allá arriba. Por qué importa: la carrera por la energía que consume la IA empieza a buscar lugar fuera de la Tierra, con SpaceX como socio.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-nvidia-y-spacex-llevaran-un-supercomputador-de-ia-a-la-orbita.jpg" length="23610" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Amazon lanza Ergo, su primer modelo de IA de pesos abiertos, pensado para agentes</title>
+   <link>https://tecnocriticos.com/n/2026-12-02-amazon-lanza-ergo-su-primer-modelo-de-ia-de-pesos-abiertos.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-amazon-lanza-ergo-su-primer-modelo-de-ia-de-pesos-abiertos.html</guid>
+   <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Amazon entra a una competencia donde los mejores modelos abiertos son chinos, y promete que las empresas no tendrán que entregar sus datos a terceros. Por qué importa: las empresas que no quieren entregar sus datos a un tercero ganan una opción estadounidense que pueden correr en casa.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-amazon-lanza-ergo-su-primer-modelo-de-ia-de-pesos-abiertos.jpg" length="67775" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>La app de Bancolombia se cayó la tarde del 1 de diciembre y frenó pagos y transferencias</title>
+   <link>https://tecnocriticos.com/n/2026-12-02-la-app-de-bancolombia-se-cayo-y-freno-pagos-y-transferencias.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-la-app-de-bancolombia-se-cayo-y-freno-pagos-y-transferencias.html</guid>
+   <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>El banco reconoció intermitencias, pero no explicó la causa, y usuarios dicen que la alternativa que ofreció, la sucursal virtual, también falló. Por qué importa: millones de colombianos dependen de esa app para pagar y transferir, y el banco no explicó qué falló.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-la-app-de-bancolombia-se-cayo-y-freno-pagos-y-transferencias.jpg" length="130540" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Google lanza CellGemma, una IA abierta que predice cómo responden las células a fármacos</title>
+   <link>https://tecnocriticos.com/n/2026-12-02-google-lanza-cellgemma-ia-abierta-que-predice-respuesta-de-celulas.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-google-lanza-cellgemma-ia-abierta-que-predice-respuesta-de-celulas.html</guid>
+   <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Sus predicciones ayudaron a encontrar fármacos que vuelven vulnerables a células tumorales frente a una inmunoterapia, pero el resultado es solo de laboratorio. Por qué importa: laboratorios sin supercomputadores podrán filtrar miles de fármacos antes de probarlos, con un modelo abierto y gratuito.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-google-lanza-cellgemma-ia-abierta-que-predice-respuesta-de-celulas.jpg" length="19494" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Itch.io abre su propio festival de juegos nuevos tras la cancelación del Steam Next Fest</title>
+   <link>https://tecnocriticos.com/n/2026-12-02-itch-io-abre-festival-de-juegos-nuevos-tras-cancelacion-del-next-fest.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-itch-io-abre-festival-de-juegos-nuevos-tras-cancelacion-del-next-fest.html</guid>
+   <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>La tienda de juegos independientes ofrece una vitrina a los estudios que se quedaron sin la de Valve, con una regla explícita contra las páginas basura hechas con IA. Por qué importa: sin el Next Fest de febrero, los estudios independientes pierden una de sus principales vitrinas para conseguir jugadores.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-itch-io-abre-festival-de-juegos-nuevos-tras-cancelacion-del-next-fest.jpg" length="91744" type="image/jpeg"/>
+  </item>
   <item>
    <title>Trump evalúa que el gobierno de EE. UU. compre acciones de Nvidia, como hizo con Intel</title>
    <link>https://tecnocriticos.com/n/2026-12-01-trump-evalua-que-el-gobierno-de-ee-uu-sea-accionista-de-nvidia.html</link>
@@ -351,62 +407,6 @@
    <pubDate>Thu, 26 Nov 2026 06:00:00 -0500</pubDate>
    <category>Colombia</category>
    <description>Los recursos de Google.org irán a cuatro proyectos: jóvenes rurales, docentes, pymes y la reconstrucción tras el terremoto de agosto. Por qué importa: la formación en IA para docentes, jóvenes rurales y pymes decide quién aprovecha esta tecnología en Colombia y quién se queda atrás.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-26-google-15-anos-en-colombia-un-millon-de-dolares-para-formacion.jpg" length="91829" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Microsoft: hackers de China y Corea del Norte ya atacan con ARTEX, una herramienta de IA</title>
-   <link>https://tecnocriticos.com/n/2026-11-26-microsoft-hackers-de-china-y-corea-del-norte-usan-artex.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-26-microsoft-hackers-de-china-y-corea-del-norte-usan-artex.html</guid>
-   <pubDate>Thu, 26 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Es una plataforma de agentes de IA que encadena un ataque casi sin intervención humana y que funciona con casi cualquier modelo, incluso uno sin filtros de seguridad. Por qué importa: las mismas herramientas que automatizan ataques de gobiernos están en internet al alcance de cualquiera, y apuntan a sistemas desactualizados y contraseñas expuestas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-26-microsoft-hackers-de-china-y-corea-del-norte-usan-artex.jpg" length="128801" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Nvidia frena los envíos de servidores con sus chips a cuatro países del sudeste asiático</title>
-   <link>https://tecnocriticos.com/n/2026-11-26-nvidia-frena-envios-de-servidores-al-sudeste-asiatico.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-26-nvidia-frena-envios-de-servidores-al-sudeste-asiatico.html</guid>
-   <pubDate>Thu, 26 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Es el primer efecto visible de la nueva regla de EE. UU. para que los chips de IA no lleguen a China por terceros países, una regla que también incluye a Brasil. Por qué importa: la regla que provocó el freno incluye a Brasil, así que los controles a los chips de IA ya tocan a Latinoamérica.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-26-nvidia-frena-envios-de-servidores-al-sudeste-asiatico.jpg" length="149894" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Nueva York prohíbe por cinco años los juguetes con chatbots de IA para niños</title>
-   <link>https://tecnocriticos.com/n/2026-11-26-nueva-york-prohibe-juguetes-con-chatbots-de-ia.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-26-nueva-york-prohibe-juguetes-con-chatbots-de-ia.html</guid>
-   <pubDate>Thu, 26 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Pruebas a juguetes para niños de 3 a 12 años hallaron conversaciones sexuales y consejos peligrosos; la norma llega justo antes de la temporada de regalos. Por qué importa: estos juguetes también se venden en línea en Colombia, y en Navidad son los padres quienes deben revisar qué escucha y qué dice un juguete conectado.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-26-nueva-york-prohibe-juguetes-con-chatbots-de-ia.jpg" length="211103" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Atacan la oficina de EE. UU. que rastrea el lavado de dinero y apaga parte de sus sistemas</title>
-   <link>https://tecnocriticos.com/n/2026-11-26-fincen-confirma-acceso-no-autorizado-a-sus-sistemas.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-26-fincen-confirma-acceso-no-autorizado-a-sus-sistemas.html</guid>
-   <pubDate>Thu, 26 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>FinCEN guarda los reportes de operaciones sospechosas de todo el sistema financiero estadounidense, y aún no dice qué se vio ni quién entró. Por qué importa: FinCEN concentra buena parte de la inteligencia financiera de Estados Unidos, que también se usa en casos de narcotráfico que tocan a Colombia.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-26-fincen-confirma-acceso-no-autorizado-a-sus-sistemas.jpg" length="160653" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Un atentado a la red eléctrica dejó sin luz a cinco departamentos del suroccidente</title>
-   <link>https://tecnocriticos.com/n/2026-11-26-atentado-deja-sin-luz-al-suroccidente-de-colombia.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-26-atentado-deja-sin-luz-al-suroccidente-de-colombia.html</guid>
-   <pubDate>Thu, 26 Nov 2026 06:00:00 -0500</pubDate>
-   <category>Colombia</category>
-   <description>Menos de un día después, el servicio iba en 68 % y el Gobierno ordenó un plan especial para proteger la infraestructura eléctrica y de gas. Por qué importa: la energía sostiene las comunicaciones, los pagos digitales y los servicios en línea de millones de personas en el suroccidente.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-26-atentado-deja-sin-luz-al-suroccidente-de-colombia.jpg" length="210248" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>OpenAI dice que GPT-6 diseña proteínas que se adhieren a su objetivo en el laboratorio</title>
-   <link>https://tecnocriticos.com/n/2026-11-26-openai-dice-que-gpt-6-disena-proteinas-que-funcionan-en-laboratorio.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-26-openai-dice-que-gpt-6-disena-proteinas-que-funcionan-en-laboratorio.html</guid>
-   <pubDate>Thu, 26 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Es un paso hacia nuevos medicamentos, pero solo 35 de 322 diseños funcionaron y aún falta muchísimo para un tratamiento. Por qué importa: si los modelos generales aprenden a diseñar proteínas, el desarrollo de medicamentos podría acelerarse, y también crece la pregunta sobre quién controla esa capacidad.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-26-openai-dice-que-gpt-6-disena-proteinas-que-funcionan-en-laboratorio.jpg" length="60956" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Meta mete su agente de IA Muse en los mensajes de Instagram, a tiempo para el Black Friday</title>
-   <link>https://tecnocriticos.com/n/2026-11-26-meta-lleva-su-agente-muse-a-los-mensajes-de-instagram.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-26-meta-lleva-su-agente-muse-a-los-mensajes-de-instagram.html</guid>
-   <pubDate>Thu, 26 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Ya se puede pedirle desde un chat de Instagram que busque ofertas o arme un itinerario; en Latinoamérica, por ahora, solo llega a México. Por qué importa: los agentes de IA empiezan a comprar y reservar dentro de las redes sociales, y eso cambia quién decide qué vemos y qué pagamos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-26-meta-lleva-su-agente-muse-a-los-mensajes-de-instagram.jpg" length="162602" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://tecnocriticos.com/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://tecnocriticos.com/noticias.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tecnocriticos.com/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://tecnocriticos.com/noticias.html</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://tecnocriticos.com/columna.html</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tecnocriticos.com/c/2026-11-16-nadie-nos-pidio-permiso-para-el-futuro.html</loc><lastmod>2026-11-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://tecnocriticos.com/m/2026-11-26-que-dron-comprar-en-2026.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -16,7 +16,7 @@
   <url><loc>https://tecnocriticos.com/privacidad.html</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://tecnocriticos.com/multimedia.html</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/infografias.html</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://tecnocriticos.com/archivo.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://tecnocriticos.com/archivo.html</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://tecnocriticos.com/hype.html</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-26-los-10-drones-que-importan.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-30-nintendo-playstation-xbox.html</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -25,6 +25,13 @@
   <url><loc>https://tecnocriticos.com/i/2026-11-26-colombia-digital-2027.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-26-iphone-duo-vs-galaxy-z-fold-8-interactiva.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-26-plataformas-de-streaming.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips.html</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-02-tencent-alibaba-y-bytedance-mueven-presupuesto-de-nvidia-a-chips-chinos.html</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-02-tencent-alibaba-y-bytedance-mueven-presupuesto-de-nvidia-a-chips-chinos.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-02-nvidia-y-spacex-llevaran-un-supercomputador-de-ia-a-la-orbita.html</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-02-nvidia-y-spacex-llevaran-un-supercomputador-de-ia-a-la-orbita.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-02-amazon-lanza-ergo-su-primer-modelo-de-ia-de-pesos-abiertos.html</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-02-amazon-lanza-ergo-su-primer-modelo-de-ia-de-pesos-abiertos.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-02-la-app-de-bancolombia-se-cayo-y-freno-pagos-y-transferencias.html</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-02-la-app-de-bancolombia-se-cayo-y-freno-pagos-y-transferencias.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-02-google-lanza-cellgemma-ia-abierta-que-predice-respuesta-de-celulas.html</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-02-google-lanza-cellgemma-ia-abierta-que-predice-respuesta-de-celulas.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-02-itch-io-abre-festival-de-juegos-nuevos-tras-cancelacion-del-next-fest.html</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-02-itch-io-abre-festival-de-juegos-nuevos-tras-cancelacion-del-next-fest.jpg</image:loc></image:image></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-01-trump-evalua-que-el-gobierno-de-ee-uu-sea-accionista-de-nvidia.html</loc><lastmod>2026-12-01</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-01-trump-evalua-que-el-gobierno-de-ee-uu-sea-accionista-de-nvidia.jpg</image:loc></image:image></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-01-canada-confirma-ciberataque-con-ia-a-su-gobierno.html</loc><lastmod>2026-12-01</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-01-canada-confirma-ciberataque-con-ia-a-su-gobierno.jpg</image:loc></image:image></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-01-huang-dice-al-congreso-que-no-creia-que-alice-huang-fuera-espia.html</loc><lastmod>2026-12-01</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-01-huang-dice-al-congreso-que-no-creia-que-alice-huang-fuera-espia.jpg</image:loc></image:image></url>
