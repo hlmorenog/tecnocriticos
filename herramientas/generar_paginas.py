@@ -190,10 +190,10 @@ def cabecera(activo=""):
     return f"""<header class="cab"><div class="w">
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil" data-menu-btn><span class="menu-btn__icono" aria-hidden="true"></span><span class="sr-only">Abrir el menú</span></button>
   <a class="logo" href="index.html" aria-label="Tecnocríticos, inicio">{SIMBOLO}tecnocríticos</a>
-  <nav class="menu" aria-label="Secciones">{menu}</nav>
   <a class="buscar-btn" href="archivo.html" aria-label="Buscar en el archivo"{' aria-current="page"' if activo == "archivo" else ""}><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 16l5.5 5.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>
   <a class="cta" href="index.html#boletin">Boletín<span class="cta__extra"> gratis</span></a>
 </div>
+<div class="cab__nav"><div class="w"><nav class="menu" aria-label="Secciones">{menu}</nav></div></div>
 <nav class="menu-movil" id="menu-movil" aria-label="Menú" hidden><div class="w">
   <span class="menu-movil__lab">Secciones</span>{movil}
   <span class="menu-movil__lab">Más</span>{movil2}
