@@ -1,0 +1,33 @@
+/* Infografía «Warren Buffett y la tecnología». Usa la base dr-* de la infografía de drones. */
+.bf-cuerpo { border: 1px solid var(--dr-linea); border-radius: 0 0 14px 14px; padding: 6px 24px 26px; background: #fff; }
+.bf-filtros { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 14px; }
+.bf-filtros button { display: inline-flex; align-items: center; gap: 8px; border: 1.5px solid var(--dr-linea); background: #fff; border-radius: 999px; padding: 7px 14px; font: 700 13.5px/1 var(--f-titular); color: var(--dr-tinta); cursor: pointer; }
+.bf-filtros button i { width: 11px; height: 11px; border-radius: 50%; background: var(--c); }
+.bf-filtros button[aria-pressed="true"] { background: var(--dr-tinta); border-color: var(--dr-tinta); color: #fff; }
+.bf-filtros button:focus-visible { outline: 3px solid var(--dr-verde); outline-offset: 2px; }
+
+.bf-tl { list-style: none; margin: 0; padding: 0; position: relative; }
+.bf-tl::before { content: ""; position: absolute; left: 70px; top: 8px; bottom: 8px; width: 2px; background: var(--dr-linea); }
+.bf-tl li { display: grid; grid-template-columns: 56px 1fr; gap: 30px; padding: 11px 0; position: relative; animation: bf-entra .4s cubic-bezier(.2,.8,.2,1) both; animation-delay: var(--d); }
+.bf-tl li[hidden] { display: none; }
+.bf-tl li::before { content: ""; position: absolute; left: 64px; top: 15px; width: 14px; height: 14px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 3px #fff; }
+.bf-tl b { font: 900 22px/1 var(--f-titular); letter-spacing: -.02em; padding-top: 2px; }
+.bf-tl h4 { margin: 0 0 4px !important; font: 800 17px/1.25 var(--f-titular) !important; letter-spacing: -.01em !important; text-transform: none !important; color: var(--dr-tinta) !important; }
+.bf-tl h4 small { display: inline-block; margin-left: 8px; font: 700 10.5px var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--c); vertical-align: 2px; }
+.bf-tl p { margin: 0; font: 400 14.5px/1.5 var(--f-texto); color: var(--tinta-2, #3a3a3a); max-width: 680px; }
+@keyframes bf-entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .bf-tl li { animation: none; } }
+
+.bf-apuestas { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+.bf-ap { border: 1px solid var(--dr-linea); border-radius: 12px; padding: 14px 16px 16px; border-top: 4px solid var(--c); background: #fff; }
+.bf-ap h5 { margin: 0; font: 900 22px/1.1 var(--f-titular); letter-spacing: -.02em; }
+.bf-ap small { display: block; font: 600 11px var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--gris, #737373); margin: 4px 0 10px; }
+.bf-ap .bf-fechas { display: flex; gap: 6px; font: 700 12.5px var(--f-mono); margin-bottom: 8px; }
+.bf-ap .bf-fechas span { background: var(--dr-papel); border-radius: 6px; padding: 3px 7px; }
+.bf-ap p { margin: 0; font: 400 14px/1.45 var(--f-texto); color: var(--tinta-2, #3a3a3a); }
+.bf-ap .bf-res { display: inline-block; margin-top: 10px; font: 700 12px var(--f-mono); letter-spacing: .04em; text-transform: uppercase; color: var(--c); }
+
+@media (max-width: 640px) {
+  .bf-cuerpo { padding: 4px 14px 20px; }
+  .bf-tl::before { left: 63px; } .bf-tl li { grid-template-columns: 50px 1fr; gap: 28px; } .bf-tl li::before { left: 57px; top: 13px; } .bf-tl b { font-size: 18px; }
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Buffett y la tecnología — versión en imagen</title>
+<!-- Plantilla para generar la imagen descargable con Playwright. No se publica como página. -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root { --tinta:#111; --tinta2:#3d3d3a; --suave:#6b6b66; --linea:#E4E4E0; --papel:#F4F4F1; --acento:#00875A; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1080px; background: #fff; font-family: Inter, sans-serif; color: var(--tinta); }
+.lienzo { padding: 52px 56px 36px; }
+.top { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--tinta); padding-bottom: 16px; }
+.logo { font: 900 34px 'Inter Tight'; letter-spacing: -.04em; display: flex; align-items: center; gap: 10px; }
+.logo i { width: 18px; height: 18px; border-radius: 50%; background: var(--acento); display: inline-block; }
+.tag { font: 700 15px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; color: var(--acento); }
+.kicker { font: 700 15px 'JetBrains Mono'; letter-spacing: .12em; text-transform: uppercase; color: var(--suave); margin: 26px 0 10px; }
+h1 { font: 900 58px/1 'Inter Tight'; letter-spacing: -.04em; } h1 em { font-style: normal; color: var(--acento); }
+.sub { font: 400 20px/1.45 Inter; color: var(--tinta2); margin-top: 12px; }
+.cifras { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 22px; }
+.cifras div { background: var(--papel); border-radius: 12px; padding: 14px 16px; }
+.cifras b { display: block; font: 900 38px/1 'Inter Tight'; letter-spacing: -.03em; }
+.cifras span { font: 600 13px 'JetBrains Mono'; letter-spacing: .04em; text-transform: uppercase; color: var(--suave); }
+h2 { font: 800 25px 'Inter Tight'; letter-spacing: -.02em; margin: 30px 0 10px; display: flex; gap: 12px; align-items: baseline; }
+h2 span { font: 700 14px 'JetBrains Mono'; color: var(--acento); }
+.ley { display: flex; gap: 20px; margin: 0 0 10px; font: 700 15px 'Inter Tight'; }
+.ley span { display: inline-flex; align-items: center; gap: 7px; } .ley i { width: 13px; height: 13px; border-radius: 50%; }
+.tl { list-style: none; position: relative; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(10, auto); grid-auto-flow: column; column-gap: 34px; }
+.tl li { display: grid; grid-template-columns: 54px 1fr; gap: 14px; padding: 7px 0; border-top: 1px solid var(--linea); align-items: start; }
+.tl b { font: 900 20px/1.2 'Inter Tight'; color: var(--c); }
+.tl h4 { font: 700 16px/1.3 'Inter Tight'; }
+.ap { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+.ap div { border: 1px solid var(--linea); border-top: 5px solid var(--c); border-radius: 10px; padding: 12px; }
+.ap h3 { font: 900 22px 'Inter Tight'; letter-spacing: -.02em; }
+.ap small { display: block; font: 700 13px 'JetBrains Mono'; margin: 4px 0 6px; color: var(--suave); }
+.ap p { font: 400 13px/1.4 Inter; color: var(--tinta2); }
+.ap em { display: block; margin-top: 8px; font: 700 12px 'JetBrains Mono'; font-style: normal; text-transform: uppercase; color: var(--c); }
+.mirada { margin-top: 26px; background: var(--tinta); color: #fff; border-radius: 14px; padding: 20px 24px; }
+.mirada h4 { font: 700 14px 'JetBrains Mono'; letter-spacing: .12em; text-transform: uppercase; color: #7FD1B0; margin-bottom: 6px; }
+.mirada p { font: 700 21px/1.35 'Inter Tight'; }
+.pie { margin-top: 20px; border-top: 1px solid var(--linea); padding-top: 12px; font: 400 12.5px/1.5 Inter; color: var(--suave); display: flex; justify-content: space-between; gap: 30px; }
+.pie b { color: var(--tinta); }
+</style>
+</head>
+<body>
+<div class="lienzo">
+ <div class="top"><div class="logo"><i></i>tecnocríticos</div><div class="tag">Infografía · 2 de diciembre de 2026</div></div>
+ <p class="kicker">Warren Buffett (1930-2026)</p>
+ <h1>Buffett y la tecnología: <em>el escéptico que terminó apostando</em></h1>
+ <p class="sub">Se burló de la burbuja de internet, llamó veneno al bitcoin y comparó la IA con la bomba atómica. Pero compró IBM, BYD, Apple, Amazon y Alphabet, y admitió sus errores en público.</p>
+ <div class="cifras" id="cifras"></div>
+ <h2><span>01</span> 96 años, en una línea</h2>
+ <div class="ley" id="ley"></div>
+ <ol class="tl" id="tl"></ol>
+ <h2><span>02</span> Sus cinco apuestas tecnológicas</h2>
+ <div class="ap" id="ap"></div>
+ <div class="mirada"><h4>La mirada crítica</h4><p>Buffett no le tuvo miedo a la tecnología: desconfió de lo que no producía caja y compró cuando vio clientes cautivos. Por eso llegó tarde a casi todo, aunque dos de sus apuestas, Apple y BYD, le salieron muy bien.</p></div>
+ <div class="pie"><span><b>Fuentes:</b> Berkshire Hathaway (cartas y comunicados), CNBC, Fortune, Bloomberg, Axios, Yahoo Finanzas, The Motley Fool y Nasdaq (registros 13F ante la SEC).</span><span>tecnocriticos.com/infografias</span></div>
+</div>
+<script src="datos.js"></script>
+<script>
+const D = window.BUF, T = D.tipos;
+document.getElementById("cifras").innerHTML = D.cifras.map((c) => `<div><b>${c.b}</b><span>${c.s}</span></div>`).join("");
+document.getElementById("ley").innerHTML = Object.values(T).map((t) => `<span><i style="background:${t.c}"></i>${t.n}</span>`).join("");
+document.getElementById("tl").innerHTML = D.hitos.map((h) => `<li style="--c:${T[h.t].c}"><b>${h.a}</b><h4>${h.h}</h4></li>`).join("");
+const res = (ok) => ok === true ? ["Le salió bien", T.apuesta.c] : ok === false ? ["Lo reconoció como error", T.error.c] : ["Llegó tarde", T.duda.c];
+document.getElementById("ap").innerHTML = D.apuestas.map((a) => { const [r, c] = res(a.ok); return `<div style="--c:${c}"><h3>${a.n}</h3><small>${a.e} → ${a.sal}</small><p>${a.txt}</p><em>${r}</em></div>`; }).join("");
+</script>
+</body>
+</html>
