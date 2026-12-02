@@ -77,6 +77,11 @@ SITIO = "https://tecnocriticos.com"
 
 NOMBRE = "Tecnocríticos"
 LOGO = f"{SITIO}/img/logo-tecnocriticos.png"
+
+# Símbolo de la marca: el chip del pectoral (12 piedras de Shemot 28:17-20 en engastes de oro, borde verde). Ver el manual de identidad.
+SIMBOLO = ('<svg class="logo__simbolo" viewBox="0 0 100 100" aria-hidden="true" focusable="false">'
+           '<rect x="16.75" y="8.25" width="66.50" height="83.50" rx="16.25" fill="none" stroke="#00875A" stroke-width="5"/><circle cx="33" cy="24.5" r="5.9" fill="#C8553D" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="24.5" r="5.9" fill="#E3B23C" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="24.5" r="5.9" fill="#8E1B2C" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="41.5" r="5.9" fill="#1E9E5A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="41.5" r="5.9" fill="#2F5DBA" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="41.5" r="5.9" fill="#E9EEF2" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="58.5" r="5.9" fill="#E07B2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="58.5" r="5.9" fill="#9A8878" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="58.5" r="5.9" fill="#8A4FB5" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="75.5" r="5.9" fill="#6FC3C9" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="75.5" r="5.9" fill="#2A2A2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="75.5" r="5.9" fill="#A0522D" stroke="#C9A227" stroke-width="1.7"/>'
+           '</svg>')
 YOUTUBE = "https://www.youtube.com/@tecnocriticos"  # canal de Shorts de Tecnocríticos
 X_USUARIO = "TecnocriticosCo"  # cuenta de Tecnocríticos en X
 X_URL = f"https://x.com/{X_USUARIO}"
@@ -183,7 +188,7 @@ def cabecera(activo=""):
               + m("quienes-somos.html", "Quiénes somos") + m("rss.html", "RSS"))
     return f"""<header class="cab"><div class="w">
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil" data-menu-btn><span class="menu-btn__icono" aria-hidden="true"></span><span class="sr-only">Abrir el menú</span></button>
-  <a class="logo" href="index.html" aria-label="Tecnocríticos, inicio"><span class="logo__punto"></span>tecnocríticos</a>
+  <a class="logo" href="index.html" aria-label="Tecnocríticos, inicio">{SIMBOLO}tecnocríticos</a>
   <nav class="menu" aria-label="Secciones">{menu}</nav>
   <a class="buscar-btn" href="archivo.html" aria-label="Buscar en el archivo"{' aria-current="page"' if activo == "archivo" else ""}><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 16l5.5 5.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>
   <a class="cta" href="index.html#boletin">Boletín<span class="cta__extra"> gratis</span></a>
@@ -358,7 +363,7 @@ def pie():
     secciones = "".join(f'<li><a href="noticias.html?seccion={q}">{s}</a></li>' for s, q in SEC)
     return f"""<footer class="pie pie--{PIE_COLOR}"><div class="w">
  <div class="pie__top">
-  <div class="pie__marca"><a class="logo" href="index.html" aria-label="Tecnocríticos, inicio"><span class="logo__punto"></span>tecnocríticos</a>
+  <div class="pie__marca"><a class="logo" href="index.html" aria-label="Tecnocríticos, inicio">{SIMBOLO}tecnocríticos</a>
    <p>La tecnología, sin fanatismo. Periodismo de tecnología potenciado por IA, con noticias y análisis cada día.</p></div>
   <nav class="pie__cols" aria-label="Pie de página">
    <div><h4>Noticias</h4><ul><li><a href="index.html">Hoy</a></li>{secciones}<li><a href="noticias.html">Todas las noticias</a></li><li><a href="archivo.html">Archivo y buscador</a></li></ul></div>
