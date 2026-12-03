@@ -65,6 +65,7 @@ button { font: inherit; }
 .menu a:hover, .menu a.on { color: var(--acento); }
 .cta { background: var(--tinta); color: #fff; padding: 10px 16px; border-radius: 999px; font: 700 13px var(--f-titular); flex: none; }
 .cta:hover { background: var(--acento); }
+.cta__icono { display: none; }
 .fijas { border-bottom: 1px solid var(--linea); }
 .fijas .w { display: flex; gap: 10px; height: 46px; align-items: center; font: 600 13px var(--f-titular); overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
 .fijas .w::-webkit-scrollbar { display: none; }
@@ -303,7 +304,7 @@ button { font: inherit; }
   .menu-movil a.menu-movil__cta { margin-top: 20px; border: 0; text-align: center; background: var(--acento); color: #fff; border-radius: 999px; padding: 14px; font-size: 16px; }
   html.menu-abierto { overflow: hidden; }
 }
-@media (max-width: 480px) { .cta__extra { display: none; } .cab > .w { height: 60px; } .menu-movil { max-height: calc(100vh - 60px); } .logo { font-size: 25px; } }
+@media (max-width: 480px) { .cta__extra { display: none; } .cab > .w { height: 60px; } .menu-movil { max-height: calc(100vh - 60px); } .logo { font-size: 30px; } }
 @media (max-width: 860px) {
   .w { padding: 0 16px; }
   .logo small { display: none; }
@@ -734,6 +735,13 @@ button[data-enviar-video]:disabled { opacity: .7; cursor: progress; }
   .buscar-btn { width: 36px; height: 36px; }
 }
 @media (max-width: 1180px) { .cta__extra { display: none; } .menu { gap: 9px; } .cab > .w { gap: 16px; } }
-@media (max-width: 480px) { .cab > .w { gap: 8px; } .logo__simbolo { transform: translateY(.012em); } }
+@media (max-width: 480px) { .cab > .w { gap: 8px; } .logo__simbolo { transform: translateY(.02em); }
+  /* En el celular el boletín es un ícono de sobre, para darle espacio al logo */
+  .cta { width: 36px; height: 36px; padding: 0; display: grid; place-items: center; }
+  .cta__txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .cta__icono { display: block; } }
 .bol__wa { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font: 700 14px var(--f-titular); color: #128C4A; border: 1.5px solid #25D366; border-radius: 999px; padding: 8px 14px; }
 .bol__wa:hover { background: #25D366; color: #fff; }
+/* Tabletas pequeñas: el logo crece con el ancho de la pantalla sin desbordar el encabezado */
+@media (min-width: 481px) and (max-width: 860px) { .logo { font-size: clamp(30px, 7vw, 52px); } }
+@media (max-width: 374px) { .logo { font-size: 29px; } }
