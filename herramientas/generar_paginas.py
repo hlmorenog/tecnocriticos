@@ -175,31 +175,31 @@ def cabeza(titulo, descripcion, tipo="website", ruta="", titulo_social=None, ima
 
 
 def cabecera(activo=""):
-    def a(href, txt, clave):
-        return f'<a href="{href}"{" class=\"on\"" if activo == clave else ""}>{txt}</a>'
+    def a(href, txt, clave, clase=""):
+        clases = " ".join(c for c in (clase, "on" if activo == clave else "") if c)
+        return f'<a href="{href}"{f" class=\"{clases}\"" if clases else ""}>{txt}</a>'
     menu = a("index.html", "Hoy", "hoy") + "".join(a(f"noticias.html?seccion={q}", s, s) for s, q in SEC) \
-        + a("noticias.html", "Todas las noticias", "noticias") + a("multimedia.html", "▶ Videos", "multimedia") + a("infografias.html", "Infografías", "infografias") + a("columna.html", "La Columna", "columna")
-    chips = "".join(f'<a href="noticias.html?seccion={q}">{s}</a>' for s, q in SEC)
+        + a("noticias.html", "Todas las noticias", "noticias") + a("multimedia.html", "▶ Videos", "multimedia", "menu__mm") + a("infografias.html", "▦ Infografías", "infografias", "menu__inf") \
+        + a("hype.html", "Hype-ómetro", "hype") + a("index.html#mesa", "La Mesa", "mesa") + a("columna.html", "La Columna", "columna") + a("index.html#manifiesto", "Manifiesto", "manifiesto")
     # Menú desplegable del celular (y de pantallas angostas, donde el menú horizontal no cabe)
     def m(href, txt, clave=""):
         return f'<a href="{href}"{" aria-current=\"page\"" if clave and activo == clave else ""}>{txt}</a>'
     movil = (m("index.html", "Hoy", "hoy") + m("multimedia.html", "▶ Videos", "multimedia") + m("infografias.html", "▦ Infografías", "infografias") + "".join(m(f"noticias.html?seccion={q}", s, s) for s, q in SEC)
              + m("noticias.html", "Todas las noticias", "noticias") + m("archivo.html", "🔎 Archivo y buscador", "archivo") + m("columna.html", "La Columna", "columna"))
-    movil2 = (m("hype.html", "⚡ Hype-ómetro") + m("index.html#mesa", "🗳 La Mesa")
+    movil2 = (m("hype.html", "⚡ Hype-ómetro") + m("index.html#mesa", "🗳 La Mesa") + m("index.html#manifiesto", "Manifiesto")
               + m("quienes-somos.html", "Quiénes somos") + m("rss.html", "RSS"))
     return f"""<header class="cab"><div class="w">
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil" data-menu-btn><span class="menu-btn__icono" aria-hidden="true"></span><span class="sr-only">Abrir el menú</span></button>
   <a class="logo" href="index.html" aria-label="Tecnocríticos, inicio">{SIMBOLO}tecnocríticos</a>
-  <nav class="menu" aria-label="Secciones">{menu}</nav>
   <a class="buscar-btn" href="archivo.html" aria-label="Buscar en el archivo"{' aria-current="page"' if activo == "archivo" else ""}><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 16l5.5 5.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>
   <a class="cta" href="index.html#boletin">Boletín<span class="cta__extra"> gratis</span></a>
 </div>
+<div class="cab__nav"><div class="w"><nav class="menu" aria-label="Secciones">{menu}</nav></div></div>
 <nav class="menu-movil" id="menu-movil" aria-label="Menú" hidden><div class="w">
   <span class="menu-movil__lab">Secciones</span>{movil}
   <span class="menu-movil__lab">Más</span>{movil2}
   <a class="menu-movil__cta" href="index.html#boletin">Suscríbete al Boletín Tecnocríticos</a>
 </div></nav></header>
-<nav class="fijas" aria-label="Accesos"><div class="w"><b>Secciones fijas</b><a class="fijas__mm" href="multimedia.html">▶ Videos</a><a class="fijas__inf" href="infografias.html">▦ Infografías</a><a href="hype.html">⚡ Hype-ómetro</a><a href="index.html#mesa">🗳 La Mesa</a><a href="columna.html">✦ La Columna</a><a href="index.html#manifiesto">Manifiesto</a>{chips}</div></nav>
 """
 
 
