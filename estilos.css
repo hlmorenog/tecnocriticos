@@ -774,3 +774,6 @@ button[data-enviar-video]:disabled { opacity: .7; cursor: progress; }
 .autor-col strong { font: 700 16px var(--f-titular); color: var(--tinta); }
 .autor-col__usuario { font: 500 12px var(--f-mono); color: var(--acento); margin-left: 4px; }
 .firma > div:not(.firma__acc) { flex: 1 1 200px; min-width: 0; }
+/* Fecha larga en el encabezado de la portada, entre el logo y el buscador */
+.cab__fecha { flex: 1; text-align: center; font: 500 16px var(--f-mono); letter-spacing: .03em; color: var(--gris); white-space: nowrap; }
+@media (max-width: 1020px) { .cab__fecha { display: none; } }
