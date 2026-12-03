@@ -901,6 +901,14 @@ def pagina_noticia():
 """ + pie())
 
 
+# Tarjeta del autor al final de cada columna: retrato con marco verde interior y biografía.
+TARJETA_AUTOR = """<section class="autor-tarjeta" aria-label="Sobre el autor">
+ <figure class="autor-tarjeta__foto"><img src="img/autor/helmuhd-retrato.jpg" alt="Helmuhd Moreno, director de Tecnocríticos" width="560" height="700" loading="lazy"></figure>
+ <div class="autor-tarjeta__texto"><span class="autor-tarjeta__lab">✦ Sobre el autor</span><h3>Helmuhd Moreno</h3><span class="autor-tarjeta__usuario">@HELMUHD · Director de Tecnocríticos</span>
+ <p>Comunicador social y MBA, consultor en comunicación estratégica, transformación digital e inteligencia artificial aplicada.</p></div>
+</section>"""
+
+
 def pagina_columna(col=None):
     col = col or COLUMNA
     ruta = url_columna(col)
@@ -918,14 +926,10 @@ def pagina_columna(col=None):
             + '<div class="barra-progreso" aria-hidden="true"></div>\n'
             + cabecera("columna")
             + f"""<main class="w grid">
- <div class="principal"><article class="art">{cuerpo}
+ <div class="principal"><article class="art">{cuerpo.replace('<div class="compartir" id="compartir"', TARJETA_AUTOR + '\n<div class="compartir" id="compartir"', 1)}
   <section class="conversa" id="conversa"><h2>Conversación</h2><p>Los comentarios abren muy pronto. Mientras tanto, vota en <a href="index.html#mesa" style="text-decoration:underline">La Mesa</a> de esta semana.</p></section>
  </article></div>
  <aside class="rail">
-  <section class="autor-tarjeta" aria-label="Sobre el autor">
-   <figure class="autor-tarjeta__foto"><img src="img/autor/helmuhd-retrato.jpg" alt="Helmuhd Moreno, director de Tecnocríticos" width="560" height="700" loading="lazy"></figure>
-   <div class="autor-tarjeta__texto"><div class="autor-tarjeta__cab"><span class="autor-tarjeta__lab">✦ Sobre el autor</span><h3>Helmuhd Moreno</h3><span class="autor-tarjeta__usuario">@HELMUHD<br>Director de Tecnocríticos</span></div>
-   <p>Comunicador social y periodista con más de 20 años de experiencia en agencias, oficinas de prensa y departamentos de mercadeo. MBA, especialista en Alta Gerencia, docente universitario y experto en marketing, comunicación digital, comunicación organizacional y periodismo. Apasionado por la tecnología, las nuevas tendencias del mercado y las redes sociales.</p></div></section>
   <section class="caja" data-quitar="1"><h3>Archivo de columnas</h3><ul class="archivo-col">{archivo}</ul><p>Cada lunes, una nueva.</p></section>
   {bloque_mesa()}{bloque_hype()}{bloque_podcast()}{bloque_explora()}
  </aside>
