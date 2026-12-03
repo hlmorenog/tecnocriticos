@@ -23,8 +23,11 @@
 
   /* ---------- Fecha en la cabecera ---------- */
   $$("[data-fecha]").forEach((el) => {
-    const f = new Date().toLocaleDateString("es-CO", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-    el.textContent = f.charAt(0).toUpperCase() + f.slice(1);
+    const opc = { timeZone: "America/Bogota" };
+    const p = Object.fromEntries(new Intl.DateTimeFormat("es-CO", { ...opc, weekday: "long", day: "numeric", month: "long", year: "numeric" })
+      .formatToParts(new Date()).map((x) => [x.type, x.value]));
+    el.textContent = `${p.weekday.charAt(0).toUpperCase() + p.weekday.slice(1)}, ${p.day} de ${p.month} de ${p.year}`;
+    el.setAttribute("datetime", new Date().toLocaleDateString("en-CA", opc));
   });
 
   /* ---------- La Mesa: pregunta de la semana, votos Sí / No / Tal vez y contador público ----------
