@@ -165,8 +165,10 @@ def cabeza(titulo, descripcion, tipo="website", ruta="", titulo_social=None, ima
   <meta name="twitter:description" content="{descripcion}">
   <meta name="twitter:image" content="{SITIO}/{img}">
   <meta name="color-scheme" content="light">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="logo-icono.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="img/logo-tecnocriticos.png">
+  <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   {FUENTES}
   <link rel="stylesheet" href="estilos.css?v={VERSION_CSS}">
 {bloque_jsonld(jsonld) if jsonld else ''}</head>
