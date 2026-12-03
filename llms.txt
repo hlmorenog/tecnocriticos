@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [DeepSeek podrá dejar de publicar en abierto sus modelos más potentes por seguridad](https://tecnocriticos.com/n/2026-12-03-deepseek-podra-dejar-de-publicar-en-abierto-sus-modelos-mas-potentes.html): La empresa china que popularizó la IA de pesos abiertos dice que sigue comprometida con ese modelo, pero se reserva frenar los lanzamientos que considere demasiado peligrosos.
 - [Jensen Huang admite ante el Senado que hay contrabando de computadores con chips de Nvidia](https://tecnocriticos.com/n/2026-12-03-jensen-huang-admite-ante-el-senado-contrabando-de-chips-de-nvidia.html): En su primera declaración pública sobre el escándalo, el jefe de Nvidia negó haber engañado al país, mientras senadores de ambos partidos cuestionaron su versión.
 - [La UE concluye de forma preliminar que Meta no frena los anuncios de estafa en sus redes](https://tecnocriticos.com/n/2026-12-03-la-ue-concluye-de-forma-preliminar-que-meta-no-frena-los-anuncios-de-estafa.html): Bruselas dice que millones de anuncios fraudulentos, muchos con figuras públicas suplantadas con IA, llegaron a Facebook e Instagram; Meta puede defenderse antes de una posible multa.
 - [El bitcoin cae más de 6 % tras la alerta de EE. UU. y las tecnológicas sobre el cifrado](https://tecnocriticos.com/n/2026-12-03-el-bitcoin-cae-tras-las-alertas-de-ee-uu-y-big-tech-sobre-el-cifrado.html): Ni la NSA ni las empresas mencionaron las criptomonedas, pero el mercado leyó el aviso como una amenaza directa a las firmas digitales que las protegen.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [Itch.io abre su propio festival de juegos nuevos tras la cancelación del Steam Next Fest](https://tecnocriticos.com/n/2026-12-02-itch-io-abre-festival-de-juegos-nuevos-tras-cancelacion-del-next-fest.html): La tienda de juegos independientes ofrece una vitrina a los estudios que se quedaron sin la de Valve, con una regla explícita contra las páginas basura hechas con IA.
 - [Trump evalúa que el gobierno de EE. UU. compre acciones de Nvidia, como hizo con Intel](https://tecnocriticos.com/n/2026-12-01-trump-evalua-que-el-gobierno-de-ee-uu-sea-accionista-de-nvidia.html): Funcionarios de la Casa Blanca dicen que la idea va en serio, aunque Trump aún no la ha planteado a la empresa; llega en la semana en que Huang responde ante el Congreso.
 - [Canadá confirma que un ciberataque hecho con IA comprometió información de su gobierno](https://tecnocriticos.com/n/2026-12-01-canada-confirma-ciberataque-con-ia-a-su-gobierno.html): El primer ministro Mark Carney advirtió que estas amenazas crecerán; el gobierno podría suspender algunos servicios en línea mientras refuerza su seguridad.
-- [Huang dice al Congreso que no creyó que Alice Huang fuera espía ni le pasó secretos](https://tecnocriticos.com/n/2026-12-01-huang-dice-al-congreso-que-no-creia-que-alice-huang-fuera-espia.html): En una sesión a puerta cerrada de más de tres horas también defendió que Nvidia no desvió chips a China; el jueves declarará en público ante el Senado.
 
 ## Datos
 
