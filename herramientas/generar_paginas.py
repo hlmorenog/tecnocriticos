@@ -175,10 +175,11 @@ def cabeza(titulo, descripcion, tipo="website", ruta="", titulo_social=None, ima
 
 
 def cabecera(activo=""):
-    def a(href, txt, clave):
-        return f'<a href="{href}"{" class=\"on\"" if activo == clave else ""}>{txt}</a>'
+    def a(href, txt, clave, clase=""):
+        clases = " ".join(c for c in (clase, "on" if activo == clave else "") if c)
+        return f'<a href="{href}"{f" class=\"{clases}\"" if clases else ""}>{txt}</a>'
     menu = a("index.html", "Hoy", "hoy") + "".join(a(f"noticias.html?seccion={q}", s, s) for s, q in SEC) \
-        + a("noticias.html", "Todas las noticias", "noticias") + a("multimedia.html", "▶ Videos", "multimedia") + a("infografias.html", "Infografías", "infografias") \
+        + a("noticias.html", "Todas las noticias", "noticias") + a("multimedia.html", "▶ Videos", "multimedia", "menu__mm") + a("infografias.html", "▦ Infografías", "infografias", "menu__inf") \
         + a("hype.html", "Hype-ómetro", "hype") + a("index.html#mesa", "La Mesa", "mesa") + a("columna.html", "La Columna", "columna") + a("index.html#manifiesto", "Manifiesto", "manifiesto")
     # Menú desplegable del celular (y de pantallas angostas, donde el menú horizontal no cabe)
     def m(href, txt, clave=""):
