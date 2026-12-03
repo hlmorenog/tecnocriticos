@@ -924,7 +924,7 @@ def pagina_columna(col=None):
  <aside class="rail">
   <section class="autor-tarjeta" aria-label="Sobre el autor">
    <figure class="autor-tarjeta__foto"><img src="img/autor/helmuhd-retrato.jpg" alt="Helmuhd Moreno, director de Tecnocríticos" width="560" height="700" loading="lazy"></figure>
-   <div class="autor-tarjeta__texto"><span class="autor-tarjeta__lab">✦ Sobre el autor</span><h3>Helmuhd Moreno</h3><span class="autor-tarjeta__usuario">@HELMUHD · Director de Tecnocríticos</span>
+   <div class="autor-tarjeta__texto"><div class="autor-tarjeta__cab"><span class="autor-tarjeta__lab">✦ Sobre el autor</span><h3>Helmuhd Moreno</h3><span class="autor-tarjeta__usuario">@HELMUHD<br>Director de Tecnocríticos</span></div>
    <p>Comunicador social y periodista con más de 20 años de experiencia en agencias, oficinas de prensa y departamentos de mercadeo. MBA, especialista en Alta Gerencia, docente universitario y experto en marketing, comunicación digital, comunicación organizacional y periodismo. Apasionado por la tecnología, las nuevas tendencias del mercado y las redes sociales.</p></div></section>
   <section class="caja" data-quitar="1"><h3>Archivo de columnas</h3><ul class="archivo-col">{archivo}</ul><p>Cada lunes, una nueva.</p></section>
   {bloque_mesa()}{bloque_hype()}{bloque_podcast()}{bloque_explora()}
