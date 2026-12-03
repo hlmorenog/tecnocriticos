@@ -10,6 +10,7 @@ Hay que ejecutarlo cada vez que se publica una edición nueva.
 Las noticias NO se escriben aquí: se cargan solas desde noticias/AAAA-MM-DD.json.
 Aquí se editan los bloques fijos: menú, La Mesa, Hype-ómetro, La Columna, manifiesto y pie.
 """
+import re
 import html as _html
 import json
 from pathlib import Path
@@ -926,7 +927,7 @@ def pagina_columna(col=None):
             + '<div class="barra-progreso" aria-hidden="true"></div>\n'
             + cabecera("columna")
             + f"""<main class="w grid">
- <div class="principal"><article class="art">{cuerpo.replace('<div class="compartir" id="compartir"', TARJETA_AUTOR + '\n<div class="compartir" id="compartir"', 1)}
+ <div class="principal"><article class="art">{re.sub(r'<div class="firma"><img class="avatar[^>]*><div><strong>Helmuhd Moreno</strong>', TARJETA_AUTOR.replace('\\', '\\\\') + '\n<div class="firma"><div>', cuerpo, count=1)}
   <section class="conversa" id="conversa"><h2>Conversación</h2><p>Los comentarios abren muy pronto. Mientras tanto, vota en <a href="index.html#mesa" style="text-decoration:underline">La Mesa</a> de esta semana.</p></section>
  </article></div>
  <aside class="rail">
