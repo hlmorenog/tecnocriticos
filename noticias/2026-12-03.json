@@ -2,6 +2,47 @@
   "fecha": "2026-12-03",
   "noticias": [
     {
+      "id": "2026-12-03-twitch-nombra-a-stephen-gillett-como-nuevo-director-ejecutivo",
+      "seccion": "Videojuegos y series",
+      "titular": "Twitch nombra a Stephen Gillett, presidente de la junta de Discord, como nuevo director",
+      "entradilla": "Un día después del anuncio de salida de Dan Clancy, la plataforma de Amazon elige a un ejecutivo de fuera que promete escuchar antes de cambiar nada.",
+      "lead": "Twitch anunció el 3 de diciembre que Stephen Gillett, presidente de la junta directiva de Discord y director de Verily, empresa de tecnología para la salud, será su nuevo director ejecutivo desde enero, en reemplazo de Dan Clancy.",
+      "cuerpo": [
+        "El nombramiento llegó un día después de que Clancy anunciara que dejaría el cargo tras casi cuatro años. En una carta en el blog de Twitch, Gillett dijo que dejará Verily, donde trabaja desde 2020, y que en el nuevo año saldrá de la junta de Discord, que preside desde hace seis años. Antes trabajó en Best Buy y Starbucks, según Shacknews.",
+        "Gillett se presentó como jugador de toda la vida y exlíder de un clan de World of Warcraft, y dijo que su primera tarea en enero será escuchar a creadores, espectadores y empleados en transmisiones, chats y servidores para luego contar qué encontró. No anunció cambios en pagos, reglas ni funciones.",
+        "En la carta, Gillett señaló que en los primeros ocho meses de 2026 se vieron más de 8.600 millones de horas de videojuegos en Twitch. Llega a una plataforma criticada por los streamers por el uso de su contenido para entrenar inteligencia artificial, según Shacknews."
+      ],
+      "mirada": "Escuchar es buen comienzo, pero los streamers ya dijeron qué molesta: pagos y uso de su contenido para la IA. Falta que Amazon lo permita.",
+      "titular_corto": "Twitch ya tiene nuevo jefe",
+      "por_que_importa": "quien dirija Twitch decide cuánto ganan los creadores y qué se hace con su contenido, incluido su uso para entrenar IA.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "Gillett asume en enero; su reemplazo se conoció apenas un día después de la salida anunciada de Clancy."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-03-twitch-nombra-a-stephen-gillett-como-nuevo-director-ejecutivo.jpg",
+        "alt": "Panel de creadores de contenido en TwitchCon 2018, con logos de Twitch al fondo (imagen ilustrativa)",
+        "autor": "Geralt master",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/155987373@N05/46886929181/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Twitch (carta de Stephen Gillett)",
+          "url": "https://blog.twitch.tv/en/2026/12/03/a-new-chapter-at-twitch/"
+        },
+        {
+          "nombre": "Insider Gaming",
+          "url": "https://insider-gaming.com/twitch-stephen-gillett-new-ceo/"
+        },
+        {
+          "nombre": "Shacknews",
+          "url": "https://www.shacknews.com/article/151541/twitch-ceo-2027-stephen-gillett-discord-chairman"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-deepseek-podra-dejar-de-publicar-en-abierto-sus-modelos-mas-potentes",
       "seccion": "IA y tecnología",
       "titular": "DeepSeek podrá dejar de publicar en abierto sus modelos más potentes por seguridad",
