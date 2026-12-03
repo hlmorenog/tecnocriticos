@@ -745,3 +745,20 @@ button[data-enviar-video]:disabled { opacity: .7; cursor: progress; }
 /* Tabletas pequeñas: el logo crece con el ancho de la pantalla sin desbordar el encabezado */
 @media (min-width: 481px) and (max-width: 860px) { .logo { font-size: clamp(30px, 7vw, 52px); } }
 @media (max-width: 374px) { .logo { font-size: 29px; } }
+/* Foto del autor de La Columna */
+.avatar--foto { object-fit: cover; padding: 0; box-shadow: 0 0 0 2px var(--fondo), 0 0 0 4px var(--acento); }
+.autor-tarjeta { background: var(--tinta); color: #fff; border-radius: 18px; overflow: hidden; margin-bottom: 24px; }
+.autor-tarjeta__foto { position: relative; margin: 0; aspect-ratio: 4 / 5; overflow: hidden; }
+.autor-tarjeta__foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.autor-tarjeta__foto::before { content: ""; position: absolute; inset: 12px; border: 3px solid var(--acento); border-radius: 12px; z-index: 1; pointer-events: none; }
+.autor-tarjeta__texto { padding: 18px 20px 22px; }
+.autor-tarjeta__lab { font: 600 11px var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: #7FD1B0; }
+.autor-tarjeta h3 { font: 900 28px/1.05 var(--f-titular); letter-spacing: -.02em; text-transform: none; margin: 6px 0 4px; color: #fff; }
+.autor-tarjeta__usuario { display: block; font: 500 12px var(--f-mono); color: #b9c4bf; margin-bottom: 12px; }
+.autor-tarjeta p { font: 400 14px/1.55 var(--f-texto); color: #dfe5e2; margin: 0; }
+.autor-col { display: flex; gap: 16px; align-items: center; border-top: 3px solid var(--tinta); padding-top: 18px; margin-top: 30px; }
+.autor-col img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 2px var(--fondo), 0 0 0 4px var(--acento); }
+.autor-col p { margin: 0; font: 400 15px/1.5 var(--f-texto); color: var(--tinta-2); }
+.autor-col strong { font: 700 16px var(--f-titular); color: var(--tinta); }
+.autor-col__usuario { font: 500 12px var(--f-mono); color: var(--acento); margin-left: 4px; }
+.firma > div:not(.firma__acc) { flex: 1 1 200px; min-width: 0; }

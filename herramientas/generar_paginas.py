@@ -45,6 +45,9 @@ MESA_OPCIONES = [("si", "Sí"), ("no", "No"), ("tv", "Tal vez")]
 # Columnas de opinión, de la más reciente a la más antigua. La primera se publica en columna.html;
 # las anteriores quedan en c/<slug>.html. El cuerpo de cada una está en herramientas/columnas/<slug>.html.
 COLUMNAS = [
+    {"slug": "2026-12-03-iphone-duo-dos-mil-dolares-por-un-acto-de-fe", "titulo": "iPhone Duo: dos mil dólares por un acto de fe",
+     "resumen": "El primer plegable de Apple no es un experimento ni un producto terminado. Su mayor logro está en la gente que hizo fila para comprarlo.",
+     "fecha": "2026-12-03", "semana": "Semana 49 · 3 de diciembre"},
     {"slug": "2026-11-23-compraste-una-caja-no-un-videojuego", "titulo": "Compraste una caja, no un videojuego",
      "resumen": "GTA VI llegó a las tiendas con caja, carátula y precio de juego físico. Adentro, lo que hay es un código.",
      "fecha": "2026-11-23", "semana": "Semana 48 · 23 de noviembre"},
@@ -233,7 +236,7 @@ def bloque_mesa():
 
 
 def bloque_columna():
-    return f"""<section class="colum" data-quitar="1"><div class="quien"><span class="avatar">HM</span><div><span class="lab">La Columna</span><div style="font:700 14px var(--f-titular)">Helmuhd Moreno</div></div></div>
+    return f"""<section class="colum" data-quitar="1"><div class="quien"><img class="avatar avatar--foto" src="img/autor/helmuhd-avatar.jpg" alt="Helmuhd Moreno" width="44" height="44" loading="lazy"><div><span class="lab">La Columna</span><div style="font:700 14px var(--f-titular)">Helmuhd Moreno</div></div></div>
   <h4><a href="columna.html">{COLUMNA['titulo']}</a></h4><p>{COLUMNA['resumen']}</p></section>"""
 
 
@@ -919,8 +922,10 @@ def pagina_columna(col=None):
   <section class="conversa" id="conversa"><h2>Conversación</h2><p>Los comentarios abren muy pronto. Mientras tanto, vota en <a href="index.html#mesa" style="text-decoration:underline">La Mesa</a> de esta semana.</p></section>
  </article></div>
  <aside class="rail">
-  <section class="caja"><h3>Sobre el autor</h3><div class="quien" style="display:flex;gap:12px;align-items:center;margin-top:10px"><span class="avatar">HM</span><div><strong style="font:700 15px var(--f-titular)">Helmuhd Moreno</strong><div class="meta">Director de Tecnocríticos</div></div></div>
-   <p>Comunicador social y periodista con más de 20 años de experiencia en agencias, oficinas de prensa y departamentos de mercadeo. MBA, especialista en Alta Gerencia, docente universitario y experto en marketing, comunicación digital, comunicación organizacional y periodismo. Apasionado por la tecnología, las nuevas tendencias del mercado y las redes sociales.</p></section>
+  <section class="autor-tarjeta" aria-label="Sobre el autor">
+   <figure class="autor-tarjeta__foto"><img src="img/autor/helmuhd-retrato.jpg" alt="Helmuhd Moreno, director de Tecnocríticos" width="560" height="700" loading="lazy"></figure>
+   <div class="autor-tarjeta__texto"><span class="autor-tarjeta__lab">✦ Sobre el autor</span><h3>Helmuhd Moreno</h3><span class="autor-tarjeta__usuario">@HELMUHD · Director de Tecnocríticos</span>
+   <p>Comunicador social y periodista con más de 20 años de experiencia en agencias, oficinas de prensa y departamentos de mercadeo. MBA, especialista en Alta Gerencia, docente universitario y experto en marketing, comunicación digital, comunicación organizacional y periodismo. Apasionado por la tecnología, las nuevas tendencias del mercado y las redes sociales.</p></div></section>
   <section class="caja" data-quitar="1"><h3>Archivo de columnas</h3><ul class="archivo-col">{archivo}</ul><p>Cada lunes, una nueva.</p></section>
   {bloque_mesa()}{bloque_hype()}{bloque_podcast()}{bloque_explora()}
  </aside>
