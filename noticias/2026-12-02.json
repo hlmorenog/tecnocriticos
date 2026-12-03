@@ -2,6 +2,47 @@
   "fecha": "2026-12-02",
   "noticias": [
     {
+      "id": "2026-12-02-dan-clancy-deja-la-direccion-de-twitch",
+      "seccion": "Videojuegos y series",
+      "titular": "Dan Clancy deja la dirección de Twitch tras casi cuatro años y sin sucesor nombrado",
+      "entradilla": "Seguirá al frente hasta que llegue su reemplazo y deja una plataforma que buscó rentabilidad con cambios e inteligencia artificial que molestaron a muchos streamers.",
+      "lead": "Dan Clancy anunció el 2 de diciembre que dejará el cargo de director ejecutivo de Twitch, la plataforma de transmisiones en vivo de Amazon, tras siete años en la empresa y casi cuatro al frente; aún no hay sucesor.",
+      "cuerpo": [
+        "En una carta publicada en el blog de Twitch, Clancy explicó que, cuando asumió el cargo, había mucho trabajo por hacer para que la plataforma fuera un negocio sostenible, y que está satisfecho con el avance. Dijo que quiere dedicar tiempo a temas que le importan, como el papel de la tecnología en la sociedad, y transmitir él mismo en la plataforma.",
+        "Seguirá como director ejecutivo hasta que llegue su reemplazo y luego acompañará la transición, sin dar un plazo. Clancy llegó a Twitch en 2019 y asumió la dirección en 2023, tras la salida del cofundador Emmett Shear, según The Verge.",
+        "Según Kotaku, su gestión estuvo marcada por despidos, quejas por el reparto de ingresos con los creadores y la llegada de herramientas de IA. Este año Twitch anunció que usaría el contenido de los streamers para entrenar modelos de IA salvo que ellos se excluyeran, lo que generó rechazo. La plataforma compite por la atención con TikTok y YouTube."
+      ],
+      "mirada": "Clancy se va hablando de un negocio sostenible, pero deja abierta una pregunta: cuánto de esa sostenibilidad pagaron los streamers con su contenido.",
+      "titular_corto": "Twitch se queda sin jefe",
+      "por_que_importa": "el cambio de mando en Twitch puede redefinir cómo se reparten los ingresos y cómo se usa la IA con el contenido de los creadores.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "Clancy llevaba siete años en Twitch y casi cuatro como director ejecutivo."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-02-dan-clancy-deja-la-direccion-de-twitch.jpg",
+        "alt": "Torneo de esports en Camp Mabry, Texas, en la gira camino a TwitchCon de 2019, con el logo de Twitch al fondo (imagen ilustrativa)",
+        "autor": "U.S. Army (Family and MWR)",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/familymwr/47807944871/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Twitch (carta de Dan Clancy)",
+          "url": "https://blog.twitch.tv/en/2026/12/02/thank-you-twitch/"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down"
+        },
+        {
+          "nombre": "Kotaku",
+          "url": "https://kotaku.com/dan-clancy-steps-down-as-twitch-ceo-2001002686"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-ee-uu-dice-que-empresas-de-ia-revelaron-hallazgos-que-afectan-el-cifrado",
       "seccion": "IA y tecnología",
       "titular": "EE. UU. dice que empresas de IA le revelaron hallazgos que afectan parte del cifrado",
