@@ -756,7 +756,18 @@ button[data-enviar-video]:disabled { opacity: .7; cursor: progress; }
 .autor-tarjeta h3 { font: 900 30px/1.05 var(--f-titular); letter-spacing: -.02em; text-transform: none; margin: 8px 0 6px; color: #fff; }
 .autor-tarjeta__usuario { display: block; font: 500 12px/1.4 var(--f-mono); color: #b9c4bf; margin-bottom: 14px; }
 .autor-tarjeta p { font: 400 16px/1.55 var(--f-texto); color: #dfe5e2; margin: 0; }
-@media (max-width: 600px) { .autor-tarjeta { grid-template-columns: 124px minmax(0, 1fr); } .autor-tarjeta__foto { aspect-ratio: auto; height: 100%; } .autor-tarjeta__foto::before { inset: 7px; border-width: 2px; border-radius: 9px; } .autor-tarjeta__texto { padding: 16px 16px 16px; } .autor-tarjeta h3 { font-size: 22px; } .autor-tarjeta__usuario { font-size: 11px; margin-bottom: 10px; } .autor-tarjeta p { font-size: 14px; line-height: 1.45; } }
+@media (max-width: 600px) {
+  .autor-tarjeta { grid-template-columns: 88px minmax(0, 1fr); gap: 0 14px; padding: 14px; align-items: center; border-radius: 16px; }
+  .autor-tarjeta__foto { grid-column: 1; grid-row: 1 / span 3; aspect-ratio: 4 / 5; height: auto; border-radius: 10px; }
+  .autor-tarjeta__foto img { object-position: 30% 35%; }
+  .autor-tarjeta__foto::before { inset: 5px; border-width: 2px; border-radius: 7px; }
+  .autor-tarjeta__texto { display: contents; }
+  .autor-tarjeta__lab, .autor-tarjeta h3, .autor-tarjeta__usuario { grid-column: 2; }
+  .autor-tarjeta__lab { font-size: 10px; align-self: end; }
+  .autor-tarjeta h3 { font-size: 20px; margin: 4px 0 2px; }
+  .autor-tarjeta__usuario { font-size: 10.5px; margin: 0; align-self: start; }
+  .autor-tarjeta p { grid-column: 1 / -1; font-size: 14px; line-height: 1.45; margin-top: 12px; }
+}
 .autor-col { display: flex; gap: 16px; align-items: center; border-top: 3px solid var(--tinta); padding-top: 18px; margin-top: 30px; }
 .autor-col img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 2px var(--fondo), 0 0 0 4px var(--acento); }
 .autor-col p { margin: 0; font: 400 15px/1.5 var(--f-texto); color: var(--tinta-2); }
