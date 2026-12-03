@@ -185,7 +185,7 @@ MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto
 
 
 def fecha_portada():
-    """Fecha larga en el encabezado de la portada. main.js la pone al día con la hora de Colombia."""
+    """Fecha larga en el encabezado de todas las páginas. main.js la pone al día con la hora de Colombia."""
     from datetime import timedelta
     hoy = datetime.now(timezone.utc) - timedelta(hours=5)
     f = f"{DIAS[hoy.weekday()].capitalize()}, {hoy.day} de {MESES[hoy.month - 1]} de {hoy.year}"
@@ -209,7 +209,7 @@ def cabecera(activo=""):
     return f"""<header class="cab"><div class="w">
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil" data-menu-btn><span class="menu-btn__icono" aria-hidden="true"></span><span class="sr-only">Abrir el menú</span></button>
   <a class="logo" href="index.html" aria-label="Tecnocríticos, inicio">{SIMBOLO}tecnocríticos</a>
-{fecha_portada() if activo == "hoy" else ""}  <a class="buscar-btn" href="archivo.html" aria-label="Buscar en el archivo"{' aria-current="page"' if activo == "archivo" else ""}><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 16l5.5 5.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>
+{fecha_portada()}  <a class="buscar-btn" href="archivo.html" aria-label="Buscar en el archivo"{' aria-current="page"' if activo == "archivo" else ""}><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 16l5.5 5.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>
   <a class="cta" href="index.html#boletin"><svg class="cta__icono" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3.5 7l8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span class="cta__txt">Boletín<span class="cta__extra"> gratis</span></span></a>
 </div>
 <div class="cab__nav"><div class="w"><nav class="menu" aria-label="Secciones">{menu}</nav></div></div>
