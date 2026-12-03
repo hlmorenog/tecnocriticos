@@ -1,0 +1,265 @@
+{
+  "fecha": "2026-12-03",
+  "noticias": [
+    {
+      "id": "2026-12-03-jensen-huang-admite-ante-el-senado-contrabando-de-chips-de-nvidia",
+      "seccion": "IA y tecnología",
+      "titular": "Jensen Huang admite ante el Senado que hay contrabando de computadores con chips de Nvidia",
+      "entradilla": "En su primera declaración pública sobre el escándalo, el jefe de Nvidia negó haber engañado al país, mientras senadores de ambos partidos cuestionaron su versión.",
+      "lead": "Jensen Huang, director ejecutivo de Nvidia, reconoció el 3 de diciembre ante el Comité Bancario del Senado de EE. UU. que se están contrabandeando computadores con chips de la empresa, aunque sostuvo que no cree que Megaspeed los desviara a China.",
+      "cuerpo": [
+        "Fue su primera declaración pública desde el escándalo por su relación con Alice Huang, exdirectiva de Megaspeed, a quien funcionarios de EE. UU. señalan como espía de China. Huang dijo que la relación duró de finales de 2024 a finales de 2025 o comienzos de 2026, admitió errores en su vida personal y repitió que nunca le dio información sensible. Ante el republicano John Kennedy, reconoció que debió ser más cuidadoso.",
+        "La demócrata Elizabeth Warren lo acusó de seguir una estrategia deliberada para engañar al público mientras vendía chips a empresas pantalla de China, algo que Huang negó. Warren dijo que el comité examinará si sus actos cruzan la línea hacia una conducta delictiva; por ahora no hay cargos en su contra. El presidente del comité, el republicano Tim Scott, pidió a Nvidia conservar sus documentos desde 2023.",
+        "Huang contó que el presidente Donald Trump lo llamó dos veces y que el vicepresidente JD Vance ofreció a la junta de Nvidia garantías de que su regreso como director no era un riesgo para la seguridad nacional. Dijo que Trump no le pidió nada a cambio."
+      ],
+      "mirada": "Huang admite el contrabando pero no al culpable: mientras Nvidia investiga a sus propios clientes, la pregunta es quién vigila al que más gana.",
+      "titular_corto": "Huang admite el contrabando",
+      "por_que_importa": "de esta investigación pueden salir reglas más duras sobre a quién vende chips de IA la empresa que domina ese mercado.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Warren dijo que el Senado examinará si hubo conducta delictiva; por ahora no hay cargos contra Huang."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-03-jensen-huang-admite-ante-el-senado-contrabando-de-chips-de-nvidia.jpg",
+        "alt": "Edificio Dirksen del Senado de EE. UU., en Washington, donde sesiona el Comité Bancario (imagen ilustrativa)",
+        "autor": "Ajay Suresh",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/ajay_suresh/53831703501/"
+      },
+      "fuentes": [
+        {
+          "nombre": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+        },
+        {
+          "nombre": "ABC7 (ABC News)",
+          "url": "https://abc7news.com/live-updates/nvidia-ceo-jensen-huang-public-testimony-senate-banking-committee/20111461/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-la-ue-concluye-de-forma-preliminar-que-meta-no-frena-los-anuncios-de-estafa",
+      "seccion": "IA y tecnología",
+      "titular": "La UE concluye de forma preliminar que Meta no frena los anuncios de estafa en sus redes",
+      "entradilla": "Bruselas dice que millones de anuncios fraudulentos, muchos con figuras públicas suplantadas con IA, llegaron a Facebook e Instagram; Meta puede defenderse antes de una posible multa.",
+      "lead": "La Comisión Europea concluyó de forma preliminar el 3 de diciembre que Meta incumple la Ley de Servicios Digitales por no proteger a los usuarios de Facebook e Instagram de anuncios de estafa, que según Bruselas sumaron miles de millones de visualizaciones.",
+      "cuerpo": [
+        "Según la Comisión, Meta evaluó mal el riesgo y no analizó tácticas repetidas de los estafadores, como anuncios con contenido creado o manipulado con IA que suplanta a figuras públicas y sugiere falsamente que ganaron dinero con inversiones. Quien hace clic suele llegar a una página fraudulenta donde le piden datos de pago. Bruselas también dice que Meta no detectó las cuentas falsas creadas para publicar estos anuncios en masa ni dio a los usuarios herramientas adecuadas para denunciarlos.",
+        "Son conclusiones preliminares, no una sanción: Meta puede revisar el expediente y responder por escrito, y también ofrecer compromisos. Si la Comisión las confirma, puede adoptar una decisión de incumplimiento con una multa de hasta el 6 % de la facturación mundial anual de la empresa. La Comisión sugirió medidas como verificar a los anunciantes, facilitar las denuncias y compartir señales de fraude con los bancos.",
+        "Meta rechazó las conclusiones y dijo que desde el año pasado cerró 16 millones de cuentas ligadas a centros de estafa y retiró 159 millones de anuncios, según Bloomberg, citado por Quartz. El caso hace parte de un proceso que Bruselas abrió en abril de 2024."
+      ],
+      "mirada": "Meta cobra por cada anuncio que muestra, incluidos los fraudulentos: mientras eso no cambie, frenar las estafas siempre competirá con su propio negocio.",
+      "titular_corto": "La UE acusa a Meta por estafas",
+      "por_que_importa": "los anuncios de estafa con famosos falsos hechos con IA también circulan en Colombia, y la presión europea puede cambiar las reglas para todos.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Son conclusiones preliminares: la multa, de hasta el 6 % de la facturación mundial, solo llegaría si se confirman."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-03-la-ue-concluye-de-forma-preliminar-que-meta-no-frena-los-anuncios-de-estafa.jpg",
+        "alt": "Entrada del edificio Berlaymont, sede de la Comisión Europea en Bruselas",
+        "autor": "LIBER Europe",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/libereurope/30917368944/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Comisión Europea (comunicado oficial)",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+        },
+        {
+          "nombre": "Quartz",
+          "url": "https://qz.com/eu-meta-ai-scam-ads-facebook-instagram-120326"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-el-bitcoin-cae-tras-las-alertas-de-ee-uu-y-big-tech-sobre-el-cifrado",
+      "seccion": "IA y tecnología",
+      "titular": "El bitcoin cae más de 6 % tras la alerta de EE. UU. y las tecnológicas sobre el cifrado",
+      "entradilla": "Ni la NSA ni las empresas mencionaron las criptomonedas, pero el mercado leyó el aviso como una amenaza directa a las firmas digitales que las protegen.",
+      "lead": "El bitcoin cayó más de 6 % en 24 horas y quedó cerca de su nivel más bajo en dos años el 3 de diciembre, después de que la NSA y ocho grandes tecnológicas pidieran acelerar el paso a la criptografía poscuántica.",
+      "cuerpo": [
+        "Según Bitbo, la criptomoneda bajó 6,26 % hasta unos 56.170 dólares a las 7:45 GMT, cerca del mínimo de 55.251 dólares que tocó en noviembre. CryptoSlate reportó, con sus propios datos, que llegó a caer por debajo de 53.000 dólares y que se liquidaron más de 1.760 millones de dólares en apuestas apalancadas en 24 horas, según la firma CoinGlass. El ether y otras monedas también bajaron.",
+        "La caída siguió a la declaración del 2 de diciembre en la que la NSA, la agencia de ciberseguridad CISA y la Oficina del Director Nacional de Ciberseguridad dijeron que empresas de IA les revelaron hallazgos que afectan parte del cifrado en uso, aunque sin amenaza inmediata ni generalizada. Ese mismo día, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firmaron un comunicado conjunto en apoyo de esa guía. El bitcoin protege las transacciones con firmas basadas en curvas elípticas, el tipo de criptografía que preocupa a los expertos.",
+        "Ninguno de los comunicados nombró al bitcoin y nadie ha mostrado un ataque práctico contra su cifrado, señaló Bitbo. El mercado ya venía débil: los fondos cotizados de bitcoin en EE. UU. sumaban diez sesiones seguidas de retiros y crecían las apuestas a una subida de tasas de la Reserva Federal.",
+        "Nota de transparencia: Anthropic, una de las empresas firmantes, desarrolla Claude, el asistente de IA con el que trabaja la redacción de Tecnocríticos."
+      ],
+      "mirada": "Un aviso sin detalles bastó para borrar miles de millones: el mercado cripto castiga la incertidumbre mientras nadie explica qué se descubrió.",
+      "titular_corto": "El bitcoin cae por el cifrado",
+      "por_que_importa": "el bitcoin depende de un tipo de cifrado que los expertos ya ponen en duda, y migrarlo no es tan rápido como cambiar el de un banco.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "Más de 1.760 millones de dólares en apuestas apalancadas se liquidaron en 24 horas, según CoinGlass."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-03-el-bitcoin-cae-tras-las-alertas-de-ee-uu-y-big-tech-sobre-el-cifrado.jpg",
+        "alt": "Una mano sostiene una moneda física con el símbolo de bitcoin (imagen ilustrativa)",
+        "autor": "Jon Russell",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/jonrussell/27795396771/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Bitbo",
+          "url": "https://bitbo.io/news/bitcoin-drops-nsa-quantum-warning/"
+        },
+        {
+          "nombre": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/"
+        },
+        {
+          "nombre": "Comunicado conjunto de las tecnológicas (Anthropic)",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-instagram-sacara-de-recomendaciones-el-contenido-realista-de-ia-sin-etiqueta",
+      "seccion": "IA y tecnología",
+      "titular": "Instagram sacará de recomendaciones el contenido realista de IA que no tenga etiqueta",
+      "entradilla": "Ahora también las fotos realistas creadas con IA deben llevar etiqueta, y quien no la ponga pierde alcance, aunque Meta admite que su detección falla.",
+      "lead": "Meta anunció el 2 de diciembre que el contenido realista hecho con inteligencia artificial que no lleve etiqueta dejará de aparecer en las recomendaciones de Instagram, y que la obligación de etiquetar se amplía a las imágenes fotorrealistas.",
+      "cuerpo": [
+        "Hasta ahora, Instagram exigía etiquetar solo los videos fotorrealistas y los audios que suenan reales creados con IA. Desde el 2 de diciembre también deben llevarla las imágenes que alguien podría confundir con una foto real. Las ediciones menores y el contenido claramente estilizado, como dibujos animados, quedan por fuera.",
+        "Si los sistemas de Meta detectan contenido de este tipo sin etiqueta, el creador recibirá un aviso de que su alcance quedó limitado; puede añadir la etiqueta o pedir una revisión. Quien reincida puede ver todo su perfil fuera de las recomendaciones. La aplicación también avisará antes de publicar si detecta señales de IA en una foto o un video.",
+        "Meta reconoce que su tecnología puede equivocarse y dejar pasar contenido que debería estar etiquetado. Según The Verge, la detección depende de señales estándar como C2PA e IPTC, e Instagram hoy falla tanto al etiquetar como al marcar por error publicaciones que no usaron IA. En Facebook, las páginas con una persona generada por IA y sin etiqueta también podrán perder alcance."
+      ],
+      "mirada": "La regla es buena, pero descansa en un detector que Meta misma admite que falla: el peso de probar la inocencia queda en el creador.",
+      "titular_corto": "Instagram castiga la IA sin etiqueta",
+      "por_que_importa": "las imágenes falsas hechas con IA son cada vez más difíciles de distinguir de las reales, y las recomendaciones deciden qué ve la mayoría.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Meta admite que su tecnología puede equivocarse y dejar pasar contenido que debería estar etiquetado."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-03-instagram-sacara-de-recomendaciones-el-contenido-realista-de-ia-sin-etiqueta.jpg",
+        "alt": "Celular con la pantalla de inicio de Instagram sobre un cuaderno (imagen ilustrativa)",
+        "autor": "freestocks.org",
+        "licencia": "CC0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/freestocks/24309657241/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Instagram (anuncio oficial)",
+          "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-mintic-y-la-oea-firman-acuerdo-de-conectividad-para-telemedicina-rural",
+      "seccion": "Colombia",
+      "titular": "MinTIC y la OEA firman un acuerdo para llevar telemedicina a zonas rurales e indígenas",
+      "entradilla": "El memorando busca fortalecer redes comunitarias de internet para acercar la salud a quienes siguen desconectados, pero por ahora no trae dinero ni proyectos definidos.",
+      "lead": "El Ministerio TIC y la Organización de los Estados Americanos, a través de la Comisión Interamericana de Telecomunicaciones, firmaron un memorando de entendimiento de cuatro años para impulsar la telemedicina con redes comunitarias en zonas rurales e indígenas, informó el ministerio el 2 de diciembre.",
+      "cuerpo": [
+        "El acuerdo lo firmaron la ministra TIC, Alexandra Falla Zerrate, y el secretario ejecutivo de la Citel, Oscar G. León Suárez. La cooperación incluye acompañamiento técnico para desplegar, operar y sostener redes comunitarias en las zonas que priorice el ministerio, y formación para que las comunidades usen herramientas como la telemedicina.",
+        "En los proyectos de telemedicina, el MinTIC pondrá la parte tecnológica y la conectividad, y los componentes de salud se trabajarán con las autoridades del sector. Las partes crearán un grupo de trabajo para formular proyectos según las necesidades de las poblaciones priorizadas.",
+        "El documento aclara que la firma del memorando no compromete por sí sola recursos financieros: los proyectos concretos, con sus objetivos, responsables, recursos y cronogramas, se definirán después en acuerdos complementarios."
+      ],
+      "mirada": "Un memorando sin recursos ni metas es una intención, no un servicio: las comunidades desconectadas necesitan fechas y presupuesto, no otra firma.",
+      "titular_corto": "Telemedicina rural con la OEA",
+      "por_que_importa": "en las zonas rurales e indígenas sin internet, la telemedicina puede ser la única forma de ver a un especialista, pero depende de que la red exista.",
+      "dato": {
+        "etiqueta": "Lo que no se dice",
+        "texto": "La firma no compromete por sí sola recursos financieros, según el propio MinTIC."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-03-mintic-y-la-oea-firman-acuerdo-de-conectividad-para-telemedicina-rural.jpg",
+        "alt": "Una profesional de la salud atiende una consulta por videollamada desde un consultorio (imagen ilustrativa)",
+        "autor": "U.S. Department of Agriculture",
+        "licencia": "Dominio público",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/usdagov/44259432045/"
+      },
+      "fuentes": [
+        {
+          "nombre": "MinTIC (comunicado oficial)",
+          "url": "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/442707:MinTIC-y-la-OEA-a-traves-de-Citel-se-unen-para-que-la-conectividad-abra-camino-a-la-telemedicina-en-zonas-rurales-e-indigenas"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-google-lanza-gemini-4-live-y-un-traductor-en-vivo-mas-rapido",
+      "seccion": "IA y tecnología",
+      "titular": "Google lanza Gemini 4 Live, una voz de IA tres veces más rápida, y un traductor en vivo",
+      "entradilla": "El nuevo modelo responde en menos de medio segundo y llega con una función que permite replicar voces, justo antes del lanzamiento de las gafas de Google.",
+      "lead": "Google presentó el 2 de diciembre Gemini 4 Live, su modelo de voz para conversar en tiempo real, que según la empresa responde más de tres veces más rápido que el anterior, y Gemini 4 Live Translate, para traducción simultánea en más de 70 idiomas.",
+      "cuerpo": [
+        "Según Google, Gemini 4 Live empieza a responder en 0,39 segundos, frente a más de un segundo de la generación anterior, y permite ajustar cuánto razona según la dificultad de la tarea. Para desarrolladores añade una función de video proactivo, que analiza la cámara o la pantalla y avisa cuando algo cambia, y la réplica de voces personalizadas. Ya está en la aplicación de Gemini y llega a la Búsqueda.",
+        "Gemini 4 Live Translate reduce casi a la mitad la espera antes de que empiece la traducción, de más de tres segundos a menos de dos, y se está incorporando en el Traductor de Google y en Google Meet. Las cifras de velocidad y precisión vienen de pruebas de la propia empresa.",
+        "Según The Verge, el lanzamiento llega antes de que Google presente el 10 de diciembre sus gafas inteligentes, que usarán Gemini para describir lo que ve quien las lleva, dar direcciones y traducir conversaciones."
+      ],
+      "mirada": "Más velocidad suena bien, pero replicar voces a pedido de desarrolladores abre la puerta a suplantaciones que Google no explica cómo frenará.",
+      "titular_corto": "Gemini habla más rápido",
+      "por_que_importa": "la traducción simultánea y los asistentes de voz rápidos pueden cambiar cómo hablamos con personas de otros idiomas y con las máquinas.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "Google dice que su nueva voz de IA responde en 0,39 segundos, frente a más de un segundo antes."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-03-google-lanza-gemini-4-live-y-un-traductor-en-vivo-mas-rapido.jpg",
+        "alt": "Letrero de la sede de Google en Mountain View, California (imagen ilustrativa)",
+        "autor": "dahlstroms",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/dahlstroms/4136749312/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Google (anuncio oficial)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-xbox-acaba-con-los-logros-duplicados-y-abre-pruebas-a-10000-jugadores",
+      "seccion": "Videojuegos y series",
+      "titular": "Xbox acaba con los logros duplicados y abre pruebas de juegos a 10.000 jugadores",
+      "entradilla": "Los cambios apuntan a los desarrolladores pequeños y a frenar los juegos que se publican varias veces solo para regalar puntos.",
+      "lead": "Xbox anunció el 2 de diciembre que dejará de permitir logros duplicados para un mismo juego en distintas plataformas y que los estudios podrán abrir pruebas privadas a hasta 10.000 jugadores de PC y consola sin pasar la certificación completa.",
+      "cuerpo": [
+        "En una publicación de Xbox Wire, la plataforma explicó que actualiza sus políticas de tienda, logros y Gamerscore para que los logros reflejen de verdad lo que hizo cada jugador, empezando por acabar con los duplicados de una misma experiencia en varias plataformas. Según The Verge, algunos juegos se publicaban en versiones separadas para Xbox One, Xbox Series X|S y PC, cada una con sus propios logros, lo que permitía sumarlos varias veces.",
+        "Para los estudios, Xbox eliminó el paso de aprobación previa del concepto del juego, que podía tomar hasta 14 días hábiles, y permitirá usar una consola comprada en tienda como kit de desarrollo. Desde el 4 de diciembre, los desarrolladores podrán repartir códigos de prueba de un solo uso para enviar sus juegos a la prensa y a creadores de contenido.",
+        "La compañía también habilitó en Xbox la tecnología de escalado de imagen FSR 4.1.2 de AMD, que mejora la nitidez usando menos potencia gráfica."
+      ],
+      "mirada": "Cerrar el atajo de los logros duplicados protege a los jugadores, pero llega tarde: Xbox dejó crecer por años los juegos hechos para inflar puntos.",
+      "titular_corto": "Xbox limpia sus logros",
+      "por_que_importa": "facilitar la llegada de estudios pequeños puede ampliar el catálogo de Xbox en un momento en que busca más juegos para su plataforma.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "Quitar la aprobación previa del concepto ahorra a los estudios hasta 14 días hábiles, según Xbox."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-03-xbox-acaba-con-los-logros-duplicados-y-abre-pruebas-a-10000-jugadores.jpg",
+        "alt": "Primer plano de un control blanco de Xbox Series X|S",
+        "autor": "Evie Viau",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/191997598@N06/52157775930/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Xbox Wire (anuncio oficial)",
+          "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review"
+        }
+      ]
+    }
+  ]
+}
