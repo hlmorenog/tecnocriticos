@@ -2,6 +2,43 @@
   "fecha": "2026-12-02",
   "noticias": [
     {
+      "id": "2026-12-02-el-abogado-de-nvidia-contradijo-a-jensen-huang-segun-legisladores",
+      "seccion": "IA y tecnología",
+      "titular": "El abogado de Nvidia contradijo a Jensen Huang ante el Congreso, según legisladores",
+      "entradilla": "Tim Teter respondió preguntas que Huang dijo no recordar, y los congresistas salieron con dudas serias sobre los controles de Nvidia para que sus chips no lleguen a China.",
+      "lead": "Tim Teter, abogado general de Nvidia, contradijo en varios puntos la versión que dio un día antes el director ejecutivo Jensen Huang, dijeron el 2 de diciembre los congresistas que lo interrogaron a puerta cerrada en la Cámara de Representantes de EE. UU.",
+      "cuerpo": [
+        "El presidente del Comité de Asuntos Exteriores, el republicano Brian Mast, dijo que Teter respondió con franqueza casi las mismas preguntas ante las que Huang había dicho que no sabía o no recordaba. Aun así, calificó de poco rigurosos los controles de Nvidia para conocer a sus clientes: a su juicio, sirven para una empresa de chips para videojuegos, no para una cuyos productos pesan en la seguridad nacional.",
+        "El demócrata Gregory Meeks dijo que Teter contó que Alice Huang pidió a Jensen Huang un empleo en Nvidia durante el viaje del ejecutivo a China con el presidente Donald Trump, en noviembre, algo que Huang no mencionó. Alice Huang, exejecutiva de la empresa Megaspeed, es señalada por agencias de inteligencia de EE. UU. como un activo de China; no es pariente de Jensen Huang. Según los legisladores, Teter no sabía de la relación extramatrimonial entre ambos.",
+        "El republicano John Moolenaar pidió conciliar las dos versiones sobre Megaspeed, con sede en Singapur y acusada de desviar ilegalmente chips de Nvidia a China, lo que niega: Huang dijo no saber de ningún desvío, pero la empresa lleva años en una lista interna de clientes vetados por decisión de Teter. Nvidia dijo que el testimonio de Teter complementa el de Huang, que declarará en público el 3 de diciembre ante el Comité Bancario del Senado."
+      ],
+      "mirada": "Que el abogado supiera lo que el jefe dijo no recordar no exculpa a Nvidia: confirma que la información existía dentro de la empresa.",
+      "titular_corto": "El abogado contradice a Huang",
+      "por_que_importa": "de lo que concluya el Congreso pueden salir nuevas reglas sobre a quién vende chips de IA una de las empresas más valiosas del mundo.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "Huang respondió más de 11 horas de preguntas a puerta cerrada el 1 de diciembre; Teter, un día entero el 2 de diciembre."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-02-el-abogado-de-nvidia-contradijo-a-jensen-huang-segun-legisladores.jpg",
+        "alt": "Edificio Rayburn de la Cámara de Representantes, en Washington, donde funciona el Comité de Asuntos Exteriores (imagen ilustrativa)",
+        "autor": "Greg Palmer",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/gregpalmer/340067103/"
+      },
+      "fuentes": [
+        {
+          "nombre": "NBC News",
+          "url": "https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374"
+        },
+        {
+          "nombre": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-dan-clancy-deja-la-direccion-de-twitch",
       "seccion": "Videojuegos y series",
       "titular": "Dan Clancy deja la dirección de Twitch tras casi cuatro años y sin sucesor nombrado",

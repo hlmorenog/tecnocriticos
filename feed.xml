@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>El abogado de Nvidia contradijo a Jensen Huang ante el Congreso, según legisladores</title>
+   <link>https://tecnocriticos.com/n/2026-12-02-el-abogado-de-nvidia-contradijo-a-jensen-huang-segun-legisladores.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-el-abogado-de-nvidia-contradijo-a-jensen-huang-segun-legisladores.html</guid>
+   <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Tim Teter respondió preguntas que Huang dijo no recordar, y los congresistas salieron con dudas serias sobre los controles de Nvidia para que sus chips no lleguen a China. Por qué importa: de lo que concluya el Congreso pueden salir nuevas reglas sobre a quién vende chips de IA una de las empresas más valiosas del mundo.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-el-abogado-de-nvidia-contradijo-a-jensen-huang-segun-legisladores.jpg" length="132685" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Dan Clancy deja la dirección de Twitch tras casi cuatro años y sin sucesor nombrado</title>
    <link>https://tecnocriticos.com/n/2026-12-02-dan-clancy-deja-la-direccion-de-twitch.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-dan-clancy-deja-la-direccion-de-twitch.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Fri, 27 Nov 2026 06:00:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>La falla del correo y de Teams fue, según la propia empresa, la que más ha afectado a sus clientes en la historia de Exchange Online. Por qué importa: millones de empresas y gobiernos dependen del correo y las herramientas de Microsoft, y la caída mostró lo frágil que es esa dependencia.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-27-microsoft-codigo-rojo-tras-caida-de-microsoft-365.jpg" length="114251" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Trabajadores de Rockstar en Reino Unido rechazan que la empresa reconozca su sindicato</title>
-   <link>https://tecnocriticos.com/n/2026-11-27-trabajadores-de-rockstar-rechazan-reconocer-sindicato.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-27-trabajadores-de-rockstar-rechazan-reconocer-sindicato.html</guid>
-   <pubDate>Fri, 27 Nov 2026 06:00:00 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>La votación coincidió con el lanzamiento de GTA VI, y no resuelve la demanda por los despidos de 2025. Por qué importa: el estudio del juego más vendido del momento define cómo negocia con sus trabajadores, en una industria marcada por los despidos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-27-trabajadores-de-rockstar-rechazan-reconocer-sindicato.jpg" length="132715" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
