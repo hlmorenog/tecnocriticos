@@ -178,14 +178,14 @@ def cabecera(activo=""):
     def a(href, txt, clave):
         return f'<a href="{href}"{" class=\"on\"" if activo == clave else ""}>{txt}</a>'
     menu = a("index.html", "Hoy", "hoy") + "".join(a(f"noticias.html?seccion={q}", s, s) for s, q in SEC) \
-        + a("noticias.html", "Todas las noticias", "noticias") + a("multimedia.html", "▶ Videos", "multimedia") + a("infografias.html", "Infografías", "infografias") + a("columna.html", "La Columna", "columna")
-    chips = "".join(f'<a href="noticias.html?seccion={q}">{s}</a>' for s, q in SEC)
+        + a("noticias.html", "Todas las noticias", "noticias") + a("multimedia.html", "▶ Videos", "multimedia") + a("infografias.html", "Infografías", "infografias") \
+        + a("hype.html", "Hype-ómetro", "hype") + a("index.html#mesa", "La Mesa", "mesa") + a("columna.html", "La Columna", "columna") + a("index.html#manifiesto", "Manifiesto", "manifiesto")
     # Menú desplegable del celular (y de pantallas angostas, donde el menú horizontal no cabe)
     def m(href, txt, clave=""):
         return f'<a href="{href}"{" aria-current=\"page\"" if clave and activo == clave else ""}>{txt}</a>'
     movil = (m("index.html", "Hoy", "hoy") + m("multimedia.html", "▶ Videos", "multimedia") + m("infografias.html", "▦ Infografías", "infografias") + "".join(m(f"noticias.html?seccion={q}", s, s) for s, q in SEC)
              + m("noticias.html", "Todas las noticias", "noticias") + m("archivo.html", "🔎 Archivo y buscador", "archivo") + m("columna.html", "La Columna", "columna"))
-    movil2 = (m("hype.html", "⚡ Hype-ómetro") + m("index.html#mesa", "🗳 La Mesa")
+    movil2 = (m("hype.html", "⚡ Hype-ómetro") + m("index.html#mesa", "🗳 La Mesa") + m("index.html#manifiesto", "Manifiesto")
               + m("quienes-somos.html", "Quiénes somos") + m("rss.html", "RSS"))
     return f"""<header class="cab"><div class="w">
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil" data-menu-btn><span class="menu-btn__icono" aria-hidden="true"></span><span class="sr-only">Abrir el menú</span></button>
@@ -199,7 +199,6 @@ def cabecera(activo=""):
   <span class="menu-movil__lab">Más</span>{movil2}
   <a class="menu-movil__cta" href="index.html#boletin">Suscríbete al Boletín Tecnocríticos</a>
 </div></nav></header>
-<nav class="fijas" aria-label="Accesos"><div class="w"><b>Secciones fijas</b><a class="fijas__mm" href="multimedia.html">▶ Videos</a><a class="fijas__inf" href="infografias.html">▦ Infografías</a><a href="hype.html">⚡ Hype-ómetro</a><a href="index.html#mesa">🗳 La Mesa</a><a href="columna.html">✦ La Columna</a><a href="index.html#manifiesto">Manifiesto</a>{chips}</div></nav>
 """
 
 
