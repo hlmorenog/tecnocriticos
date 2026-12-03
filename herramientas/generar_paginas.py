@@ -905,7 +905,7 @@ def pagina_noticia():
 # Tarjeta del autor al final de cada columna: retrato con marco verde interior y biografía.
 TARJETA_AUTOR = """<section class="autor-tarjeta" aria-label="Sobre el autor">
  <figure class="autor-tarjeta__foto"><img src="img/autor/helmuhd-retrato.jpg" alt="Helmuhd Moreno, director de Tecnocríticos" width="560" height="700" loading="lazy"></figure>
- <div class="autor-tarjeta__texto"><span class="autor-tarjeta__lab">✦ Sobre el autor</span><h3>Helmuhd Moreno</h3><span class="autor-tarjeta__usuario">@HELMUHD · Director de Tecnocríticos</span>
+ <div class="autor-tarjeta__texto"><span class="autor-tarjeta__lab">✦ Sobre el autor</span><h3>Helmuhd Moreno</h3><span class="autor-tarjeta__usuario">Director de Tecnocríticos</span>
  <p>Comunicador social y MBA, consultor en comunicación estratégica, transformación digital e inteligencia artificial aplicada.</p></div>
 </section>"""
 
