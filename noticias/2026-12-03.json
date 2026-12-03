@@ -2,6 +2,43 @@
   "fecha": "2026-12-03",
   "noticias": [
     {
+      "id": "2026-12-03-deepseek-podra-dejar-de-publicar-en-abierto-sus-modelos-mas-potentes",
+      "seccion": "IA y tecnología",
+      "titular": "DeepSeek podrá dejar de publicar en abierto sus modelos más potentes por seguridad",
+      "entradilla": "La empresa china que popularizó la IA de pesos abiertos dice que sigue comprometida con ese modelo, pero se reserva frenar los lanzamientos que considere demasiado peligrosos.",
+      "lead": "DeepSeek publicó una política según la cual no liberará los pesos de un modelo en la frontera de capacidad en áreas como los ciberataques, salvo que su análisis interno documente un margen de seguridad, informó Quartz el 3 de diciembre.",
+      "cuerpo": [
+        "La política, fechada en diciembre de 2026, ordena los riesgos en cuatro áreas: operaciones cibernéticas ofensivas, peligros químicos o biológicos, manipulación dañina y posible pérdida de control. Cada modelo candidato se compara con otros: si está por debajo del modelo abierto más potente, puede publicarse; si lo iguala o lo supera, necesita un análisis de líneas rojas, medidas de mitigación y la aprobación del comité de ética de la empresa.",
+        "Para los modelos en la frontera, no basta con que no se crucen las líneas rojas: debe quedar documentado un colchón entre el riesgo estimado y ese límite. Si DeepSeek juzga el riesgo inaceptable, puede añadir medidas y repetir el proceso, suspender el lanzamiento, publicar otra versión o quitar las capacidades peligrosas.",
+        "La empresa explica que evalúa los modelos con las protecciones de su servicio desactivadas, porque esas protecciones no viajan con los pesos publicados, y que revisará la política al menos una vez al año. Según Bloomberg, citado por Quartz, Alibaba y Tencent ya recortaron la capacidad de ciberataque de sus modelos más recientes antes de publicarlos."
+      ],
+      "mirada": "Que el líder de la IA abierta ponga frenos confirma el riesgo, pero el margen de seguridad lo calcula y lo guarda la propia empresa.",
+      "titular_corto": "DeepSeek pone frenos a lo abierto",
+      "por_que_importa": "los modelos abiertos de DeepSeek los usan empresas y desarrolladores en todo el mundo, incluida Colombia, porque son gratuitos y se pueden instalar en equipos propios.",
+      "dato": {
+        "etiqueta": "Lo que no se dice",
+        "texto": "El análisis que decide si un modelo es seguro queda documentado solo dentro de la empresa."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-03-deepseek-podra-dejar-de-publicar-en-abierto-sus-modelos-mas-potentes.jpg",
+        "alt": "Página de inicio del sitio web de DeepSeek en una pantalla",
+        "autor": "Jolius Marko",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/202170686@N07/54303586594/"
+      },
+      "fuentes": [
+        {
+          "nombre": "DeepSeek (resumen de su política de riesgos)",
+          "url": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+        },
+        {
+          "nombre": "Quartz",
+          "url": "https://qz.com/deepseek-open-source-limits-safety-policy-120326"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-jensen-huang-admite-ante-el-senado-contrabando-de-chips-de-nvidia",
       "seccion": "IA y tecnología",
       "titular": "Jensen Huang admite ante el Senado que hay contrabando de computadores con chips de Nvidia",

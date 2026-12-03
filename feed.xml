@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>DeepSeek podrá dejar de publicar en abierto sus modelos más potentes por seguridad</title>
+   <link>https://tecnocriticos.com/n/2026-12-03-deepseek-podra-dejar-de-publicar-en-abierto-sus-modelos-mas-potentes.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-03-deepseek-podra-dejar-de-publicar-en-abierto-sus-modelos-mas-potentes.html</guid>
+   <pubDate>Thu, 03 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>La empresa china que popularizó la IA de pesos abiertos dice que sigue comprometida con ese modelo, pero se reserva frenar los lanzamientos que considere demasiado peligrosos. Por qué importa: los modelos abiertos de DeepSeek los usan empresas y desarrolladores en todo el mundo, incluida Colombia, porque son gratuitos y se pueden instalar en equipos propios.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-03-deepseek-podra-dejar-de-publicar-en-abierto-sus-modelos-mas-potentes.jpg" length="27321" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Jensen Huang admite ante el Senado que hay contrabando de computadores con chips de Nvidia</title>
    <link>https://tecnocriticos.com/n/2026-12-03-jensen-huang-admite-ante-el-senado-contrabando-de-chips-de-nvidia.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-03-jensen-huang-admite-ante-el-senado-contrabando-de-chips-de-nvidia.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Sat, 28 Nov 2026 06:00:00 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>Sea of Sorrow llevará a Hornet a una aventura en el mar, con nuevas zonas, jefes y hasta pesca. Por qué importa: es contenido nuevo y gratuito para uno de los juegos independientes más vendidos, en contraste con los pagos extra que se volvieron norma.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-28-silksong-sea-of-sorrow-llega-el-11-de-diciembre.jpg" length="43506" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Canadá pagará hasta el 80 % de la computación para IA a las pymes que usen nubes canadienses</title>
-   <link>https://tecnocriticos.com/n/2026-11-27-canada-subsidia-computacion-para-ia-con-nubes-propias.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-27-canada-subsidia-computacion-para-ia-con-nubes-propias.html</guid>
-   <pubDate>Fri, 27 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>El fondo sube a 1.000 millones de dólares canadienses y da más subsidio a quien contrate proveedores de propiedad nacional. Por qué importa: muestra cómo un país usa dinero público para que sus empresas de IA dependan menos de las grandes nubes de otros países.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-27-canada-subsidia-computacion-para-ia-con-nubes-propias.jpg" length="92128" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
