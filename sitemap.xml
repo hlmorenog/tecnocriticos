@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://tecnocriticos.com/</loc><lastmod>2026-12-03</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://tecnocriticos.com/noticias.html</loc><lastmod>2026-12-03</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tecnocriticos.com/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://tecnocriticos.com/noticias.html</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://tecnocriticos.com/columna.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tecnocriticos.com/c/2026-11-23-compraste-una-caja-no-un-videojuego.html</loc><lastmod>2026-11-23</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://tecnocriticos.com/c/2026-11-16-nadie-nos-pidio-permiso-para-el-futuro.html</loc><lastmod>2026-11-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
@@ -17,7 +17,7 @@
   <url><loc>https://tecnocriticos.com/privacidad.html</loc><lastmod>2026-12-04</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://tecnocriticos.com/multimedia.html</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/infografias.html</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://tecnocriticos.com/archivo.html</loc><lastmod>2026-12-03</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://tecnocriticos.com/archivo.html</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://tecnocriticos.com/hype.html</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-12-02-buffett-y-la-tecnologia.html</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-26-los-10-drones-que-importan.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -27,6 +27,12 @@
   <url><loc>https://tecnocriticos.com/i/2026-11-26-colombia-digital-2027.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-26-iphone-duo-vs-galaxy-z-fold-8-interactiva.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-26-plataformas-de-streaming.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-04-tesla-empieza-a-enviar-en-china-su-asistencia-de-conduccion-basada-en-fsd.html</loc><lastmod>2026-12-04</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-04-tesla-empieza-a-enviar-en-china-su-asistencia-de-conduccion-basada-en-fsd.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-04-cortes-de-fibra-optica-dejaron-sin-internet-a-usuarios-de-tigo-y-movistar.html</loc><lastmod>2026-12-04</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-04-cortes-de-fibra-optica-dejaron-sin-internet-a-usuarios-de-tigo-y-movistar.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-04-la-ue-prohibe-las-apps-de-ia-que-desnudan-a-personas-sin-su-consentimiento.html</loc><lastmod>2026-12-04</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-04-la-ue-prohibe-las-apps-de-ia-que-desnudan-a-personas-sin-su-consentimiento.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-04-meta-esta-cerca-de-alquilar-chips-de-ia-de-google.html</loc><lastmod>2026-12-04</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-04-meta-esta-cerca-de-alquilar-chips-de-ia-de-google.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-04-openai-lleva-sus-agentes-dots-al-plan-plus-de-chatgpt.html</loc><lastmod>2026-12-04</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-04-openai-lleva-sus-agentes-dots-al-plan-plus-de-chatgpt.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-04-activision-compra-methodical-games-para-desarrollar-el-proximo-halo.html</loc><lastmod>2026-12-04</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-04-activision-compra-methodical-games-para-desarrollar-el-proximo-halo.jpg</image:loc></image:image></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-03-youtube-pagara-415-millones-de-dolares-por-los-premios-oscar.html</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-03-youtube-pagara-415-millones-de-dolares-por-los-premios-oscar.jpg</image:loc></image:image></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-03-twitch-nombra-a-stephen-gillett-como-nuevo-director-ejecutivo.html</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-03-twitch-nombra-a-stephen-gillett-como-nuevo-director-ejecutivo.jpg</image:loc></image:image></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-03-deepseek-podra-dejar-de-publicar-en-abierto-sus-modelos-mas-potentes.html</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-03-deepseek-podra-dejar-de-publicar-en-abierto-sus-modelos-mas-potentes.jpg</image:loc></image:image></url>

@@ -1,0 +1,239 @@
+{
+  "fecha": "2026-12-04",
+  "noticias": [
+    {
+      "id": "2026-12-04-tesla-empieza-a-enviar-en-china-su-asistencia-de-conduccion-basada-en-fsd",
+      "seccion": "IA y tecnología",
+      "titular": "Tesla empieza a enviar en China su asistencia de conducción basada en FSD",
+      "entradilla": "Tras más de dos años de plazos incumplidos, los Tesla de China reciben el sistema, aunque no está claro si ya cuenta con la aprobación completa de los reguladores.",
+      "lead": "Tesla empezó a enviar el 4 de diciembre a sus clientes en China la actualización Tesla Assisted Driving, basada en su sistema FSD, y retiró de su web china el paquete más barato, Enhanced Autopilot, informó CarNewsChina.",
+      "cuerpo": [
+        "Según la nota de actualización de Tesla citada por CarNewsChina, el sistema puede cambiar de carril, tomar salidas según la ruta, esquivar obstáculos y girar en intersecciones, pero es un asistente de nivel 2: el conductor debe mantener las manos en el volante y estar listo para tomar el control. Por ahora no puede pasar por los peajes de autopista y solo funciona en carros con el computador AI4 de Tesla.",
+        "El paquete cuesta 64.000 yuanes, unos 9.600 dólares, y la activación tardará de dos a seis semanas. Un día antes, en la reunión de accionistas, Elon Musk dijo que esperaba la aprobación en China y en la Unión Europea este mes. Tesla China no respondió si el envío significa que ya tiene la aprobación completa, según CarNewsChina; GazeWire, que cita a Investing.com, lo presenta como un paso dado tras la autorización de los reguladores.",
+        "Tesla llega tarde a un mercado donde fabricantes chinos como BYD, Xpeng y marcas apoyadas por Huawei ya ofrecen asistencia de navegación en ciudad, muchas veces sin costo extra, según ambos medios."
+      ],
+      "mirada": "Tras años de plazos incumplidos, Tesla llega a China con el paquete más caro, donde muchos rivales locales ya incluyen funciones parecidas sin costo.",
+      "titular_corto": "Tesla lleva su FSD a China",
+      "por_que_importa": "China es uno de los mayores mercados de Tesla, y allí compite con fabricantes locales que avanzan rápido en asistencia de conducción.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Es un sistema de nivel 2: el conductor debe tener las manos en el volante y vigilar la vía todo el tiempo."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-04-tesla-empieza-a-enviar-en-china-su-asistencia-de-conduccion-basada-en-fsd.jpg",
+        "alt": "Parte trasera de un Tesla con placa personalizada FSD TSLA en California (imagen ilustrativa)",
+        "autor": "rulenumberone2",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/rulenumberone2/46071715365/"
+      },
+      "fuentes": [
+        {
+          "nombre": "CarNewsChina",
+          "url": "https://carnewschina.com/2026/12/04/tesla-starts-pushing-its-fsd-based-driver-assistance-to-owners-in-china-pulls-eap-from-its-website/"
+        },
+        {
+          "nombre": "GazeWire",
+          "url": "https://gazewire.com/economy/automotive-and-transport/tesla-deploys-advanced-assisted-driving-upgrade-in-china-after-regulatory-clearance"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-cortes-de-fibra-optica-dejaron-sin-internet-a-usuarios-de-tigo-y-movistar",
+      "seccion": "Colombia",
+      "titular": "Cortes de fibra óptica por vandalismo dejaron sin internet a usuarios de Tigo y Movistar",
+      "entradilla": "La falla golpeó a la vez a las dos marcas, que desde octubre operan juntas, y dejó fuera de servicio más de mil antenas de Movistar.",
+      "lead": "Usuarios de Tigo y Movistar en varias regiones de Colombia se quedaron sin internet fijo y móvil la mañana del 3 de diciembre por cortes en la red nacional de fibra óptica, que la empresa atribuyó principalmente a vandalismo.",
+      "cuerpo": [
+        "Según el MinTIC, que siguió la falla desde su Centro de Monitoreo e Inspección de los Servicios de Comunicaciones, 1.137 de las 19.694 estaciones base de Movistar quedaron fuera de servicio, y el operador informó que los servicios se restablecieron hacia las 9:40 a. m. Los primeros reportes de usuarios llegaron hacia las 8:40 a. m., según Bloomberg Línea.",
+        "Tigo explicó que recuperó la red con planes de contingencia y que sigue con la reparación definitiva en algunos puntos. No precisó en qué zonas ocurrieron los cortes, cuántos fueron ni cuántos usuarios resultaron afectados, y tampoco dijo si habrá compensación, según Publimetro.",
+        "Desde mediados de octubre, Movistar quedó bajo la sombrilla de Tigo tras la integración de ambas marcas, recordó El Espectador, que señaló que el robo de cable de fibra óptica por parte de quienes creen que lleva cobre es una causa frecuente de estas fallas."
+      ],
+      "mirada": "Un mismo corte tumbó a dos marcas a la vez: la integración concentra el riesgo y nadie ha dicho si habrá compensación.",
+      "titular_corto": "Tigo y Movistar, caídos a la vez",
+      "por_que_importa": "Tigo y Movistar ya operan juntas, así que una falla en su red de fibra afecta al mismo tiempo a los clientes de ambas marcas.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "1.137 de las 19.694 estaciones base de Movistar quedaron fuera de servicio durante la falla, según el MinTIC."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-04-cortes-de-fibra-optica-dejaron-sin-internet-a-usuarios-de-tigo-y-movistar.jpg",
+        "alt": "Señalizador naranja de una línea de fibra óptica enterrada, con aviso en español (imagen ilustrativa)",
+        "autor": "Tony Webster",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/diversey/54558544195/"
+      },
+      "fuentes": [
+        {
+          "nombre": "MinTIC (comunicado oficial)",
+          "url": "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/442710:Restablecidos-los-servicios-de-internet-fijo-y-movil-de-Tigo-Movistar-tras-interrupcion"
+        },
+        {
+          "nombre": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/tigo-y-movistar-responden-por-la-caida-nacional-de-hoy-3-de-diciembre-como-esta-el-servicio-de-internet/"
+        },
+        {
+          "nombre": "Publimetro",
+          "url": "https://www.publimetro.co/tecnologia/2026/12/03/tigo-confirma-que-su-senal-ya-sirve-y-que-caida-de-sus-servicios-en-colombia-fue-por-actos-de-vandalismo/"
+        },
+        {
+          "nombre": "El Espectador",
+          "url": "https://www.elespectador.com/economia/usuarios-reportan-caidas-en-los-servicios-de-tigo-movistar/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-la-ue-prohibe-las-apps-de-ia-que-desnudan-a-personas-sin-su-consentimiento",
+      "seccion": "IA y tecnología",
+      "titular": "La UE prohíbe las apps de IA que desnudan a personas sin su consentimiento",
+      "entradilla": "Desde el 2 de diciembre, quien ofrezca o use estas herramientas en Europa se expone a multas de hasta 35 millones de euros, y Bruselas ya pidió cuentas a las tiendas de apps.",
+      "lead": "Desde el 2 de diciembre, la Ley de IA de la Unión Europea prohíbe vender, poner en servicio o usar sistemas que generen contenido sexual de personas sin su consentimiento, como las llamadas apps de desnudos, y material de abuso sexual infantil.",
+      "cuerpo": [
+        "La prohibición llegó con una reforma de la Ley de IA que el Parlamento Europeo aprobó en junio. Cubre imágenes, videos y audios que muestren partes íntimas de una persona identificable o la presenten en actos sexuales sin su consentimiento, y alcanza también a empresas de fuera de la UE si lo que producen sus sistemas se usa en el mercado europeo, según EU Perspectives.",
+        "Las autoridades de cada país y la Oficina Europea de IA vigilarán el cumplimiento, y las infracciones pueden costar hasta 35 millones de euros o el 7 % de la facturación mundial anual. Además, la Comisión Europea envió solicitudes de información, bajo la Ley de Servicios Digitales, a Google Play, la App Store de Apple, el buscador de Google y Meta, para saber cómo evitan que estas apps se descarguen o se difundan. No es una sanción: es un pedido formal de datos.",
+        "El mismo día terminó el plazo para que los sistemas de IA generativa que ya estaban en el mercado antes del 2 de agosto marquen su contenido con señales legibles por máquinas que permitan identificarlo como creado con IA. La Comisión recibe comentarios sobre sus guías para aplicar la prohibición hasta el 8 de enero de 2027."
+      ],
+      "mirada": "Atacar la herramienta y no solo la imagen es lo correcto; la prueba será cerrar las apps que operan desde fuera de Europa.",
+      "titular_corto": "Europa prohíbe las apps que desnudan",
+      "por_que_importa": "la UE pasa de pedir que se borren estas imágenes a prohibir las herramientas que las crean, un modelo que otros países pueden seguir.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "La multa puede llegar a 35 millones de euros o al 7 % de la facturación mundial anual de la empresa."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-04-la-ue-prohibe-las-apps-de-ia-que-desnudan-a-personas-sin-su-consentimiento.jpg",
+        "alt": "Hemiciclo vacío del Parlamento Europeo, que aprobó la reforma de la Ley de IA en junio (imagen ilustrativa)",
+        "autor": "Guilhem Vellut",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/o_0/31727425438/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Comisión Europea (comunicado oficial)",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+        },
+        {
+          "nombre": "EU Perspectives",
+          "url": "https://euperspectives.eu/2026/12/eu-ai-act-deepfake-content-labelling-rules-2-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-meta-esta-cerca-de-alquilar-chips-de-ia-de-google",
+      "seccion": "IA y tecnología",
+      "titular": "Meta está cerca de alquilar chips de IA de Google por decenas de miles de millones",
+      "entradilla": "Según Bloomberg, la dueña de Facebook e Instagram negocia dos contratos que reforzarían a Google como rival de Nvidia en el mercado de chips para IA.",
+      "lead": "Meta está cerca de cerrar dos contratos, cada uno de decenas de miles de millones de dólares, para alquilar capacidad de cómputo con chips de IA de Google a la empresa Crux AI y a Google Cloud, informó Bloomberg el 2 de diciembre.",
+      "cuerpo": [
+        "El acuerdo con Crux AI, una empresa respaldada por Blackstone y Alphabet, cubre unos 375 megavatios de capacidad en TPU, los chips para IA que diseña Google. Equivale al 75 % de los 500 megavatios que Crux AI planea alquilar el próximo año, según The Next Web e Investing.com, que citan a Bloomberg.",
+        "Los términos de ambos contratos aún se negocian y pueden cambiar; Meta, Google y Blackstone no quisieron comentar. Crux AI, que arrancó este año con 5.000 millones de dólares de capital de Blackstone, pidió a los bancos ampliar su préstamo de 22.000 a 29.000 millones de dólares por una demanda mayor a la esperada.",
+        "Los acuerdos se sumarían al gasto de Meta en computación externa: sus reportes ya muestran unos 825.000 millones de dólares en compromisos futuros, la mayoría en infraestructura de IA, según The Next Web. Crux AI hace parte del esfuerzo de Google por llevar sus chips a más clientes y competir con Nvidia, según Investing.com."
+      ],
+      "mirada": "Que Meta alquile chips a Google, su rival en publicidad, muestra que nadie quiere depender solo de Nvidia, aunque toque pagarle a la competencia.",
+      "titular_corto": "Meta alquilaría chips de Google",
+      "por_que_importa": "si Google gana clientes como Meta, Nvidia pierde parte de su dominio y el mercado de chips para IA se vuelve más competido.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Los contratos aún no están firmados y sus términos pueden cambiar, según Bloomberg."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-04-meta-esta-cerca-de-alquilar-chips-de-ia-de-google.jpg",
+        "alt": "Letrero de Google iluminado en azul en un evento de la empresa (imagen ilustrativa)",
+        "autor": "Erik Hersman",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/whiteafrican/2503725067/"
+      },
+      "fuentes": [
+        {
+          "nombre": "The Next Web",
+          "url": "https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg"
+        },
+        {
+          "nombre": "Investing.com (en Yahoo Finanzas)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-nears-ai-chip-deals-194825234.html"
+        },
+        {
+          "nombre": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-openai-lleva-sus-agentes-dots-al-plan-plus-de-chatgpt",
+      "seccion": "IA y tecnología",
+      "titular": "OpenAI lleva sus agentes Dots, que trabajan sin supervisión, al plan Plus de ChatGPT",
+      "entradilla": "Los asistentes proactivos de OpenAI, que hasta ahora eran de los planes más caros, llegan a la suscripción de 20 dólares al mes y también a Europa.",
+      "lead": "OpenAI anunció el 2 de diciembre que sus Dots, asistentes de ChatGPT que siguen trabajando entre conversaciones, ya están disponibles para los usuarios del plan Plus mayores de 18 años en las regiones habilitadas, y para los de Pro en Europa.",
+      "cuerpo": [
+        "Según las notas de versión de OpenAI, un Dot puede avisar de un aumento de precio y ayudar a negociar una rebaja, detectar un cruce de agenda o encargarse de tareas continuas, como mantener al día una hoja de ventas. Con autorización del usuario, también puede iniciar sesión en sitios web con contraseñas guardadas en el gestor de ChatGPT o en 1Password.",
+        "La empresa añadió una vista de actividad para ver qué hace el asistente, qué ya hizo y qué vigila en segundo plano. En EE. UU., los usuarios de Plus y Pro con un Dot pueden usar ChatGPT Wallet para compras. Los usuarios de Pro en el Espacio Económico Europeo, el Reino Unido y Suiza, que habían quedado por fuera del lanzamiento de septiembre, ya pueden usarlos. Las notas de OpenAI no detallan la lista de regiones habilitadas.",
+        "Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, empresa que compite con OpenAI, en su trabajo editorial."
+      ],
+      "mirada": "Un asistente que entra con tus contraseñas y actúa sin que mires exige algo más que un registro: saber quién responde si se equivoca.",
+      "titular_corto": "ChatGPT Plus ya tiene agentes",
+      "por_que_importa": "los agentes que actúan por su cuenta dejan de ser un lujo de los planes caros y llegan a la suscripción de 20 dólares al mes.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Con tu autorización, el agente puede iniciar sesión en sitios web con las contraseñas que tengas guardadas."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-04-openai-lleva-sus-agentes-dots-al-plan-plus-de-chatgpt.jpg",
+        "alt": "Pantalla de inicio de ChatGPT en un navegador (imagen ilustrativa)",
+        "autor": "Jolius Marko",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/202170686@N07/54302479442/"
+      },
+      "fuentes": [
+        {
+          "nombre": "OpenAI (notas de versión de ChatGPT)",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-activision-compra-methodical-games-para-desarrollar-el-proximo-halo",
+      "seccion": "Videojuegos y series",
+      "titular": "Activision compra el estudio Methodical Games para que desarrolle el próximo Halo",
+      "entradilla": "Microsoft confía el futuro de Halo a un equipo de veteranos de Call of Duty y Titanfall que todavía no ha lanzado ningún juego.",
+      "lead": "Activision, propiedad de Microsoft, anunció el 3 de diciembre que compró Methodical Games, un estudio de Raleigh (Carolina del Norte, EE. UU.), para que lidere el desarrollo del próximo Halo principal. No se reveló el precio.",
+      "cuerpo": [
+        "Fundado en 2022, Methodical Games reúne a veteranos de Epic Games, Respawn Entertainment e Infinity Ward que trabajaron en sagas como Titanfall, Halo, Gears of War, Fortnite, Destiny, Call of Duty y Apex Legends, pero todavía no ha lanzado ni anunciado ningún juego. Lo dirige Frank Gigliotti.",
+        "Según Variety, el desarrollo del nuevo Halo está en una etapa muy temprana y no habrá más anuncios en el Halofest de la próxima semana. El estudio funcionará como una unidad propia, como Infinity Ward y Treyarch, y Halo Studios seguirá a cargo de los juegos actuales de la saga, sin cambios previstos.",
+        "La compra llega tras la reestructuración de Xbox: en septiembre, la división despidió a 268 personas, entre ellas parte de Halo Studios, dentro de un plan para eliminar 3.200 puestos, y pasó a Activision el control de los próximos Halo, según The Hollywood Reporter y Game Developer."
+      ],
+      "mirada": "Xbox recorta Halo Studios y luego compra un estudio sin juegos publicados para la misma saga: apuesta por currículos, no por resultados.",
+      "titular_corto": "Halo cambia de manos",
+      "por_que_importa": "Halo es una de las sagas insignia de Xbox, y quien la desarrolle define buena parte del futuro de la marca.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "Methodical Games se fundó en 2022 y aún no ha lanzado ni anunciado ningún juego."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-04-activision-compra-methodical-games-para-desarrollar-el-proximo-halo.jpg",
+        "alt": "Persona con el traje de Master Chief, protagonista de Halo (imagen ilustrativa)",
+        "autor": "Dyroc",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/57875964@N08/17020481488/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Variety",
+          "url": "https://variety.com/2026/gaming/news/halo-new-game-studio-methodical-activision-xbox-1236964249/"
+        },
+        {
+          "nombre": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/activision-acquires-methodical-games-to-develop-new-halo-1236768621/"
+        },
+        {
+          "nombre": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title"
+        }
+      ]
+    }
+  ]
+}
