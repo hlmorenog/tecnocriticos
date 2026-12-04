@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-03-youtube-pagara-415-millones-de-dolares-por-los-premios-oscar.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-03</news:publication_date><news:title>YouTube pagará 415 millones de dólares por transmitir los Óscar de 2029 a 2033</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-03-twitch-nombra-a-stephen-gillett-como-nuevo-director-ejecutivo.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-03</news:publication_date><news:title>Twitch nombra a Stephen Gillett, presidente de la junta de Discord, como nuevo director</news:title>
@@ -75,41 +79,5 @@
   <url><loc>https://tecnocriticos.com/n/2026-12-02-itch-io-abre-festival-de-juegos-nuevos-tras-cancelacion-del-next-fest.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-02</news:publication_date><news:title>Itch.io abre su propio festival de juegos nuevos tras la cancelación del Steam Next Fest</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-01-trump-evalua-que-el-gobierno-de-ee-uu-sea-accionista-de-nvidia.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-01</news:publication_date><news:title>Trump evalúa que el gobierno de EE. UU. compre acciones de Nvidia, como hizo con Intel</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-01-canada-confirma-ciberataque-con-ia-a-su-gobierno.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-01</news:publication_date><news:title>Canadá confirma que un ciberataque hecho con IA comprometió información de su gobierno</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-01-huang-dice-al-congreso-que-no-creia-que-alice-huang-fuera-espia.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-01</news:publication_date><news:title>Huang dice al Congreso que no creyó que Alice Huang fuera espía ni le pasó secretos</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-01-college-board-ciberataque-con-ia.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-01</news:publication_date><news:title>El College Board, organizador del SAT, sufre un ciberataque que pudo hacerse con IA</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-01-google-permitira-excluir-tus-busquedas-del-entrenamiento-de-su-ia.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-01</news:publication_date><news:title>Google dejará que tus búsquedas no entrenen su IA sin tener que apagar el historial</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-01-openai-propone-topes-a-la-superinteligencia.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-01</news:publication_date><news:title>OpenAI propone un tope a cuánto más inteligente que las personas puede llegar a ser la IA</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-01-iran-amenaza-centros-de-datos-de-ia-de-ee-uu.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-01</news:publication_date><news:title>Irán amenaza con atacar centros de datos de IA de empresas de EE. UU. en Oriente Próximo</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-01-valve-cancela-el-steam-next-fest-de-febrero.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-01</news:publication_date><news:title>Valve cancela el Steam Next Fest de febrero porque no da abasto para revisar tantos juegos</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-01-yager-estudio-de-spec-ops-entra-en-insolvencia.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-01</news:publication_date><news:title>El estudio de Spec Ops: The Line, propiedad de Tencent, entra en insolvencia en Alemania</news:title>
   </news:news></url>
 </urlset>

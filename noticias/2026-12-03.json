@@ -2,6 +2,43 @@
   "fecha": "2026-12-03",
   "noticias": [
     {
+      "id": "2026-12-03-youtube-pagara-415-millones-de-dolares-por-los-premios-oscar",
+      "seccion": "Videojuegos y series",
+      "titular": "YouTube pagará 415 millones de dólares por transmitir los Óscar de 2029 a 2033",
+      "entradilla": "La Academia aceptó cobrar menos que lo que le paga Disney a cambio de una transmisión gratuita en todo el mundo y del control de sus patrocinios.",
+      "lead": "YouTube pagará 415 millones de dólares, unos 83 millones al año, por los derechos exclusivos y mundiales de los premios Óscar entre 2029 y 2033, según los estados financieros que la Academia de Hollywood publicó el 3 de diciembre.",
+      "cuerpo": [
+        "El acuerdo con YouTube se anunció el año pasado, pero hasta ahora no se conocía la cifra. Es menos de lo que paga Disney, que transmite la ceremonia por ABC desde 1975 y desembolsará 149 millones de dólares en 2028, el último año de su contrato, según Deadline.",
+        "A cambio, la Academia se queda con los patrocinios de la ceremonia, siempre que las marcas no compitan con Google, dueña de YouTube, y con más ingresos por el nombre del lugar del evento, según TheWrap, que cita al Wall Street Journal. YouTube podrá vender comerciales. Desde 2029, la ceremonia, la alfombra roja y el contenido detrás de cámaras se verán gratis en todo el mundo.",
+        "El cambio llega mientras la audiencia cae: la ceremonia de 2026 tuvo poco menos de 18 millones de espectadores en EE. UU. por ABC y Hulu, 9 % menos que el año anterior, según Deadline."
+      ],
+      "mirada": "La Academia cobra menos para llegar a más gente: reconoce que la televisión ya no garantiza audiencia y que el cine se mira en YouTube.",
+      "titular_corto": "YouTube compra los Óscar",
+      "por_que_importa": "desde 2029 la ceremonia del Óscar se podrá ver gratis por internet en todo el mundo, incluida Colombia.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "Unos 83 millones de dólares al año, frente a los 149 millones que pagará Disney en 2028."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-03-youtube-pagara-415-millones-de-dolares-por-los-premios-oscar.jpg",
+        "alt": "Gran estatua del Óscar contra un cielo azul en Hollywood",
+        "autor": "Anthony Quintano",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/quintanomedia/34256338176/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Deadline",
+          "url": "https://deadline.com/2026/12/youtube-oscars-streaming-deal-pay-cut-disney-1237240308/"
+        },
+        {
+          "nombre": "TheWrap",
+          "url": "https://www.thewrap.com/industry-news/awards/youtube-paid-415-million-oscars-deal-2029/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-twitch-nombra-a-stephen-gillett-como-nuevo-director-ejecutivo",
       "seccion": "Videojuegos y series",
       "titular": "Twitch nombra a Stephen Gillett, presidente de la junta de Discord, como nuevo director",

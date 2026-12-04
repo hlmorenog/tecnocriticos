@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [YouTube pagará 415 millones de dólares por transmitir los Óscar de 2029 a 2033](https://tecnocriticos.com/n/2026-12-03-youtube-pagara-415-millones-de-dolares-por-los-premios-oscar.html): La Academia aceptó cobrar menos que lo que le paga Disney a cambio de una transmisión gratuita en todo el mundo y del control de sus patrocinios.
 - [Twitch nombra a Stephen Gillett, presidente de la junta de Discord, como nuevo director](https://tecnocriticos.com/n/2026-12-03-twitch-nombra-a-stephen-gillett-como-nuevo-director-ejecutivo.html): Un día después del anuncio de salida de Dan Clancy, la plataforma de Amazon elige a un ejecutivo de fuera que promete escuchar antes de cambiar nada.
 - [DeepSeek podrá dejar de publicar en abierto sus modelos más potentes por seguridad](https://tecnocriticos.com/n/2026-12-03-deepseek-podra-dejar-de-publicar-en-abierto-sus-modelos-mas-potentes.html): La empresa china que popularizó la IA de pesos abiertos dice que sigue comprometida con ese modelo, pero se reserva frenar los lanzamientos que considere demasiado peligrosos.
 - [Jensen Huang admite ante el Senado que hay contrabando de computadores con chips de Nvidia](https://tecnocriticos.com/n/2026-12-03-jensen-huang-admite-ante-el-senado-contrabando-de-chips-de-nvidia.html): En su primera declaración pública sobre el escándalo, el jefe de Nvidia negó haber engañado al país, mientras senadores de ambos partidos cuestionaron su versión.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [La app de Bancolombia se cayó la tarde del 1 de diciembre y frenó pagos y transferencias](https://tecnocriticos.com/n/2026-12-02-la-app-de-bancolombia-se-cayo-y-freno-pagos-y-transferencias.html): El banco reconoció intermitencias, pero no explicó la causa, y usuarios dicen que la alternativa que ofreció, la sucursal virtual, también falló.
 - [Google lanza CellGemma, una IA abierta que predice cómo responden las células a fármacos](https://tecnocriticos.com/n/2026-12-02-google-lanza-cellgemma-ia-abierta-que-predice-respuesta-de-celulas.html): Sus predicciones ayudaron a encontrar fármacos que vuelven vulnerables a células tumorales frente a una inmunoterapia, pero el resultado es solo de laboratorio.
 - [Itch.io abre su propio festival de juegos nuevos tras la cancelación del Steam Next Fest](https://tecnocriticos.com/n/2026-12-02-itch-io-abre-festival-de-juegos-nuevos-tras-cancelacion-del-next-fest.html): La tienda de juegos independientes ofrece una vitrina a los estudios que se quedaron sin la de Valve, con una regla explícita contra las páginas basura hechas con IA.
-- [Trump evalúa que el gobierno de EE. UU. compre acciones de Nvidia, como hizo con Intel](https://tecnocriticos.com/n/2026-12-01-trump-evalua-que-el-gobierno-de-ee-uu-sea-accionista-de-nvidia.html): Funcionarios de la Casa Blanca dicen que la idea va en serio, aunque Trump aún no la ha planteado a la empresa; llega en la semana en que Huang responde ante el Congreso.
 
 ## Datos
 
