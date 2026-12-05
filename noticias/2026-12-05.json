@@ -2,6 +2,43 @@
   "fecha": "2026-12-05",
   "noticias": [
     {
+      "id": "2026-12-05-jefa-del-mi6-pide-lineas-de-crisis-con-china-por-la-ia",
+      "seccion": "IA y tecnología",
+      "titular": "Jefa del MI6 pide líneas de crisis con China por la IA y pruebas antes de lanzar modelos",
+      "entradilla": "Blaise Metreweli advirtió que la IA ya acelera los ciberataques y pidió a los laboratorios de EE. UU. y China abrir sus modelos a evaluadores independientes.",
+      "lead": "Blaise Metreweli, jefa del servicio de inteligencia exterior británico (MI6), pidió el 5 de diciembre en el Foro de Doha, en Catar, crear líneas de crisis y reportes de incidentes de IA entre Occidente y China, según la transcripción oficial del discurso.",
+      "cuerpo": [
+        "Metreweli dijo que en las últimas semanas los defensores corren a corregir vulnerabilidades descubiertas por IA antes de que se exploten, y que viene un periodo de perturbaciones cibernéticas amplias y complejas. Añadió que el MI6 sigue riesgos potencialmente catastróficos, como que la IA acelere el acceso a armas químicas, biológicas o autónomas, o los ataques a infraestructura crítica y a la criptografía.",
+        "Hizo tres pedidos a los desarrolladores: dar acceso a evaluadores independientes antes de cada lanzamiento, incluidos los modelos de pesos abiertos, porque un modelo publicado no se puede recoger; dar prioridad a la defensa, pues el mundo gasta más de 2 billones de libras al año en IA y el Instituto de Seguridad de IA británico recibe 80 millones; y mantener a una persona responsable en las decisiones graves.",
+        "También dijo que la automejora recursiva de la IA es inminente y que los laboratorios chinos están a la vanguardia de los modelos abiertos, aunque aclaró que el Reino Unido no subestima el desafío que China plantea a su seguridad."
+      ],
+      "mirada": "Que una jefa de espías pida pruebas antes de cada lanzamiento muestra que la autorregulación de los laboratorios ya no convence a los gobiernos.",
+      "titular_corto": "El MI6 pide frenos a la IA",
+      "por_que_importa": "lo que pide el Reino Unido puede convertirse en reglas para las empresas que lanzan modelos de IA, incluidos los que se usan en Colombia.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "El mundo gasta más de 2 billones de libras al año en IA; el instituto británico de seguridad de IA recibe 80 millones."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-05-jefa-del-mi6-pide-lineas-de-crisis-con-china-por-la-ia.jpg",
+        "alt": "Sede del MI6 junto al río Támesis, en Vauxhall, Londres",
+        "autor": "Andrew Bowden",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/bods/8915891073/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Gobierno del Reino Unido (transcripción del discurso)",
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+        },
+        {
+          "nombre": "The Next Web",
+          "url": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-anthropic-y-openai-confirman-que-sus-ia-hallaron-debilidades-en-el-cifrado",
       "seccion": "IA y tecnología",
       "titular": "Anthropic y OpenAI confirman que sus IA hallaron debilidades en el cifrado de internet",
