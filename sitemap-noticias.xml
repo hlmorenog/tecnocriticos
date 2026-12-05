@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-05-anthropic-y-openai-confirman-que-sus-ia-hallaron-debilidades-en-el-cifrado.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-05</news:publication_date><news:title>Anthropic y OpenAI confirman que sus IA hallaron debilidades en el cifrado de internet</news:title>
+  </news:news></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-05-una-falla-critica-de-21-anos-en-linux-permite-saltarse-cortafuegos-con-ipv6.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-05</news:publication_date><news:title>Una falla crítica de 21 años en Linux permite saltarse cortafuegos con tráfico IPv6</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-05-nvidia-retrasa-su-informe-trimestral-y-admite-fallas-en-sus-controles.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-05</news:publication_date><news:title>Nvidia retrasa su informe trimestral y admite fallas graves en sus controles internos</news:title>
