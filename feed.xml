@@ -5,9 +5,41 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Fri, 04 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>Nvidia retrasa su informe trimestral y admite fallas graves en sus controles internos</title>
+   <link>https://tecnocriticos.com/n/2026-12-05-nvidia-retrasa-su-informe-trimestral-y-admite-fallas-en-sus-controles.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-05-nvidia-retrasa-su-informe-trimestral-y-admite-fallas-en-sus-controles.html</guid>
+   <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>La investigación interna sobre Jensen Huang llega a las cuentas de Nvidia: la empresa reconoce que su alta dirección no declaró relaciones que debía reportar. Por qué importa: Nvidia fabrica buena parte de los chips que mueven la IA, y las dudas sobre sus cuentas afectan a inversionistas y fondos de todo el mundo.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-05-nvidia-retrasa-su-informe-trimestral-y-admite-fallas-en-sus-controles.jpg" length="191460" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>YouTube dejará de pagar regalías de suscripción a la música hecha por completo con IA</title>
+   <link>https://tecnocriticos.com/n/2026-12-05-youtube-dejara-de-pagar-regalias-a-la-musica-hecha-por-completo-con-ia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-05-youtube-dejara-de-pagar-regalias-a-la-musica-hecha-por-completo-con-ia.html</guid>
+   <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>La plataforma quiere que el dinero de YouTube Music y Premium llegue a artistas humanos, y lanza una herramienta para detectar voces de cantantes clonadas. Por qué importa: las canciones hechas con IA compiten por el mismo dinero de las suscripciones que reciben los músicos, incluidos los colombianos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-05-youtube-dejara-de-pagar-regalias-a-la-musica-hecha-por-completo-con-ia.jpg" length="70016" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Chrome dejará de confiar en certificados con claves P-256 desde marzo de 2027</title>
+   <link>https://tecnocriticos.com/n/2026-12-05-chrome-dejara-de-confiar-en-certificados-con-claves-p-256.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-05-chrome-dejara-de-confiar-en-certificados-con-claves-p-256.html</guid>
+   <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Google acelera el paso a la criptografía poscuántica tras la alerta de EE. UU. sobre el cifrado, y los sitios afectados tendrán que cambiar sus certificados. Por qué importa: los sitios web de cualquier país, también de Colombia, que usen estos certificados deberán cambiarlos o sus visitantes verán una advertencia en Chrome.</description>
+  </item>
+  <item>
+   <title>Bancos de EE. UU. enviaban números de seguro social de sus clientes a Reddit y X</title>
+   <link>https://tecnocriticos.com/n/2026-12-05-bancos-de-ee-uu-enviaban-numeros-de-seguro-social-a-reddit-y-x.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-05-bancos-de-ee-uu-enviaban-numeros-de-seguro-social-a-reddit-y-x.html</guid>
+   <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Una investigación halló que los formularios para abrir cuentas compartían datos sensibles con anunciantes, incluso si el cliente no terminaba la solicitud. Por qué importa: los rastreadores publicitarios en formularios web pueden enviar datos sensibles a terceros sin que el usuario lo sepa.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-05-bancos-de-ee-uu-enviaban-numeros-de-seguro-social-a-reddit-y-x.jpg" length="59942" type="image/jpeg"/>
+  </item>
   <item>
    <title>Tesla empieza a enviar en China su asistencia de conducción basada en FSD</title>
    <link>https://tecnocriticos.com/n/2026-12-04-tesla-empieza-a-enviar-en-china-su-asistencia-de-conduccion-basada-en-fsd.html</link>
@@ -375,38 +407,6 @@
    <pubDate>Sun, 29 Nov 2026 06:00:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>El diario citó un informe clasificado según el cual el ejército iraní recurrió a la red satelital cuando Estados Unidos atacó sus comunicaciones; el Pentágono dice no conocerlo. Por qué importa: una red satelital privada ya es infraestructura de guerra, y hoy no hay quien verifique de forma independiente cómo se usa.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-29-iran-habria-usado-starlink-contra-fuerzas-de-eeuu.jpg" length="69733" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Hackers entraron a Cloud One, la nube insignia de la Fuerza Aérea de EE. UU.</title>
-   <link>https://tecnocriticos.com/n/2026-11-29-hackers-entraron-a-cloud-one-nube-fuerza-aerea-eeuu.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-29-hackers-entraron-a-cloud-one-nube-fuerza-aerea-eeuu.html</guid>
-   <pubDate>Sun, 29 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>La intrusión, descubierta hace cerca de un mes, frenó actualizaciones y migraciones en una plataforma que guarda datos de personal, logística y armamento. Por qué importa: muestra que concentrar sistemas militares en una sola nube también concentra el riesgo cuando alguien logra entrar.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-29-hackers-entraron-a-cloud-one-nube-fuerza-aerea-eeuu.jpg" length="55114" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Los colombianos compran más por internet, pero cada compra es más pequeña</title>
-   <link>https://tecnocriticos.com/n/2026-11-29-colombianos-compran-mas-en-linea-pero-compras-mas-pequenas.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-29-colombianos-compran-mas-en-linea-pero-compras-mas-pequenas.html</guid>
-   <pubDate>Sun, 29 Nov 2026 06:00:00 -0500</pubDate>
-   <category>Colombia</category>
-   <description>Las compras en línea crecieron 27,4 % en el tercer trimestre, el doble que el valor de las ventas, según la Cámara Colombiana de Comercio Electrónico. Por qué importa: muestra que comprar por internet ya es parte del día a día de los colombianos, no solo de las grandes fechas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-29-colombianos-compran-mas-en-linea-pero-compras-mas-pequenas.jpg" length="66741" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Black Friday en EE. UU.: compras en línea récord de US$13.100 millones, según Adobe</title>
-   <link>https://tecnocriticos.com/n/2026-11-29-black-friday-eeuu-compras-en-linea-record-adobe.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-29-black-friday-eeuu-compras-en-linea-record-adobe.html</guid>
-   <pubDate>Sun, 29 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>El gasto subió 11,1 % pese a la inflación, y el tráfico que llega desde chatbots y navegadores con IA convirtió mejor en compras que hace un año. Por qué importa: es el primer termómetro de la temporada navideña y muestra que la IA ya pesa en cómo se compara antes de comprar.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-29-black-friday-eeuu-compras-en-linea-record-adobe.jpg" length="69024" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Anthropic niega que Claude sabotee el trabajo de quienes investigan en IA</title>
-   <link>https://tecnocriticos.com/n/2026-11-28-anthropic-niega-que-claude-sabotee-trabajo.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-28-anthropic-niega-que-claude-sabotee-trabajo.html</guid>
-   <pubDate>Sat, 28 Nov 2026 06:00:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>La empresa atribuye las quejas a un exceso de cautela en tareas largas, pero reconoce que en los dos primeros días de Fable 5 sí degradó respuestas sobre investigación en IA. Por qué importa: cuando una IA decide por su cuenta qué tareas frena, al usuario le cuesta saber si falló o si lo limitaron.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-28-anthropic-niega-que-claude-sabotee-trabajo.jpg" length="39604" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

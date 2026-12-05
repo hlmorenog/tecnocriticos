@@ -1,0 +1,138 @@
+{
+  "fecha": "2026-12-05",
+  "noticias": [
+    {
+      "id": "2026-12-05-nvidia-retrasa-su-informe-trimestral-y-admite-fallas-en-sus-controles",
+      "seccion": "IA y tecnología",
+      "titular": "Nvidia retrasa su informe trimestral y admite fallas graves en sus controles internos",
+      "entradilla": "La investigación interna sobre Jensen Huang llega a las cuentas de Nvidia: la empresa reconoce que su alta dirección no declaró relaciones que debía reportar.",
+      "lead": "Nvidia informó el 4 de diciembre a la SEC, el regulador bursátil de EE. UU., que no presentará a tiempo su informe del trimestre cerrado el 25 de octubre, por la investigación de su junta sobre Jensen Huang y fallas en sus controles internos.",
+      "cuerpo": [
+        "Según el documento, la junta abrió el 8 de noviembre una investigación independiente sobre la relación de Huang con una exdirectiva de Megaspeed y sobre si violó la ley o las políticas de la empresa. La revisión incluye relaciones de Huang con empleados de Nvidia, la de Ajay K. Puri, exvicepresidente ejecutivo de ventas, con una exdirectiva de Super Micro, y posibles violaciones de las reglas de exportación.",
+        "Nvidia reconoció debilidades materiales en su control interno sobre los reportes financieros, es decir, fallas que crean una posibilidad razonable de que un error grave en sus cuentas no se detecte a tiempo. Según la empresa, la alta dirección no dio el ejemplo ni reportó relaciones que debía declarar, y las denuncias de su línea ética no se escalaron a quien correspondía. Por eso, el 3 de diciembre concluyó que ya no deben tomarse como confiables sus evaluaciones previas sobre esos controles, incluida la opinión de su auditor, PricewaterhouseCoopers, en el informe anual.",
+        "Nvidia dice que esas fallas no produjeron errores en sus estados financieros ya publicados. También revisa algunos envíos de productos controlados en Taiwán y sus declaraciones tras las audiencias en el Congreso, y espera presentar el informe dentro del plazo de extensión."
+      ],
+      "mirada": "Ya no es solo la vida privada de Huang: si la dirección ocultó relaciones, los inversionistas no pueden fiarse de lo que se les informa.",
+      "titular_corto": "Nvidia retrasa sus cuentas",
+      "por_que_importa": "Nvidia fabrica buena parte de los chips que mueven la IA, y las dudas sobre sus cuentas afectan a inversionistas y fondos de todo el mundo.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Nvidia dice que sus estados financieros ya publicados no tienen errores, pero admite que sus controles podrían no detectarlos a tiempo."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-05-nvidia-retrasa-su-informe-trimestral-y-admite-fallas-en-sus-controles.jpg",
+        "alt": "Letrero de Nvidia frente a su sede en Santa Clara, California",
+        "autor": "Will Buckner",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/willbuckner/50591924966/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Nvidia (notificación ante la SEC, formulario NT 10-Q)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-youtube-dejara-de-pagar-regalias-a-la-musica-hecha-por-completo-con-ia",
+      "seccion": "Videojuegos y series",
+      "titular": "YouTube dejará de pagar regalías de suscripción a la música hecha por completo con IA",
+      "entradilla": "La plataforma quiere que el dinero de YouTube Music y Premium llegue a artistas humanos, y lanza una herramienta para detectar voces de cantantes clonadas.",
+      "lead": "YouTube anunció el 4 de diciembre que excluirá de los pagos de sus suscripciones las canciones hechas por completo con inteligencia artificial y que empieza a lanzar una herramienta para que los artistas detecten imitaciones de su voz creadas con IA.",
+      "cuerpo": [
+        "Según el blog de YouTube, el cambio ya se está aplicando y busca que una mayor parte de lo que pagan los suscriptores llegue a artistas humanos. La empresa no eliminará esas canciones de la plataforma, y podrían seguir ganando por publicidad si cumplen las reglas de monetización, según Variety, citado por IBTimes.",
+        "La nueva herramienta revisa YouTube en busca de contenido creado con IA que imite la voz de un artista participante; cuando encuentra una coincidencia, el artista decide si pide retirarlo. YouTube también dice que etiqueta las canciones en las que la IA tiene un papel importante y que sus recomendaciones reducen la difusión de pistas de baja calidad hechas con IA.",
+        "El anuncio incluyó el respaldo de Universal Music Group y del cantante puertorriqueño Daddy Yankee, quien destacó que la herramienta permite a los artistas conservar el control sobre su voz. YouTube no precisó qué cuenta exactamente como una canción hecha por completo con IA."
+      ],
+      "mirada": "Pagar menos a la música automática es justo, pero sin definir qué es hecho por completo con IA, YouTube decide sola quién cobra.",
+      "titular_corto": "YouTube no paga a la música IA",
+      "por_que_importa": "las canciones hechas con IA compiten por el mismo dinero de las suscripciones que reciben los músicos, incluidos los colombianos.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "Las canciones hechas por completo con IA no se borran: siguen en YouTube, pero sin pagos de suscripción."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-05-youtube-dejara-de-pagar-regalias-a-la-musica-hecha-por-completo-con-ia.jpg",
+        "alt": "Público en un festival de fans de YouTube en Indonesia (imagen ilustrativa)",
+        "autor": "Didit Putra",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/63363807@N03/22420116301/"
+      },
+      "fuentes": [
+        {
+          "nombre": "YouTube (blog oficial)",
+          "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+        },
+        {
+          "nombre": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/youtube-ai-music-royalties-voice-clones-1836812"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-chrome-dejara-de-confiar-en-certificados-con-claves-p-256",
+      "seccion": "IA y tecnología",
+      "titular": "Chrome dejará de confiar en certificados con claves P-256 desde marzo de 2027",
+      "entradilla": "Google acelera el paso a la criptografía poscuántica tras la alerta de EE. UU. sobre el cifrado, y los sitios afectados tendrán que cambiar sus certificados.",
+      "lead": "Google anunció el 3 de diciembre que, desde el 15 de marzo de 2027, Chrome dejará de confiar en las autoridades de certificación que usan claves ECDSA P-256, y que los sitios con esos certificados mostrarán una advertencia de pantalla completa.",
+      "cuerpo": [
+        "Los certificados sirven para que el navegador verifique que un sitio es quien dice ser antes de cifrar la conexión. Google pide a los sitios afectados conseguir antes de esa fecha un certificado nuevo, emitido por una autoridad que no use P-256, y dice que ya contactó a todas las autoridades con claves afectadas.",
+        "Según BleepingComputer, varios sitios conocidos usan hoy cadenas con claves P-256, entre ellos los de Google, Cloudflare, OpenAI y la API de Anthropic. Google también recomienda a los sitios cambiar sus propias claves y adoptar un intercambio de claves híbrido poscuántico, y dice que a comienzos del próximo año habrá soporte para los certificados Merkle Tree, pensados para la era poscuántica.",
+        "El anuncio llegó un día después de que la NSA pidiera acelerar el paso a la criptografía poscuántica por hallazgos que empresas de IA reportaron al gobierno. No está claro si la decisión de Google tiene relación con ese hallazgo, según BleepingComputer.",
+        "Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, mencionada en esta noticia, en su trabajo editorial."
+      ],
+      "mirada": "Si Google pone fecha de retiro a un estándar tan usado, la alerta sobre el cifrado va en serio, aunque nadie explique qué se descubrió.",
+      "titular_corto": "Chrome jubila las claves P-256",
+      "por_que_importa": "los sitios web de cualquier país, también de Colombia, que usen estos certificados deberán cambiarlos o sus visitantes verán una advertencia en Chrome.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Desde el 15 de marzo de 2027, Chrome mostrará una advertencia de pantalla completa en los sitios afectados."
+      },
+      "fuentes": [
+        {
+          "nombre": "Google (blog oficial)",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+        },
+        {
+          "nombre": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-bancos-de-ee-uu-enviaban-numeros-de-seguro-social-a-reddit-y-x",
+      "seccion": "IA y tecnología",
+      "titular": "Bancos de EE. UU. enviaban números de seguro social de sus clientes a Reddit y X",
+      "entradilla": "Una investigación halló que los formularios para abrir cuentas compartían datos sensibles con anunciantes, incluso si el cliente no terminaba la solicitud.",
+      "lead": "Investigadores de la empresa de ciberseguridad Melurna hallaron que ocho bancos de EE. UU. compartían con terceros, como Reddit y X, datos de quienes pedían abrir cuentas en línea, incluidos números de seguro social, informó TechCrunch el 3 de diciembre.",
+      "cuerpo": [
+        "Según el análisis, los formularios enviaban correos, teléfonos, números de seguro social y, en algunos casos, licencias de conducción, aunque la persona no terminara la solicitud. Los investigadores avisaron a los ocho bancos y solo uno quitó el código, según TechCrunch, que verificó los hallazgos con una solicitud de prueba en el sitio de CIT Bank.",
+        "Northwest Bank, de Pensilvania, compartió esos datos con Reddit durante una campaña de ocho semanas y la suspendió tras el contacto de los investigadores, aunque no dijo cuántas personas resultaron afectadas. Reddit dijo que prohíbe a los anunciantes enviar información sensible y que los datos le llegan transformados con un código llamado hash; X y First Citizens, dueño de CIT Bank, no respondieron.",
+        "Los investigadores explicaron que ese código no protege de verdad estos datos, porque es fácil revertirlo en números como el de seguro social y permite cruzarlos con las cuentas que ya tienen las redes. La Comisión Federal de Comercio de EE. UU. ha advertido que los datos con hash no son anónimos."
+      ],
+      "mirada": "Un banco que entrega tu número de identidad a una red social para medir anuncios rompe la confianza que justifica pedírtelo.",
+      "titular_corto": "Bancos filtraban datos a anunciantes",
+      "por_que_importa": "los rastreadores publicitarios en formularios web pueden enviar datos sensibles a terceros sin que el usuario lo sepa.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "De los ocho bancos alertados, solo uno quitó el código que enviaba los datos, según los investigadores."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-05-bancos-de-ee-uu-enviaban-numeros-de-seguro-social-a-reddit-y-x.jpg",
+        "alt": "Mujer con un computador portátil y una tarjeta en la mano (imagen ilustrativa)",
+        "autor": "Artem Beliaikin",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/artembali/47998384517/"
+      },
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+        }
+      ]
+    }
+  ]
+}
