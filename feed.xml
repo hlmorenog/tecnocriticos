@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Jefa del MI6 pide líneas de crisis con China por la IA y pruebas antes de lanzar modelos</title>
+   <link>https://tecnocriticos.com/n/2026-12-05-jefa-del-mi6-pide-lineas-de-crisis-con-china-por-la-ia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-05-jefa-del-mi6-pide-lineas-de-crisis-con-china-por-la-ia.html</guid>
+   <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Blaise Metreweli advirtió que la IA ya acelera los ciberataques y pidió a los laboratorios de EE. UU. y China abrir sus modelos a evaluadores independientes. Por qué importa: lo que pide el Reino Unido puede convertirse en reglas para las empresas que lanzan modelos de IA, incluidos los que se usan en Colombia.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-05-jefa-del-mi6-pide-lineas-de-crisis-con-china-por-la-ia.jpg" length="119457" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Anthropic y OpenAI confirman que sus IA hallaron debilidades en el cifrado de internet</title>
    <link>https://tecnocriticos.com/n/2026-12-05-anthropic-y-openai-confirman-que-sus-ia-hallaron-debilidades-en-el-cifrado.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-05-anthropic-y-openai-confirman-que-sus-ia-hallaron-debilidades-en-el-cifrado.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Sun, 29 Nov 2026 06:00:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Los legisladores quieren saber qué compartió con una ejecutiva señalada de espía china y si los chips más avanzados llegaron a China; la Casa Blanca minimiza el riesgo. Por qué importa: lo que diga Huang puede definir si Washington endurece el control sobre los chips de IA que terminan en China.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-29-jensen-huang-respondera-ante-el-congreso-por-chips-de-nvidia.jpg" length="63540" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>RuneScape confirma un hackeo y pide a todos sus jugadores cambiar la contraseña</title>
-   <link>https://tecnocriticos.com/n/2026-11-29-runescape-confirma-hackeo-y-pide-cambiar-contrasenas.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-29-runescape-confirma-hackeo-y-pide-cambiar-contrasenas.html</guid>
-   <pubDate>Sun, 29 Nov 2026 06:00:00 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>Jagex dice que los atacantes pudieron ver correos, contraseñas cifradas y datos del autenticador, pero no información de pago. Por qué importa: los datos filtrados de un juego sirven para atacar otras cuentas de quien reutiliza la misma contraseña.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-29-runescape-confirma-hackeo-y-pide-cambiar-contrasenas.jpg" length="118711" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
