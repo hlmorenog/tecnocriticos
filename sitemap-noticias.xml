@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-05-nvidia-retrasa-su-informe-trimestral-y-admite-fallas-en-sus-controles.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-05</news:publication_date><news:title>Nvidia retrasa su informe trimestral y admite fallas graves en sus controles internos</news:title>
+  </news:news></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-05-youtube-dejara-de-pagar-regalias-a-la-musica-hecha-por-completo-con-ia.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-05</news:publication_date><news:title>YouTube dejará de pagar regalías de suscripción a la música hecha por completo con IA</news:title>
+  </news:news></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-05-chrome-dejara-de-confiar-en-certificados-con-claves-p-256.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-05</news:publication_date><news:title>Chrome dejará de confiar en certificados con claves P-256 desde marzo de 2027</news:title>
+  </news:news></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-05-bancos-de-ee-uu-enviaban-numeros-de-seguro-social-a-reddit-y-x.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-05</news:publication_date><news:title>Bancos de EE. UU. enviaban números de seguro social de sus clientes a Reddit y X</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-04-tesla-empieza-a-enviar-en-china-su-asistencia-de-conduccion-basada-en-fsd.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-04</news:publication_date><news:title>Tesla empieza a enviar en China su asistencia de conducción basada en FSD</news:title>
@@ -63,45 +79,5 @@
   <url><loc>https://tecnocriticos.com/n/2026-12-03-xbox-acaba-con-los-logros-duplicados-y-abre-pruebas-a-10000-jugadores.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-03</news:publication_date><news:title>Xbox acaba con los logros duplicados y abre pruebas de juegos a 10.000 jugadores</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-02-el-abogado-de-nvidia-contradijo-a-jensen-huang-segun-legisladores.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-02</news:publication_date><news:title>El abogado de Nvidia contradijo a Jensen Huang ante el Congreso, según legisladores</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-02-dan-clancy-deja-la-direccion-de-twitch.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-02</news:publication_date><news:title>Dan Clancy deja la dirección de Twitch tras casi cuatro años y sin sucesor nombrado</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-02-ee-uu-dice-que-empresas-de-ia-revelaron-hallazgos-que-afectan-el-cifrado.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-02</news:publication_date><news:title>EE. UU. dice que empresas de IA le revelaron hallazgos que afectan parte del cifrado</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-02</news:publication_date><news:title>EE. UU. cita a Nvidia como testigo en investigaciones por contrabando de chips a China</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-02-tencent-alibaba-y-bytedance-mueven-presupuesto-de-nvidia-a-chips-chinos.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-02</news:publication_date><news:title>Tencent, Alibaba y ByteDance mueven parte de su presupuesto de Nvidia a chips chinos</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-02-nvidia-y-spacex-llevaran-un-supercomputador-de-ia-a-la-orbita.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-02</news:publication_date><news:title>Nvidia y SpaceX llevarán un supercomputador de IA a la órbita en 2027</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-02-amazon-lanza-ergo-su-primer-modelo-de-ia-de-pesos-abiertos.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-02</news:publication_date><news:title>Amazon lanza Ergo, su primer modelo de IA de pesos abiertos, pensado para agentes</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-02-la-app-de-bancolombia-se-cayo-y-freno-pagos-y-transferencias.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-02</news:publication_date><news:title>La app de Bancolombia se cayó la tarde del 1 de diciembre y frenó pagos y transferencias</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-02-google-lanza-cellgemma-ia-abierta-que-predice-respuesta-de-celulas.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-02</news:publication_date><news:title>Google lanza CellGemma, una IA abierta que predice cómo responden las células a fármacos</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-02-itch-io-abre-festival-de-juegos-nuevos-tras-cancelacion-del-next-fest.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-02</news:publication_date><news:title>Itch.io abre su propio festival de juegos nuevos tras la cancelación del Steam Next Fest</news:title>
   </news:news></url>
 </urlset>
