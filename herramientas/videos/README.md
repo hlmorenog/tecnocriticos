@@ -9,7 +9,7 @@ La duración y el audio siguen `herramientas/audio/README.md` (ideal 1 minuto, m
 ## La línea de diseño que no cambia
 - Inter Tight 900 para títulos, Inter para texto, JetBrains Mono en mayúsculas para etiquetas.
 - Verde #00875A, menta #7FD1B0, tinta #111111 y blanco. Rojo #C0392B para problemas o alertas.
-- Cabecera: logo «● tecnocríticos» arriba a la izquierda (44 px) y etiqueta del tema arriba a la derecha.
+- Cabecera: **logo nuevo** (chip de piedras + «tecnocríticos» en Inter Tight 900 a −0,02em, con las mismas proporciones del sitio) arriba a la izquierda y etiqueta del tema arriba a la derecha. En la escena verde, el borde del chip va en blanco para que se vea (regla de la dirección, 6 de diciembre de 2026: los videos para redes y para la web llevan el logo nuevo).
 - Cada escena tiene etiqueta (kick, JetBrains Mono) y título grande; la portada usa el título gigante con la segunda parte en menta.
 - Escenas oscuras (#111) y claras (#fff), y cierre verde con la mirada crítica.
 - Cuando hay protagonistas, cada uno conserva su chip y su color en todo el video (por ejemplo, iPhone Duo en plata #E8E8E4 y Galaxy Z Fold 8 en azul #2F6FED), con las ilustraciones propias de Tecnocríticos.
