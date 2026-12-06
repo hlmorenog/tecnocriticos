@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://tecnocriticos.com/</loc><lastmod>2026-12-05</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://tecnocriticos.com/noticias.html</loc><lastmod>2026-12-05</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tecnocriticos.com/</loc><lastmod>2026-12-06</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://tecnocriticos.com/noticias.html</loc><lastmod>2026-12-06</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://tecnocriticos.com/columna.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tecnocriticos.com/c/2026-11-23-compraste-una-caja-no-un-videojuego.html</loc><lastmod>2026-11-23</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://tecnocriticos.com/c/2026-11-16-nadie-nos-pidio-permiso-para-el-futuro.html</loc><lastmod>2026-11-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
@@ -17,7 +17,7 @@
   <url><loc>https://tecnocriticos.com/privacidad.html</loc><lastmod>2026-12-06</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://tecnocriticos.com/multimedia.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/infografias.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://tecnocriticos.com/archivo.html</loc><lastmod>2026-12-05</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://tecnocriticos.com/archivo.html</loc><lastmod>2026-12-06</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://tecnocriticos.com/hype.html</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-12-06-tipos-de-audifonos.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-12-02-buffett-y-la-tecnologia.html</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -28,6 +28,10 @@
   <url><loc>https://tecnocriticos.com/i/2026-11-26-colombia-digital-2027.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-26-iphone-duo-vs-galaxy-z-fold-8-interactiva.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-26-plataformas-de-streaming.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-06-celulares-y-computadores-baratos-pagarian-iva-con-la-ley-de-rescate.html</loc><lastmod>2026-12-06</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-06-celulares-y-computadores-baratos-pagarian-iva-con-la-ley-de-rescate.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-06-meta-dice-que-borro-1-5-millones-de-cuentas-de-menores-en-australia.html</loc><lastmod>2026-12-06</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-06-meta-dice-que-borro-1-5-millones-de-cuentas-de-menores-en-australia.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-06-los-ingresos-de-openai-se-estancaron-cerca-de-50-000-millones.html</loc><lastmod>2026-12-06</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-06-los-ingresos-de-openai-se-estancaron-cerca-de-50-000-millones.jpg</image:loc></image:image></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-06-el-concierto-de-drake-en-fortnite-reunio-a-mas-de-19-millones-de-jugadores.html</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-05-jefa-del-mi6-pide-lineas-de-crisis-con-china-por-la-ia.html</loc><lastmod>2026-12-05</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-05-jefa-del-mi6-pide-lineas-de-crisis-con-china-por-la-ia.jpg</image:loc></image:image></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-05-anthropic-y-openai-confirman-que-sus-ia-hallaron-debilidades-en-el-cifrado.html</loc><lastmod>2026-12-05</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-05-anthropic-y-openai-confirman-que-sus-ia-hallaron-debilidades-en-el-cifrado.jpg</image:loc></image:image></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-05-una-falla-critica-de-21-anos-en-linux-permite-saltarse-cortafuegos-con-ipv6.html</loc><lastmod>2026-12-05</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-05-una-falla-critica-de-21-anos-en-linux-permite-saltarse-cortafuegos-con-ipv6.jpg</image:loc></image:image></url>
