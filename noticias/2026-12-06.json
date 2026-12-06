@@ -1,0 +1,154 @@
+{
+  "fecha": "2026-12-06",
+  "noticias": [
+    {
+      "id": "2026-12-06-celulares-y-computadores-baratos-pagarian-iva-con-la-ley-de-rescate",
+      "seccion": "Colombia",
+      "titular": "Los celulares y computadores más baratos pagarían IVA del 19 % con la Ley de Rescate",
+      "entradilla": "Las comisiones económicas del Congreso aprobaron en primer debate quitarles la exclusión de IVA a los equipos de menor precio, mientras el internet de estratos 1 y 2 sigue sin impuesto.",
+      "lead": "Las comisiones económicas del Congreso aprobaron la noche del 3 de diciembre, en primer debate, el artículo de la Ley de Rescate Económico que elimina la exclusión de IVA para celulares de hasta 22 UVT y computadores de hasta 50 UVT.",
+      "cuerpo": [
+        "Con la UVT de 2026, de 52.374 pesos, hoy no pagan IVA los celulares y tabletas de hasta 1.152.228 pesos ni los computadores de hasta 2.618.700, según ENTER.CO. Si la medida queda en firme, pasarían a la tarifa general del 19 %: un celular de 800.000 pesos podría costar 952.000 si el impuesto se traslada completo al comprador. La República calcula los topes con la UVT de 2027 en cerca de 1,2 y 2,7 millones de pesos.",
+        "El cambio está en el artículo 106, que hizo parte de un bloque de 37 artículos aprobados esa noche, según El Heraldo; en total se aprobaron cerca de 132 de los 152 artículos, según Actualícese. La ponencia, radicada el 2 de diciembre, mantuvo la exclusión de IVA para el internet fijo de los estratos 1 y 2.",
+        "El proyecto, presentado por el ministro de Hacienda, Miguel Gómez Martínez, pasa ahora a las plenarias de Senado y Cámara, y el texto aprobado aún no se ha publicado en la Gaceta del Congreso, según Actualícese. Por ahora es una propuesta: los precios no han cambiado."
+      ],
+      "mirada": "Quitarle el IVA al internet y ponérselo al equipo para usarlo es regalar la conexión y cobrar la puerta de entrada.",
+      "titular_corto": "IVA a celulares y PC baratos",
+      "por_que_importa": "el cambio golpea justo a los equipos más baratos, en un país donde, según el DANE, solo el 36,1 % de las personas usaba computador o tableta en 2025.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "Un celular de 800.000 pesos podría pasar a 952.000 si el IVA se traslada completo al precio."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-06-celulares-y-computadores-baratos-pagarian-iva-con-la-ley-de-rescate.jpg",
+        "alt": "Fachada del Capitolio Nacional, sede del Congreso de Colombia, en Bogotá",
+        "autor": "nigel burgher",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/nigel_sb/31955036180/"
+      },
+      "fuentes": [
+        {
+          "nombre": "ENTER.CO",
+          "url": "https://www.enter.co/colombia/ley-rescate-iva-celulares-computadores-internet-colombia/"
+        },
+        {
+          "nombre": "La República",
+          "url": "https://www.larepublica.co/economia/ponencia-de-ley-de-rescate-retira-iva-a-la-canasta-basica-pero-grava-otros-bienes-a-19-4539113"
+        },
+        {
+          "nombre": "El Heraldo",
+          "url": "https://www.elheraldo.co/politica/2026/12/04/comisiones-economicas-conjuntas-han-aprobado-el-80-de-la-ley-de-rescate/"
+        },
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/04/aprobado-en-comisiones-la-ley-de-rescate-economico-habria-alzas-en-los-licores-incluyendo-las-cervezas-el-acpm-las-boletas-de-conciertos-el-soat-para-motos-pequenas-y-los-aportes-al-sistema-de-salud/"
+        },
+        {
+          "nombre": "Actualícese",
+          "url": "https://actualicese.com/proyecto-de-ley-de-rescate-economico-en-primer-debate-que-aprobaron-las-comisiones-economicas/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-meta-dice-que-borro-1-5-millones-de-cuentas-de-menores-en-australia",
+      "seccion": "IA y tecnología",
+      "titular": "Meta dice que borró 1,5 millones de cuentas de menores de 16 años en Australia",
+      "entradilla": "A días del primer aniversario de la prohibición australiana, el Gobierno celebra la cifra pero advierte que todavía hay demasiados niños en las redes.",
+      "lead": "Meta informó que eliminó más de 1,5 millones de cuentas de Instagram y Facebook de menores de 16 años en el primer año de la ley australiana que les prohíbe tener redes sociales, según The Guardian y ABC News.",
+      "cuerpo": [
+        "Según Meta, más de 1 millón de las cuentas eran de Instagram y unas 477.000 de Facebook, desde el 4 de diciembre de 2025; ABC redondea las de Facebook a 500.000. La empresa aclaró que son cuentas, no personas, y que la detección con IA le ayudó a encontrar más: unas 750.000 de las eliminaciones llegaron desde julio.",
+        "La ministra de Comunicaciones, Anika Wells, dijo que todavía hay demasiados niños en redes y que las plataformas deben cumplir la ley o asumir las consecuencias. La comisionada de seguridad en línea investiga a Meta, Snapchat, TikTok y YouTube por posible incumplimiento desde marzo, sin conclusiones ni sanciones por ahora, según ABC. El Parlamento duplicó las multas máximas, a 109 millones de dólares australianos.",
+        "Una encuesta de la propia comisionada, publicada en julio, encontró que el 81 % de los menores de 16 seguía usando al menos una plataforma restringida en marzo, frente a cerca del 86 % antes de la ley, según ABC. Reddit demandó la norma ante el Tribunal Superior de Australia."
+      ],
+      "mirada": "Millón y medio de cuentas borradas suena a éxito, pero si ocho de cada diez adolescentes siguen en redes, la ley todavía no funciona.",
+      "titular_corto": "Australia saca a menores de redes",
+      "por_que_importa": "Australia es el primer país que prohíbe las redes a menores de 16 años, y otros, como el Reino Unido, preparan reglas parecidas.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Las cifras son de cuentas, no de personas: un mismo menor puede tener varias."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-06-meta-dice-que-borro-1-5-millones-de-cuentas-de-menores-en-australia.jpg",
+        "alt": "Celular con la pantalla de inicio de Instagram sobre un cuaderno (imagen ilustrativa)",
+        "autor": "freestocks.org",
+        "licencia": "CC0 1.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/freestocks/24309657241/"
+      },
+      "fuentes": [
+        {
+          "nombre": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says"
+        },
+        {
+          "nombre": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-06/meta-removes-750-000-more-under-16s-accounts/107467630"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-los-ingresos-de-openai-se-estancaron-cerca-de-50-000-millones",
+      "seccion": "IA y tecnología",
+      "titular": "Los ingresos de OpenAI se estancaron cerca de 50.000 millones de dólares, según el WSJ",
+      "entradilla": "La cifra anualizada casi no cambió en dos meses, pese al lanzamiento de nuevos modelos, mientras la empresa destaca el crecimiento de su negocio de publicidad.",
+      "lead": "OpenAI llegó a finales de noviembre a unos 50.000 millones de dólares de ingresos anualizados, casi lo mismo que dos meses antes, por lo que su crecimiento quedó por debajo de lo proyectado, informó el Wall Street Journal, citado por TechCrunch.",
+      "cuerpo": [
+        "El freno llega pese a que OpenAI lanzó nuevas versiones de sus modelos el 17 de noviembre. Tras el lanzamiento de GPT-6.2, un error de cobro descontó de menos el uso de sus modelos a la mayoría de suscriptores; la empresa lo corrigió y ahora llegarán antes a sus límites, según TechCrunch.",
+        "La directora financiera, Sarah Friar, dijo el 3 de diciembre en un evento de Axios que el negocio de publicidad alcanzó en el Cyber Monday un ritmo anualizado de 3.000 millones de dólares, menos de un mes después de llegar a 2.000 millones. Ella misma advirtió que la cifra sale de un solo día y que tardará en volverse estable.",
+        "OpenAI tiene más de 130.000 millones de dólares en caja, según el WSJ, y buscaba levantar otros 30.000 millones en octubre, aunque habría bajado la meta a unos 20.000 millones, según Reuters, ambos citados por TechCrunch. OpenAI no respondió de inmediato a TechCrunch.",
+        "Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, empresa que compite con OpenAI, en su trabajo editorial."
+      ],
+      "mirada": "Si los ingresos se frenan y la publicidad crece, ChatGPT empieza a parecerse al negocio de las redes sociales que sus usuarios ya conocen.",
+      "titular_corto": "OpenAI frena su crecimiento",
+      "por_que_importa": "la publicidad de OpenAI se apoya en los planes gratuito y más barato de ChatGPT, donde los usuarios ven anuncios.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Los 3.000 millones de dólares de publicidad salen de proyectar las ventas de un solo día, el Cyber Monday."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-06-los-ingresos-de-openai-se-estancaron-cerca-de-50-000-millones.jpg",
+        "alt": "Pantalla de inicio de ChatGPT en un navegador (imagen ilustrativa)",
+        "autor": "Jolius Marko",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/202170686@N07/54302479442/"
+      },
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-el-concierto-de-drake-en-fortnite-reunio-a-mas-de-19-millones-de-jugadores",
+      "seccion": "Videojuegos y series",
+      "titular": "El concierto de Drake en Fortnite reunió a más de 19 millones de jugadores, un récord",
+      "entradilla": "Epic Games dice que fue el mayor concierto digital de la historia y el evento en vivo más grande del juego, que además estrenó su nueva era, Fortnite Infinite.",
+      "lead": "Más de 19 millones de jugadores entraron el 5 de diciembre al evento Out of Time de Fortnite, con un concierto único de Drake, lo que según Epic Games es el récord mundial para un concierto digital, informaron Variety y The Hollywood Reporter.",
+      "cuerpo": [
+        "Drake interpretó canciones como God's Plan, Hotline Bling y One Dance, con voces grabadas solo para el juego y con sus propios movimientos y gestos, recreados con la tecnología MetaHuman de Epic. El cantante contó que llevaban un par de meses trabajando en el evento.",
+        "El evento cerró con un adelanto de Fortnite Infinite, que llegó el mismo sábado: quien gana una partida de Battle Royale cae, con lo que tenía al ganar, en medio de otra partida en curso, y por primera vez se puede jugar el modo Zero Build en primera persona. La tienda del juego vende tres atuendos inspirados en Drake.",
+        "Drake se suma a artistas como Travis Scott, Ariana Grande y Marshmello, que ya habían dado conciertos dentro de Fortnite, según The Hollywood Reporter."
+      ],
+      "mirada": "Ningún estadio reúne a 19 millones de personas; Fortnite sí, y de paso convierte el concierto en vitrina para vender atuendos.",
+      "titular_corto": "Drake llena Fortnite",
+      "por_que_importa": "los videojuegos se están convirtiendo en escenarios para la música, con más público del que cabe en cualquier estadio.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "Más de 19 millones de jugadores, según Epic: el evento en vivo más grande de la historia de Fortnite."
+      },
+      "fuentes": [
+        {
+          "nombre": "Variety",
+          "url": "https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/"
+        },
+        {
+          "nombre": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/music/music-news/drake-fortnite-concert-global-record-digital-concert-1236770171/"
+        }
+      ]
+    }
+  ]
+}
