@@ -1,6 +1,54 @@
 {
   "infografias": [
     {
+      "id": "2026-12-06-tipos-de-audifonos",
+      "fecha": "2026-12-06",
+      "seccion": "IA y tecnología",
+      "titulo": "¿Qué audífonos son para ti? Los 5 tipos y para qué sirve cada uno",
+      "entradilla": "Over-ear, on-ear, in-ear, de botón y de conducción ósea: dónde va cada uno, qué aísla, cuándo conviene y cuánto tiempo puedes escuchar sin dañar tu oído, según la OMS. Sin marcas: solo tipos.",
+      "archivo": "img/infografias/2026-12-06-tipos-de-audifonos.jpg",
+      "alt": "Infografía sobre los 5 tipos de audífonos, dibujados sobre una cabeza de perfil: over-ear, que rodean la oreja; on-ear, que se apoyan sobre ella; in-ear, que entran en el canal del oído; de botón, que se quedan a la entrada; y de conducción ósea, que vibran sobre los huesos del cráneo y dejan el oído libre. Una tabla compara aislamiento, oír el entorno, tamaño y si entran al canal, y un recuadro resume la recomendación de la OMS: 40 horas a la semana a 80 decibeles, 4 horas a 90 y no pasar del 60 % del volumen.",
+      "ancho": 1080,
+      "alto": 1543,
+      "interactiva": {
+        "html": "infografias/audifonos-2026/app.html",
+        "css": [
+          "infografias/drones-2026/app.css",
+          "infografias/electricos-2026/app.css",
+          "infografias/audifonos-2026/app.css"
+        ],
+        "js": [
+          "infografias/audifonos-2026/audifonos.js",
+          "infografias/audifonos-2026/datos.js",
+          "infografias/audifonos-2026/app.js"
+        ]
+      },
+      "texto": [
+        "## Cómo leer esta infografía",
+        "Los audífonos se diferencian por dónde van: los over-ear rodean la oreja, los on-ear se apoyan sobre ella, los in-ear entran en el canal del oído, los de botón se quedan a la entrada y los de conducción ósea ni siquiera usan el canal: vibran sobre los huesos del cráneo, que llevan el sonido al oído interno.",
+        "## Lo que ganan y lo que pierden",
+        "Lo que gana un tipo en aislamiento lo pierde en oír el entorno. Según Wikipedia, los audífonos cerrados bloquean en general de 8 a 12 decibeles y los in-ear, de 10 a 15, sin necesidad de batería. Los de botón casi no aíslan, y los de conducción ósea dejan el canal libre para oír el tráfico. La cancelación activa de ruido puede quitar 20 decibeles o más, sobre todo con ruidos constantes y graves, como el de un motor.",
+        "## Cuida tu oído",
+        "La OMS dice que a 80 decibeles se puede escuchar con seguridad hasta 40 horas a la semana, y a 90 solo 4. Recomienda no pasar del 60 % del volumen y usar audífonos que ajusten bien o con cancelación de ruido para no tener que subirlo.",
+        "## La mirada crítica",
+        "El mejor audífono no es el más caro: es el que no te obliga a subir el volumen."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Wikipedia: Headphones",
+          "url": "https://en.wikipedia.org/wiki/Headphones"
+        },
+        {
+          "nombre": "Wikipedia: Bone conduction",
+          "url": "https://en.wikipedia.org/wiki/Bone_conduction"
+        },
+        {
+          "nombre": "OMS: escucha segura (preguntas y respuestas)",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-buffett-y-la-tecnologia",
       "fecha": "2026-12-02",
       "seccion": "IA y tecnología",
