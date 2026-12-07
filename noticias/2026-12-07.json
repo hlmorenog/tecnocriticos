@@ -2,6 +2,44 @@
   "fecha": "2026-12-07",
   "noticias": [
     {
+      "id": "2026-12-07-el-new-york-times-compra-letterboxd",
+      "seccion": "Videojuegos y series",
+      "titular": "El New York Times compra Letterboxd, la red social del cine, por 330 millones de dólares",
+      "entradilla": "Es la mayor compra del diario desde The Athletic, y lleva a la empresa de noticias al terreno de las películas y las reseñas de los usuarios.",
+      "lead": "The New York Times Company anunció el 7 de diciembre que comprará Letterboxd, la red social donde los usuarios califican y comentan películas, por 330 millones de dólares en efectivo; la operación cerraría en el primer trimestre de 2027.",
+      "cuerpo": [
+        "Según el anuncio, citado por TechCrunch y TheWrap, Letterboxd seguirá siendo gratuita, con sus opciones de pago, y funcionará como plataforma independiente desde Auckland, Nueva Zelanda, con su equipo actual. El cofundador Matthew Buchanan reportará a Joy Robins, jefa de publicidad del diario. El Times se la compra a Tiny, el holding canadiense que adquirió el 60 % en 2023, y a los fundadores.",
+        "El Times dice que Letterboxd tiene más de 35 millones de miembros y que más de la mitad son menores de 35 años. La empresa asegura que la plataforma ya es rentable y que sumará de inmediato a su utilidad operativa ajustada. Según el propio New York Times, citado por TheWrap, el precio equivale a unas 22 veces las ganancias que Letterboxd proyecta para 2026, de 15 millones de dólares.",
+        "Es la mayor compra del grupo desde 2022, cuando pagó 550 millones por The Athletic, y se suma a Wirecutter y Wordle. Según TheWrap, en el proceso de venta también mostraron interés A24, Sony y Netflix, y la directora ejecutiva, Meredith Kopit Levien, dijo que las opciones de pago de Letterboxd podrían entrar más adelante en el paquete de suscripción del diario."
+      ],
+      "mirada": "El Times no compra crítica de cine, compra una comunidad de 35 millones de miembros. El reto será no convertirla en inventario publicitario.",
+      "titular_corto": "El NYT compra Letterboxd",
+      "por_que_importa": "una de las comunidades de cine más activas del mundo pasa a manos de un gran grupo de medios que quiere crecer en publicidad y suscripciones.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "El cofundador de Letterboxd reportará a Joy Robins, jefa global de publicidad del Times, según TheWrap."
+      },
+      "publicado": "2026-12-07T12:04:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-07-el-new-york-times-compra-letterboxd.jpg",
+        "alt": "Fachada del edificio de The New York Times en Manhattan, con el nombre del diario",
+        "autor": "Russell Bernice",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/russellbernice/2980739892/"
+      },
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
+        },
+        {
+          "nombre": "TheWrap",
+          "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-letterboxd-acquisition-330-million/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-tesla-y-spacex-terminan-sus-conversaciones-de-fusion",
       "seccion": "IA y tecnología",
       "titular": "Tesla y SpaceX ponen fin a sus conversaciones de fusión por no acordar el precio",

@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [El New York Times compra Letterboxd, la red social del cine, por 330 millones de dólares](https://tecnocriticos.com/n/2026-12-07-el-new-york-times-compra-letterboxd.html): Es la mayor compra del diario desde The Athletic, y lleva a la empresa de noticias al terreno de las películas y las reseñas de los usuarios.
 - [Tesla y SpaceX ponen fin a sus conversaciones de fusión por no acordar el precio](https://tecnocriticos.com/n/2026-12-07-tesla-y-spacex-terminan-sus-conversaciones-de-fusion.html): Las dos empresas que dirige Elon Musk informaron al regulador bursátil de EE. UU. que disolvieron los comités que negociaban una posible unión.
 - [Un ciberataque frenó las 15 fábricas de baterías de LG Energy Solution](https://tecnocriticos.com/n/2026-12-07-ciberataque-frena-las-fabricas-de-baterias-de-lg-energy-solution.html): El fabricante surcoreano, proveedor de Tesla, GM y Hyundai, apagó sus redes y paró la producción en seis países.
 - [Compras en Temu o Shein de hasta 200 dólares pagarían IVA del 19 % con la Ley de Rescate](https://tecnocriticos.com/n/2026-12-07-compras-en-temu-y-shein-pagarian-iva-con-la-ley-de-rescate.html): El artículo aprobado en primer debate elimina la exclusión de IVA para los envíos postales y urgentes de bajo valor.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [Chrome dejará de confiar en certificados con claves P-256 desde marzo de 2027](https://tecnocriticos.com/n/2026-12-05-chrome-dejara-de-confiar-en-certificados-con-claves-p-256.html): Google acelera el paso a la criptografía poscuántica tras la alerta de EE. UU. sobre el cifrado, y los sitios afectados tendrán que cambiar sus certificados.
 - [Bancos de EE. UU. enviaban números de seguro social de sus clientes a Reddit y X](https://tecnocriticos.com/n/2026-12-05-bancos-de-ee-uu-enviaban-numeros-de-seguro-social-a-reddit-y-x.html): Una investigación halló que los formularios para abrir cuentas compartían datos sensibles con anunciantes, incluso si el cliente no terminaba la solicitud.
 - [Tesla empieza a enviar en China su asistencia de conducción basada en FSD](https://tecnocriticos.com/n/2026-12-04-tesla-empieza-a-enviar-en-china-su-asistencia-de-conduccion-basada-en-fsd.html): Tras más de dos años de plazos incumplidos, los Tesla de China reciben el sistema, aunque no está claro si ya cuenta con la aprobación completa de los reguladores.
-- [Cortes de fibra óptica por vandalismo dejaron sin internet a usuarios de Tigo y Movistar](https://tecnocriticos.com/n/2026-12-04-cortes-de-fibra-optica-dejaron-sin-internet-a-usuarios-de-tigo-y-movistar.html): La falla golpeó a la vez a las dos marcas, que desde octubre operan juntas, y dejó fuera de servicio más de mil antenas de Movistar.
 
 ## Datos
 
