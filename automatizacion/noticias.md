@@ -79,6 +79,7 @@ Crea **un archivo por día**: `noticias/AAAA-MM-DD.json` (fecha de Colombia, UTC
       "por_que_importa": "…",
       "dato": { "etiqueta": "El dato", "texto": "…" },
       "lead": "…",
+      "publicado": "2026-11-21T09:02:00-05:00",
       "imagen": {
         "archivo": "img/noticias/2026-11-21-slug-corto-del-titular.jpg",
         "alt": "Descripción breve de lo que se ve en la foto",
@@ -97,6 +98,7 @@ Crea **un archivo por día**: `noticias/AAAA-MM-DD.json` (fecha de Colombia, UTC
 ```
 
 - `id`: la fecha más un slug en minúsculas, sin tildes, con guiones. Debe ser único.
+- `publicado` (obligatorio, regla de la dirección del 6 de diciembre de 2026): fecha y **hora real en que la noticia sale al sitio**, en hora de Colombia y formato ISO con zona (`2026-12-06T21:05:00-05:00`). Se pone en el momento de publicar, justo antes del commit, no al redactar. La web la muestra en la nota («Domingo, 6 de diciembre de 2026 · 9:05 p. m. (hora de Colombia)») y en la portada y los listados («Hoy, 9:05 p. m.»), y la usan Google, el RSS y el sitemap de noticias. Si una noticia se corrige después, no se cambia la hora de publicación.
 - `videos` es opcional: solo si el video aporta a la noticia (por ejemplo, comparar dos comerciales). Es una lista de `{ "titulo": "…", "youtube": "ID de 11 caracteres", "descripcion": "…" }`; `videos_titulo` es el encabezado del bloque. Verifica cada video con `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=ID&format=json` (debe responder 200) y di en la descripción quién lo subió si no es el canal oficial.
 - `multimedia` es opcional, para piezas propias de Tecnocríticos: `{ "titulo": "Explicado en imágenes", "video": { "archivo": "media/<id>.mp4", "poster": "media/<id>-poster.jpg", "titulo": "…", "duracion": "40 s" }, "infografia": { "archivo": "img/noticias/<id>-infografia.jpg", "alt": "…" } }`. Solo con aprobación de la dirección.
 - `encuadre` es opcional: ponlo en `"completa"` solo para fotos de producto o verticales que no deben recortarse; si no, omítelo.

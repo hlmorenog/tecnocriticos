@@ -36,7 +36,8 @@
           "nombre": "CBS News",
           "url": "https://www.cbsnews.com/news/shein-100-million-ftc-deceptive-practices-settlement/"
         }
-      ]
+      ],
+      "publicado": "2026-11-24T21:01:03-05:00"
     },
     {
       "id": "2026-11-24-jurado-de-eeuu-declara-culpable-a-huawei",
@@ -77,7 +78,8 @@
         "licencia": "CC BY 2.0",
         "fuente": "Flickr",
         "url": "https://www.flickr.com/photos/83136374@N05/48228039566"
-      }
+      },
+      "publicado": "2026-11-24T19:05:58-05:00"
     },
     {
       "id": "2026-11-24-tidal-eliminara-la-musica-hecha-por-ia",
@@ -114,7 +116,8 @@
         "licencia": "CC BY 2.0",
         "fuente": "Wikimedia Commons",
         "url": "https://commons.wikimedia.org/wiki/File:Woman_listening_music_on_her_smartphone_(50810304846).jpg"
-      }
+      },
+      "publicado": "2026-11-24T17:00:51-05:00"
     },
     {
       "id": "2026-11-24-crowdstrike-comprara-zscaler",
@@ -151,7 +154,8 @@
         "licencia": "CC BY 4.0",
         "fuente": "Wikimedia Commons",
         "url": "https://commons.wikimedia.org/wiki/File:150_Mathilda_Place.jpg"
-      }
+      },
+      "publicado": "2026-11-24T12:27:22-05:00"
     },
     {
       "id": "2026-11-24-mintic-pide-a-x-suspender-cuenta-de-petro",
@@ -192,7 +196,8 @@
           "nombre": "La Silla Vacía",
           "url": "https://lasillavacia.com/en-vivo/mintic-le-pide-a-x-suspender-la-cuenta-de-gustavo-petro"
         }
-      ]
+      ],
+      "publicado": "2026-11-24T11:24:00-05:00"
     },
     {
       "id": "2026-11-24-prueba-de-riemann-verificada",
@@ -230,7 +235,8 @@
           "nombre": "Nature",
           "url": "https://www.nature.com/articles/d41586-026-03812-7"
         }
-      ]
+      ],
+      "publicado": "2026-11-24T11:24:00-05:00"
     },
     {
       "id": "2026-11-24-cobertura-5g-colombia-crc",
@@ -262,7 +268,8 @@
           "nombre": "Impacto TIC",
           "url": "https://impactotic.co/formatos/noticias-tic/cobertura-5g-en-colombia-crc-data-flash-2026/"
         }
-      ]
+      ],
+      "publicado": "2026-11-24T11:24:00-05:00"
     },
     {
       "id": "2026-11-24-activision-patente-ia-voz-jugadores",
@@ -295,7 +302,8 @@
           "nombre": "3DJuegos",
           "url": "https://www.3djuegos.com/juegos/call-of-duty-modern-warfare-4/noticias/ultimo-que-necesitabamos-eran-bots-npcs-capaces-vacilar-a-jugadores-activision-ha-registrado-patente-para-conseguirlo"
         }
-      ]
+      ],
+      "publicado": "2026-11-24T11:24:00-05:00"
     },
     {
       "id": "2026-11-24-spotify-caida-inicio-de-sesion",
@@ -327,7 +335,8 @@
           "nombre": "Semana",
           "url": "https://www.semana.com/tecnologia/articulo/spotify-no-funciona-usuarios-reportan-fallas-en-la-aplicacion-durante-la-manana-de-este-martes-24-de-noviembre/202656/"
         }
-      ]
+      ],
+      "publicado": "2026-11-24T11:24:00-05:00"
     }
   ]
 }

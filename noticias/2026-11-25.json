@@ -36,7 +36,8 @@
           "nombre": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/25/whatsapp-now-lets-you-schedule-messages-in-group-and-individual-chats/"
         }
-      ]
+      ],
+      "publicado": "2026-11-25T21:04:34-05:00"
     },
     {
       "id": "2026-11-25-fcc-autoriza-a-spacex-un-millon-de-satelites",
@@ -77,7 +78,8 @@
           "nombre": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/"
         }
-      ]
+      ],
+      "publicado": "2026-11-25T19:12:48-05:00"
     },
     {
       "id": "2026-11-25-1password-confirma-robo-de-datos-de-clientes",
@@ -118,7 +120,8 @@
           "nombre": "PCMag",
           "url": "https://www.pcmag.com/news/hacker-accesses-1password-customer-names-emails-but-vault-data-is-safe"
         }
-      ]
+      ],
+      "publicado": "2026-11-25T19:12:48-05:00"
     },
     {
       "id": "2026-11-25-wall-street-vuelve-a-castigar-a-la-ia",
@@ -155,7 +158,8 @@
           "nombre": "Financial Times",
           "url": "https://www.ft.com/content/705eb84c-801d-4a96-b908-e366511e886a"
         }
-      ]
+      ],
+      "publicado": "2026-11-25T13:13:37-05:00"
     },
     {
       "id": "2026-11-25-openai-prueba-exponente-multiplicacion-de-matrices",
@@ -200,7 +204,8 @@
           "nombre": "RuntimeWire",
           "url": "https://runtimewire.com/article/openai-preprint-claims-the-matrix-multiplication-exponent-is-exactly-9-4"
         }
-      ]
+      ],
+      "publicado": "2026-11-25T11:31:58-05:00"
     },
     {
       "id": "2026-11-25-anthropic-cae-bajo-su-precio-de-salida-a-bolsa",
@@ -237,7 +242,8 @@
         "licencia": "CC BY 2.0",
         "fuente": "Wikimedia Commons",
         "url": "https://commons.wikimedia.org/w/index.php?curid=148412072"
-      }
+      },
+      "publicado": "2026-11-25T11:31:58-05:00"
     },
     {
       "id": "2026-11-25-starlink-y-claro-pasan-al-sandbox-satelital-del-mintic",
@@ -270,7 +276,8 @@
         "licencia": "CC BY 2.0",
         "fuente": "Flickr",
         "url": "https://www.flickr.com/photos/44124348109@N01/47926209216"
-      }
+      },
+      "publicado": "2026-11-25T11:31:58-05:00"
     },
     {
       "id": "2026-11-25-tenjo-centro-de-datos-odata-vecinos",
@@ -303,7 +310,8 @@
         "licencia": "CC BY-SA 2.0",
         "fuente": "Flickr",
         "url": "https://www.flickr.com/photos/26087974@N05/11387253605"
-      }
+      },
+      "publicado": "2026-11-25T11:31:58-05:00"
     },
     {
       "id": "2026-11-25-oregon-y-virginia-demandan-a-xai-por-grok",
@@ -336,7 +344,8 @@
           "nombre": "Departamento de Justicia de Oregón: demanda",
           "url": "https://www.doj.state.or.us/wp-content/uploads/2026/11/ODOJ-Grok-Complaint-Final-Submitted-2026-11-22.pdf"
         }
-      ]
+      ],
+      "publicado": "2026-11-25T11:31:58-05:00"
     },
     {
       "id": "2026-11-25-blade-runner-2099-llega-a-prime-video",
@@ -373,7 +382,8 @@
         "licencia": "CC BY 2.0",
         "fuente": "Flickr",
         "url": "https://www.flickr.com/photos/76562640@N00/2043368358"
-      }
+      },
+      "publicado": "2026-11-25T11:31:58-05:00"
     }
   ]
 }

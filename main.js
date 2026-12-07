@@ -19,6 +19,13 @@
     const dias = Math.round((new Date(diaBogota(new Date()) + "T12:00:00") - new Date(iso + "T12:00:00")) / 864e5);
     return dias <= 0 ? "Hoy" : dias === 1 ? "Ayer" : "Hace " + dias + " días";
   };
+  // Hora de publicación (campo «publicado», ISO): «9:24 p. m.», hora de Colombia.
+  const horaBogota = (iso) => {
+    if (!iso) return "";
+    const d = new Date(new Date(iso).getTime() - 5 * 3600e3), h = d.getUTCHours(), m = String(d.getUTCMinutes()).padStart(2, "0");
+    return `${h % 12 || 12}:${m} ${h < 12 ? "a. m." : "p. m."}`;
+  };
+  const conHora = (n) => (n.publicado ? " · " + horaBogota(n.publicado) : "");
   const minutos = (n) => Math.max(2, Math.round([n.entradilla, ...(n.cuerpo || []), n.mirada].join(" ").split(/\s+/).length / 200) + 1);
 
   /* ---------- Fecha en la cabecera ---------- */
@@ -271,7 +278,7 @@
 
   const itemListado = (n) => `<article class="item">
       <span class="lab">${esc(n.seccion)}</span>
-      <div><h3><a href="${esc(enlace(n))}">${esc(n.titular)}</a></h3>${lineaDato(n)}<span class="meta">${haceCuanto(n.fecha)}</span></div>
+      <div><h3><a href="${esc(enlace(n))}">${esc(n.titular)}</a></h3>${lineaDato(n)}<span class="meta">${haceCuanto(n.fecha)}${n.publicado ? ", " + horaBogota(n.publicado) : ""}</span></div>
       <a href="${esc(enlace(n))}" tabindex="-1" aria-hidden="true">${foto(n)}</a>
     </article>`;
 
@@ -308,7 +315,7 @@
       const n = todas[0];
       heroEl.innerHTML = `
         <div class="hero__top">
-          <div class="hero__cab"><span class="lab">${esc(n.seccion)} · ${esc(fechaLarga(n.fecha))}</span>
+          <div class="hero__cab"><span class="lab">${esc(n.seccion)} · ${esc(fechaLarga(n.fecha))}${esc(conHora(n))}</span>
             <h1><a href="${esc(enlace(n))}">${esc(n.titular)}</a></h1></div>
           <div class="hero__img"><a href="${esc(enlace(n))}" tabindex="-1" aria-hidden="true">${foto(n)}</a>${credito(n)}</div>
         </div>
@@ -484,7 +491,7 @@
         <span class="lab">${esc(n.seccion)}</span>
         <h1>${esc(n.titular)}</h1>
         <p class="entradilla">${esc(n.entradilla)}</p>
-        <div class="firma-linea">${esc(fechaLarga(n.fecha))} · Redacción Tecnocríticos · ${minutos(n)} min de lectura</div>
+        <div class="firma-linea">${esc(fechaLarga(n.fecha))}${n.publicado ? esc(" · " + horaBogota(n.publicado) + " (hora de Colombia)") : ""} · Redacción Tecnocríticos · ${minutos(n)} min de lectura</div>
         <div class="compartir compartir--arriba" data-compartir-noticia></div>
         ${foto(n)}${credito(n)}
         ${bloqueCifra(n)}
