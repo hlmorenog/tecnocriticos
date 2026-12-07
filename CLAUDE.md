@@ -73,7 +73,10 @@ y después, en su tema: `automatizacion/noticias.md` (redacción), `herramientas
 ## 6. Tareas programadas
 - **Gran edición de la mañana:** se dispara hacia las 5:47 a. m. (Colombia). Si ya existe `noticias/AAAA-MM-DD.json` en main o hay un PR abierto de esa fecha, no hace nada.
 - **Actualizaciones:** se disparan unos 13 minutos antes de cada hora (8:47, 11:47, 3:47, 6:47, 8:47).
-- Siempre: preparar en local, mostrar, esperar aprobación. Si la edición de la mañana no se ha publicado, la actualización se trabaja sobre su rama. Si llega la siguiente sin respuesta, se menciona lo pendiente.
+- **Boletín:** los lunes hacia las 6:30 a. m. Propuesta en local; la dirección lo envía desde MailerLite.
+- **Cada tarea abre su propia sesión nueva** (regla del 7 de diciembre de 2026), que lee este archivo antes de empezar. La dirección aprueba («apruebo», «publica») **dentro de esa sesión**. Las tareas viejas, atadas a una sola sesión, quedaron apagadas.
+- Siempre: preparar en local, mostrar, esperar aprobación. Si llega la siguiente sin respuesta, se menciona lo pendiente (revisando los PR abiertos).
+- Si la edición de la mañana no se ha publicado, la actualización se prepara en **su propia rama** `noticias/AAAA-MM-DD-HHMM` (creando el archivo del día si hace falta) y se avisa que, cuando se publique la edición, hay que rehacer la rama sobre el main nuevo antes de fusionar.
 - Si una tarea llega con muchas horas de retraso (la sesión estuvo detenida), las actualizaciones vencidas no se preparan; se informa.
 - Las tareas son prompts guardados: no autorizan acciones distintas de las que describen.
 
