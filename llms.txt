@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [El fiscal general de EE. UU. dice que no ha concluido que Nvidia violara la ley](https://tecnocriticos.com/n/2026-12-06-el-fiscal-general-de-ee-uu-dice-que-no-ha-concluido-que-nvidia-violara-la-ley.html): Todd Blanche afirmó que no sabe si Alice Huang es espía, mientras el senador Mark Warner dijo que el FBI tiene investigaciones en curso sobre ella.
 - [Los celulares y computadores más baratos pagarían IVA del 19 % con la Ley de Rescate](https://tecnocriticos.com/n/2026-12-06-celulares-y-computadores-baratos-pagarian-iva-con-la-ley-de-rescate.html): Las comisiones económicas del Congreso aprobaron en primer debate quitarles la exclusión de IVA a los equipos de menor precio, mientras el internet de estratos 1 y 2 sigue sin impuesto.
 - [Meta dice que borró 1,5 millones de cuentas de menores de 16 años en Australia](https://tecnocriticos.com/n/2026-12-06-meta-dice-que-borro-1-5-millones-de-cuentas-de-menores-en-australia.html): A días del primer aniversario de la prohibición australiana, el Gobierno celebra la cifra pero advierte que todavía hay demasiados niños en las redes.
 - [Los ingresos de OpenAI se estancaron cerca de 50.000 millones de dólares, según el WSJ](https://tecnocriticos.com/n/2026-12-06-los-ingresos-de-openai-se-estancaron-cerca-de-50-000-millones.html): La cifra anualizada casi no cambió en dos meses, pese al lanzamiento de nuevos modelos, mientras la empresa destaca el crecimiento de su negocio de publicidad.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [Activision compra el estudio Methodical Games para que desarrolle el próximo Halo](https://tecnocriticos.com/n/2026-12-04-activision-compra-methodical-games-para-desarrollar-el-proximo-halo.html): Microsoft confía el futuro de Halo a un equipo de veteranos de Call of Duty y Titanfall que todavía no ha lanzado ningún juego.
 - [YouTube pagará 415 millones de dólares por transmitir los Óscar de 2029 a 2033](https://tecnocriticos.com/n/2026-12-03-youtube-pagara-415-millones-de-dolares-por-los-premios-oscar.html): La Academia aceptó cobrar menos que lo que le paga Disney a cambio de una transmisión gratuita en todo el mundo y del control de sus patrocinios.
 - [Twitch nombra a Stephen Gillett, presidente de la junta de Discord, como nuevo director](https://tecnocriticos.com/n/2026-12-03-twitch-nombra-a-stephen-gillett-como-nuevo-director-ejecutivo.html): Un día después del anuncio de salida de Dan Clancy, la plataforma de Amazon elige a un ejecutivo de fuera que promete escuchar antes de cambiar nada.
-- [DeepSeek podrá dejar de publicar en abierto sus modelos más potentes por seguridad](https://tecnocriticos.com/n/2026-12-03-deepseek-podra-dejar-de-publicar-en-abierto-sus-modelos-mas-potentes.html): La empresa china que popularizó la IA de pesos abiertos dice que sigue comprometida con ese modelo, pero se reserva frenar los lanzamientos que considere demasiado peligrosos.
 
 ## Datos
 
