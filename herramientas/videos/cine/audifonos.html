@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Video · ¿Qué audífonos son para ti?</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script src="../../../infografias/audifonos-2026/audifonos.js"></script>
+<style>
+/* Línea de diseño de los videos de Tecnocríticos (ver herramientas/videos/README.md). Voz: esposa del director. */
+:root { --tinta:#111111; --acento:#00875A; --menta:#7FD1B0; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--tinta); font-family: Inter, sans-serif; }
+#lienzo { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+.fondo { position: absolute; inset: 0; }
+#f-osc { background: radial-gradient(1000px 800px at 50% 45%, #1b1f1d 0%, #111 60%, #0b0b0b 100%); }
+#f-cla { background: #fff; } #f-ver { background: radial-gradient(1100px 900px at 50% 40%, #0a9a67 0%, #00875A 55%, #006b47 100%); }
+svg#esc { position: absolute; inset: 0; }
+#grano { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .03; pointer-events: none; mix-blend-mode: overlay; }
+.marca { position: absolute; top: 72px; left: 84px; right: 84px; display: flex; justify-content: space-between; align-items: center; }
+/* Logo nuevo: chip de piedras + palabra, Inter Tight 900 a −0,02em (mismas proporciones del sitio). */
+.logo { font: 900 52px 'Inter Tight'; letter-spacing: -.02em; display: flex; align-items: baseline; gap: .308em; }
+.logo__simbolo { height: .686em; width: .554em; flex: none; display: block; overflow: visible; align-self: baseline; transform: translateY(.015em); }
+.tag { font: 700 22px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; }
+#cab { position: absolute; left: 84px; right: 84px; top: 230px; }
+.kick { font: 700 30px 'JetBrains Mono'; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 22px; }
+.tit { font: 900 84px/1.04 'Inter Tight'; letter-spacing: -.035em; }
+.tit.h1 { font-size: 112px; line-height: 1; }
+.tit span { display: inline-block; margin-right: .22em; }
+#sub { position: absolute; left: 84px; right: 84px; top: 1560px; text-align: center; font: 800 54px/1.2 'Inter Tight'; letter-spacing: -.02em; }
+#sub span { display: inline-block; margin: 0 .11em; }
+.barra-prog { position: absolute; left: 0; bottom: 0; height: 10px; background: var(--acento); }
+</style>
+</head>
+<body>
+<div id="lienzo">
+  <div class="fondo" id="f-osc"></div><div class="fondo" id="f-cla"></div><div class="fondo" id="f-ver"></div>
+  <svg id="esc" viewBox="0 0 1080 1920"></svg>
+  <svg id="grano" viewBox="0 0 1080 1920" preserveAspectRatio="none"><filter id="ruido"><feTurbulence id="turb" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/></filter><rect width="1080" height="1920" filter="url(#ruido)"/></svg>
+  <div class="marca"><div class="logo" id="logo"><svg class="logo__simbolo" id="chip" viewBox="14.25 5.75 71.5 88.5" aria-hidden="true" focusable="false"><rect x="16.75" y="8.25" width="66.50" height="83.50" rx="16.25" fill="none" id="chipborde" stroke="#00875A" stroke-width="5"/><circle cx="33" cy="24.5" r="5.9" fill="#C8553D" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="24.5" r="5.9" fill="#E3B23C" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="24.5" r="5.9" fill="#8E1B2C" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="41.5" r="5.9" fill="#1E9E5A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="41.5" r="5.9" fill="#2F5DBA" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="41.5" r="5.9" fill="#E9EEF2" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="58.5" r="5.9" fill="#E07B2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="58.5" r="5.9" fill="#9A8878" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="58.5" r="5.9" fill="#8A4FB5" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="75.5" r="5.9" fill="#6FC3C9" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="75.5" r="5.9" fill="#2A2A2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="75.5" r="5.9" fill="#A0522D" stroke="#C9A227" stroke-width="1.7"/></svg><span>tecnocríticos</span></div><div class="tag" id="tag"></div></div>
+  <div id="cab"><div class="kick" id="kick"></div><div class="tit" id="tit"></div></div>
+  <div id="sub"></div>
+  <div class="barra-prog" id="barra"></div>
+</div>
+<script>
+const V = "#00875A", M = "#7FD1B0", T = "#111111", R = "#C0392B", TT = AUD.TIPOS;
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const out = (x) => 1 - Math.pow(1 - cl(x), 3);
+const tramo = (t, a, b) => cl((t - a) / (b - a));
+const lerp = (a, b, k) => a + (b - a) * k;
+
+/* ===== Locución =====  Texto del guion; 1 = palabra clave (verde). */
+const BLOQUES = [
+  "Over-ear*, on-ear*, in-ear*, de botón* y de conducción* ósea*. ¿Cuál es para ti?",
+  "Los over-ear* rodean* toda la oreja. Si son cerrados*, aíslan* el ruido y dan más bajos*, pero son los más grandes* y pesados*.",
+  "Los on-ear* se apoyan* sobre la oreja. Son más pequeños* y livianos*, pero aíslan menos* y, en sesiones largas, pueden apretar*.",
+  "Los in-ear* entran en el canal* del oído. Son los que más aíslan* sin necesidad de batería, por eso los usan los músicos* en el escenario*. Ojo en la calle: casi no oyes el tráfico*.",
+  "Los de botón* se quedan a la entrada* del oído. Casi no aíslan*, así que oyes lo que pasa alrededor*, pero tientan a subir el volumen*.",
+  "Los de conducción* ósea* ni siquiera tocan el canal: vibran* sobre los huesos* del cráneo y dejan el oído libre* para oír la calle mientras corres*.",
+  "Según la OMS*, a 80* decibeles* puedes escuchar hasta 40* horas* a la semana. El mejor audífono no es el más caro: es el que no te obliga a subir el volumen*.",
+];
+/* Tiempos reales de cada palabra en la mezcla final (voz de la esposa del director, toma 1, 18 % más rápida). */
+const TIEMPOS = [0.0, 1.28, 2.2, 3.0, 3.22, 3.68, 3.9, 3.98, 4.8, 5.54, 5.72, 5.86, 6.02, 6.86, 7.16, 7.82, 8.42, 8.66, 8.84, 9.52, 9.62, 9.8, 10.26, 10.84, 11.0, 11.3, 11.62, 11.76, 11.94, 12.54, 12.82, 13.12, 13.34, 13.5, 13.86, 14.12, 15.26, 15.62, 16.26, 16.82, 17.24, 17.52, 17.7, 18.42, 18.52, 18.66, 19.08, 19.24, 19.96, 20.1, 20.44, 20.74, 21.1, 21.42, 21.7, 22.08, 22.54, 23.68, 23.94, 24.56, 25.12, 25.3, 25.4, 25.64, 25.8, 26.54, 26.7, 26.86, 27.0, 27.28, 27.76, 28.08, 28.58, 28.72, 29.52, 29.68, 29.94, 30.3, 30.62, 30.74, 31.2, 31.48, 31.58, 32.6, 32.92, 33.0, 33.14, 33.7, 33.92, 34.18, 34.44, 34.6, 36.02, 36.16, 36.3, 36.7, 37.0, 37.32, 37.42, 37.46, 37.74, 38.0, 38.68, 39.02, 39.3, 40.14, 40.48, 40.82, 41.1, 41.24, 41.36, 41.56, 42.48, 42.62, 43.2, 43.46, 43.68, 43.86, 44.9, 45.02, 45.16, 45.74, 46.48, 46.58, 47.0, 47.44, 47.58, 48.36, 48.76, 49.18, 49.34, 49.62, 49.76, 50.16, 50.4, 50.64, 50.76, 51.0, 51.3, 51.84, 52.08, 52.2, 52.44, 52.76, 53.9, 54.44, 54.74, 55.34, 55.7, 56.12, 57.1, 57.32, 57.92, 58.12, 58.5, 58.92, 59.06, 59.16, 59.94, 60.04, 60.3, 60.84, 61.28, 61.48, 61.6, 61.78, 62.4, 62.52, 62.64, 62.76, 62.92, 63.02, 63.48, 63.62, 63.84, 64.02];
+let PALABRAS = [], INI = [], n = 0;
+BLOQUES.forEach((b) => { const ws = b.split(" "); INI.push(n ? Math.max(0, TIEMPOS[n] - 0.35) : 0);
+  ws.forEach((w) => { PALABRAS.push([TIEMPOS[n], w.replace("*", ""), w.includes("*") ? 1 : 0]); n++; }); });
+let DUR = 65.37; window.DURACION = DUR;
+const B = (i) => INI[i]; // inicio de cada bloque
+const PAL = (txt, desde = 0) => { const p = PALABRAS.find((q) => q[0] >= desde - 0.01 && q[1].toLowerCase().startsWith(txt.toLowerCase())); return p ? p[0] : desde; };
+
+const ESC = [
+  { b: 0, tema: "oscura", tag: "Guía · Audífonos", kick: "Guía sin marcas", tit: "¿Qué audífonos son para ti?", h1: true, sinSub: true },
+  { b: 1, tema: "clara", tag: "Tipo 1 de 5", kick: "Over-ear", tit: "Rodean toda la oreja", tipo: "over" },
+  { b: 2, tema: "clara", tag: "Tipo 2 de 5", kick: "On-ear", tit: "Se apoyan sobre la oreja", tipo: "on" },
+  { b: 3, tema: "oscura", tag: "Tipo 3 de 5", kick: "In-ear", tit: "Entran en el canal del oído", tipo: "in" },
+  { b: 4, tema: "clara", tag: "Tipo 4 de 5", kick: "De botón", tit: "Se quedan a la entrada", tipo: "boton" },
+  { b: 5, tema: "oscura", tag: "Tipo 5 de 5", kick: "Conducción ósea", tit: "Suenan a través del hueso", tipo: "osea" },
+  { b: 6, tema: "verde", tag: "Cuida tu oído", kick: "La mirada crítica", tit: "El volumen importa más que el precio" },
+];
+const desde = (e) => B(e.b);
+const escenaDe = (t) => ESC.reduce((a, e, i) => (t >= desde(e) - 0.15 ? i : a), 0);
+
+const FRASES = []; { let f = []; PALABRAS.forEach((p, i) => { f.push(p); const resto = PALABRAS.slice(i + 1).findIndex((q) => /[.,:?]$/.test(q[1])) + 1;
+  if (/[.,:?]$/.test(p[1]) || (f.length >= 7 && resto > 2) || i === PALABRAS.length - 1) { FRASES.push(f); f = []; } }); }
+function subtitulos(t, tema) {
+  if (ESC[escenaDe(t)].sinSub) return "";
+  const idx = FRASES.findIndex((f, i) => t >= f[0][0] - 0.12 && (i === FRASES.length - 1 || t < FRASES[i + 1][0][0] - 0.12));
+  if (idx < 0) return "";
+  const k = tema === "clara" ? V : tema === "verde" ? T : M, base = tema === "clara" ? T : "#fff";
+  return FRASES[idx].map((p) => { const a = out(tramo(t, p[0] - 0.05, p[0] + 0.18));
+    return `<span style="color:${p[2] ? k : base};opacity:${0.16 + 0.84 * a};transform:translateY(${(1 - a) * 16}px)">${p[1]}</span>`; }).join("");
+}
+
+/* ===== Dibujo ===== */
+const defs = () => `<defs><radialGradient id="halo"><stop offset="0" stop-color="${M}" stop-opacity=".45"/><stop offset="1" stop-color="${M}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="haloR"><stop offset="0" stop-color="${R}" stop-opacity=".5"/><stop offset="1" stop-color="${R}" stop-opacity="0"/></radialGradient>
+  <filter id="sombra" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".18"/></filter></defs>`;
+// Cabeza con audífono (ilustración propia, audifonos.js) centrada en (cx,cy) con lado w. La oreja queda en (cx + w*(112-120)/240, cy + w*(121-120)/240).
+const cabeza = (tipo, cx, cy, w, op = 1, o = {}) => `<g opacity="${op}">${AUD.svg(tipo, { canal: true, ondas: false, fondo: o.fondo || "#EFEDE7" }).replace("<svg ", `<svg x="${cx - w / 2}" y="${cy - w / 2}" width="${w}" height="${w}" `)}</g>`;
+const oreja = (cx, cy, w) => [cx + w * (114 - 120) / 240, cy + w * (121 - 120) / 240];
+const chip = (tipo, cx, cy, op = 1, tam = 40) => { const c = TT[tipo].c, txt = TT[tipo].n, w = txt.length * tam * 0.56 + 60;
+  return `<g opacity="${op}"><rect x="${cx - w / 2}" y="${cy - tam * 0.9}" width="${w}" height="${tam * 1.8}" rx="16" fill="${c}"/>
+    <text x="${cx}" y="${cy + tam * 0.36}" text-anchor="middle" font-family="Inter Tight" font-weight="800" font-size="${tam}" fill="#fff">${txt}</text></g>`; };
+const mono = (x, y, txt, color, op = 1, tam = 26, anchor = "middle") => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="JetBrains Mono" font-weight="700" font-size="${tam}" letter-spacing="3" fill="${color}" opacity="${op}">${txt}</text>`;
+const grande = (x, y, txt, color, op = 1, tam = 120) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="${tam}" letter-spacing="-3" fill="${color}" opacity="${op}">${txt}</text>`;
+// Ondas de sonido que viajan desde (x,y) hacia la dirección dir (radianes). bloqueo: distancia a la que se cortan.
+function ondas(x, y, dir, t, color, n = 4, largo = 260, bloqueo = 9e9, op = 1) {
+  let s = ""; for (let i = 0; i < n; i++) { const u = (t * 0.7 + i / n) % 1, d = u * largo; if (d > bloqueo) continue;
+    const r = 40 + d * 0.25, cx = x + Math.cos(dir) * d, cy = y + Math.sin(dir) * d, a0 = dir + Math.PI - 0.6, a1 = dir + Math.PI + 0.6;
+    s += `<path d="M${cx + Math.cos(a0) * r} ${cy + Math.sin(a0) * r} A ${r} ${r} 0 0 1 ${cx + Math.cos(a1) * r} ${cy + Math.sin(a1) * r}" fill="none" stroke="${color}" stroke-width="7" stroke-linecap="round" opacity="${op * Math.sin(u * Math.PI)}"/>`; }
+  return s;
+}
+// Partículas que viajan por una trayectoria (lista de puntos).
+function particulas(pts, t, color, n = 5, r = 10, op = 1, vel = 0.5) {
+  const seg = []; let L = 0; for (let i = 1; i < pts.length; i++) { const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); seg.push(d); L += d; }
+  let s = ""; for (let i = 0; i < n; i++) { let u = ((t * vel + i / n) % 1) * L, j = 0; while (j < seg.length - 1 && u > seg[j]) { u -= seg[j]; j++; }
+    const k = seg[j] ? u / seg[j] : 0, x = lerp(pts[j][0], pts[j + 1][0], k), y = lerp(pts[j][1], pts[j + 1][1], k);
+    s += `<circle cx="${x}" cy="${y}" r="${r}" fill="${color}" opacity="${op * Math.sin(((t * vel + i / n) % 1) * Math.PI)}"/>`; }
+  return s;
+}
+const medidor = (x, y, w, k, color, etiqueta, txt, clara) => `<g>${mono(x, y - 22, etiqueta, clara ? "#6b6b66" : "#bdbdb7", 1, 24, "start")}
+  <rect x="${x}" y="${y}" width="${w}" height="26" rx="13" fill="${clara ? "#EEEEE9" : "#2a2a2a"}"/><rect x="${x}" y="${y}" width="${w * cl(k)}" height="26" rx="13" fill="${color}"/>
+  ${mono(x + w, y - 22, txt, color, out(k * 2), 24, "end")}</g>`;
+const flota = (t, f = 0, a = 10) => Math.sin(t * 1.1 + f) * a;
+
+function escena(t) {
+  let g = ""; const e = ESC[escenaDe(t)], i = escenaDe(t), ini = desde(e), fin = i < ESC.length - 1 ? desde(ESC[i + 1]) : DUR;
+  const entra = out(tramo(t, ini - 0.1, ini + 0.7)), sale = 1 - ease(tramo(t, fin - 0.45, fin - 0.05));
+  const op = entra * sale, clara = e.tema === "clara";
+  let zoom = (1 + 0.03 * Math.sin(t * 0.35)) * lerp(1.06, 1, ease(tramo(t, ini, ini + 1.6)));
+
+  if (i === 0) { // Portada: las 5 cabezas aparecen a medida que se nombran.
+    const pos = [[300, 900], [780, 900], [540, 1130], [300, 1360], [780, 1360]];
+    AUD.ORDEN.forEach((k, j) => { const tk = PAL(["over", "on", "in", "de", "conducción"][j], 0), a = out(tramo(t, tk - 0.1, tk + 0.45)) * sale;
+      const [x, y] = pos[j]; g += `<circle cx="${x}" cy="${y + flota(t, j)}" r="${190 * a}" fill="url(#halo)" opacity=".7"/>`
+        + cabeza(k, x, y + flota(t, j), 250 * lerp(.7, 1, a), a, { fondo: "#E9E7E1" }) + chip(k, x, y + 150 + flota(t, j), a, 32); });
+  } else if (e.tipo) {
+    const k = e.tipo, c = TT[k].c, cx = 540, cy = 930 + flota(t, i, 8), W = 620, [ox, oy] = oreja(cx, cy, W);
+    if (!clara) g += `<circle cx="${cx}" cy="${cy}" r="${420 * entra}" fill="url(#halo)" opacity=".55"/>`;
+    // El audífono llega a su lugar: la cabeza aparece y luego se coloca el audífono.
+    g += `<g filter="${clara ? "url(#sombra)" : ""}">${cabeza(k, cx, cy, W, op, { fondo: clara ? "#EFEDE7" : "#E6E3DC" })}</g>`;
+    g += chip(k, cx, 1400, op * out(tramo(t, ini + 0.3, ini + 0.8)), 42);
+    const texto = clara ? T : "#fff";
+    if (k === "over") {
+      const kc = tramo(t, PAL("cerrados", ini) - .2, PAL("cerrados", ini) + .6), kb = tramo(t, PAL("bajos", ini) - .2, PAL("bajos", ini) + .8), kg = tramo(t, PAL("grandes", ini) - .2, PAL("grandes", ini) + .6);
+      // Ruido de afuera (rojo) que choca con la copa cerrada.
+      if (kc > 0) g += ondas(cx + 420, cy - 40, Math.PI, t, R, 4, 300, 250, op * out(kc * 2)) + mono(cx + 330, cy - 230, "RUIDO", R, op * out(kc * 2), 26);
+      if (kb > 0) { for (let j = 0; j < 7; j++) { const h = (40 + 60 * Math.abs(Math.sin(t * 5 + j * 1.3))) * out(kb) * (1 - j * 0.1);
+        g += `<rect x="${150 + j * 34}" y="${1210 - h}" width="22" height="${h}" rx="6" fill="${c}" opacity="${op}"/>`; } g += mono(250, 1250, "MÁS BAJOS", c, op * out(kb), 24); }
+      if (kg > 0) g += medidor(640, 1210, 300, out(kg) * 0.95, c, "TAMAÑO", "GRANDE", clara);
+    } else if (k === "on") {
+      const km = tramo(t, PAL("menos", ini) - .2, PAL("menos", ini) + .6), ka = tramo(t, PAL("apretar", ini) - .2, PAL("apretar", ini) + .5), kp = tramo(t, PAL("pequeños", ini) - .2, PAL("pequeños", ini) + .6);
+      if (kp > 0) g += medidor(640, 1210, 300, out(kp) * 0.7, c, "TAMAÑO", "MEDIANO", clara);
+      // Parte del ruido se cuela por los bordes.
+      if (km > 0) { g += ondas(cx + 420, cy - 40, Math.PI, t, R, 4, 300, 300, op * out(km * 2));
+        g += particulas([[cx + 360, cy - 140], [ox + 70, oy - 80], [ox + 10, oy]], t, R, 4, 9, op * out(km)); }
+      if (ka > 0) { const p = 0.5 + 0.5 * Math.sin(t * 8);
+        g += `<circle cx="${ox - 10}" cy="${oy}" r="${(150 + 30 * p) * out(ka)}" fill="url(#haloR)" opacity="${op}"/>`;
+        [[-1, 0], [1, 0], [0, -1], [0, 1]].forEach(([dx, dy]) => { const d = 175 - 18 * p; g += `<path d="M${ox + dx * (d + 50)} ${oy + dy * (d + 50)} L${ox + dx * d} ${oy + dy * d}" stroke="${R}" stroke-width="10" stroke-linecap="round" opacity="${op * out(ka)}"/>`; });
+        g += mono(ox, oy + 260, "PRESIÓN", R, op * out(ka), 26); }
+    } else if (k === "in") {
+      const kd = tramo(t, PAL("aíslan", ini) - .2, PAL("aíslan", ini) + 1.0), km = tramo(t, PAL("músicos", ini) - .3, PAL("músicos", ini) + .5), kt = tramo(t, PAL("tráfico", ini) - .6, PAL("tráfico", ini) + .3);
+      // Cifra que cuenta: aislamiento pasivo de 10 a 15 dB.
+      if (kd > 0) { const v = Math.round(lerp(0, 15, out(kd))); g += grande(cx, 1300, `${v >= 10 ? "10–" : ""}${v} dB`, M, op * out(kd * 3), 110) + mono(cx, 1345, "AISLAMIENTO SIN BATERÍA", "#bdbdb7", op * out(kd * 3), 24); }
+      if (km > 0 && kt <= 0) { const kk = out(km) * (1 - ease(tramo(t, PAL("ojo", ini) - .4, PAL("ojo", ini))));
+        for (let j = 0; j < 3; j++) { const x = 220 + j * 320; g += `<path d="M${x} 560 L${x - 90} 820 L${x + 90} 820 Z" fill="${M}" opacity="${0.13 * kk}"/><circle cx="${x}" cy="560" r="16" fill="${M}" opacity="${kk}"/>`; }
+        g += mono(cx, 860, "EN EL ESCENARIO", M, kk * op, 26); }
+      if (kt > 0) { const ka = out(kt) * op, x = 160 + 40 * Math.sin(t);
+        g += `<g opacity="${ka}" transform="translate(${x} 700)"><rect x="-90" y="-40" width="180" height="70" rx="20" fill="#E6E3DC"/><rect x="-55" y="-80" width="110" height="50" rx="16" fill="#E6E3DC"/><circle cx="-50" cy="34" r="22" fill="#555"/><circle cx="50" cy="34" r="22" fill="#555"/></g>`;
+        g += ondas(x + 100, 700, 0.45, t, R, 4, 340, 200, ka) + `<path d="M${ox + 150} ${oy - 220} l60 60 m0 -60 l-60 60" stroke="${R}" stroke-width="14" stroke-linecap="round" opacity="${ka}"/>` + mono(ox + 180, oy - 250, "NO LO OYES", R, ka, 24); }
+    } else if (k === "boton") {
+      const ka = tramo(t, PAL("alrededor", ini) - .6, PAL("alrededor", ini) + .4), kv = tramo(t, PAL("volumen", ini) - .8, PAL("volumen", ini) + .8);
+      if (ka > 0) [0, 1, 2, 3, 4].forEach((j) => { const a = -0.9 + j * 0.55, x0 = ox + Math.cos(a) * 420, y0 = oy + Math.sin(a) * 420;
+        g += particulas([[x0, y0], [ox, oy]], t + j * .2, V, 3, 9, op * out(ka)); });
+      if (ka > 0) g += mono(ox + 300, oy - 300, "OYES EL ENTORNO", V, op * out(ka), 24);
+      if (kv > 0) { const n = Math.round(lerp(4, 10, out(kv)));
+        for (let j = 0; j < 10; j++) g += `<rect x="${150 + j * 78}" y="${1230 - j * 9}" width="58" height="${40 + j * 9}" rx="8" fill="${j < n ? (j >= 6 ? R : V) : "#EEEEE9"}" opacity="${op}"/>`;
+        g += mono(150, 1170 - 90, "VOLUMEN", n > 6 ? R : V, op, 24, "start"); }
+    } else if (k === "osea") {
+      const kv = tramo(t, PAL("vibran", ini) - .3, PAL("vibran", ini) + .6), kl = tramo(t, PAL("libre", ini) - .4, PAL("libre", ini) + .4), kc = tramo(t, PAL("corres", ini) - .6, PAL("corres", ini) + .4);
+      const pad = [cx + W * (151 - 120) / 240, cy + W * (121 - 120) / 240], interno = [cx + W * (158 - 120) / 240, cy + W * (110 - 120) / 240];
+      if (kv > 0) { g += `<circle cx="${pad[0]}" cy="${pad[1]}" r="${(90 + 20 * Math.sin(t * 10)) * out(kv)}" fill="none" stroke="${M}" stroke-width="5" opacity="${op * .8}"/>`;
+        g += particulas([pad, [pad[0] + 30, pad[1] + 40], [cx + 40, cy + 60], [ox + 60, oy + 20]], t, M, 6, 11, op * out(kv), 0.8);
+        g += mono(pad[0] + 120, pad[1] + 200, "HUESO", M, op * out(kv), 26); }
+      if (kl > 0) g += `<circle cx="${ox}" cy="${oy}" r="${60 * out(kl)}" fill="none" stroke="${V}" stroke-width="8" opacity="${op}"/>` + mono(ox - 40, oy - 110, "OÍDO LIBRE", V, op * out(kl), 26, "end");
+      if (kc > 0) g += ondas(ox - 430, oy - 120, -0.15, t, V, 4, 330, 9e9, op * out(kc)) + mono(ox - 330, oy - 260, "LA CALLE", V, op * out(kc), 24);
+    }
+  } else { // Cierre verde: la OMS y la mirada crítica.
+    const k80 = tramo(t, PAL("80", ini) - .2, PAL("80", ini) + .9), k40 = tramo(t, PAL("40", ini) - .2, PAL("40", ini) + .9), km = tramo(t, PAL("mejor", ini) - .3, PAL("mejor", ini) + .4);
+    const sube = ease(km);
+    g += `<g opacity="${1 - sube}">`;
+    g += grande(310, 980, `${Math.round(80 * out(k80))} dB`, "#fff", out(k80 * 3), 150) + mono(310, 1040, "NIVEL", "#d6f5e8", out(k80 * 3), 26);
+    g += grande(770, 980, `${Math.round(40 * out(k40))} h`, "#fff", out(k40 * 3), 150) + mono(770, 1040, "A LA SEMANA", "#d6f5e8", out(k40 * 3), 26);
+    g += mono(540, 1140, "SEGÚN LA OMS", "#d6f5e8", out(k80 * 3), 26) + `</g>`;
+    // La perilla del volumen baja: el mensaje final.
+    if (km > 0) { const a = out(km), ang = lerp(130, -40, ease(tramo(t, PAL("volumen", ini) - .4, PAL("volumen", ini) + .5)));
+      g += `<g opacity="${a}" transform="translate(540 960)"><circle r="190" fill="none" stroke="#d6f5e8" stroke-width="10" stroke-dasharray="4 26" opacity=".6"/>
+        <circle r="150" fill="#fff"/><g transform="rotate(${ang})"><rect x="-10" y="-140" width="20" height="70" rx="10" fill="${V}"/></g>
+        ${mono(0, 260, "BAJA EL VOLUMEN", "#fff", 1, 28)}</g>`; }
+  }
+  return defs() + `<g transform="translate(540 960) scale(${zoom}) translate(-540 -960)">${g}</g>`;
+}
+
+window.render = (t) => {
+  const i = escenaDe(t), e = ESC[i];
+  // Fondos: mezcla suave entre oscuro, claro y verde.
+  const peso = (tema) => ESC.reduce((a, x, j) => { const ini = desde(x), fin = j < ESC.length - 1 ? desde(ESC[j + 1]) : DUR + 1;
+    return a + (x.tema === tema ? ease(tramo(t, ini - 0.35, ini + 0.05)) * (1 - ease(tramo(t, fin - 0.35, fin + 0.05))) : 0); }, 0);
+  document.getElementById("f-cla").style.opacity = cl(peso("clara")); document.getElementById("f-ver").style.opacity = cl(peso("verde"));
+  const clara = e.tema === "clara";
+  document.getElementById("esc").innerHTML = escena(t);
+  document.getElementById("logo").style.color = clara ? T : "#fff";
+  document.getElementById("chipborde").setAttribute("stroke", e.tema === "verde" ? "#fff" : V);
+  const tag = document.getElementById("tag"); tag.textContent = e.tag; tag.style.color = clara ? (e.tipo ? TT[e.tipo].c : V) : e.tema === "verde" ? "#fff" : (e.tipo ? M : M);
+  const ini = desde(e), cab = document.getElementById("cab"), sig = ESC[i + 1];
+  cab.style.opacity = sig ? 1 - ease(tramo(t, desde(sig) - 0.45, desde(sig) - 0.1)) : 1;
+  const kick = document.getElementById("kick"); kick.textContent = e.kick; kick.style.color = e.tipo ? TT[e.tipo].c : clara ? V : e.tema === "verde" ? "#d6f5e8" : M;
+  if (e.tipo && !clara) kick.style.color = M; kick.style.opacity = out(tramo(t, ini + .05, ini + .45));
+  const tit = document.getElementById("tit"); tit.className = "tit" + (e.h1 ? " h1" : ""); tit.style.color = clara ? T : "#fff";
+  tit.innerHTML = e.tit.split(" ").map((w, j) => { const a = out(tramo(t, ini + 0.15 + j * 0.09, ini + 0.45 + j * 0.09));
+    const verde = e.h1 && j >= 2; return `<span style="opacity:${a};transform:translateY(${(1 - a) * 30}px);${verde ? `color:${M}` : ""}">${w}</span>`; }).join("");
+  document.getElementById("sub").innerHTML = subtitulos(t, e.tema);
+  document.getElementById("turb").setAttribute("seed", String(Math.floor(t * 24) % 97));
+  document.getElementById("barra").style.width = (t / DUR * 100) + "%";
+  document.getElementById("barra").style.background = e.tema === "verde" ? "#fff" : V;
+};
+window.render(0);
+</script>
+</body>
+</html>

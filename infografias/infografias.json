@@ -46,7 +46,11 @@
           "nombre": "OMS: escucha segura (preguntas y respuestas)",
           "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
         }
-      ]
+      ],
+      "relacionada": {
+        "titulo": "Mira el video: ¿qué audífonos son para ti?",
+        "url": "m/2026-12-06-que-audifonos-son-para-ti.html"
+      }
     },
     {
       "id": "2026-12-02-buffett-y-la-tecnologia",
