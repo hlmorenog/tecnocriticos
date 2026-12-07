@@ -2,6 +2,47 @@
   "fecha": "2026-12-06",
   "noticias": [
     {
+      "id": "2026-12-06-el-fiscal-general-de-ee-uu-dice-que-no-ha-concluido-que-nvidia-violara-la-ley",
+      "seccion": "IA y tecnología",
+      "titular": "El fiscal general de EE. UU. dice que no ha concluido que Nvidia violara la ley",
+      "entradilla": "Todd Blanche afirmó que no sabe si Alice Huang es espía, mientras el senador Mark Warner dijo que el FBI tiene investigaciones en curso sobre ella.",
+      "lead": "El fiscal general de EE. UU., Todd Blanche, dijo el 6 de diciembre en el programa Face the Nation, de CBS, que el Gobierno no ha concluido que Nvidia o Jensen Huang violaran la ley, y que no sabe si Alice Huang es espía.",
+      "cuerpo": [
+        "Según la transcripción de la entrevista, Blanche afirmó que Nvidia tiene un programa de cumplimiento sólido y que las investigaciones se centran en servidores que terminan en China a través de intermediarios, no en la empresa. Dijo que en el último año y medio la Justicia presentó cargos contra 17 personas por violar las leyes de exportación y que sigue investigando a otras empresas y personas.",
+        "En el mismo programa, el senador demócrata Mark Warner dijo que hay investigaciones del FBI en curso relacionadas con Alice Huang y que no le pareció creíble que Jensen Huang no supiera que sus chips llegaban a China. También criticó que Nvidia, con unos 42.000 empleados, tuviera, según él, 26 personas dedicadas al cumplimiento.",
+        "CBS News informó, citando fuentes, que el FBI investiga si Alice Huang, ciudadana china y exdirectiva de Megaspeed, violó la ley que obliga a registrarse a quienes actúan para intereses extranjeros o si actuó como agente de un gobierno extranjero sin avisar. Es una investigación: Alice Huang no ha sido acusada de ningún delito, y el Gobierno chino ha calificado de infundadas esas acusaciones."
+      ],
+      "mirada": "El fiscal defiende a Nvidia mientras el FBI investiga a la mujer en el centro del caso: la versión oficial depende de quién hable.",
+      "titular_corto": "El fiscal no acusa a Nvidia",
+      "por_que_importa": "de estas investigaciones depende si hay consecuencias legales para la empresa que domina los chips de IA y para quienes desviaron sus equipos a China.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Que el Gobierno no haya concluido que hubo delito no cierra el caso: las investigaciones siguen en curso."
+      },
+      "imagen": {
+        "archivo": "img/noticias/2026-12-06-el-fiscal-general-de-ee-uu-dice-que-no-ha-concluido-que-nvidia-violara-la-ley.jpg",
+        "alt": "Edificio del Departamento de Justicia de EE. UU., en Washington",
+        "autor": "Ken Lund",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/kenlund/2838976318/"
+      },
+      "fuentes": [
+        {
+          "nombre": "CBS News: transcripción de la entrevista a Todd Blanche",
+          "url": "https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/"
+        },
+        {
+          "nombre": "CBS News: transcripción de la entrevista a Mark Warner",
+          "url": "https://www.cbsnews.com/news/mark-warner-virginia-democrat-face-the-nation-transcript-12-06-2026/"
+        },
+        {
+          "nombre": "CBS News: investigación a Alice Huang",
+          "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-celulares-y-computadores-baratos-pagarian-iva-con-la-ley-de-rescate",
       "seccion": "Colombia",
       "titular": "Los celulares y computadores más baratos pagarían IVA del 19 % con la Ley de Rescate",
