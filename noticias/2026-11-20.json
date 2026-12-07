@@ -41,7 +41,8 @@
         "etiqueta": "En cifras",
         "texto": "956 millones de acciones a 83 dólares. Abrió en 111,50 y cerró en 97,17."
       },
-      "falta_saber": "Si los ingresos de la compañía alcanzan a justificar una valoración cercana a 1,5 billones de dólares."
+      "falta_saber": "Si los ingresos de la compañía alcanzan a justificar una valoración cercana a 1,5 billones de dólares.",
+      "publicado": "2026-11-20T16:17:14-05:00"
     },
     {
       "id": "2026-11-20-tribunal-respalda-a-la-sic-frente-a-google-por-datos-de-menores",
@@ -75,7 +76,8 @@
         "etiqueta": "Por qué importa",
         "texto": "la ley colombiana de datos personales aplica a empresas extranjeras que recogen información en el país."
       },
-      "falta_saber": "Qué decidirá la segunda instancia si Google apela el fallo."
+      "falta_saber": "Qué decidirá la segunda instancia si Google apela el fallo.",
+      "publicado": "2026-11-20T16:17:14-05:00"
     },
     {
       "id": "2026-11-20-gta-vi-llega-a-colombia-precios-y-criticas",
@@ -111,7 +113,8 @@
         "etiqueta": "Ojo",
         "texto": "la caja física no trae disco. Lo que compras es, en la práctica, una licencia digital."
       },
-      "falta_saber": "Cuándo llegará la versión para PC y a qué precio."
+      "falta_saber": "Cuándo llegará la versión para PC y a qué precio.",
+      "publicado": "2026-11-20T16:17:14-05:00"
     },
     {
       "id": "2026-11-20-mintic-y-meta-firman-memorando-contra-reclutamiento-de-menores",
@@ -144,7 +147,8 @@
         "etiqueta": "Lo que no se dice",
         "texto": "el anuncio no trae metas, plazos ni recursos."
       },
-      "falta_saber": "Qué compromisos concretos asume Meta y cómo se medirán los resultados."
+      "falta_saber": "Qué compromisos concretos asume Meta y cómo se medirán los resultados.",
+      "publicado": "2026-11-20T16:17:14-05:00"
     },
     {
       "id": "2026-11-20-cambridge-un-tercio-de-la-cadena-de-la-ia-fuera-de-las-politicas",
@@ -178,7 +182,8 @@
         "etiqueta": "El dato",
         "texto": "137 elementos esenciales y cerca de 800 empresas en 56 países, según Cambridge."
       },
-      "falta_saber": "Si los gobiernos incorporarán estas etapas intermedias en sus estrategias de IA."
+      "falta_saber": "Si los gobiernos incorporarán estas etapas intermedias en sus estrategias de IA.",
+      "publicado": "2026-11-20T16:17:14-05:00"
     }
   ]
 }

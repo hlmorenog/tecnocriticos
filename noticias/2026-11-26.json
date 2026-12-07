@@ -32,7 +32,8 @@
           "nombre": "MinTIC",
           "url": "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/442657:Que-el-Black-Friday-no-le-salga-caro-MinTIC-alerta-sobre-estafas-digitales"
         }
-      ]
+      ],
+      "publicado": "2026-11-26T22:06:29-05:00"
     },
     {
       "id": "2026-11-26-google-15-anos-en-colombia-un-millon-de-dolares-para-formacion",
@@ -73,7 +74,8 @@
           "nombre": "El Universal",
           "url": "https://www.eluniversal.com.co/colombia/2026/11/26/google-cumple-15-anos-en-colombia-y-anuncia-inversion-en-inteligencia-artificial/"
         }
-      ]
+      ],
+      "publicado": "2026-11-26T19:58:35-05:00"
     },
     {
       "id": "2026-11-26-microsoft-hackers-de-china-y-corea-del-norte-usan-artex",
@@ -110,7 +112,8 @@
           "nombre": "The Next Web",
           "url": "https://thenextweb.com/news/microsoft-artex-salt-typhoon-north-korea-state-hackers"
         }
-      ]
+      ],
+      "publicado": "2026-11-26T16:19:55-05:00"
     },
     {
       "id": "2026-11-26-nvidia-frena-envios-de-servidores-al-sudeste-asiatico",
@@ -151,7 +154,8 @@
           "nombre": "Katten: nuevas reglas de exportación de chips de IA",
           "url": "https://katten.com/insights/advisories/commerce-department-releases-new-export-rules-for-advanced-ai-chips-and-data-centers"
         }
-      ]
+      ],
+      "publicado": "2026-11-26T11:53:28-05:00"
     },
     {
       "id": "2026-11-26-nueva-york-prohibe-juguetes-con-chatbots-de-ia",
@@ -192,7 +196,8 @@
         "licencia": "CC BY 2.0",
         "fuente": "Flickr",
         "url": "https://www.flickr.com/photos/jamescridland/4112400539"
-      }
+      },
+      "publicado": "2026-11-26T09:25:50-05:00"
     },
     {
       "id": "2026-11-26-fincen-confirma-acceso-no-autorizado-a-sus-sistemas",
@@ -229,7 +234,8 @@
           "nombre": "ENTER.CO",
           "url": "https://www.enter.co/fintech/fincen-ciberataque-sistemas-apagados/"
         }
-      ]
+      ],
+      "publicado": "2026-11-26T09:25:50-05:00"
     },
     {
       "id": "2026-11-26-atentado-deja-sin-luz-al-suroccidente-de-colombia",
@@ -266,7 +272,8 @@
           "nombre": "Infobae",
           "url": "https://www.infobae.com/colombia/2026/11/25/revelan-que-provoco-el-apagon-en-el-suroccidente-de-colombia-gobierno-confirma-atentado-terrorista/"
         }
-      ]
+      ],
+      "publicado": "2026-11-26T09:25:50-05:00"
     },
     {
       "id": "2026-11-26-openai-dice-que-gpt-6-disena-proteinas-que-funcionan-en-laboratorio",
@@ -300,7 +307,8 @@
           "nombre": "OpenAI",
           "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
         }
-      ]
+      ],
+      "publicado": "2026-11-26T09:25:50-05:00"
     },
     {
       "id": "2026-11-26-meta-lleva-su-agente-muse-a-los-mensajes-de-instagram",
@@ -337,7 +345,8 @@
           "nombre": "La República",
           "url": "https://www.larepublica.co/internet-economy/muse-ai-la-inteligencia-artificial-de-meta-platforms-que-llego-a-latinoamerica-4524678"
         }
-      ]
+      ],
+      "publicado": "2026-11-26T09:25:50-05:00"
     },
     {
       "id": "2026-11-26-the-witcher-4-saldra-el-mismo-dia-en-ps5-xbox-y-pc",
@@ -369,7 +378,8 @@
           "nombre": "Video Games Chronicle",
           "url": "https://www.videogameschronicle.com/news/no-one-gets-left-behind-cdpr-says-the-witcher-4-will-launch-on-xbox-day-one-despite-sony-agreement/"
         }
-      ]
+      ],
+      "publicado": "2026-11-26T09:25:50-05:00"
     }
   ]
 }

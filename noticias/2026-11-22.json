@@ -67,7 +67,8 @@
           "nombre": "Apple en YouTube",
           "url": "https://www.youtube.com/watch?v=miUjxZ2ASRs"
         }
-      ]
+      ],
+      "publicado": "2026-11-22T05:48:16-05:00"
     },
     {
       "id": "2026-11-22-eeuu-aprobo-879000-chips-de-ia-para-china",
@@ -104,7 +105,8 @@
           "nombre": "BusinessWorld (Reuters)",
           "url": "https://bworldonline.com/technology/2026/11/20/795443/us-signed-off-on-sales-of-nearly-900000-ai-chips-to-china-in-six-months-house-committee-says/"
         }
-      ]
+      ],
+      "publicado": "2026-11-22T11:53:09-05:00"
     },
     {
       "id": "2026-11-22-signal-bloquea-capturas-asistentes-ia",
@@ -133,7 +135,8 @@
           "nombre": "Engadget",
           "url": "https://www.engadget.com/2323574/signal-now-blocks-screenshots-by-default-to-stymie-ai-agents/"
         }
-      ]
+      ],
+      "publicado": "2026-11-22T11:53:09-05:00"
     },
     {
       "id": "2026-11-22-agentes-de-ia-explotaron-falla-desconocida-en-11-minutos",
@@ -170,7 +173,8 @@
           "nombre": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/"
         }
-      ]
+      ],
+      "publicado": "2026-11-22T11:53:09-05:00"
     }
   ]
 }

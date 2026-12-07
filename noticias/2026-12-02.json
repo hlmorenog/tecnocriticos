@@ -36,7 +36,8 @@
           "nombre": "CBS News",
           "url": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/"
         }
-      ]
+      ],
+      "publicado": "2026-12-03T04:42:58-05:00"
     },
     {
       "id": "2026-12-02-dan-clancy-deja-la-direccion-de-twitch",
@@ -77,7 +78,8 @@
           "nombre": "Kotaku",
           "url": "https://kotaku.com/dan-clancy-steps-down-as-twitch-ceo-2001002686"
         }
-      ]
+      ],
+      "publicado": "2026-12-02T19:22:11-05:00"
     },
     {
       "id": "2026-12-02-ee-uu-dice-que-empresas-de-ia-revelaron-hallazgos-que-afectan-el-cifrado",
@@ -118,7 +120,8 @@
           "nombre": "Nextgov/FCW",
           "url": "https://www.nextgov.com/cybersecurity/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption-national-security-systems/417516/"
         }
-      ]
+      ],
+      "publicado": "2026-12-02T16:09:25-05:00"
     },
     {
       "id": "2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips",
@@ -155,7 +158,8 @@
           "nombre": "Yahoo Finanzas",
           "url": "https://finance.yahoo.com/technology/articles/nvidia-shares-fall-report-doj-111557195.html"
         }
-      ]
+      ],
+      "publicado": "2026-12-02T11:55:28-05:00"
     },
     {
       "id": "2026-12-02-tencent-alibaba-y-bytedance-mueven-presupuesto-de-nvidia-a-chips-chinos",
@@ -192,7 +196,8 @@
           "nombre": "The Next Web",
           "url": "https://thenextweb.com/news/tencent-alibaba-bytedance-nvidia-budgets-chinese-chips"
         }
-      ]
+      ],
+      "publicado": "2026-12-02T11:55:28-05:00"
     },
     {
       "id": "2026-12-02-nvidia-y-spacex-llevaran-un-supercomputador-de-ia-a-la-orbita",
@@ -229,7 +234,8 @@
           "nombre": "El Tiempo (Europa Press)",
           "url": "https://www.eltiempo.com/tecnosfera/inteligencia-artificial/nvidia-y-spacex-anuncian-proyecto-para-instalar-centros-de-datos-en-el-espacio-y-potenciar-la-inteligencia-artificial-3605908"
         }
-      ]
+      ],
+      "publicado": "2026-12-02T11:55:28-05:00"
     },
     {
       "id": "2026-12-02-amazon-lanza-ergo-su-primer-modelo-de-ia-de-pesos-abiertos",
@@ -270,7 +276,8 @@
           "nombre": "Enter.co",
           "url": "https://www.enter.co/especiales/dev/inteligencia-artificial/amazon-ergo/"
         }
-      ]
+      ],
+      "publicado": "2026-12-02T11:55:28-05:00"
     },
     {
       "id": "2026-12-02-la-app-de-bancolombia-se-cayo-y-freno-pagos-y-transferencias",
@@ -311,7 +318,8 @@
           "nombre": "Pulzo",
           "url": "https://www.pulzo.com/economia/bancolombia-fallando-su-aplicacion-hay-preocupacion-por-pagos-PP5369444"
         }
-      ]
+      ],
+      "publicado": "2026-12-02T11:55:28-05:00"
     },
     {
       "id": "2026-12-02-google-lanza-cellgemma-ia-abierta-que-predice-respuesta-de-celulas",
@@ -348,7 +356,8 @@
           "nombre": "MarkTechPost",
           "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/"
         }
-      ]
+      ],
+      "publicado": "2026-12-02T11:55:28-05:00"
     },
     {
       "id": "2026-12-02-itch-io-abre-festival-de-juegos-nuevos-tras-cancelacion-del-next-fest",
@@ -385,7 +394,8 @@
           "nombre": "The Verge",
           "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest"
         }
-      ]
+      ],
+      "publicado": "2026-12-02T11:55:28-05:00"
     }
   ]
 }

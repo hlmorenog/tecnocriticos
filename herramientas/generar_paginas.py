@@ -401,10 +401,17 @@ def pie():
 
 
 # ---------------------------------------------------------------- Páginas
+def gn_hora(iso):
+    """«9:24 p. m.» (hora de Colombia) a partir del campo publicado."""
+    from datetime import datetime as _dt, timezone as _tz, timedelta as _td
+    d = _dt.fromisoformat(iso).astimezone(_tz(_td(hours=-5)))
+    return f"{d.hour % 12 or 12}:{d.minute:02d} {'a. m.' if d.hour < 12 else 'p. m.'}"
+
+
 def item_estatico(n):
     """Versión en HTML de una noticia del listado (la ven los buscadores; el navegador la reemplaza)."""
     return (f'<article class="item"><span class="lab">{esc(n["seccion"])}</span><div><h3><a href="{url_noticia(n)}">'
-            f'{esc(n["titular"])}</a></h3><p>{esc(n.get("entradilla"))}</p><span class="meta">{esc(n["fecha"])}</span></div></article>')
+            f'{esc(n["titular"])}</a></h3><p>{esc(n.get("entradilla"))}</p><span class="meta">{esc(n["fecha"])}{(" · " + esc(gn_hora(n["publicado"]))) if n.get("publicado") else ""}</span></div></article>')
 
 
 def interactiva_de(url):

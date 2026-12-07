@@ -44,7 +44,8 @@
           "nombre": "Crypto Briefing",
           "url": "https://cryptobriefing.com/canada-700-million-ai-compute-fund/"
         }
-      ]
+      ],
+      "publicado": "2026-11-27T23:23:56-05:00"
     },
     {
       "id": "2026-11-27-sap-estudia-recortar-10000-empleos-por-la-ia",
@@ -81,7 +82,8 @@
           "nombre": "Bloomberg (informe original)",
           "url": "https://www.bloomberg.com/news/articles/2026-11-26/sap-weighs-cutting-at-least-10-000-positions-in-ai-restructuring"
         }
-      ]
+      ],
+      "publicado": "2026-11-27T16:23:59-05:00"
     },
     {
       "id": "2026-11-27-vecinos-de-tokio-contra-los-centros-de-datos",
@@ -118,7 +120,8 @@
           "nombre": "Reuters (vía Cyprus Mail)",
           "url": "https://cyprus-mail.com/2026/11/26/japan-faces-growing-backlash-over-data-centre-boom"
         }
-      ]
+      ],
+      "publicado": "2026-11-27T16:23:59-05:00"
     },
     {
       "id": "2026-11-27-openai-corrige-error-y-chatgpt-agota-antes-la-cuota",
@@ -155,7 +158,8 @@
           "nombre": "The Next Web",
           "url": "https://thenextweb.com/news/openai-billing-mistake-gpt-6-2-usage-limits"
         }
-      ]
+      ],
+      "publicado": "2026-11-27T09:49:12-05:00"
     },
     {
       "id": "2026-11-27-suiza-confirma-ciberataques-con-agentes-de-ia",
@@ -192,7 +196,8 @@
           "nombre": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/"
         }
-      ]
+      ],
+      "publicado": "2026-11-27T09:49:12-05:00"
     },
     {
       "id": "2026-11-27-paises-bajos-piden-frenar-venta-de-gafas-de-meta",
@@ -225,7 +230,8 @@
           "nombre": "Reuters (vía BusinessWorld)",
           "url": "https://bworldonline.com/technology/2026/11/27/797243/dutch-groups-ask-court-to-halt-meta-smart-glasses-sales-over-privacy-concerns/"
         }
-      ]
+      ],
+      "publicado": "2026-11-27T09:49:12-05:00"
     },
     {
       "id": "2026-11-27-epm-y-etb-alumbrado-inteligente-en-bogota",
@@ -262,7 +268,8 @@
           "nombre": "Impacto TIC",
           "url": "https://impactotic.co/formatos/noticias-tic/alumbrado-inteligente-en-bogota-epm-etb-telegestion/"
         }
-      ]
+      ],
+      "publicado": "2026-11-27T09:49:12-05:00"
     },
     {
       "id": "2026-11-27-microsoft-codigo-rojo-tras-caida-de-microsoft-365",
@@ -299,7 +306,8 @@
           "nombre": "El Espectador",
           "url": "https://www.elespectador.com/tecnologia/gadgets-y-apps/microsoft-declaro-codigo-rojo-tras-el-apagon-de-24-horas-de-algunos-servicios-que-fallo/"
         }
-      ]
+      ],
+      "publicado": "2026-11-27T09:49:12-05:00"
     },
     {
       "id": "2026-11-27-trabajadores-de-rockstar-rechazan-reconocer-sindicato",
@@ -333,7 +341,8 @@
           "nombre": "Engadget",
           "url": "https://www.engadget.com/2329177/workers-gta-6-studio-rockstar-games-vote-against-union-recognition/"
         }
-      ]
+      ],
+      "publicado": "2026-11-27T09:49:12-05:00"
     }
   ]
 }

@@ -36,7 +36,8 @@
           "nombre": "TheWrap",
           "url": "https://www.thewrap.com/industry-news/awards/youtube-paid-415-million-oscars-deal-2029/"
         }
-      ]
+      ],
+      "publicado": "2026-12-03T21:53:24-05:00"
     },
     {
       "id": "2026-12-03-twitch-nombra-a-stephen-gillett-como-nuevo-director-ejecutivo",
@@ -77,7 +78,8 @@
           "nombre": "Shacknews",
           "url": "https://www.shacknews.com/article/151541/twitch-ceo-2027-stephen-gillett-discord-chairman"
         }
-      ]
+      ],
+      "publicado": "2026-12-03T18:52:59-05:00"
     },
     {
       "id": "2026-12-03-deepseek-podra-dejar-de-publicar-en-abierto-sus-modelos-mas-potentes",
@@ -114,7 +116,8 @@
           "nombre": "Quartz",
           "url": "https://qz.com/deepseek-open-source-limits-safety-policy-120326"
         }
-      ]
+      ],
+      "publicado": "2026-12-03T16:35:45-05:00"
     },
     {
       "id": "2026-12-03-jensen-huang-admite-ante-el-senado-contrabando-de-chips-de-nvidia",
@@ -151,7 +154,8 @@
           "nombre": "ABC7 (ABC News)",
           "url": "https://abc7news.com/live-updates/nvidia-ceo-jensen-huang-public-testimony-senate-banking-committee/20111461/"
         }
-      ]
+      ],
+      "publicado": "2026-12-03T14:44:22-05:00"
     },
     {
       "id": "2026-12-03-la-ue-concluye-de-forma-preliminar-que-meta-no-frena-los-anuncios-de-estafa",
@@ -188,7 +192,8 @@
           "nombre": "Quartz",
           "url": "https://qz.com/eu-meta-ai-scam-ads-facebook-instagram-120326"
         }
-      ]
+      ],
+      "publicado": "2026-12-03T14:44:22-05:00"
     },
     {
       "id": "2026-12-03-el-bitcoin-cae-tras-las-alertas-de-ee-uu-y-big-tech-sobre-el-cifrado",
@@ -230,7 +235,8 @@
           "nombre": "Comunicado conjunto de las tecnológicas (Anthropic)",
           "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
         }
-      ]
+      ],
+      "publicado": "2026-12-03T14:44:22-05:00"
     },
     {
       "id": "2026-12-03-instagram-sacara-de-recomendaciones-el-contenido-realista-de-ia-sin-etiqueta",
@@ -267,7 +273,8 @@
           "nombre": "The Verge",
           "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
         }
-      ]
+      ],
+      "publicado": "2026-12-03T14:44:22-05:00"
     },
     {
       "id": "2026-12-03-mintic-y-la-oea-firman-acuerdo-de-conectividad-para-telemedicina-rural",
@@ -300,7 +307,8 @@
           "nombre": "MinTIC (comunicado oficial)",
           "url": "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/442707:MinTIC-y-la-OEA-a-traves-de-Citel-se-unen-para-que-la-conectividad-abra-camino-a-la-telemedicina-en-zonas-rurales-e-indigenas"
         }
-      ]
+      ],
+      "publicado": "2026-12-03T14:44:22-05:00"
     },
     {
       "id": "2026-12-03-google-lanza-gemini-4-live-y-un-traductor-en-vivo-mas-rapido",
@@ -337,7 +345,8 @@
           "nombre": "The Verge",
           "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
         }
-      ]
+      ],
+      "publicado": "2026-12-03T14:44:22-05:00"
     },
     {
       "id": "2026-12-03-xbox-acaba-con-los-logros-duplicados-y-abre-pruebas-a-10000-jugadores",
@@ -374,7 +383,8 @@
           "nombre": "The Verge",
           "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review"
         }
-      ]
+      ],
+      "publicado": "2026-12-03T14:44:22-05:00"
     }
   ]
 }

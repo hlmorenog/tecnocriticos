@@ -16,7 +16,7 @@ solo aparece al ejecutar main.js, para ellos la noticia no existe.
 """
 import re
 from urllib.parse import quote
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from email.utils import format_datetime
 from pathlib import Path
 
@@ -38,6 +38,15 @@ PUBLICADOR = {k: v for k, v in gp.ORGANIZACION.items() if k in ("@type", "@id", 
 def fecha_larga(iso):
     d = date.fromisoformat(iso)
     return f"{DIAS[d.weekday()]}, {d.day} de {MESES[d.month - 1]} de {d.year}"
+
+
+def hora_corta(iso):
+    """«9:24 p. m.» a partir del campo publicado (ISO con zona de Colombia)."""
+    if not iso:
+        return ""
+    d = datetime.fromisoformat(iso).astimezone(timezone(timedelta(hours=-5)))
+    h = d.hour % 12 or 12
+    return f"{h}:{d.minute:02d} {'a. m.' if d.hour < 12 else 'p. m.'}"
 
 
 def minutos(n):
@@ -95,8 +104,8 @@ def datos_noticia(n):
         "url": url,
         "mainEntityOfPage": url,
         "inLanguage": "es-CO",
-        "datePublished": n["fecha"],
-        "dateModified": n["fecha"],
+        "datePublished": n.get("publicado") or n["fecha"],
+        "dateModified": n.get("publicado") or n["fecha"],
         "articleSection": n["seccion"],
         "wordCount": len(" ".join(n.get("cuerpo", [])).split()),
         "author": {"@type": "Organization", "name": "Redacción Tecnocríticos", "url": f"{SITIO}/quienes-somos.html"},
@@ -187,7 +196,7 @@ def pagina_noticia(n, todas):
   <span class="lab">{esc(n['seccion'])}</span>
   <h1>{titular}</h1>
   <p class="entradilla">{entradilla}</p>
-  <div class="firma-linea"><time datetime="{n['fecha']}">{fecha_larga(n['fecha'])}</time> · <a href="quienes-somos.html">Redacción Tecnocríticos</a> · {minutos(n)} min de lectura</div>
+  <div class="firma-linea"><time datetime="{n.get('publicado') or n['fecha']}">{fecha_larga(n['fecha'])}{f" · {hora_corta(n['publicado'])} (hora de Colombia)" if n.get('publicado') else ""}</time> · <a href="quienes-somos.html">Redacción Tecnocríticos</a> · {minutos(n)} min de lectura</div>
   <div class="compartir compartir--arriba" data-compartir></div>
   {html_foto(n)}
   {cifra}
@@ -372,7 +381,7 @@ def sitemap_noticias(todas):
     limite = (date.today() - timedelta(days=2)).isoformat()
     filas = [f"""  <url><loc>{gp.url_noticia(n, True)}</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>{n['fecha']}</news:publication_date><news:title>{esc(n['titular'])}</news:title>
+    <news:publication_date>{n.get('publicado') or n['fecha']}</news:publication_date><news:title>{esc(n['titular'])}</news:title>
   </news:news></url>""" for n in todas if n["fecha"] >= limite]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
@@ -392,7 +401,7 @@ def feed(todas):
    <title>{esc(n['titular'])}</title>
    <link>{gp.url_noticia(n, True)}</link>
    <guid isPermaLink="true">{gp.url_noticia(n, True)}</guid>
-   <pubDate>{fecha_rss(n['fecha'])}</pubDate>
+   <pubDate>{format_datetime(datetime.fromisoformat(n['publicado'])) if n.get('publicado') else fecha_rss(n['fecha'])}</pubDate>
    <category>{esc(n['seccion'])}</category>
    <description>{esc(resumen)}</description>{adjunto}
   </item>""")
