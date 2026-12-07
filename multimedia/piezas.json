@@ -1,6 +1,46 @@
 {
   "piezas": [
     {
+      "id": "2026-12-06-que-audifonos-son-para-ti",
+      "fecha": "2026-12-06",
+      "seccion": "IA y tecnología",
+      "titulo": "¿Qué audífonos son para ti? Los 5 tipos en 1 minuto",
+      "entradilla": "Over-ear, on-ear, in-ear, de botón y de conducción ósea: dónde va cada uno, qué aísla y cuándo conviene, en un video de 65 segundos. Sin marcas: solo tipos.",
+      "descripcion": "Video explicador sobre los 5 tipos de audífonos (over-ear, on-ear, in-ear, de botón y de conducción ósea), sus ventajas y desventajas, y la recomendación de la OMS para escuchar sin dañar el oído: hasta 40 horas a la semana a 80 decibeles.",
+      "texto": [
+        "## Los 5 tipos",
+        "Los over-ear rodean toda la oreja: si son cerrados, aíslan el ruido y dan más bajos, pero son los más grandes y pesados. Los on-ear se apoyan sobre la oreja: son más pequeños y livianos, pero aíslan menos y, en sesiones largas, pueden apretar.",
+        "Los in-ear entran en el canal del oído y son los que más aíslan sin necesidad de batería, por eso los usan los músicos en el escenario; en la calle casi no dejan oír el tráfico. Los de botón se quedan a la entrada del oído: casi no aíslan, así que se oye lo que pasa alrededor, pero tientan a subir el volumen. Los de conducción ósea vibran sobre los huesos del cráneo y dejan el oído libre.",
+        "## Cuida tu oído",
+        "Según la OMS, a 80 decibeles se puede escuchar hasta 40 horas a la semana.",
+        "## La mirada crítica",
+        "El mejor audífono no es el más caro: es el que no te obliga a subir el volumen."
+      ],
+      "video": {
+        "archivo": "media/2026-12-06-que-audifonos-son-para-ti.mp4",
+        "poster": "media/2026-12-06-que-audifonos-son-para-ti-poster.jpg",
+        "duracion": "65 s"
+      },
+      "infografia": {
+        "archivo": "img/infografias/2026-12-06-tipos-de-audifonos.jpg",
+        "alt": "Infografía sobre los 5 tipos de audífonos: over-ear, on-ear, in-ear, de botón y de conducción ósea, con una tabla que compara aislamiento, oír el entorno y tamaño, y la recomendación de escucha segura de la OMS."
+      },
+      "fuentes": [
+        {
+          "nombre": "Wikipedia: Headphones",
+          "url": "https://en.wikipedia.org/wiki/Headphones"
+        },
+        {
+          "nombre": "Wikipedia: Bone conduction",
+          "url": "https://en.wikipedia.org/wiki/Bone_conduction"
+        },
+        {
+          "nombre": "OMS: escucha segura (preguntas y respuestas)",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+        }
+      ]
+    },
+    {
       "id": "2026-11-26-que-dron-comprar-en-2026",
       "fecha": "2026-11-26",
       "seccion": "IA y tecnología",
