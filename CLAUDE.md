@@ -74,7 +74,10 @@ y después, en su tema: `automatizacion/noticias.md` (redacción), `herramientas
 - **Gran edición de la mañana:** se dispara hacia las 5:47 a. m. (Colombia). Si ya existe `noticias/AAAA-MM-DD.json` en main o hay un PR abierto de esa fecha, no hace nada.
 - **Actualizaciones:** se disparan unos 13 minutos antes de cada hora (8:47, 11:47, 3:47, 6:47, 8:47).
 - **Boletín:** los lunes hacia las 6:30 a. m. Propuesta en local; la dirección lo envía desde MailerLite.
-- **Cada tarea abre su propia sesión nueva** (regla del 7 de diciembre de 2026), que lee este archivo antes de empezar. La dirección aprueba («apruebo», «publica») **dentro de esa sesión**. Las tareas viejas, atadas a una sola sesión, quedaron apagadas.
+- **Buzón de tareas** (regla del 7 de diciembre de 2026): todas las tareas entregan en **una sola sesión fija**, «⚡ Buzón de tareas · Tecnocríticos», creada con el repositorio conectado (acceso a GitHub). La dirección aprueba («apruebo», «publica») **en el buzón**. Así la sesión de trabajo (diseño, infografías, videos) no se llena con las noticias.
+- Cada tarea vuelve a leer este archivo desde `origin/main` antes de empezar.
+- Cuando el buzón se llene, se crea uno nuevo (con el repositorio conectado) y se pasan las tareas allá. **No usar tareas que abren una sesión nueva en cada disparo**: esas sesiones no aparecen en la lista de la app y no tienen acceso a GitHub (falló el 7 de diciembre de 2026).
+- Todo cambio en las tareas se prueba antes de darlo por terminado.
 - Siempre: preparar en local, mostrar, esperar aprobación. Si llega la siguiente sin respuesta, se menciona lo pendiente (revisando los PR abiertos).
 - Si la edición de la mañana no se ha publicado, la actualización se prepara en **su propia rama** `noticias/AAAA-MM-DD-HHMM` (creando el archivo del día si hace falta) y se avisa que, cuando se publique la edición, hay que rehacer la rama sobre el main nuevo antes de fusionar.
 - Si una tarea llega con muchas horas de retraso (la sesión estuvo detenida), las actualizaciones vencidas no se preparan; se informa.
