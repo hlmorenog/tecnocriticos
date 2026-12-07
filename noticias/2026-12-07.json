@@ -2,6 +2,48 @@
   "fecha": "2026-12-07",
   "noticias": [
     {
+      "id": "2026-12-07-doordash-filtracion-274-millones-de-correos",
+      "seccion": "IA y tecnología",
+      "titular": "La filtración de DoorDash, hecha con herramientas de IA, expuso 274 millones de correos",
+      "entradilla": "El servicio Have I Been Pwned cargó los datos y le puso cifra a un ataque que la empresa atribuyó a herramientas automáticas de IA.",
+      "lead": "El servicio Have I Been Pwned agregó el 7 de diciembre a su base 274 millones de correos únicos de usuarios de DoorDash, la app de domicilios, robados en un ataque que la empresa atribuye a herramientas automáticas de IA.",
+      "cuerpo": [
+        "Según el registro de Have I Been Pwned, que permite a cualquier persona revisar si su correo aparece en una filtración, los datos expuestos son nombres, correos, teléfonos y direcciones. Un grupo que se hace llamar The Cabal se atribuyó el ataque, publicó una muestra de 6,9 millones de registros y aseguró tener más de 300 millones. DoorDash no ha dicho cuántos usuarios fueron afectados.",
+        "En su aviso oficial, DoorDash dice que en noviembre descubrió que atacantes usaron herramientas automáticas de IA para entrar a sus sistemas, que cerró el acceso, corrigió la falla y avisó a las autoridades. Según BleepingComputer, los atacantes buscaron vulnerabilidades entre el 22 de octubre y el 25 de noviembre. La empresa asegura que no se tomaron contraseñas, datos de tarjetas ni cuentas bancarias.",
+        "DoorDash recomienda desconfiar de correos, mensajes y llamadas inesperados que pidan contraseñas, códigos o datos de pago, porque los estafadores pueden usar el nombre, el teléfono o la dirección para parecer reales. La empresa advierte que la IA hace los mensajes de estafa más pulidos."
+      ],
+      "mirada": "DoorDash no ha dicho cuántos usuarios afectó; la cifra llegó por un servicio independiente. Culpar a la IA no explica la falla que dejó entrar.",
+      "titular_corto": "DoorDash: 274 millones de correos",
+      "por_que_importa": "con nombre, teléfono y dirección reales, las estafas por correo o mensaje se vuelven mucho más creíbles para millones de personas.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "DoorDash no ha revelado cuántos usuarios fueron afectados ni qué vulnerabilidad aprovecharon los atacantes."
+      },
+      "publicado": "2026-12-07T17:11:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-07-doordash-filtracion-274-millones-de-correos.jpg",
+        "alt": "Celular con la pantalla de inicio de la app de DoorDash",
+        "autor": "ajay_suresh",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/ajay_suresh/51844366942/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Have I Been Pwned",
+          "url": "https://haveibeenpwned.com/Breach/DoorDash2026"
+        },
+        {
+          "nombre": "DoorDash, aviso del incidente de seguridad",
+          "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+        },
+        {
+          "nombre": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-el-new-york-times-compra-letterboxd",
       "seccion": "Videojuegos y series",
       "titular": "El New York Times compra Letterboxd, la red social del cine, por 330 millones de dólares",
