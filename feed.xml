@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>La filtración de DoorDash, hecha con herramientas de IA, expuso 274 millones de correos</title>
+   <link>https://tecnocriticos.com/n/2026-12-07-doordash-filtracion-274-millones-de-correos.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-07-doordash-filtracion-274-millones-de-correos.html</guid>
+   <pubDate>Mon, 07 Dec 2026 17:11:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>El servicio Have I Been Pwned cargó los datos y le puso cifra a un ataque que la empresa atribuyó a herramientas automáticas de IA. Por qué importa: con nombre, teléfono y dirección reales, las estafas por correo o mensaje se vuelven mucho más creíbles para millones de personas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-07-doordash-filtracion-274-millones-de-correos.jpg" length="56570" type="image/jpeg"/>
+  </item>
+  <item>
    <title>El New York Times compra Letterboxd, la red social del cine, por 330 millones de dólares</title>
    <link>https://tecnocriticos.com/n/2026-12-07-el-new-york-times-compra-letterboxd.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-07-el-new-york-times-compra-letterboxd.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Tue, 01 Dec 2026 12:39:41 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Los intrusos vieron nombres y correos y pidieron cambios de contraseña; la organización suspendió el registro de cuentas y el formulario de ayudas financieras. Por qué importa: los ataques automatizados con IA ya alcanzan a organizaciones que guardan datos de millones de estudiantes y sus familias.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-01-college-board-ciberataque-con-ia.jpg" length="44142" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Google dejará que tus búsquedas no entrenen su IA sin tener que apagar el historial</title>
-   <link>https://tecnocriticos.com/n/2026-12-01-google-permitira-excluir-tus-busquedas-del-entrenamiento-de-su-ia.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-google-permitira-excluir-tus-busquedas-del-entrenamiento-de-su-ia.html</guid>
-   <pubDate>Tue, 01 Dec 2026 09:19:01 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>La opción llegará a todo el mundo en los próximos meses; hasta ahora, la única salida era desactivar el historial por completo. Por qué importa: por primera vez se podrá conservar el historial de búsqueda en Google sin cederlo para entrenar su IA, aunque hay que pedirlo.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-01-google-permitira-excluir-tus-busquedas-del-entrenamiento-de-su-ia.jpg" length="120467" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
