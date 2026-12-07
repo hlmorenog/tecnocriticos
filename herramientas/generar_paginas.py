@@ -30,17 +30,24 @@ RAIZ = Path(__file__).resolve().parent.parent
 # La Mesa: la pregunta de la semana sobre un tema (admite más de una), con votos Sí / No / Tal vez y contador público.
 # El contador vive en Cloudflare (herramientas/mesa-worker); cada semana se agrega el debate allí y se despliega.
 MESA = {
-    "id": "2026-s49",
-    "tema": "Ofimática con IA",
-    "intro": "Amazon lanzó sus propios Docs, Sheets y Slides para competir con Microsoft 365 y Google Workspace. ¿Te cambiarías?",
-    "noticia": "n/2026-11-30-amazon-lanza-quick-docs-sheets-y-slides.html",
-    "cierra": "2026-12-07T04:59:59Z",   # domingo 6 de diciembre, 11:59 p. m. (Colombia)
-    "cierre": "dom. 6 dic.",
+    "id": "2026-s50",
+    "tema": "YouTube o televisión",
+    "intro": "En los cinco grandes mercados de Europa, YouTube ya llega a más gente que la televisión abierta, según Ampere Analysis. ¿Y en tu casa?",
+    "noticia": "n/2026-12-07-youtube-supera-a-la-tv-abierta-en-los-cinco-grandes-mercados-de-europa.html",
+    "cierra": "2026-12-14T04:59:59Z",   # domingo 13 de diciembre, 11:59 p. m. (Colombia)
+    "cierre": "dom. 13 dic.",
     "preguntas": [
-        "¿Usarías la ofimática de una empresa de IA, como la nueva de Amazon, en lugar de Microsoft 365?",
+        "¿Ves hoy más YouTube que televisión?",
     ],
 }
 MESA_API = "https://tecnocriticos-mesa.tecnocriticos.workers.dev/mesa/"
+# Mesas anteriores: resultado final congelado (votos [sí, no, tal vez] por pregunta, leídos del contador al cerrar).
+# La más reciente primero; se muestran las últimas 5 (regla del 7 de diciembre de 2026).
+MESAS_ANTERIORES = [
+    {"id": "2026-s49", "tema": "Ofimática con IA", "cierre": "6 dic.",
+     "noticia": "n/2026-11-30-amazon-lanza-quick-docs-sheets-y-slides.html",
+     "preguntas": [("¿Usarías la ofimática de una empresa de IA, como la nueva de Amazon, en lugar de Microsoft 365?", [6, 0, 4])]},
+]
 MESA_OPCIONES = [("si", "Sí"), ("no", "No"), ("tv", "Tal vez")]
 
 # Columnas de opinión, de la más reciente a la más antigua. La primera se publica en columna.html;
@@ -245,7 +252,26 @@ def bloque_mesa():
   {preguntas}
   <div class="mesa__pie"><span data-mesa-estado>{estado}</span><span data-mesa-total></span></div>
   <p class="mesa__nota">Resultados en vivo de quienes votan aquí. Es una encuesta abierta, no un sondeo representativo.</p>
+  {bloque_mesas_anteriores()}
 </section>"""
+
+
+def bloque_mesas_anteriores():
+    """Resultado final de las últimas 5 mesas cerradas, dentro del bloque de La Mesa."""
+    if not MESAS_ANTERIORES:
+        return ""
+    items = ""
+    for m in MESAS_ANTERIORES[:5]:
+        for q, v in m["preguntas"]:
+            t = sum(v)
+            pct = [round(x * 100 / t) if t else 0 for x in v]
+            barra = "".join(f'<i class="{c}" style="flex-grow:{x if t else 1}"></i>' for (c, _), x in zip(MESA_OPCIONES, v))
+            res = "".join(f'<span class="{c}"><b>{p} %</b> {n}</span>' for (c, n), p in zip(MESA_OPCIONES, pct))
+            items += f"""<li><a href="{m['noticia']}"><span class="mesa-ant__tema">{esc(m['tema'])}</span><span class="mesa-ant__q">{esc(q)}</span></a>
+     <div class="mesa__barra" aria-hidden="true">{barra}</div>
+     <p class="mesa__res">{res}<small>{t} {'voto' if t == 1 else 'votos'} · cerró el {m['cierre']}</small></p></li>"""
+    titulo = "Mesa anterior" if len(MESAS_ANTERIORES) == 1 else "Mesas anteriores"
+    return f"""<div class="mesa-ant"><h4>{titulo} · resultado final</h4><ol>{items}</ol></div>"""
 
 
 def bloque_columna():

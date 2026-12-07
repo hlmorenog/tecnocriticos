@@ -93,6 +93,7 @@ y después, en su tema: `automatizacion/noticias.md` (redacción), `herramientas
   - Videos/explicadores: `multimedia/piezas.json`, archivos en `media/<id>.mp4` y `media/<id>-poster.jpg`, páginas en `m/<id>.html`.
   - Columnas: `COLUMNAS` en `generar_paginas.py` (la primera es la actual, en `columna.html`; las anteriores en `c/<slug>.html`) y el cuerpo en `herramientas/columnas/<slug>.html`.
   - La Mesa (pregunta de la semana, votos Sí/No/Tal vez): `MESA` en `generar_paginas.py`; el contador vive en Cloudflare (`herramientas/mesa-worker/`, se despliega con `desplegar.py`).
+  - **Mesas anteriores** (regla del 7 de diciembre de 2026): al cambiar de semana, el resultado final de la mesa que cerró se congela en `MESAS_ANTERIORES` (votos leídos del contador) y se muestra debajo de la mesa activa. Quedan **las últimas 5**. El debate nuevo se agrega también en `DEBATES` del worker y se despliega antes de fusionar.
   - Hype-ómetro: `hype/hype.json` (`revisado`, `criterios`, `temas`).
   - Manifiesto y menú: `MANIFIESTO` y `cabecera()` en `generar_paginas.py`.
   - Boletín (MailerLite): `boletin/AAAA-MM-DD.json` + `herramientas/generar_boletin.py`.
@@ -145,7 +146,7 @@ y después, en su tema: `automatizacion/noticias.md` (redacción), `herramientas
 - El proxy de la sesión inyecta credenciales; no hace falta pedirlas.
 
 ## 12. Pendientes conocidos (a 7 de diciembre de 2026)
-- **La Mesa:** el debate «Ofimática con IA» (`2026-s49`) cerró el 6 de diciembre a las 11:59 p. m. Falta proponer la pregunta de la semana siguiente y desplegarla en el worker.
+- **La Mesa:** debate activo «YouTube o televisión» (`2026-s50`), cierra el domingo 13 de diciembre a las 11:59 p. m.
 - Hype-ómetro: decisiones pendientes de la dirección; informe de estadísticas; volumen del video de La Mesa.
 - Ofrecidos sin respuesta: destacar Videos e Infografías también en el menú ☰ del celular; imagen de Instagram (1080×1350) para la columna.
 - `LEEME.md` está desactualizado: dice «logo provisional» y menciona Newsreader para el texto (hoy es Inter). Actualizarlo solo si la dirección lo pide.

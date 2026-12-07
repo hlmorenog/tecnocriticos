@@ -156,6 +156,15 @@ button { font: inherit; }
 .mesa--una .mesa__op { padding: 12px 4px; font-size: 16px; }
 .mesa--una .mesa__barra { height: 14px; margin-top: 18px; }
 .mesa--una .mesa__res b { font-size: 20px; }
+.mesa-ant { border-top: 1px solid rgba(255,255,255,.12); margin-top: 16px; padding-top: 14px; position: relative; }
+.mesa-ant h4 { font: 600 11px var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: #9FB3AA; margin: 0 0 10px; }
+.mesa-ant ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.mesa-ant a { display: block; color: #fff; }
+.mesa-ant a:hover .mesa-ant__q { text-decoration: underline; }
+.mesa-ant__tema { display: block; font: 800 15px/1.2 var(--f-titular); letter-spacing: -.01em; }
+.mesa-ant__q { display: block; font: 400 12.5px/1.4 var(--f-texto); color: #C9D6D0; margin-top: 3px; }
+.mesa-ant .mesa__barra { height: 6px; margin: 8px 0 6px; }
+.mesa-ant .mesa__res b { font-size: 13px; }
 @media (prefers-reduced-motion: reduce) { .mesa__barra i, .mesa__op { transition: none; } }
 
 .colum { border: 1px solid var(--linea); padding: 20px; }
