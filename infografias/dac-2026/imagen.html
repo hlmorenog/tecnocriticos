@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Celular o DAC: los 2 mundos del sonido — versión en imagen</title>
+<!-- Plantilla para generar la imagen descargable con Playwright. No se publica como página. -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root { --tinta:#111; --tinta2:#3d3d3a; --suave:#6b6b66; --linea:#E4E4E0; --papel:#F4F4F1; --acento:#00875A; --menta:#7FD1B0; --azul:#2F6FED; --rojo:#C0392B; --naranja:#E67E22; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1080px; background: #fff; font-family: Inter, sans-serif; color: var(--tinta); }
+.lienzo { padding: 52px 56px 36px; }
+.top { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--tinta); padding-bottom: 16px; }
+.logo { font: 900 40px 'Inter Tight'; letter-spacing: -.02em; display: flex; align-items: baseline; gap: .308em; }
+.logo__simbolo { height: .686em; width: .554em; flex: none; display: block; overflow: visible; align-self: baseline; transform: translateY(.015em); }
+.tag { font: 700 15px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; color: var(--acento); }
+.kicker { font: 700 15px 'JetBrains Mono'; letter-spacing: .12em; text-transform: uppercase; color: var(--suave); margin: 26px 0 10px; }
+h1 { font: 900 56px/1 'Inter Tight'; letter-spacing: -.04em; } h1 em { font-style: normal; color: var(--acento); }
+.sub { font: 400 20px/1.45 Inter; color: var(--tinta2); margin-top: 12px; }
+h2 { font: 800 24px 'Inter Tight'; letter-spacing: -.02em; margin: 28px 0 12px; display: flex; gap: 12px; align-items: baseline; }
+h2 span { font: 700 14px 'JetBrains Mono'; color: var(--acento); }
+.cadena { background: var(--papel); border-radius: 14px; }
+.cadena svg { display: block; width: 100%; height: auto; }
+.cab { font: 700 15px 'JetBrains Mono'; letter-spacing: .12em; }
+.en { font: 800 17px 'Inter Tight'; fill: #111; } .es { font: 600 13px 'JetBrains Mono'; fill: #6b6b66; }
+.tubos { display: grid; gap: 8px; }
+.tubo { display: grid; grid-template-columns: 230px 1fr 100px; gap: 12px; align-items: center; }
+.tubo span { font: 700 15px 'Inter Tight'; }
+.tubo .p { position: relative; height: 20px; background: #F1F1EE; border-radius: 10px; }
+.tubo .p i { display: block; height: 100%; border-radius: 10px; background: var(--azul); }
+.tubo .p em { position: absolute; top: -5px; bottom: -5px; width: 3px; background: var(--rojo); border-radius: 2px; }
+.tubo b { font: 800 15px 'Inter Tight'; text-align: right; }
+.tubo.m .p i { background: var(--naranja); } .tubo.cd span, .tubo.cd b { color: var(--rojo); } .tubo.cd .p i { background: var(--rojo); }
+.leyenda { display: flex; gap: 22px; margin-top: 8px; font: 400 13px Inter; color: var(--suave); }
+.leyenda i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.tres div { border-top: 5px solid var(--acento); background: var(--papel); border-radius: 0 0 12px 12px; padding: 12px 14px; }
+.tres svg { width: 100%; height: 120px; }
+.tres b { display: block; font: 800 18px 'Inter Tight'; } .tres p { font: 400 14px/1.4 Inter; color: var(--tinta2); margin-top: 4px; }
+.cifras { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.cifras div { background: var(--papel); border-left: 5px solid var(--acento); border-radius: 0 10px 10px 0; padding: 12px 14px; }
+.cifras b { font: 900 32px/1 'Inter Tight'; color: var(--acento); } .cifras p { font: 400 14px/1.4 Inter; color: var(--tinta2); margin-top: 4px; }
+.nota { font: 400 12.5px/1.45 Inter; color: var(--suave); margin-top: 8px; }
+.mirada { margin-top: 24px; background: var(--tinta); color: #fff; border-radius: 10px; padding: 20px 26px; display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: center; }
+.mirada .lab { font: 700 14px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; color: var(--menta); }
+.mirada p { font: 700 22px/1.35 'Inter Tight'; }
+.ver { margin-top: 16px; font: 700 17px 'Inter Tight'; color: var(--acento); }
+.pie { margin-top: 18px; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; padding-top: 14px; border-top: 1px solid var(--linea); }
+.pie .fuentes { font: 400 12.5px/1.5 Inter; color: var(--suave); max-width: 800px; }
+.pie .url { font: 700 16px 'JetBrains Mono'; white-space: nowrap; }
+</style>
+<script src="ilustraciones.js"></script>
+<script src="datos.js"></script>
+</head>
+<body>
+<div class="lienzo">
+  <div class="top"><div class="logo"><svg class="logo__simbolo" viewBox="14.25 5.75 71.5 88.5" aria-hidden="true" focusable="false"><rect x="16.75" y="8.25" width="66.50" height="83.50" rx="16.25" fill="none" stroke="#00875A" stroke-width="5"/><circle cx="33" cy="24.5" r="5.9" fill="#C8553D" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="24.5" r="5.9" fill="#E3B23C" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="24.5" r="5.9" fill="#8E1B2C" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="41.5" r="5.9" fill="#1E9E5A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="41.5" r="5.9" fill="#2F5DBA" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="41.5" r="5.9" fill="#E9EEF2" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="58.5" r="5.9" fill="#E07B2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="58.5" r="5.9" fill="#9A8878" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="58.5" r="5.9" fill="#8A4FB5" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="75.5" r="5.9" fill="#6FC3C9" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="75.5" r="5.9" fill="#2A2A2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="75.5" r="5.9" fill="#A0522D" stroke="#C9A227" stroke-width="1.7"/></svg><span>tecnocríticos</span></div><div class="tag">Infografía · Tecnología</div></div>
+  <div class="kicker">Audio sin fanatismo · Celular o DAC</div>
+  <h1>Celular con Bluetooth o DAC con cable: <em>los 2 mundos del sonido</em></h1>
+  <p class="sub">El mismo archivo puede llegar a tu oído por 2 caminos muy distintos. Esto es lo que pasa en cada uno y lo que de verdad se oye.</p>
+  <h2><span>01</span> El viaje de una canción sin pérdida</h2>
+  <div class="cadena"><svg viewBox="0 0 1000 600" id="cadena"></svg></div>
+  <div class="leyenda"><span><i style="background:#00875A"></i>Información sin pérdida</span><span><i style="background:#E67E22"></i>Comprimida con pérdida</span><span><i style="background:#C0392B"></i>Descartada al comprimir</span></div>
+  <h2><span>02</span> El cuello de botella, en kilobits por segundo</h2>
+  <div class="tubos" id="tubos"></div>
+  <p class="nota">Fuentes: Wikipedia (SBC, aptX, LDAC y CD), Spotify, SoundGuys y Android Authority (ubican el AAC por Bluetooth entre 250 y 256 kbps; Apple no publica la cifra). La línea roja es la calidad CD sin comprimir.</p>
+  <h2><span>03</span> Todos los mundos tienen un DAC</h2>
+  <div class="tres" id="tres"></div>
+  <h2><span>04</span> ¿Y el Hi-Res?</h2>
+  <div class="cifras">
+    <div><b>20.000 Hz</b><p>es, en teoría, el sonido más agudo que oye un humano. Con la edad, baja.</p></div>
+    <div><b>22.050 Hz</b><p>es lo más agudo que reproduce la calidad CD (44,1 kHz).</p></div>
+    <div><b>Pequeña</b><p>es la diferencia del Hi-Res frente al CD, según un análisis de 20 pruebas (AES, 2016).</p></div>
+  </div>
+  <div class="mirada"><div class="lab">La mirada<br>crítica</div><p>Un DAC no hace milagros: con Bluetooth ni siquiera participa. Primero cuentan tus audífonos y la calidad de la música; después, el cable.</p></div>
+  <p class="ver">La versión interactiva, con la animación de los 2 mundos, los sonidos de prueba y la calculadora de potencia, está en tecnocriticos.com/infografias</p>
+  <div class="pie">
+    <div class="fuentes">Fuentes: Spotify y Apple (páginas de soporte y anuncios de audio sin pérdida), Wikipedia (SBC, aptX, LDAC, Compact Disc Digital Audio, Hearing range, High-resolution audio, USB), SoundGuys y Android Authority.</div>
+    <div class="url">tecnocriticos.com</div>
+  </div>
+</div>
+<script>
+const I = DACI, V = "#00875A", AZ = "#2F6FED", R = "#C0392B", N = "#E67E22";
+// 01 · Cadena estática: CD sin pérdida (1.411 kbps) por SBC (328 kbps) frente a DAC por cable.
+const pos = (m, i) => [90 + i * 205, m ? 450 : 170];
+const ancho = (k) => 4 + 40 * Math.sqrt(k / 9216);
+let s = `<defs><filter id="sb" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-opacity=".14"/></filter></defs>`;
+s += `<text x="40" y="52" class="cab" fill="${AZ}">MUNDO 1 · CELULAR Y BLUETOOTH (SBC)</text><text x="40" y="345" class="cab" fill="${V}">MUNDO 2 · DAC Y CABLE</text><line x1="30" y1="312" x2="970" y2="312" stroke="#E4E4E0" stroke-width="2" stroke-dasharray="6 8"/>`;
+[0, 1].forEach((m) => { for (let i = 0; i < 3; i++) { const [x1, y1] = pos(m, i), [x2, y2] = pos(m, i + 1), k = i === 0 || m === 1 ? 1411 : 328, c = m === 0 && i > 0 ? AZ : V;
+  s += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-opacity=".13" stroke-width="${ancho(k) + 10}" stroke-linecap="round"/><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-opacity=".22" stroke-width="${ancho(k)}" stroke-linecap="round"/>`; } });
+const hash = (i) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+[0, 1].forEach((m) => { const P = [0, 1, 2, 3, 4].map((i) => pos(m, i));
+  for (let j = 0; j < 60; j++) { const u = (j / 60) * 3, seg = Math.floor(u), k = u - seg, x = P[seg][0] + (P[seg + 1][0] - P[seg][0]) * k;
+    const pasa = m === 1 || hash(j * 7.3 + 1) < 328 / 1411, off = (hash(j + m * 99) - 0.5) * (seg === 0 || m === 1 ? ancho(1411) : ancho(328)) * 0.7;
+    if (u > 1 && !pasa) { const d = (u - 1) / 2 * 0.45; if (d > .4) continue; s += `<rect x="${P[1][0] + 82 + d * 40 - 4.5}" y="${P[1][1] + 16 + d * d * 500}" width="9" height="9" rx="2" fill="${R}" opacity="${0.85 * (1 - d / 0.45)}"/>`; continue; }
+    if (u < 0.15 || u > 2.85) continue;
+    s += `<rect x="${x - 4.5}" y="${P[seg][1] + off - 4.5}" width="9" height="9" rx="2" fill="${m === 0 && u > 1 ? N : V}"/>`; }
+  const [x1, y1] = P[3], [x2] = P[4]; let d = "";
+  for (let q = 11; q <= 49; q++) { const kq = q / 60, a = (Math.sin(kq * 16) * 10 + Math.sin(kq * 37) * 4 + (m ? 0 : Math.sin(kq * 131) * 4)) * Math.sin(kq * Math.PI); d += `${d ? "L" : "M"}${(x1 + (x2 - x1) * kq).toFixed(1)} ${(y1 + a).toFixed(1)}`; }
+  s += `<path d="${d}" fill="none" stroke="${m ? V : AZ}" stroke-width="5" stroke-linecap="round"/>`; });
+const est = [[["nube", "La música", "Sin pérdida · CD"], ["celular", "Celular", "vuelve a comprimir"], ["aire", "Bluetooth", "SBC · 328 kbps"], ["boton", "Audífono", "DAC + amplificador mini"], ["oreja", "Tu oído", "328 de 1.411 kbps"]],
+  [["nube", "La música", "Sin pérdida · CD"], ["celular", "Celular", "entrega los bits tal cual"], ["usb", "Cable USB", "hasta 480.000 kbps"], ["dac", "DAC + amplificador", "convierte y da fuerza"], ["diadema", "Audífonos con cable", "1.411 de 1.411 kbps"]]];
+const ico = (k, x, y) => ({ nube: I.nube(x, y, .55), celular: I.celular(x, y, .41), aire: I.aire(x, y, .6), boton: I.boton(x, y - 8, .78, { rayos: true }), oreja: I.oreja(x, y, .6), usb: I.usb(x, y - 6, .7), dac: I.dac(x, y, .42), diadema: I.diadema(x, y + 6, .37) })[k];
+[0, 1].forEach((m) => est[m].forEach(([k, n, sub], i) => { const [x, y] = pos(m, i);
+  s += `<circle cx="${x}" cy="${y}" r="66" fill="#fff" stroke="#E4E4E0" stroke-width="2"/>${m === 0 && i === 3 || m === 1 && i === 3 ? `<circle cx="${x}" cy="${y}" r="74" fill="none" stroke="${R}" stroke-width="4" stroke-dasharray="8 7"/><text x="${x + 58}" y="${y - 62}" font-family="JetBrains Mono" font-weight="700" font-size="14" fill="${R}">EL DAC</text>` : ""}
+    <g filter="url(#sb)">${ico(k, x, y)}</g><text x="${x}" y="${y + 92}" text-anchor="middle" class="en">${n}</text><text x="${x}" y="${y + 112}" text-anchor="middle" class="es" ${m === 0 && i === 1 ? `fill="${R}"` : ""}>${sub}</text>`; }));
+document.getElementById("cadena").innerHTML = s;
+// 02 · Tubos
+const max = 1500;
+document.getElementById("tubos").innerHTML = DACD.tubos.map((t) => `<div class="tubo ${t.tipo === "musica" ? "m" : ""}"><span>${t.t}</span><div class="p"><i style="width:${t.kbps / max * 100}%"></i><em style="left:${1411 / max * 100}%"></em></div><b>${t.kbps.toLocaleString("es-CO")}</b></div>`).join("")
+  + `<div class="tubo cd"><span>Calidad CD sin comprimir</span><div class="p"><i style="width:${1411 / max * 100}%"></i></div><b>1.411</b></div>`;
+// 03 · Dónde está el DAC
+document.getElementById("tres").innerHTML = [
+  [`${I.celular(-40, -10, .5)}${I.boton(45, 20, .75, { rayos: true })}`, "Con Bluetooth", "Está dentro del audífono, con la batería y el amplificador. Un DAC externo no participa."],
+  [`${I.celular(-50, -10, .5)}<path d="M-50 50 C-50 80 20 80 30 50" fill="none" stroke="#242424" stroke-width="5"/>${I.usb(40, 30, .75)}`, "Con adaptador USB-C", "Muchos adaptadores de USB-C a 3,5 mm llevan un DAC escondido adentro."],
+  [`${I.dac(0, -10, .8)}`, "Con un DAC externo", "La conversión sale del celular a una caja con su convertidor y su amplificador."],
+].map(([svg, b, p]) => `<div><svg viewBox="-110 -80 220 160">${svg}</svg><b>${b}</b><p>${p}</p></div>`).join("");
+</script>
+</body>
+</html>

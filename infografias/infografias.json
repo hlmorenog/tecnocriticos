@@ -1,6 +1,96 @@
 {
   "infografias": [
     {
+      "id": "2026-12-07-celular-o-dac",
+      "fecha": "2026-12-07",
+      "seccion": "IA y tecnología",
+      "titulo": "Celular con Bluetooth o DAC con cable: los 2 mundos del sonido",
+      "entradilla": "Sigue la canción desde Spotify o tus archivos hasta tu oído, mira dónde se comprime y dónde se convierte en sonido, escucha qué son los bits y los kilohercios y calcula si tu celular mueve tus audífonos.",
+      "archivo": "img/infografias/2026-12-07-celular-o-dac.jpg",
+      "alt": "Infografía que compara 2 maneras de escuchar música. Arriba, el mundo del celular con Bluetooth: una canción sin pérdida de 1.411 kilobits por segundo sale del celular, que la vuelve a comprimir para enviarla por Bluetooth con SBC, a 328 kilobits por segundo, y se convierte en sonido dentro del audífono, donde está su DAC. Abajo, el mundo del DAC con cable: el celular entrega los bits completos por USB a un DAC con amplificador, que los convierte y mueve unos audífonos con cable. Una gráfica de barras compara la tasa de Spotify y de los códecs Bluetooth (AAC, SBC, aptX, aptX HD, LDAC y aptX Lossless) con la calidad CD. Tres tarjetas muestran dónde está el DAC en cada caso, y unas cifras explican que el oído llega a 20.000 hercios, el CD a 22.050 y que la diferencia del Hi-Res frente al CD es pequeña.",
+      "ancho": 1080,
+      "alto": 2149,
+      "interactiva": {
+        "html": "infografias/dac-2026/app.html",
+        "css": [
+          "infografias/drones-2026/app.css",
+          "infografias/electricos-2026/app.css",
+          "infografias/dac-2026/app.css"
+        ],
+        "js": [
+          "infografias/dac-2026/ilustraciones.js",
+          "infografias/dac-2026/datos.js",
+          "infografias/dac-2026/app.js"
+        ]
+      },
+      "texto": [
+        "## Cómo leer esta infografía",
+        "Hay 2 maneras de escuchar música con audífonos. En el mundo 1, el de casi todos, el celular envía la canción por Bluetooth a unos audífonos inalámbricos. En el mundo 2, el celular o el computador la entrega por cable a un DAC (convertidor digital-analógico) externo, con su amplificador, y de ahí pasa a unos audífonos con cable.",
+        "## El cuello de botella",
+        "Una canción en calidad CD tiene 1.411 kilobits por segundo (kbps). Según Wikipedia, el códec básico del Bluetooth, SBC, transmite 328 kbps en calidad alta; aptX, 352, y LDAC, hasta 990, pero todos con pérdida. Spotify y Apple lo dicen en sus páginas de soporte: el Bluetooth no tiene ancho de banda para el audio sin pérdida, así que la señal se comprime antes de enviarse. La excepción que se anuncia es aptX Lossless, que promete calidad CD si el celular y los audífonos lo soportan.",
+        "## Dónde está el DAC",
+        "Todo aparato que suena tiene un DAC. Con Bluetooth, está dentro del propio audífono, junto a la batería y al amplificador; por eso un DAC externo no mejora unos audífonos inalámbricos. Con cable, la conversión sale del celular a una caja con su propio convertidor y amplificador, que puede dar más voltaje a audífonos exigentes, como los de estudio de alta impedancia.",
+        "## ¿Se oye el Hi-Res?",
+        "El oído humano llega, en teoría, hasta 20.000 hercios, y la calidad CD ya reproduce sonidos de hasta 22.050. Un metaanálisis de 20 pruebas publicado en 2016 en el Journal of the Audio Engineering Society encontró que el audio de alta resolución se distingue del de CD, pero con una diferencia pequeña y difícil de detectar, que mejora con oyentes entrenados. Apple avisa que su Hi-Res Lossless, de hasta 24 bits y 192 kHz, necesita un DAC externo.",
+        "## La mirada crítica",
+        "Un DAC no hace milagros: con Bluetooth ni siquiera participa. Primero cuentan tus audífonos y la calidad de la música; después, el cable."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Spotify: calidad de audio (soporte)",
+          "url": "https://support.spotify.com/us/article/audio-quality/"
+        },
+        {
+          "nombre": "Spotify: llega Lossless a Premium (10 de septiembre de 2025)",
+          "url": "https://newsroom.spotify.com/2025-09-10/lossless-listening-arrives-on-spotify-premium-with-a-richer-more-detailed-listening-experience/"
+        },
+        {
+          "nombre": "Apple: audio sin pérdida en Apple Music (soporte)",
+          "url": "https://support.apple.com/en-us/118295"
+        },
+        {
+          "nombre": "Apple: Apple Music anuncia audio espacial y sin pérdida (2021)",
+          "url": "https://www.apple.com/newsroom/2021/05/apple-music-announces-spatial-audio-and-lossless-audio/"
+        },
+        {
+          "nombre": "Wikipedia: SBC (codec)",
+          "url": "https://en.wikipedia.org/wiki/SBC_(codec)"
+        },
+        {
+          "nombre": "Wikipedia: aptX",
+          "url": "https://en.wikipedia.org/wiki/AptX"
+        },
+        {
+          "nombre": "Wikipedia: LDAC (codec)",
+          "url": "https://en.wikipedia.org/wiki/LDAC_(codec)"
+        },
+        {
+          "nombre": "Wikipedia: Compact Disc Digital Audio",
+          "url": "https://en.wikipedia.org/wiki/Compact_Disc_Digital_Audio"
+        },
+        {
+          "nombre": "Wikipedia: Hearing range",
+          "url": "https://en.wikipedia.org/wiki/Hearing_range"
+        },
+        {
+          "nombre": "Wikipedia: High-resolution audio (incluye el metaanálisis de Joshua Reiss, JAES, 2016)",
+          "url": "https://en.wikipedia.org/wiki/High-resolution_audio"
+        },
+        {
+          "nombre": "Wikipedia: USB (velocidad de USB 2.0)",
+          "url": "https://en.wikipedia.org/wiki/USB"
+        },
+        {
+          "nombre": "SoundGuys: guía de códecs Bluetooth (AAC)",
+          "url": "https://www.soundguys.com/bluetooth-codecs-ultimate-guide-15352/"
+        },
+        {
+          "nombre": "Android Authority: códecs de audio Bluetooth",
+          "url": "https://www.androidauthority.com/bluetooth-audio-codecs-997074/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-tipos-de-audifonos",
       "fecha": "2026-12-06",
       "seccion": "IA y tecnología",
