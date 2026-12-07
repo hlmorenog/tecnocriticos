@@ -5,9 +5,57 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Sun, 06 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>Tesla y SpaceX ponen fin a sus conversaciones de fusión por no acordar el precio</title>
+   <link>https://tecnocriticos.com/n/2026-12-07-tesla-y-spacex-terminan-sus-conversaciones-de-fusion.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-07-tesla-y-spacex-terminan-sus-conversaciones-de-fusion.html</guid>
+   <pubDate>Mon, 07 Dec 2026 10:36:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Las dos empresas que dirige Elon Musk informaron al regulador bursátil de EE. UU. que disolvieron los comités que negociaban una posible unión. Por qué importa: una fusión habría unido en una sola empresa los autos de Tesla con los cohetes, los satélites Starlink y la IA de xAI.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-07-tesla-y-spacex-terminan-sus-conversaciones-de-fusion.jpg" length="48867" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Un ciberataque frenó las 15 fábricas de baterías de LG Energy Solution</title>
+   <link>https://tecnocriticos.com/n/2026-12-07-ciberataque-frena-las-fabricas-de-baterias-de-lg-energy-solution.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-07-ciberataque-frena-las-fabricas-de-baterias-de-lg-energy-solution.html</guid>
+   <pubDate>Mon, 07 Dec 2026 10:36:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>El fabricante surcoreano, proveedor de Tesla, GM y Hyundai, apagó sus redes y paró la producción en seis países. Por qué importa: la empresa fabrica baterías para Tesla, GM, Hyundai y Volkswagen, y una parada larga podría llegar a las líneas de ensamblaje de esas marcas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-07-ciberataque-frena-las-fabricas-de-baterias-de-lg-energy-solution.jpg" length="140184" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Compras en Temu o Shein de hasta 200 dólares pagarían IVA del 19 % con la Ley de Rescate</title>
+   <link>https://tecnocriticos.com/n/2026-12-07-compras-en-temu-y-shein-pagarian-iva-con-la-ley-de-rescate.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-07-compras-en-temu-y-shein-pagarian-iva-con-la-ley-de-rescate.html</guid>
+   <pubDate>Mon, 07 Dec 2026 10:36:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>El artículo aprobado en primer debate elimina la exclusión de IVA para los envíos postales y urgentes de bajo valor. Por qué importa: las compras pequeñas en plataformas internacionales costarían 19 % más desde 2027 si las plenarias aprueban el artículo.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-07-compras-en-temu-y-shein-pagarian-iva-con-la-ley-de-rescate.jpg" length="140777" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>El FBI alerta que atacantes usan agentes de IA para automatizar intrusiones</title>
+   <link>https://tecnocriticos.com/n/2026-12-07-fbi-alerta-que-atacantes-usan-agentes-de-ia-para-automatizar-intrusiones.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-07-fbi-alerta-que-atacantes-usan-agentes-de-ia-para-automatizar-intrusiones.html</guid>
+   <pubDate>Mon, 07 Dec 2026 10:36:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>El aviso describe ataques en los que sistemas de IA hacen casi solos el reconocimiento, el robo de credenciales y la extracción de datos. Por qué importa: el aviso confirma que la IA con agentes no solo promete productividad: también acelera los ataques contra empresas y gobiernos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-07-fbi-alerta-que-atacantes-usan-agentes-de-ia-para-automatizar-intrusiones.jpg" length="44142" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>El 5G llega a 10,7 millones de accesos en Colombia y crece 77,9 % en un año</title>
+   <link>https://tecnocriticos.com/n/2026-12-07-el-5g-llega-a-10-7-millones-de-accesos-en-colombia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-07-el-5g-llega-a-10-7-millones-de-accesos-en-colombia.html</guid>
+   <pubDate>Mon, 07 Dec 2026 10:36:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>Ya es el 21,6 % de las conexiones de internet móvil del país, según las cifras de la CRC a junio de 2026. Por qué importa: una de cada cinco conexiones de internet móvil ya usa 5G, pero la red todavía no cubre la mayor parte del área de las cabeceras municipales.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-07-el-5g-llega-a-10-7-millones-de-accesos-en-colombia.jpg" length="92966" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>YouTube ya llega a más gente que la TV abierta en los cinco grandes mercados de Europa</title>
+   <link>https://tecnocriticos.com/n/2026-12-07-youtube-supera-a-la-tv-abierta-en-los-cinco-grandes-mercados-de-europa.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-07-youtube-supera-a-la-tv-abierta-en-los-cinco-grandes-mercados-de-europa.html</guid>
+   <pubDate>Mon, 07 Dec 2026 10:36:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>Un estudio de Ampere Analysis muestra que el 75 % usa YouTube cada mes, frente al 72 % que ve canales de televisión abierta. Por qué importa: la disputa por la audiencia ya no es solo entre canales, sino entre la televisión y una plataforma global que también reparte sus contenidos.</description>
+  </item>
   <item>
    <title>El fiscal general de EE. UU. dice que no ha concluido que Nvidia violara la ley</title>
    <link>https://tecnocriticos.com/n/2026-12-06-el-fiscal-general-de-ee-uu-dice-que-no-ha-concluido-que-nvidia-violara-la-ley.html</link>
@@ -359,54 +407,6 @@
    <pubDate>Tue, 01 Dec 2026 09:19:01 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Pide estándares de seguridad compartidos entre laboratorios y dice que preferiría no construir una superinteligencia antes que perder el control sobre ella. Por qué importa: las empresas que construyen la IA más avanzada empiezan a proponer cómo frenarla, pero todavía en sus propios términos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-01-openai-propone-topes-a-la-superinteligencia.jpg" length="76233" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Irán amenaza con atacar centros de datos de IA de empresas de EE. UU. en Oriente Próximo</title>
-   <link>https://tecnocriticos.com/n/2026-12-01-iran-amenaza-centros-de-datos-de-ia-de-ee-uu.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-iran-amenaza-centros-de-datos-de-ia-de-ee-uu.html</guid>
-   <pubDate>Tue, 01 Dec 2026 09:19:01 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>El secretario del Consejo Supremo de Seguridad Nacional iraní advirtió que lo hará si Donald Trump reanuda la guerra. Por qué importa: los centros de datos de IA dejaron de ser solo infraestructura económica y entraron al mapa de los conflictos armados.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-01-iran-amenaza-centros-de-datos-de-ia-de-ee-uu.jpg" length="170487" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Valve cancela el Steam Next Fest de febrero porque no da abasto para revisar tantos juegos</title>
-   <link>https://tecnocriticos.com/n/2026-12-01-valve-cancela-el-steam-next-fest-de-febrero.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-valve-cancela-el-steam-next-fest-de-febrero.html</guid>
-   <pubDate>Tue, 01 Dec 2026 09:19:01 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>La feria de demos, clave para los estudios pequeños, vuelve en junio; Valve no dijo de dónde salió la avalancha de juegos. Por qué importa: los estudios pequeños pierden una de sus grandes vitrinas del año, y la avalancha de lanzamientos ya desborda a la tienda más grande de PC.</description>
-  </item>
-  <item>
-   <title>El estudio de Spec Ops: The Line, propiedad de Tencent, entra en insolvencia en Alemania</title>
-   <link>https://tecnocriticos.com/n/2026-12-01-yager-estudio-de-spec-ops-entra-en-insolvencia.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-yager-estudio-de-spec-ops-entra-en-insolvencia.html</guid>
-   <pubDate>Tue, 01 Dec 2026 09:19:01 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>Yager Development tenía unos 80 empleados en Berlín; no explicó la causa y no está claro qué pasará con su trabajo en Dune: Awakening. Por qué importa: otro estudio europeo con historia cae en la ola de recortes de la industria, y unos 80 empleos quedan en el aire.</description>
-  </item>
-  <item>
-   <title>Apple firma con la BBC, CNN, AP y otros medios para que Siri responda con sus noticias</title>
-   <link>https://tecnocriticos.com/n/2026-11-30-apple-firma-acuerdos-con-medios-para-que-siri-responda-con-noticias.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-30-apple-firma-acuerdos-con-medios-para-que-siri-responda-con-noticias.html</guid>
-   <pubDate>Mon, 30 Nov 2026 22:04:22 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>No reveló las condiciones, y en la primera lista de más de 20 medios no aparece ninguno de América Latina. Por qué importa: lo que responden los asistentes de IA empieza a depender de qué medios firman acuerdos con las grandes tecnológicas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-30-apple-firma-acuerdos-con-medios-para-que-siri-responda-con-noticias.jpg" length="196901" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Nvidia exigirá a nubes extranjeras probar dónde están sus chips antes de que Huang declare</title>
-   <link>https://tecnocriticos.com/n/2026-11-30-nvidia-obligara-a-nubes-extranjeras-a-probar-donde-estan-sus-chips.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-30-nvidia-obligara-a-nubes-extranjeras-a-probar-donde-estan-sus-chips.html</guid>
-   <pubDate>Mon, 30 Nov 2026 18:57:03 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>La empresa crea un cargo de jefe de cumplimiento y aplica en todo el mundo las nuevas reglas de acceso remoto, en la semana en que su presidente responde ante el Congreso. Por qué importa: el control de adónde van los chips de IA ya no termina en la venta: Nvidia pasa a vigilarlos después de entregarlos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-30-nvidia-obligara-a-nubes-extranjeras-a-probar-donde-estan-sus-chips.jpg" length="288839" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Anthropic aplaza seis semanas su próximo modelo de IA y pide leyes que frenen la carrera</title>
-   <link>https://tecnocriticos.com/n/2026-11-30-anthropic-aplaza-su-proximo-modelo-y-pide-leyes.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-11-30-anthropic-aplaza-su-proximo-modelo-y-pide-leyes.html</guid>
-   <pubDate>Mon, 30 Nov 2026 17:33:18 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Su director, Dario Amodei, dice que ningún incidente motivó la pausa; críticos recuerdan que la empresa ha cabildeado por reglas más suaves. Por qué importa: una de las empresas que lideran la IA admite que necesita más tiempo para hacer segura su próxima generación y pide que la ley obligue a todas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-11-30-anthropic-aplaza-su-proximo-modelo-y-pide-leyes.jpg" length="66944" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

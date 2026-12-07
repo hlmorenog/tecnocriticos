@@ -1,0 +1,225 @@
+{
+  "fecha": "2026-12-07",
+  "noticias": [
+    {
+      "id": "2026-12-07-tesla-y-spacex-terminan-sus-conversaciones-de-fusion",
+      "seccion": "IA y tecnología",
+      "titular": "Tesla y SpaceX ponen fin a sus conversaciones de fusión por no acordar el precio",
+      "entradilla": "Las dos empresas que dirige Elon Musk informaron al regulador bursátil de EE. UU. que disolvieron los comités que negociaban una posible unión.",
+      "lead": "Tesla y SpaceX informaron el 7 de diciembre, en documentos ante la SEC, el regulador bursátil de EE. UU., que terminaron las conversaciones sobre una posible combinación de sus negocios porque no lograron acordar las condiciones, entre ellas la valoración.",
+      "cuerpo": [
+        "Según el documento de Tesla, su junta directiva había creado un comité especial para explorar una relación más profunda con SpaceX, que podía incluir una fusión. Los comités especiales de las dos compañías negociaron los términos, pero no llegaron a un acuerdo, entre otras cosas sobre la valoración. Tesla disolvió su comité y terminó los contratos de los asesores que lo acompañaban.",
+        "SpaceX, por su parte, dijo que las partes no se pusieron de acuerdo en el precio ni en otras condiciones, que su comité especial dejó de evaluar la operación y que la junta lo disolvió. La empresa añadió que seguirá concentrada en su estrategia como compañía independiente. Ninguno de los dos documentos da cifras sobre la operación.",
+        "La negociación estaba en manos de comités especiales de las juntas, la figura que se usa cuando hay posibles conflictos de interés, porque Elon Musk dirige ambas compañías. SpaceX, que cotiza en el Nasdaq, es dueña de xAI y de la red social X. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, empresa que compite con xAI, en su trabajo editorial."
+      ],
+      "mirada": "Dos empresas dirigidas por Elon Musk no lograron ponerse de acuerdo en el precio: los comités independientes, al menos esta vez, sí pesaron.",
+      "titular_corto": "Tesla y SpaceX no se fusionan",
+      "por_que_importa": "una fusión habría unido en una sola empresa los autos de Tesla con los cohetes, los satélites Starlink y la IA de xAI.",
+      "dato": {
+        "etiqueta": "Lo que no se dice",
+        "texto": "Ninguno de los dos documentos revela cuánto pedía cada parte ni qué tan lejos quedaron de un acuerdo."
+      },
+      "publicado": "2026-12-07T10:36:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-07-tesla-y-spacex-terminan-sus-conversaciones-de-fusion.jpg",
+        "alt": "Instalaciones de lanzamiento de SpaceX en Starbase, Texas, con una nave Starship y la torre de lanzamiento (imagen ilustrativa)",
+        "autor": "Lars Plougmann",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/75062596@N00/51438071556/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Tesla, formulario 8-K ante la SEC (7 de diciembre de 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+        },
+        {
+          "nombre": "SpaceX, formulario 8-K ante la SEC (7 de diciembre de 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-ciberataque-frena-las-fabricas-de-baterias-de-lg-energy-solution",
+      "seccion": "IA y tecnología",
+      "titular": "Un ciberataque frenó las 15 fábricas de baterías de LG Energy Solution",
+      "entradilla": "El fabricante surcoreano, proveedor de Tesla, GM y Hyundai, apagó sus redes y paró la producción en seis países.",
+      "lead": "LG Energy Solution detectó un ciberataque en la madrugada del domingo 6 de diciembre, apagó sus redes y suspendió la producción en sus 15 fábricas del mundo; el lunes 7 por la tarde, siete ya habían vuelto a operar.",
+      "cuerpo": [
+        "La empresa lo informó el lunes en un reporte a los reguladores, según The Korea Times. Las plantas afectadas están en Corea del Sur, Estados Unidos, Canadá, China, Polonia e Indonesia. Hacia las 3 p. m. del lunes, hora de Corea, 7 de las 15 habían reanudado operaciones tras revisar sus sistemas; las demás volverán de forma escalonada después de inspecciones de seguridad.",
+        "La compañía dijo que la probabilidad de una filtración de datos es baja porque apagó los sistemas de inmediato. No está confirmado si fue un ataque de ransomware (secuestro de datos): el Ministerio de Ciencia y TIC de Corea del Sur hará una investigación en sitio para establecer la causa. Un día antes, LG CNS, la empresa de tecnología del grupo, había detectado actividad sospechosa en escritorios virtuales que usan varias filiales.",
+        "Cho Hyun-ryul, analista de Samsung Securities, estimó que la parada podría restarle unos 33 millones de dólares diarios a los ingresos del negocio de almacenamiento de energía, según Reuters, citado por Xataka. Entre los clientes de LG Energy Solution están Tesla, GM, Hyundai y Volkswagen; no se han confirmado interrupciones en sus líneas de ensamblaje."
+      ],
+      "mirada": "Para contener una intrusión, LG tuvo que apagar plantas en seis países: en la industria de baterías, la red es tan crítica como la línea.",
+      "titular_corto": "Ciberataque frena a LG Energy",
+      "por_que_importa": "la empresa fabrica baterías para Tesla, GM, Hyundai y Volkswagen, y una parada larga podría llegar a las líneas de ensamblaje de esas marcas.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "7 de 15 fábricas habían reanudado la producción el lunes por la tarde, hora de Corea."
+      },
+      "publicado": "2026-12-07T10:36:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-07-ciberataque-frena-las-fabricas-de-baterias-de-lg-energy-solution.jpg",
+        "alt": "Laboratorio con máquinas para fabricar celdas de batería tipo bolsa en el Laboratorio Nacional de Oak Ridge (imagen ilustrativa)",
+        "autor": "Oak Ridge National Laboratory",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/oakridgelab/50954222986/"
+      },
+      "fuentes": [
+        {
+          "nombre": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261207/lg-energy-solution-suspends-global-production-after-cyberattack"
+        },
+        {
+          "nombre": "Xataka",
+          "url": "https://www.xataka.com/seguridad/ciberataque-paraliza-fabricas-mundiales-lg-que-proveen-baterias-a-tesla-gm-hyundai"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-compras-en-temu-y-shein-pagarian-iva-con-la-ley-de-rescate",
+      "seccion": "Colombia",
+      "titular": "Compras en Temu o Shein de hasta 200 dólares pagarían IVA del 19 % con la Ley de Rescate",
+      "entradilla": "El artículo aprobado en primer debate elimina la exclusión de IVA para los envíos postales y urgentes de bajo valor.",
+      "lead": "Las compras en el exterior de hasta 200 dólares que llegan por tráfico postal o envíos urgentes, como las de Temu y Shein, pagarían IVA del 19 % con la Ley de Rescate, que superó su primer debate en el Congreso.",
+      "cuerpo": [
+        "El artículo 106 del proyecto deroga el literal j) del artículo 428 del Estatuto Tributario, que hoy deja sin IVA las importaciones por envíos urgentes o tráfico postal de hasta 200 dólares, siempre que no tengan fines comerciales. Según La República y La FM, el artículo quedó en el texto que aprobaron las comisiones económicas conjuntas de Senado y Cámara la noche del 3 de diciembre.",
+        "La medida no se limita a esas dos plataformas: alcanzaría también compras en Amazon o AliExpress y las que llegan por casilleros internacionales, según Portafolio. La FM pone un ejemplo: un pedido de 100.000 pesos pasaría a costar 119.000, sin contar otros tributos que puedan aplicar según el producto.",
+        "El proyecto, del Gobierno de Abelardo de la Espriella, aún debe pasar por las plenarias de Senado y Cámara. Según La FM, el Gobierno quiere aprobarlo antes del 30 de diciembre; si eso ocurre, el cambio regiría desde el 1 de enero de 2027."
+      ],
+      "mirada": "Es un impuesto que no pagan Temu ni Shein: lo pagará cada hogar que compra afuera porque allá le sale más barato.",
+      "titular_corto": "IVA para Temu y Shein",
+      "por_que_importa": "las compras pequeñas en plataformas internacionales costarían 19 % más desde 2027 si las plenarias aprueban el artículo.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "Un pedido de 100.000 pesos pasaría a costar 119.000, según el ejemplo de La FM."
+      },
+      "publicado": "2026-12-07T10:36:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-07-compras-en-temu-y-shein-pagarian-iva-con-la-ley-de-rescate.jpg",
+        "alt": "Fila de compradores frente a una tienda Shein en Tokio (imagen ilustrativa)",
+        "autor": "Dick Thomas Johnson",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/31029865@N06/52638367738"
+      },
+      "fuentes": [
+        {
+          "nombre": "La República",
+          "url": "https://www.larepublica.co/economia/impuestos-para-compras-por-temu-y-shein-4540601"
+        },
+        {
+          "nombre": "La FM",
+          "url": "https://www.lafm.com.co/economia/ley-rescate-fiscal-debe-saber-compra-temu-shein-otras-plataformas-419369"
+        },
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/economia/impuestos/ley-de-rescate-afecta-compras-por-temu-y-shein-compras-del-exterior-pagarian-iva-del-19-sin-importar-el-valor-505414"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-fbi-alerta-que-atacantes-usan-agentes-de-ia-para-automatizar-intrusiones",
+      "seccion": "IA y tecnología",
+      "titular": "El FBI alerta que atacantes usan agentes de IA para automatizar intrusiones",
+      "entradilla": "El aviso describe ataques en los que sistemas de IA hacen casi solos el reconocimiento, el robo de credenciales y la extracción de datos.",
+      "lead": "El FBI publicó el 5 de diciembre un aviso que advierte que atacantes usan sistemas de IA con agentes, como la herramienta ARTEX, para automatizar varias fases de una intrusión, desde el reconocimiento hasta la extracción de datos.",
+      "cuerpo": [
+        "Según el aviso, la actividad viene desde al menos octubre de 2026 y apunta a organizaciones de todo el mundo en varios sectores de infraestructura crítica, incluidos gobiernos y organismos de seguridad. El FBI, que llama a esta tecnología superinteligencia, dice que se reconoce por decisiones a gran velocidad, la corrección casi inmediata de las peticiones que fallan y el uso rápido de credenciales recién descubiertas.",
+        "El documento menciona ataques masivos a contraseñas desde redes de servidores intermediarios, pruebas automáticas contra sistemas de inicio de sesión de Microsoft y cuentas creadas en segundos. Se suma a una alerta del 13 de noviembre sobre ARTEX, una plataforma de código abierto para pruebas de penetración, que según el FBI es solo un ejemplo de un cambio más amplio.",
+        "Entre sus recomendaciones, el FBI pide automatizar la revocación de credenciales y el aislamiento de equipos, porque estos ataques van más rápido que la respuesta humana; usar credenciales temporales en lugar de permanentes, y evitar que las herramientas internas de IA que leen correos o facturas puedan hacer pagos o cambiar datos sin validación humana."
+      ],
+      "mirada": "El FBI admite que la defensa a mano ya no alcanza: si el atacante decide en segundos, la respuesta también tiene que ser automática.",
+      "titular_corto": "FBI: la IA automatiza ataques",
+      "por_que_importa": "el aviso confirma que la IA con agentes no solo promete productividad: también acelera los ataques contra empresas y gobiernos.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "El FBI pide que las herramientas internas de IA no puedan hacer pagos ni cambiar datos sin validación humana."
+      },
+      "publicado": "2026-12-07T10:36:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-07-fbi-alerta-que-atacantes-usan-agentes-de-ia-para-automatizar-intrusiones.jpg",
+        "alt": "Manos escribiendo en el teclado de un portátil (imagen ilustrativa)",
+        "autor": "Image Catalog",
+        "licencia": "CC0 1.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/image-catalog/21713977623/"
+      },
+      "fuentes": [
+        {
+          "nombre": "FBI, aviso de servicio público I-120526-PSA (IC3)",
+          "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-el-5g-llega-a-10-7-millones-de-accesos-en-colombia",
+      "seccion": "Colombia",
+      "titular": "El 5G llega a 10,7 millones de accesos en Colombia y crece 77,9 % en un año",
+      "entradilla": "Ya es el 21,6 % de las conexiones de internet móvil del país, según las cifras de la CRC a junio de 2026.",
+      "lead": "Los accesos a internet móvil con 5G en Colombia llegaron a 10,7 millones en junio de 2026 y crecieron 77,9 % en un año, según el informe de servicios móviles de la Comisión de Regulación de Comunicaciones (CRC).",
+      "cuerpo": [
+        "Con esa cifra, el 5G representa el 21,6 % de los 49,6 millones de accesos a internet móvil del país. El 4G sigue dominando, con el 72,5 %, unos 36 millones de accesos. El consumo promedio fue de 13,9 GB al mes por acceso en junio, 18,2 % más que un año antes, según el comunicado de la CRC del 2 de diciembre.",
+        "Los ingresos de los servicios móviles fueron de 3,6 billones de pesos entre abril y junio, 10,4 % más que en el mismo periodo de 2025, y el internet móvil aportó el 87,8 %. Claro, Tigo y Movistar concentran el 92,4 % de las líneas con compra; WOM tiene el 5,3 % y los operadores móviles virtuales, el 2,3 %.",
+        "Los operadores virtuales sumaron 1,05 millones de accesos a internet móvil, su primer crecimiento anual después de siete trimestres de caídas. En noviembre, la misma CRC había informado que la cobertura 5G solo llega al 30,6 % del área de las cabeceras municipales y centros poblados."
+      ],
+      "mirada": "El 5G crece rápido donde ya hay buena conexión: con cobertura en menos de un tercio de las cabeceras, el salto todavía es urbano.",
+      "titular_corto": "El 5G suma 10,7 millones",
+      "por_que_importa": "una de cada cinco conexiones de internet móvil ya usa 5G, pero la red todavía no cubre la mayor parte del área de las cabeceras municipales.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "21,6 % de los accesos de internet móvil ya son 5G; el 4G tiene el 72,5 %."
+      },
+      "publicado": "2026-12-07T10:36:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-07-el-5g-llega-a-10-7-millones-de-accesos-en-colombia.jpg",
+        "alt": "Antenas de telefonía 5G en una torre (imagen ilustrativa)",
+        "autor": "Yumikember",
+        "licencia": "CC BY-SA 4.0",
+        "fuente": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Antennes_5G_o2_Munich.jpg"
+      },
+      "fuentes": [
+        {
+          "nombre": "CRC, comunicado de prensa",
+          "url": "https://www.crcom.gov.co/es/noticias/comunicado-prensa/consumo-datos-moviles-colombia-mantiene-crecimiento-5g-gana-terreno"
+        },
+        {
+          "nombre": "Postdata (CRC), Data Flash 2026-016",
+          "url": "https://www.postdata.gov.co/dataflash/data-flash-2026-016-servicios-moviles"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-youtube-supera-a-la-tv-abierta-en-los-cinco-grandes-mercados-de-europa",
+      "seccion": "Videojuegos y series",
+      "titular": "YouTube ya llega a más gente que la TV abierta en los cinco grandes mercados de Europa",
+      "entradilla": "Un estudio de Ampere Analysis muestra que el 75 % usa YouTube cada mes, frente al 72 % que ve canales de televisión abierta.",
+      "lead": "YouTube superó en alcance mensual a los canales de televisión abierta en Reino Unido, Francia, Alemania, España e Italia en conjunto: lo usa el 75 % de los encuestados, frente al 72 %, según un estudio de Ampere Analysis.",
+      "cuerpo": [
+        "El estudio se basa en una encuesta del tercer trimestre de 2026 a usuarios de internet de 18 a 64 años, a quienes se les preguntó qué vieron el último mes. La televisión abierta incluye los canales lineales y sus servicios a la carta. El 55 % usa las dos cosas, una proporción estable desde 2022, según Deadline y The Hollywood Reporter.",
+        "Desde 2019, casi se duplicó la proporción de quienes ven YouTube sin usar la televisión abierta local, mientras que la de quienes ven televisión sin YouTube cayó nueve puntos porcentuales. El 45 % de los que solo ven YouTube tiene entre 18 y 34 años; el 67 % de los que solo ven televisión tiene entre 45 y 64.",
+        "El cambio es más marcado en Alemania, España e Italia, donde los canales usan menos YouTube para promover y distribuir sus contenidos. En Reino Unido y Francia, donde la BBC y France Télévisions ya publican en la plataforma, la televisión resistió mejor, según Josh Rustage, gerente de investigación de Ampere."
+      ],
+      "mirada": "La televisión no pierde frente a YouTube solo por contenido, sino por distribución: donde los canales se subieron a la plataforma, resistieron mejor.",
+      "titular_corto": "YouTube supera a la TV abierta",
+      "por_que_importa": "la disputa por la audiencia ya no es solo entre canales, sino entre la televisión y una plataforma global que también reparte sus contenidos.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "75 % usa YouTube cada mes en los cinco mercados; 72 % ve televisión abierta."
+      },
+      "publicado": "2026-12-07T10:36:00-05:00",
+      "fuentes": [
+        {
+          "nombre": "Deadline",
+          "url": "https://deadline.com/2026/12/youtube-viewing-europe-tops-broadcasters-ampere-analysis-1237242398/"
+        },
+        {
+          "nombre": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/youtube-only-viewing-tops-broadcast-big-5-europe-markets-1236770559/"
+        }
+      ]
+    }
+  ]
+}
