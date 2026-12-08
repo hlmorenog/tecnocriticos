@@ -5,9 +5,41 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Mon, 07 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>La UE pone a la nube de Amazon y Microsoft bajo las reglas de los guardianes digitales</title>
+   <link>https://tecnocriticos.com/n/2026-12-08-la-ue-designa-a-aws-y-azure-como-guardianes-de-acceso.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-08-la-ue-designa-a-aws-y-azure-como-guardianes-de-acceso.html</guid>
+   <pubDate>Tue, 08 Dec 2026 12:21:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>AWS y Azure son los primeros servicios de nube designados bajo la Ley de Mercados Digitales; tienen seis meses para cumplir sus obligaciones. Por qué importa: buena parte de los servicios digitales y de la IA corre sobre AWS y Azure, y la decisión busca que cambiar de proveedor no sea casi imposible.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-08-la-ue-designa-a-aws-y-azure-como-guardianes-de-acceso.jpg" length="130953" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Usuarios de Tigo denuncian alzas en sus planes y un senador pide a la SIC revisarlas</title>
+   <link>https://tecnocriticos.com/n/2026-12-08-usuarios-de-tigo-denuncian-alzas-y-senador-pide-a-la-sic-revisarlas.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-08-usuarios-de-tigo-denuncian-alzas-y-senador-pide-a-la-sic-revisarlas.html</guid>
+   <pubDate>Tue, 08 Dec 2026 12:21:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>Antiguos clientes de Movistar reportan aumentos de hasta 50 % y trabas para cancelar, un año después de la integración aprobada por la SIC. Por qué importa: ahora que Tigo y Movistar son una sola empresa, de que la SIC haga cumplir sus condiciones depende cuánto pagan sus usuarios.</description>
+  </item>
+  <item>
+   <title>OpenAI sostiene que no tenía el deber de alertar a la policía en el caso de Tumbler Ridge</title>
+   <link>https://tecnocriticos.com/n/2026-12-08-openai-pide-desestimar-demandas-por-tiroteo-de-tumbler-ridge.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-08-openai-pide-desestimar-demandas-por-tiroteo-de-tumbler-ridge.html</guid>
+   <pubDate>Tue, 08 Dec 2026 12:21:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Documentos judiciales hechos públicos muestran cómo la empresa se defiende de las demandas de las víctimas del tiroteo escolar en Canadá. Por qué importa: el caso puede definir si las empresas de IA responden legalmente por lo que hacen sus usuarios después de hablar con un chatbot.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-08-openai-pide-desestimar-demandas-por-tiroteo-de-tumbler-ridge.jpg" length="68650" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Shakira llega a Fortnite como personaje del pase de batalla de la nueva temporada</title>
+   <link>https://tecnocriticos.com/n/2026-12-08-shakira-llega-a-fortnite-infinite.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-08-shakira-llega-a-fortnite-infinite.html</guid>
+   <pubDate>Tue, 08 Dec 2026 12:21:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>La barranquillera aparece con el look de &#x27;Whenever, Wherever&#x27; y una versión inspirada en &#x27;Loba&#x27;. Por qué importa: la música latina gana espacio en Fortnite, que se ha vuelto también una vitrina para artistas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-08-shakira-llega-a-fortnite-infinite.jpg" length="39651" type="image/jpeg"/>
+  </item>
   <item>
    <title>California propone poner evaluadores del Estado dentro de las grandes empresas de IA</title>
    <link>https://tecnocriticos.com/n/2026-12-07-california-propone-auditores-dentro-de-las-empresas-de-ia.html</link>
@@ -375,38 +407,6 @@
    <pubDate>Wed, 02 Dec 2026 11:55:28 -0500</pubDate>
    <category>Colombia</category>
    <description>El banco reconoció intermitencias, pero no explicó la causa, y usuarios dicen que la alternativa que ofreció, la sucursal virtual, también falló. Por qué importa: millones de colombianos dependen de esa app para pagar y transferir, y el banco no explicó qué falló.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-la-app-de-bancolombia-se-cayo-y-freno-pagos-y-transferencias.jpg" length="130540" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Google lanza CellGemma, una IA abierta que predice cómo responden las células a fármacos</title>
-   <link>https://tecnocriticos.com/n/2026-12-02-google-lanza-cellgemma-ia-abierta-que-predice-respuesta-de-celulas.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-google-lanza-cellgemma-ia-abierta-que-predice-respuesta-de-celulas.html</guid>
-   <pubDate>Wed, 02 Dec 2026 11:55:28 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Sus predicciones ayudaron a encontrar fármacos que vuelven vulnerables a células tumorales frente a una inmunoterapia, pero el resultado es solo de laboratorio. Por qué importa: laboratorios sin supercomputadores podrán filtrar miles de fármacos antes de probarlos, con un modelo abierto y gratuito.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-google-lanza-cellgemma-ia-abierta-que-predice-respuesta-de-celulas.jpg" length="19494" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Itch.io abre su propio festival de juegos nuevos tras la cancelación del Steam Next Fest</title>
-   <link>https://tecnocriticos.com/n/2026-12-02-itch-io-abre-festival-de-juegos-nuevos-tras-cancelacion-del-next-fest.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-itch-io-abre-festival-de-juegos-nuevos-tras-cancelacion-del-next-fest.html</guid>
-   <pubDate>Wed, 02 Dec 2026 11:55:28 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>La tienda de juegos independientes ofrece una vitrina a los estudios que se quedaron sin la de Valve, con una regla explícita contra las páginas basura hechas con IA. Por qué importa: sin el Next Fest de febrero, los estudios independientes pierden una de sus principales vitrinas para conseguir jugadores.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-itch-io-abre-festival-de-juegos-nuevos-tras-cancelacion-del-next-fest.jpg" length="91744" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Trump evalúa que el gobierno de EE. UU. compre acciones de Nvidia, como hizo con Intel</title>
-   <link>https://tecnocriticos.com/n/2026-12-01-trump-evalua-que-el-gobierno-de-ee-uu-sea-accionista-de-nvidia.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-trump-evalua-que-el-gobierno-de-ee-uu-sea-accionista-de-nvidia.html</guid>
-   <pubDate>Tue, 01 Dec 2026 23:50:49 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Funcionarios de la Casa Blanca dicen que la idea va en serio, aunque Trump aún no la ha planteado a la empresa; llega en la semana en que Huang responde ante el Congreso. Por qué importa: si el gobierno se vuelve socio de Nvidia, quien regula las exportaciones de sus chips también se beneficiaría de sus ventas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-01-trump-evalua-que-el-gobierno-de-ee-uu-sea-accionista-de-nvidia.jpg" length="154324" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Canadá confirma que un ciberataque hecho con IA comprometió información de su gobierno</title>
-   <link>https://tecnocriticos.com/n/2026-12-01-canada-confirma-ciberataque-con-ia-a-su-gobierno.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-canada-confirma-ciberataque-con-ia-a-su-gobierno.html</guid>
-   <pubDate>Tue, 01 Dec 2026 19:03:06 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>El primer ministro Mark Carney advirtió que estas amenazas crecerán; el gobierno podría suspender algunos servicios en línea mientras refuerza su seguridad. Por qué importa: un gobierno del G7 reconoce que una intrusión hecha con IA llegó a su información, y advierte que estos ataques van a aumentar.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-01-canada-confirma-ciberataque-con-ia-a-su-gobierno.jpg" length="163662" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

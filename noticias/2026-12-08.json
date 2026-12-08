@@ -1,0 +1,147 @@
+{
+  "fecha": "2026-12-08",
+  "noticias": [
+    {
+      "id": "2026-12-08-la-ue-designa-a-aws-y-azure-como-guardianes-de-acceso",
+      "seccion": "IA y tecnología",
+      "titular": "La UE pone a la nube de Amazon y Microsoft bajo las reglas de los guardianes digitales",
+      "entradilla": "AWS y Azure son los primeros servicios de nube designados bajo la Ley de Mercados Digitales; tienen seis meses para cumplir sus obligaciones.",
+      "lead": "La Comisión Europea designó el 8 de diciembre a Amazon Web Services y Microsoft Azure como guardianes de acceso bajo la Ley de Mercados Digitales, los primeros servicios de computación en la nube con esa categoría.",
+      "cuerpo": [
+        "Según la Comisión, la decisión cierra dos investigaciones abiertas el 18 de noviembre de 2025. Concluyó que Amazon y Microsoft son los mayores proveedores de nube de la Unión Europea, que mantienen una posición de liderazgo desde hace casi dos décadas y que sus funciones técnicas propias hacen difícil que las empresas cambien de proveedor. Añadió que sus grandes inversiones en IA refuerzan esa dependencia.",
+        "Las dos empresas tienen seis meses para que AWS y Azure cumplan las obligaciones de la ley, pensadas para dar más opciones a los usuarios de los grandes servicios digitales. Es una designación cualitativa: la Comisión no aplicó los umbrales automáticos de facturación y usuarios, sino criterios como el tamaño, los efectos de red y los costos de cambiar de proveedor.",
+        "La Comisión mantiene abierta una tercera investigación, también de noviembre de 2025, para revisar si las obligaciones actuales de la ley bastan para atender las prácticas que limitan la competencia en la nube. El anuncio oficial no incluyó reacciones de Amazon ni de Microsoft."
+      ],
+      "mirada": "La nube sostiene la IA, y Bruselas reconoce que depende de dos empresas. En seis meses se verá si la ley alcanza.",
+      "titular_corto": "La UE vigila la nube",
+      "por_que_importa": "buena parte de los servicios digitales y de la IA corre sobre AWS y Azure, y la decisión busca que cambiar de proveedor no sea casi imposible.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "AWS y Azure son los primeros servicios de nube designados como guardianes de acceso en la UE."
+      },
+      "publicado": "2026-12-08T12:21:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-08-la-ue-designa-a-aws-y-azure-como-guardianes-de-acceso.jpg",
+        "alt": "Banderas de la Unión Europea frente al edificio Berlaymont, sede de la Comisión Europea en Bruselas",
+        "autor": "Sébastien Bertrand",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/tiseb/4592786358/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Comisión Europea, Ley de Mercados Digitales",
+          "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-usuarios-de-tigo-denuncian-alzas-y-senador-pide-a-la-sic-revisarlas",
+      "seccion": "Colombia",
+      "titular": "Usuarios de Tigo denuncian alzas en sus planes y un senador pide a la SIC revisarlas",
+      "entradilla": "Antiguos clientes de Movistar reportan aumentos de hasta 50 % y trabas para cancelar, un año después de la integración aprobada por la SIC.",
+      "lead": "El vicepresidente del Senado, Alejandro Ocampo, pidió el 7 de diciembre a la Superintendencia de Industria y Comercio revisar las alzas que usuarios de Tigo, incluidos antiguos clientes de Movistar, denuncian en sus planes móviles.",
+      "cuerpo": [
+        "Según La República y Semana, usuarios reportan aumentos de entre 20 % y 50 % en sus facturas y dificultades para cancelar sus planes. Uno contó que su plan pasó de 48.000 a 65.900 pesos; otro, que pagaba 41.940 pesos, que en noviembre le cobraron 69.900 y que luego le anunciaron 78.900 con IVA, un alza cercana al 88 % según el cálculo de ambos medios.",
+        "Ocampo pidió a la SIC establecer si la operación cumple los compromisos con los que la entidad aprobó en noviembre de 2025 la integración de Tigo y Movistar. También cuestionó que no se conozcan los resultados de la revisión de precios que la SIC pidió a los operadores en abril de 2026. Es una solicitud: la SIC no ha abierto una investigación por este caso.",
+        "Tigo sostiene, según La República, que los antiguos clientes de Movistar conservan los servicios, precios y beneficios de sus contratos, y que cualquier cambio debe avisarse con anticipación. Desde el 1 de octubre, una norma de la CRC obliga a los operadores a tener un canal digital exclusivo para cancelar y les prohíbe remitir al usuario de un canal a otro."
+      ],
+      "mirada": "La SIC aprobó la fusión con condiciones para proteger al usuario. Si las facturas suben así, la pregunta también es para quien vigila.",
+      "titular_corto": "Alzas de Tigo, a la SIC",
+      "por_que_importa": "ahora que Tigo y Movistar son una sola empresa, de que la SIC haga cumplir sus condiciones depende cuánto pagan sus usuarios.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Desde octubre, los operadores deben tener un canal digital exclusivo para cancelar y no pueden remitir al usuario de un canal a otro."
+      },
+      "publicado": "2026-12-08T12:21:00-05:00",
+      "fuentes": [
+        {
+          "nombre": "La República",
+          "url": "https://www.larepublica.co/empresas/alzas-en-tarifas-de-tigo-ponen-bajo-la-lupa-las-condiciones-de-su-integracion-con-movistar-4542661"
+        },
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/economia/empresas/articulo/usuarios-de-tigo-denuncian-alzas-de-hasta-el-50-en-sus-planes-y-piden-intervencion-de-la-sic/202644/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-openai-pide-desestimar-demandas-por-tiroteo-de-tumbler-ridge",
+      "seccion": "IA y tecnología",
+      "titular": "OpenAI sostiene que no tenía el deber de alertar a la policía en el caso de Tumbler Ridge",
+      "entradilla": "Documentos judiciales hechos públicos muestran cómo la empresa se defiende de las demandas de las víctimas del tiroteo escolar en Canadá.",
+      "lead": "OpenAI pidió a un tribunal federal de California desestimar las demandas de víctimas del tiroteo escolar de Tumbler Ridge, en Canadá, al argumentar que no tenía el deber legal de alertar a la policía, según documentos hechos públicos el 7 de diciembre.",
+      "cuerpo": [
+        "Las peticiones se presentaron hace semanas, pero se conocieron sin tachaduras después de que la jueza federal Jacqueline Corley rechazara, el 3 de diciembre, la solicitud de OpenAI de mantener en reserva las conversaciones de la atacante con ChatGPT, según TechCrunch y Global News. La jueza dijo que la empresa no demostró que la ley de comunicaciones almacenadas aplique a ChatGPT.",
+        "En febrero de 2026, la atacante mató a ocho personas en Tumbler Ridge, en Columbia Británica. OpenAI había bloqueado su primera cuenta en junio de 2025 por contenido violento, sin avisar a la policía. Según TechCrunch, la empresa sostiene ahora que ChatGPT se negó más de 1.800 veces a sus pedidos y le recomendó más de 500 veces buscar ayuda profesional.",
+        "Es una etapa inicial: el tribunal no ha decidido sobre las peticiones de OpenAI ni sobre el fondo de las demandas, que la acusan de negligencia y de ayudar a la atacante. El caso pone a prueba si las empresas de chatbots tienen un deber de cuidado con sus usuarios y con terceros. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, empresa que compite con OpenAI, en su trabajo editorial."
+      ],
+      "mirada": "OpenAI no niega lo que vio, discute si estaba obligada a actuar. La respuesta definirá cuánta responsabilidad cargan los chatbots.",
+      "titular_corto": "OpenAI y el caso Tumbler Ridge",
+      "por_que_importa": "el caso puede definir si las empresas de IA responden legalmente por lo que hacen sus usuarios después de hablar con un chatbot.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "El tribunal todavía no ha decidido: las demandas siguen y OpenAI pide desestimarlas."
+      },
+      "publicado": "2026-12-08T12:21:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-08-openai-pide-desestimar-demandas-por-tiroteo-de-tumbler-ridge.jpg",
+        "alt": "Pantalla de ChatGPT con una pregunta y su respuesta (imagen ilustrativa)",
+        "autor": "daveynin",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/daveynin/53831308348/",
+        "encuadre": "completa"
+      },
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+        },
+        {
+          "nombre": "Global News",
+          "url": "https://globalnews.ca/news/12179914/openai-tumbler-ridge-shooter-chatgpt-logs-court/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-shakira-llega-a-fortnite-infinite",
+      "seccion": "Videojuegos y series",
+      "titular": "Shakira llega a Fortnite como personaje del pase de batalla de la nueva temporada",
+      "entradilla": "La barranquillera aparece con el look de 'Whenever, Wherever' y una versión inspirada en 'Loba'.",
+      "lead": "Shakira es uno de los personajes de Fortnite Infinite, la nueva temporada del juego de Epic Games que comenzó el 5 de diciembre, con un atuendo inspirado en el video de 'Whenever, Wherever', según El Tiempo y Vanguardia.",
+      "cuerpo": [
+        "Según Vanguardia, el personaje tiene una segunda versión, Shakira Loba, con capucha de lobo, y la colaboración incluye gestos con 'Hips Don't Lie' y 'Dai Dai', además de otros accesorios. La propia cantante anunció su llegada al juego en sus redes sociales.",
+        "Vanguardia informa que el atuendo hace parte del pase de batalla de la temporada, que cuesta 800 paVos, y que se desbloquea al llegar al nivel 60; el pase estará disponible hasta el 3 de marzo de 2027. El tráiler también mostró personajes de Marvel por el estreno de Avengers: Doomsday.",
+        "Antes, dos canciones de Shakira ya estaban en Fortnite Festival, y otros artistas colombianos como J Balvin y Karol G han tenido personaje en el juego, según El Tiempo."
+      ],
+      "mirada": "Fortnite ya no vende solo partidas: vende identidad. Para desbloquear a Shakira hay que pagar el pase y jugar hasta el nivel 60.",
+      "titular_corto": "Shakira llega a Fortnite",
+      "por_que_importa": "la música latina gana espacio en Fortnite, que se ha vuelto también una vitrina para artistas.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "El atuendo hace parte del pase de batalla: se desbloquea en el nivel 60, según Vanguardia."
+      },
+      "publicado": "2026-12-08T12:21:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-08-shakira-llega-a-fortnite-infinite.jpg",
+        "alt": "Shakira canta en un concierto",
+        "autor": "young shanahan",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/youngshanahan/45664799302/",
+        "encuadre": "completa"
+      },
+      "fuentes": [
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/tecnosfera/videojuegos/shakira-tendra-su-personaje-en-fortnite-infinite-la-nueva-temporada-del-titulo-de-epic-games-3607395"
+        },
+        {
+          "nombre": "Vanguardia",
+          "url": "https://www.vanguardia.com/entretenimiento/tendencias/2026/12/06/shakira-llego-a-fortnite-asi-luce-su-personaje-inspirado-en-uno-de-los-looks-mas-iconicos-de-su-carrera/"
+        }
+      ]
+    }
+  ]
+}
