@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [The New York Times demanda a la IA de SpaceX por entrenar a Grok con sus artículos](https://tecnocriticos.com/n/2026-12-08-new-york-times-demanda-a-la-ia-de-spacex-por-entrenar-grok-con-sus-articulos.html): El diario pide miles de millones de dólares y acusa al chatbot de copiar sus textos y quitarle lectores.
 - [La UE pone a la nube de Amazon y Microsoft bajo las reglas de los guardianes digitales](https://tecnocriticos.com/n/2026-12-08-la-ue-designa-a-aws-y-azure-como-guardianes-de-acceso.html): AWS y Azure son los primeros servicios de nube designados bajo la Ley de Mercados Digitales; tienen seis meses para cumplir sus obligaciones.
 - [Usuarios de Tigo denuncian alzas en sus planes y un senador pide a la SIC revisarlas](https://tecnocriticos.com/n/2026-12-08-usuarios-de-tigo-denuncian-alzas-y-senador-pide-a-la-sic-revisarlas.html): Antiguos clientes de Movistar reportan aumentos de hasta 50 % y trabas para cancelar, un año después de la integración aprobada por la SIC.
 - [OpenAI sostiene que no tenía el deber de alertar a la policía en el caso de Tumbler Ridge](https://tecnocriticos.com/n/2026-12-08-openai-pide-desestimar-demandas-por-tiroteo-de-tumbler-ridge.html): Documentos judiciales hechos públicos muestran cómo la empresa se defiende de las demandas de las víctimas del tiroteo escolar en Canadá.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [Meta dice que borró 1,5 millones de cuentas de menores de 16 años en Australia](https://tecnocriticos.com/n/2026-12-06-meta-dice-que-borro-1-5-millones-de-cuentas-de-menores-en-australia.html): A días del primer aniversario de la prohibición australiana, el Gobierno celebra la cifra pero advierte que todavía hay demasiados niños en las redes.
 - [Los ingresos de OpenAI se estancaron cerca de 50.000 millones de dólares, según el WSJ](https://tecnocriticos.com/n/2026-12-06-los-ingresos-de-openai-se-estancaron-cerca-de-50-000-millones.html): La cifra anualizada casi no cambió en dos meses, pese al lanzamiento de nuevos modelos, mientras la empresa destaca el crecimiento de su negocio de publicidad.
 - [El concierto de Drake en Fortnite reunió a más de 19 millones de jugadores, un récord](https://tecnocriticos.com/n/2026-12-06-el-concierto-de-drake-en-fortnite-reunio-a-mas-de-19-millones-de-jugadores.html): Epic Games dice que fue el mayor concierto digital de la historia y el evento en vivo más grande del juego, que además estrenó su nueva era, Fortnite Infinite.
-- [Jefa del MI6 pide líneas de crisis con China por la IA y pruebas antes de lanzar modelos](https://tecnocriticos.com/n/2026-12-05-jefa-del-mi6-pide-lineas-de-crisis-con-china-por-la-ia.html): Blaise Metreweli advirtió que la IA ya acelera los ciberataques y pidió a los laboratorios de EE. UU. y China abrir sus modelos a evaluadores independientes.
 
 ## Datos
 
