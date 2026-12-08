@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-08-new-york-times-demanda-a-la-ia-de-spacex-por-entrenar-grok-con-sus-articulos.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-08T12:22:00-05:00</news:publication_date><news:title>The New York Times demanda a la IA de SpaceX por entrenar a Grok con sus artículos</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-08-la-ue-designa-a-aws-y-azure-como-guardianes-de-acceso.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-08T12:21:00-05:00</news:publication_date><news:title>La UE pone a la nube de Amazon y Microsoft bajo las reglas de los guardianes digitales</news:title>

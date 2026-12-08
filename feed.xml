@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>The New York Times demanda a la IA de SpaceX por entrenar a Grok con sus artículos</title>
+   <link>https://tecnocriticos.com/n/2026-12-08-new-york-times-demanda-a-la-ia-de-spacex-por-entrenar-grok-con-sus-articulos.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-08-new-york-times-demanda-a-la-ia-de-spacex-por-entrenar-grok-con-sus-articulos.html</guid>
+   <pubDate>Tue, 08 Dec 2026 12:22:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>El diario pide miles de millones de dólares y acusa al chatbot de copiar sus textos y quitarle lectores. Por qué importa: el caso se suma a la pelea de los medios por cobrar a las empresas de IA que entrenan sus modelos con periodismo ajeno.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-08-new-york-times-demanda-a-la-ia-de-spacex-por-entrenar-grok-con-sus-articulos.jpg" length="101081" type="image/jpeg"/>
+  </item>
+  <item>
    <title>La UE pone a la nube de Amazon y Microsoft bajo las reglas de los guardianes digitales</title>
    <link>https://tecnocriticos.com/n/2026-12-08-la-ue-designa-a-aws-y-azure-como-guardianes-de-acceso.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-08-la-ue-designa-a-aws-y-azure-como-guardianes-de-acceso.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Wed, 02 Dec 2026 11:55:28 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Amazon entra a una competencia donde los mejores modelos abiertos son chinos, y promete que las empresas no tendrán que entregar sus datos a terceros. Por qué importa: las empresas que no quieren entregar sus datos a un tercero ganan una opción estadounidense que pueden correr en casa.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-amazon-lanza-ergo-su-primer-modelo-de-ia-de-pesos-abiertos.jpg" length="67775" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>La app de Bancolombia se cayó la tarde del 1 de diciembre y frenó pagos y transferencias</title>
-   <link>https://tecnocriticos.com/n/2026-12-02-la-app-de-bancolombia-se-cayo-y-freno-pagos-y-transferencias.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-la-app-de-bancolombia-se-cayo-y-freno-pagos-y-transferencias.html</guid>
-   <pubDate>Wed, 02 Dec 2026 11:55:28 -0500</pubDate>
-   <category>Colombia</category>
-   <description>El banco reconoció intermitencias, pero no explicó la causa, y usuarios dicen que la alternativa que ofreció, la sucursal virtual, también falló. Por qué importa: millones de colombianos dependen de esa app para pagar y transferir, y el banco no explicó qué falló.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-la-app-de-bancolombia-se-cayo-y-freno-pagos-y-transferencias.jpg" length="130540" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

@@ -2,6 +2,44 @@
   "fecha": "2026-12-08",
   "noticias": [
     {
+      "id": "2026-12-08-new-york-times-demanda-a-la-ia-de-spacex-por-entrenar-grok-con-sus-articulos",
+      "seccion": "IA y tecnología",
+      "titular": "The New York Times demanda a la IA de SpaceX por entrenar a Grok con sus artículos",
+      "entradilla": "El diario pide miles de millones de dólares y acusa al chatbot de copiar sus textos y quitarle lectores.",
+      "lead": "The New York Times demandó el 7 de diciembre, en un tribunal federal de San Francisco, a SpaceX Super Intelligence, la unidad de IA de SpaceX que opera Grok, por usar sin permiso millones de sus artículos para entrenar el chatbot.",
+      "cuerpo": [
+        "Según Investing.com y Stock Analysis, que citan la demanda y a Reuters, el diario pide miles de millones de dólares en daños. Acusa a la empresa de infringir sus derechos de autor y de promover a Grok como fuente de noticias que repite textos del Times palabra por palabra, los resume de cerca e imita su estilo, con lo que le quita tráfico a su sitio.",
+        "En la demanda, el Times sostiene que si las empresas de IA pueden copiar su trabajo gratis, los medios no podrán sostener la inversión que exige el periodismo original. Un vocero del diario dijo que el Times cree en el uso ético de la IA, pero rechaza el uso sin licencia de sus contenidos. Las fuentes consultadas no incluyen una respuesta de SpaceX.",
+        "Según Reuters, citada por ambos medios, sería la primera demanda de un medio de EE. UU. contra la unidad de IA de SpaceX por el entrenamiento de sus modelos. El Times ya tiene un pleito similar contra OpenAI, que niega las acusaciones. Es una demanda civil: ningún juez se ha pronunciado. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, empresa que compite con SpaceX en IA, en su trabajo editorial."
+      ],
+      "mirada": "El Times no rechaza la IA: rechaza que lo usen gratis. La pelea es por quién paga el periodismo que alimenta a los chatbots.",
+      "titular_corto": "El NYT demanda a Grok",
+      "por_que_importa": "el caso se suma a la pelea de los medios por cobrar a las empresas de IA que entrenan sus modelos con periodismo ajeno.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Es una demanda civil en su etapa inicial: ningún juez se ha pronunciado."
+      },
+      "publicado": "2026-12-08T12:22:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-08-new-york-times-demanda-a-la-ia-de-spacex-por-entrenar-grok-con-sus-articulos.jpg",
+        "alt": "Fachada del edificio de The New York Times en Manhattan, con el nombre del diario",
+        "autor": "Russell Bernice",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/russellbernice/2980739892/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Investing.com (en Yahoo Finance)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nyt-sues-spacexsi-over-grok-073541898.html"
+        },
+        {
+          "nombre": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/nyt-sues-spacexsi-grok-copyright/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-la-ue-designa-a-aws-y-azure-como-guardianes-de-acceso",
       "seccion": "IA y tecnología",
       "titular": "La UE pone a la nube de Amazon y Microsoft bajo las reglas de los guardianes digitales",
