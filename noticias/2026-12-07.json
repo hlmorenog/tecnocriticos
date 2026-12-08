@@ -2,6 +2,40 @@
   "fecha": "2026-12-07",
   "noticias": [
     {
+      "id": "2026-12-07-reino-unido-prohibira-redes-sociales-a-menores-de-16-desde-mayo-de-2027",
+      "seccion": "IA y tecnología",
+      "titular": "Reino Unido subirá a 16 años la edad mínima para usar redes sociales desde mayo de 2027",
+      "entradilla": "La norma alcanzaría a YouTube, TikTok, Instagram, X, Discord y Pinterest, entre otras, y obligará a verificar la edad de forma efectiva.",
+      "lead": "El Gobierno británico anunció este lunes las normas, que presenta ante el Parlamento el martes 8 de diciembre, para subir a 16 años la edad mínima para tener cuentas en redes sociales desde el 26 de mayo de 2027.",
+      "cuerpo": [
+        "Según el comunicado oficial, las plataformas incluidas deberán usar verificaciones de edad muy efectivas para impedir que los menores de 16 abran cuentas. La regla aplica a servicios donde se ve contenido de otros usuarios y que tienen desplazamiento infinito o funciones que empujan a seguir conectado, como los «me gusta», las historias o los algoritmos de recomendación. El Gobierno espera que incluya a YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord y Pinterest.",
+        "Quedan por fuera los servicios de mensajería, educación, salud y música, como Duolingo, Strava y Spotify. Si una red elimina esas funciones, por ejemplo el desplazamiento infinito, deja de estar restringida. Las grandes plataformas deberán reportarse ante Ofcom, el regulador, a más tardar el 29 de abril de 2027, y Ofcom publicará la lista el 7 de mayo.",
+        "Ofcom podrá multar a quienes incumplan con hasta 18 millones de libras o el 10 % de sus ingresos mundiales, lo que sea mayor. El Gobierno anunció además que, a más tardar en mayo de 2027, propondrá restringir el contacto con desconocidos y las transmisiones en vivo para menores de 16, y fijar por defecto toques de queda nocturnos para los jóvenes de 16 y 17 años."
+      ],
+      "mirada": "La regla apunta al diseño, no a la tecnología: si una red quita el desplazamiento infinito, sale de la lista. Ahí será la pelea.",
+      "titular_corto": "Reino Unido: redes desde los 16",
+      "por_que_importa": "tras Australia, otro país grande obligará a las plataformas a verificar la edad de sus usuarios y a cambiar su diseño para los menores.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "Multas de hasta 18 millones de libras o el 10 % de los ingresos mundiales para quien incumpla."
+      },
+      "publicado": "2026-12-07T19:07:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-07-reino-unido-prohibira-redes-sociales-a-menores-de-16-desde-mayo-de-2027.jpg",
+        "alt": "Celular con la pantalla de inicio de Instagram sobre un cuaderno (imagen ilustrativa)",
+        "autor": "freestocks.org",
+        "licencia": "CC0 1.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/freestocks/24309657241/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Gobierno del Reino Unido (GOV.UK), comunicado",
+          "url": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-doordash-filtracion-274-millones-de-correos",
       "seccion": "IA y tecnología",
       "titular": "La filtración de DoorDash, hecha con herramientas de IA, expuso 274 millones de correos",
