@@ -6,18 +6,18 @@
       "seccion": "IA y tecnología",
       "titular": "El 15 % de los estadounidenses ya se informa con chatbots de IA, según Pew",
       "entradilla": "La cifra subió desde el 9 % en un año, pero más de la mitad de quienes lo hacen dice encontrar información que cree inexacta.",
-      "lead": "El 15 % de los adultos de EE. UU. dice informarse al menos a veces con chatbots de IA como ChatGPT o Gemini, frente al 9 % en 2025, según una encuesta de Pew Research Center publicada el 7 de diciembre.",
+      "lead": "El 15 % de los adultos de EE. UU. se informa a veces o con frecuencia en chatbots de IA como ChatGPT o Gemini, frente al 9 % en 2025, según una encuesta de Pew Research Center publicada el 7 de diciembre.",
       "cuerpo": [
-        "La encuesta se hizo a 5.166 adultos entre el 24 y el 30 de agosto de 2026. Aun así, los chatbots siguen siendo un camino minoritario: el 65 % nunca se informa así y solo el 1 % los prefiere para las noticias. Entre quienes los usan para informarse, el 57 % dice encontrar al menos a veces información que cree inexacta.",
-        "Los buscadores pesan mucho más: el 70 % se informa por ellos al menos a veces, sobre todo para saber más de una noticia que ya conocía (61 %) o para comprobar si es cierta (56 %). Y el 77 % dice ver resúmenes hechos con IA en los resultados de búsqueda al menos a veces; el 59 % los ve con frecuencia, frente al 45 % en 2025.",
-        "Pew también encontró que no todos se fijan en la fuente original de lo que leen en los buscadores. Entre quienes se informan así, el 53 % recibe noticias al menos a veces de los resúmenes de IA. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, competidora de OpenAI y Google, en su trabajo editorial."
+        "La encuesta se hizo a 5.166 adultos entre el 24 y el 30 de agosto de 2026. Aun así, los chatbots siguen siendo un camino minoritario: el 65 % nunca se informa así y solo el 1 % los prefiere para las noticias. Entre quienes los usan para informarse, el 57 % dice toparse, a veces o con más frecuencia, con información que cree inexacta.",
+        "Los buscadores pesan mucho más: el 70 % se informa por ellos a veces o con frecuencia, sobre todo para saber más de una noticia que ya conocía (61 %) o para comprobar si es cierta (56 %). Y el 77 % ve resúmenes hechos con IA en los resultados de búsqueda a veces o con más frecuencia; el 59 % los ve con frecuencia, frente al 45 % en 2025.",
+        "Pew también encontró que no todos se fijan en la fuente original de lo que leen en los buscadores. Entre quienes se informan así, el 53 % recibe noticias de los resúmenes de IA a veces o con más frecuencia. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, competidora de OpenAI y Google, en su trabajo editorial."
       ],
       "mirada": "Cada vez más gente lee las noticias resumidas por una IA que no siempre dice de dónde salen. La fuente importa más, no menos.",
       "titular_corto": "Noticias desde un chatbot",
       "por_que_importa": "si la gente se informa por resúmenes de IA, el medio que hizo la noticia puede quedar invisible, y los errores circulan sin firma.",
       "dato": {
         "etiqueta": "En cifras",
-        "texto": "15 % se informa con chatbots al menos a veces; solo el 1 % los prefiere para las noticias."
+        "texto": "15 % se informa con chatbots a veces o con frecuencia; solo el 1 % los prefiere para las noticias."
       },
       "publicado": "2026-12-08T12:23:00-05:00",
       "imagen": {
