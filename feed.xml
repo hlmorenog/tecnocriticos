@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Reino Unido subirá a 16 años la edad mínima para usar redes sociales desde mayo de 2027</title>
+   <link>https://tecnocriticos.com/n/2026-12-07-reino-unido-prohibira-redes-sociales-a-menores-de-16-desde-mayo-de-2027.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-07-reino-unido-prohibira-redes-sociales-a-menores-de-16-desde-mayo-de-2027.html</guid>
+   <pubDate>Mon, 07 Dec 2026 19:07:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>La norma alcanzaría a YouTube, TikTok, Instagram, X, Discord y Pinterest, entre otras, y obligará a verificar la edad de forma efectiva. Por qué importa: tras Australia, otro país grande obligará a las plataformas a verificar la edad de sus usuarios y a cambiar su diseño para los menores.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-07-reino-unido-prohibira-redes-sociales-a-menores-de-16-desde-mayo-de-2027.jpg" length="67670" type="image/jpeg"/>
+  </item>
+  <item>
    <title>La filtración de DoorDash, hecha con herramientas de IA, expuso 274 millones de correos</title>
    <link>https://tecnocriticos.com/n/2026-12-07-doordash-filtracion-274-millones-de-correos.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-07-doordash-filtracion-274-millones-de-correos.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Tue, 01 Dec 2026 16:50:48 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>En una sesión a puerta cerrada de más de tres horas también defendió que Nvidia no desvió chips a China; el jueves declarará en público ante el Senado. Por qué importa: de lo que revele esta investigación depende si Washington endurece los controles a los chips más avanzados de IA.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-01-huang-dice-al-congreso-que-no-creia-que-alice-huang-fuera-espia.jpg" length="76035" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>El College Board, organizador del SAT, sufre un ciberataque que pudo hacerse con IA</title>
-   <link>https://tecnocriticos.com/n/2026-12-01-college-board-ciberataque-con-ia.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-01-college-board-ciberataque-con-ia.html</guid>
-   <pubDate>Tue, 01 Dec 2026 12:39:41 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Los intrusos vieron nombres y correos y pidieron cambios de contraseña; la organización suspendió el registro de cuentas y el formulario de ayudas financieras. Por qué importa: los ataques automatizados con IA ya alcanzan a organizaciones que guardan datos de millones de estudiantes y sus familias.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-01-college-board-ciberataque-con-ia.jpg" length="44142" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
