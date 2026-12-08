@@ -2,6 +2,40 @@
   "fecha": "2026-12-08",
   "noticias": [
     {
+      "id": "2026-12-08-reddit-restringe-a-adolescentes-en-todo-el-mundo-con-prediccion-de-edad",
+      "seccion": "IA y tecnología",
+      "titular": "Reddit limitará en todo el mundo las cuentas que su modelo crea de adolescentes",
+      "entradilla": "La red social usará un modelo que estima la edad de cada cuenta y restringirá el chat, los perfiles públicos y el contenido para adultos a quienes crea menores de 18.",
+      "lead": "Reddit anunció el 7 de diciembre que restringirá en todo el mundo el chat, los perfiles públicos, los seguidores y el contenido para adultos a los usuarios que su modelo de predicción de edad estime de 13 a 17 años.",
+      "cuerpo": [
+        "Según el anuncio de la empresa, esas cuentas pasarán por defecto a un modo protegido: no podrán ver contenido marcado para mayores de 18, tendrán restringidos el chat, los perfiles públicos y los seguidores, y la búsqueda segura quedará siempre activada. En EE. UU. y la Unión Europea habrá además horas sin notificaciones y un inicio que solo muestre las comunidades que el usuario sigue.",
+        "Para estimar la edad, el modelo empieza por datos de la cuenta, como su antigüedad y el correo asociado, y si hace falta revisa su actividad: publicaciones, comentarios y suscripciones. Reddit reconoce que ningún modelo es perfecto y dice que los adultos clasificados por error podrán verificar su edad, por ejemplo con la tienda de aplicaciones de su celular, sin que la empresa reciba sus datos personales.",
+        "La empresa asegura que solo un pequeño porcentaje de sus usuarios es menor de 18 y que la mayoría de los adultos no verá cambios. Los menores de 13 siguen sin poder usar Reddit, y la empresa anunció controles parentales para comienzos del próximo año. El cambio llega mientras países como Reino Unido y Australia endurecen las reglas de edad en redes sociales."
+      ],
+      "mirada": "Para proteger a los menores sin pedir documentos, Reddit le encarga a un modelo adivinar la edad leyendo lo que publicas. Más protección, más vigilancia.",
+      "titular_corto": "Reddit predice tu edad",
+      "por_que_importa": "la regla aplica también en Colombia, y muestra cómo las redes empiezan a usar IA para decidir quién es menor sin pedir documentos.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Si el modelo se equivoca con un adulto, tendrá que verificar su edad para recuperar las funciones."
+      },
+      "publicado": "2026-12-08T15:50:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-08-reddit-restringe-a-adolescentes-en-todo-el-mundo-con-prediccion-de-edad.jpg",
+        "alt": "Ícono de la app de Reddit en la pantalla de un celular",
+        "autor": "Ivan Radic",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/26344495@N05/51203383008/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Reddit, anuncio oficial",
+          "url": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit"
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-pew-15-de-los-estadounidenses-ya-se-informa-con-chatbots-de-ia",
       "seccion": "IA y tecnología",
       "titular": "El 15 % de los estadounidenses ya se informa con chatbots de IA, según Pew",
