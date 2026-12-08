@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>El 15 % de los estadounidenses ya se informa con chatbots de IA, según Pew</title>
+   <link>https://tecnocriticos.com/n/2026-12-08-pew-15-de-los-estadounidenses-ya-se-informa-con-chatbots-de-ia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-08-pew-15-de-los-estadounidenses-ya-se-informa-con-chatbots-de-ia.html</guid>
+   <pubDate>Tue, 08 Dec 2026 12:23:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>La cifra subió desde el 9 % en un año, pero más de la mitad de quienes lo hacen dice encontrar información que cree inexacta. Por qué importa: si la gente se informa por resúmenes de IA, el medio que hizo la noticia puede quedar invisible, y los errores circulan sin firma.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-08-pew-15-de-los-estadounidenses-ya-se-informa-con-chatbots-de-ia.jpg" length="59892" type="image/jpeg"/>
+  </item>
+  <item>
    <title>The New York Times demanda a la IA de SpaceX por entrenar a Grok con sus artículos</title>
    <link>https://tecnocriticos.com/n/2026-12-08-new-york-times-demanda-a-la-ia-de-spacex-por-entrenar-grok-con-sus-articulos.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-08-new-york-times-demanda-a-la-ia-de-spacex-por-entrenar-grok-con-sus-articulos.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Wed, 02 Dec 2026 11:55:28 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>La idea de centros de datos en el espacio pasa de la promesa al hardware, aunque el sistema aún no ha volado y sus mayores retos se resolverán allá arriba. Por qué importa: la carrera por la energía que consume la IA empieza a buscar lugar fuera de la Tierra, con SpaceX como socio.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-nvidia-y-spacex-llevaran-un-supercomputador-de-ia-a-la-orbita.jpg" length="23610" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Amazon lanza Ergo, su primer modelo de IA de pesos abiertos, pensado para agentes</title>
-   <link>https://tecnocriticos.com/n/2026-12-02-amazon-lanza-ergo-su-primer-modelo-de-ia-de-pesos-abiertos.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-amazon-lanza-ergo-su-primer-modelo-de-ia-de-pesos-abiertos.html</guid>
-   <pubDate>Wed, 02 Dec 2026 11:55:28 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Amazon entra a una competencia donde los mejores modelos abiertos son chinos, y promete que las empresas no tendrán que entregar sus datos a terceros. Por qué importa: las empresas que no quieren entregar sus datos a un tercero ganan una opción estadounidense que pueden correr en casa.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-amazon-lanza-ergo-su-primer-modelo-de-ia-de-pesos-abiertos.jpg" length="67775" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
