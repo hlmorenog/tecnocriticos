@@ -2,6 +2,44 @@
   "fecha": "2026-12-07",
   "noticias": [
     {
+      "id": "2026-12-07-california-propone-auditores-dentro-de-las-empresas-de-ia",
+      "seccion": "IA y tecnología",
+      "titular": "California propone poner evaluadores del Estado dentro de las grandes empresas de IA",
+      "entradilla": "El proyecto AB 1 también daría al Estado un interruptor de emergencia para suspender el entrenamiento, el uso o el lanzamiento de un modelo.",
+      "lead": "La asambleísta californiana Rebecca Bauer-Kahan presentó el 7 de diciembre el proyecto de ley AB 1, que obligaría a las grandes desarrolladoras de IA a aceptar evaluadores independientes asignados por el Estado y permitiría suspender modelos en emergencias.",
+      "cuerpo": [
+        "Según el comunicado de la asambleísta, el proyecto, llamado ASSURE Act, amplía la ley SB 53 de 2025, que hoy obliga a las empresas a publicar sus protocolos de seguridad. Exigiría evaluar y mitigar los riesgos catastróficos de un modelo antes de usarlo internamente o lanzarlo, mantener supervisión humana continua y reportar los incidentes críticos en 24 horas, en lugar de 15 días, o en una hora si hay vidas en riesgo inminente.",
+        "También bajaría el umbral de lo que se considera riesgo catastrófico, de 50 a una muerte o lesión grave, y daría a la Oficina de Servicios de Emergencia de California poder para ordenar la suspensión del entrenamiento, el uso o el lanzamiento de un modelo. Lo respaldan el fiscal general Rob Bonta, que lo patrocina, el presidente de la Asamblea, Robert Rivas, y organizaciones como Encode AI y Secure AI Project.",
+        "Bonta anunció el mismo día otros proyectos de su paquete, entre ellos uno que haría responsables a los desarrolladores por los actos de sus modelos y agentes en las demandas del fiscal. Es un proyecto: según el comunicado, solo podrá discutirse tras 30 días de publicado. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, una de las empresas que estas normas regularían, en su trabajo editorial."
+      ],
+      "mirada": "Las empresas de IA han pedido reglas; ahora California propone unas con evaluadores adentro y botón de pausa. Veremos si su apoyo resiste.",
+      "titular_corto": "California: evaluadores dentro de la IA",
+      "por_que_importa": "una ley así cambiaría cómo las grandes desarrolladoras de IA en California prueban, vigilan y lanzan sus modelos.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Es un proyecto de ley: todavía no se ha debatido ni aprobado, y solo puede discutirse tras 30 días de publicado."
+      },
+      "publicado": "2026-12-07T21:43:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-07-california-propone-auditores-dentro-de-las-empresas-de-ia.jpg",
+        "alt": "Fachada del Capitolio del estado de California, en Sacramento",
+        "autor": "Ken Lund",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/kenlund/169669298/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Asambleísta Rebecca Bauer-Kahan, comunicado",
+          "url": "https://a16.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform"
+        },
+        {
+          "nombre": "Fiscal general de California, comunicado",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-reino-unido-prohibira-redes-sociales-a-menores-de-16-desde-mayo-de-2027",
       "seccion": "IA y tecnología",
       "titular": "Reino Unido subirá a 16 años la edad mínima para usar redes sociales desde mayo de 2027",
