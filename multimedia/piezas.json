@@ -1,6 +1,65 @@
 {
   "piezas": [
     {
+      "id": "2026-12-09-celular-bluetooth-o-dac-con-cable",
+      "fecha": "2026-12-09",
+      "seccion": "IA y tecnología",
+      "titulo": "Celular con Bluetooth o DAC con cable: los 2 mundos del sonido",
+      "entradilla": "Dónde se comprime tu música, dónde se convierte en sonido y si de verdad se nota: el Bluetooth y el cable explicados en un video de 73 segundos.",
+      "descripcion": "Video explicador sobre las 2 maneras de escuchar música con audífonos: con Bluetooth, el celular comprime la canción y el DAC está dentro del audífono; con cable, los bits llegan completos por USB a un DAC con amplificador. Compara la calidad CD (1.411 kbps) con lo que dejan pasar los códecs SBC (328) y LDAC (hasta 990), y explica cuánto se nota el Hi-Res.",
+      "texto": [
+        "## Todo lo que suena tiene un DAC",
+        "La música en el celular es digital: unos y ceros. Para oírla, un DAC, un convertidor digital-analógico, la vuelve una señal eléctrica que mueve el audífono.",
+        "## Mundo 1: Bluetooth",
+        "Con Bluetooth, el celular comprime la canción y la manda por el aire. El DAC va dentro del audífono, junto a su batería. Una canción en calidad CD trae 1.411 kilobits por segundo; según Wikipedia, el SBC, el códec básico del Bluetooth, deja pasar 328 en calidad alta, y el LDAC llega hasta 990, pero también con pérdida.",
+        "## Mundo 2: el cable",
+        "Con cable, el celular entrega los bits completos por USB a un DAC con amplificador, que los convierte y les da fuerza. Nada se vuelve a comprimir.",
+        "## ¿Se nota?",
+        "El oído humano llega, en teoría, a 20.000 hercios, y el CD ya cubre 22.050. Según un análisis de 20 pruebas publicado en 2016 en el Journal of the Audio Engineering Society, el audio de alta resolución se distingue del de CD, pero apenas.",
+        "## La mirada crítica",
+        "Un DAC no hace milagros: con Bluetooth ni siquiera participa. Primero cuentan tus audífonos y la música; después, el cable."
+      ],
+      "video": {
+        "archivo": "media/2026-12-09-celular-bluetooth-o-dac-con-cable.mp4",
+        "poster": "media/2026-12-09-celular-bluetooth-o-dac-con-cable-poster.jpg",
+        "duracion": "73 s"
+      },
+      "infografia": {
+        "archivo": "img/infografias/2026-12-07-celular-o-dac.jpg",
+        "alt": "Infografía que compara 2 maneras de escuchar música. Arriba, el mundo del celular con Bluetooth: una canción sin pérdida de 1.411 kilobits por segundo sale del celular, que la vuelve a comprimir para enviarla por Bluetooth con SBC, a 328 kilobits por segundo, y se convierte en sonido dentro del audífono, donde está su DAC. Abajo, el mundo del DAC con cable: el celular entrega los bits completos por USB a un DAC con amplificador, que los convierte y mueve unos audífonos con cable. Una gráfica de barras compara la tasa de Spotify y de los códecs Bluetooth (AAC, SBC, aptX, aptX HD, LDAC y aptX Lossless) con la calidad CD. Tres tarjetas muestran dónde está el DAC en cada caso, y unas cifras explican que el oído llega a 20.000 hercios, el CD a 22.050 y que la diferencia del Hi-Res frente al CD es pequeña."
+      },
+      "fuentes": [
+        {
+          "nombre": "Spotify: calidad de audio (soporte)",
+          "url": "https://support.spotify.com/us/article/audio-quality/"
+        },
+        {
+          "nombre": "Apple: audio sin pérdida en Apple Music (soporte)",
+          "url": "https://support.apple.com/en-us/118295"
+        },
+        {
+          "nombre": "Wikipedia: SBC (codec)",
+          "url": "https://en.wikipedia.org/wiki/SBC_(codec)"
+        },
+        {
+          "nombre": "Wikipedia: LDAC (codec)",
+          "url": "https://en.wikipedia.org/wiki/LDAC_(codec)"
+        },
+        {
+          "nombre": "Wikipedia: Compact Disc Digital Audio",
+          "url": "https://en.wikipedia.org/wiki/Compact_Disc_Digital_Audio"
+        },
+        {
+          "nombre": "Wikipedia: Hearing range",
+          "url": "https://en.wikipedia.org/wiki/Hearing_range"
+        },
+        {
+          "nombre": "Wikipedia: High-resolution audio (incluye el metaanálisis de Joshua Reiss, JAES, 2016)",
+          "url": "https://en.wikipedia.org/wiki/High-resolution_audio"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-que-audifonos-son-para-ti",
       "fecha": "2026-12-06",
       "seccion": "IA y tecnología",

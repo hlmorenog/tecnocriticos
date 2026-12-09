@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Video · Celular con Bluetooth o DAC con cable</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script src="../../../infografias/dac-2026/ilustraciones.js"></script>
+<style>
+/* Línea de diseño de los videos de Tecnocríticos (ver herramientas/videos/README.md). Voz: el director. */
+:root { --tinta:#111111; --acento:#00875A; --menta:#7FD1B0; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--tinta); font-family: Inter, sans-serif; }
+#lienzo { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+.fondo { position: absolute; inset: 0; }
+#f-osc { background: radial-gradient(1000px 800px at 50% 45%, #1b1f1d 0%, #111 60%, #0b0b0b 100%); }
+#f-cla { background: #fff; } #f-ver { background: radial-gradient(1100px 900px at 50% 40%, #0a9a67 0%, #00875A 55%, #006b47 100%); }
+svg#esc { position: absolute; inset: 0; }
+#grano { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .03; pointer-events: none; mix-blend-mode: overlay; }
+.marca { position: absolute; top: 72px; left: 84px; right: 84px; display: flex; justify-content: space-between; align-items: center; }
+/* Logo nuevo: chip de piedras + palabra, Inter Tight 900 a −0,02em (mismas proporciones del sitio). */
+.logo { font: 900 52px 'Inter Tight'; letter-spacing: -.02em; display: flex; align-items: baseline; gap: .308em; }
+.logo__simbolo { height: .686em; width: .554em; flex: none; display: block; overflow: visible; align-self: baseline; transform: translateY(.015em); }
+.tag { font: 700 22px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; }
+#cab { position: absolute; left: 84px; right: 84px; top: 230px; }
+.kick { font: 700 30px 'JetBrains Mono'; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 22px; }
+.tit { font: 900 84px/1.04 'Inter Tight'; letter-spacing: -.035em; }
+.tit.h1 { font-size: 104px; line-height: 1; }
+.tit span { display: inline-block; margin-right: .22em; }
+#sub { position: absolute; left: 84px; right: 84px; top: 1560px; text-align: center; font: 800 54px/1.2 'Inter Tight'; letter-spacing: -.02em; }
+#sub span { display: inline-block; margin: 0 .11em; }
+.barra-prog { position: absolute; left: 0; bottom: 0; height: 10px; background: var(--acento); }
+</style>
+</head>
+<body>
+<div id="lienzo">
+  <div class="fondo" id="f-osc"></div><div class="fondo" id="f-cla"></div><div class="fondo" id="f-ver"></div>
+  <svg id="esc" viewBox="0 0 1080 1920"></svg>
+  <svg id="grano" viewBox="0 0 1080 1920" preserveAspectRatio="none"><filter id="ruido"><feTurbulence id="turb" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/></filter><rect width="1080" height="1920" filter="url(#ruido)"/></svg>
+  <div class="marca"><div class="logo" id="logo"><svg class="logo__simbolo" id="chip" viewBox="14.25 5.75 71.5 88.5" aria-hidden="true" focusable="false"><rect x="16.75" y="8.25" width="66.50" height="83.50" rx="16.25" fill="none" id="chipborde" stroke="#00875A" stroke-width="5"/><circle cx="33" cy="24.5" r="5.9" fill="#C8553D" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="24.5" r="5.9" fill="#E3B23C" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="24.5" r="5.9" fill="#8E1B2C" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="41.5" r="5.9" fill="#1E9E5A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="41.5" r="5.9" fill="#2F5DBA" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="41.5" r="5.9" fill="#E9EEF2" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="58.5" r="5.9" fill="#E07B2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="58.5" r="5.9" fill="#9A8878" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="58.5" r="5.9" fill="#8A4FB5" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="75.5" r="5.9" fill="#6FC3C9" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="75.5" r="5.9" fill="#2A2A2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="75.5" r="5.9" fill="#A0522D" stroke="#C9A227" stroke-width="1.7"/></svg><span>tecnocríticos</span></div><div class="tag" id="tag"></div></div>
+  <div id="cab"><div class="kick" id="kick"></div><div class="tit" id="tit"></div></div>
+  <div id="sub"></div>
+  <div class="barra-prog" id="barra"></div>
+</div>
+<script>
+/* Protagonistas (igual que en la infografía): Mundo 1, Bluetooth, en azul; Mundo 2, cable y DAC, en verde. */
+const V = "#00875A", M = "#7FD1B0", T = "#111111", R = "#C0392B", AZ = "#2F6FED", AZC = "#6E9BFF", OR = "#E3B23C", I = DACI;
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const out = (x) => 1 - Math.pow(1 - cl(x), 3);
+const rebote = (x) => { x = cl(x); const c = 1.70158 * 1.4; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const tramo = (t, a, b) => cl((t - a) / (b - a));
+const lerp = (a, b, k) => a + (b - a) * k;
+const fmt = (n) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+
+/* ===== Locución =====  Texto del guion (herramientas/videos/guiones/2026-12-09-bluetooth-o-dac.md); * = palabra clave (verde). */
+const BLOQUES = [
+  "Celular con Bluetooth* o DAC* con cable*. Son 2* mundos* del sonido. ¿En cuál estás tú?",
+  "Tu música es digital*: unos* y ceros*. Para oírla, un DAC*, un convertidor* digital-analógico*, la vuelve una señal* eléctrica* que mueve el audífono. Todo lo que suena tiene uno*.",
+  "Mundo* 1*: Bluetooth*. El celular comprime* la canción y la manda por el aire*. El DAC* va dentro* del audífono, junto a su batería*.",
+  "Ese aire es un cuello* de botella*. Una canción en calidad CD* trae 1.411* kilobits* por segundo. El SBC*, el códec básico del Bluetooth, deja pasar 328*. Y el LDAC*, hasta 990*, pero también con pérdida*.",
+  "Mundo* 2*: el cable*. El celular entrega los bits completos* por USB* a un DAC* con amplificador*, que los convierte y les da fuerza*. Nada se vuelve a comprimir*.",
+  "¿Y se nota*? El oído humano llega, en teoría, a 20.000* hercios*, y el CD* ya cubre 22.050*. Según un análisis de 20* pruebas, el Hi-Res* se distingue, pero apenas*.",
+  "Un DAC* no hace milagros*: con Bluetooth* ni siquiera participa*. Primero cuentan tus audífonos* y la música*; después, el cable*.",
+  "La infografía* completa está en tecnocriticos.com*.",
+];
+/* Tiempos reales de cada palabra en la mezcla final (voz del director, toma única del 9 de diciembre, 18 % más rápida).
+   Si se cambia la grabación, se vuelven a sacar; con null se estiman por sílabas. */
+const TIEMPOS = [0.46, 0.92, 1.08, 1.34, 1.66, 1.93, 2.14, 2.74, 2.84, 3.0, 3.24, 3.44, 3.9, 4.14, 4.32, 4.54, 5.86, 6.0, 6.26, 6.42, 7.2, 7.42, 7.6, 8.24, 8.44, 9.16, 9.26, 9.68, 9.9, 10.5, 11.9, 12.02, 12.24, 12.4, 12.68, 13.08, 13.3, 13.5, 13.64, 14.42, 14.52, 14.68, 14.8, 15.23, 15.44, 16.52, 16.78, 17.36, 18.4, 18.56, 18.85, 19.14, 19.28, 19.54, 19.66, 19.76, 19.96, 20.14, 20.3, 20.82, 21.06, 21.45, 21.6, 21.82, 21.94, 22.65, 22.88, 23.02, 23.1, 24.8, 25.04, 25.26, 25.42, 25.56, 25.72, 25.9, 26.56, 26.61, 26.9, 27.06, 27.32, 27.95, 28.18, 29.04, 29.42, 29.58, 30.5, 30.62, 31.4, 31.62, 31.78, 32.24, 32.4, 33.2, 33.3, 33.63, 34.87, 34.98, 35.22, 35.84, 35.98, 37.08, 37.24, 37.54, 37.8, 39.0, 39.26, 40.06, 40.24, 41.18, 41.26, 41.54, 41.86, 42.04, 42.18, 42.67, 42.84, 43.2, 43.4, 43.5, 43.68, 43.84, 44.78, 44.88, 45.12, 45.46, 45.58, 45.68, 45.82, 46.58, 46.84, 47.02, 47.24, 47.42, 48.56, 48.68, 48.86, 49.7, 49.88, 50.1, 50.38, 50.7, 51.06, 51.72, 51.86, 52.26, 52.58, 53.0, 53.16, 53.3, 53.5, 53.68, 54.9, 55.4, 55.6, 55.92, 56.08, 56.26, 57.04, 57.14, 57.55, 57.82, 58.28, 58.55, 60.84, 61.06, 61.28, 61.54, 61.74, 62.44, 62.62, 63.32, 63.42, 63.72, 64.5, 64.76, 65.14, 65.28, 65.67, 66.06, 66.22, 66.8, 67.08, 67.28, 68.3, 68.44, 68.96, 69.32, 70.0, 70.2];
+const DUR_AUDIO = 72.8; // duración de la mezcla final
+const DICHO = { "1:": "uno", "2": "dos", "2:": "dos", "1.411": "mil cuatrocientos once", "328.": "trescientos veintiocho", "990,": "novecientos noventa",
+  "20.000": "veinte mil", "22.050.": "veintidos mil cincuenta", "20": "veinte", "DAC": "dac", "DAC,": "dac", "SBC,": "ese be ce", "LDAC,": "ele dac", "USB": "u ese be", "CD": "ce de", "tecnocriticos.com.": "tecnocriticos punto com" };
+const silabas = (w) => { const s = (DICHO[w.replace("*", "")] || w).toLowerCase().replace(/[^a-záéíóúüñ ]/g, ""); return Math.max(1, (s.match(/[aeiouáéíóúü]+/g) || []).length); };
+function estimar() { const r = []; let t = 0.35;
+  BLOQUES.forEach((b, i) => { if (i) t += 0.6; b.split(" ").forEach((w) => { r.push(+t.toFixed(2)); t += 0.05 + 0.132 * silabas(w);
+    if (/[.:?;]\*?$/.test(w)) t += 0.32; else if (/,\*?$/.test(w)) t += 0.16; }); }); return r; }
+const TT = TIEMPOS || estimar();
+let PALABRAS = [], INI = [], n = 0;
+BLOQUES.forEach((b) => { const ws = b.split(" "); INI.push(n ? Math.max(0, TT[n] - 0.35) : 0);
+  ws.forEach((w) => { PALABRAS.push([TT[n], w.replace("*", ""), w.includes("*") ? 1 : 0]); n++; }); });
+const DUR = TIEMPOS ? DUR_AUDIO : +(TT[TT.length - 1] + 2.4).toFixed(2); window.DURACION = DUR;
+const B = (i) => INI[i];
+const PAL = (txt, desde = 0) => { const p = PALABRAS.find((q) => q[0] >= desde - 0.01 && q[1].toLowerCase().replace(/^[¿]/, "").startsWith(txt.toLowerCase())); return p ? p[0] : desde; };
+
+const ESC = [
+  { b: 0, tema: "oscura", tag: "Explicado · Audio", kick: "Audio sin fanatismo", tit: "Celular con Bluetooth o DAC con cable: | los 2 mundos del sonido", h1: true, sinSub: true },
+  { b: 1, tema: "clara", tag: "Paso 1 · El DAC", kick: "Digital → analógico", tit: "Todo lo que suena tiene un DAC" },
+  { b: 2, tema: "oscura", tag: "Mundo 1", kick: "Bluetooth", tit: "La canción viaja por el aire", mundo: 1 },
+  { b: 3, tema: "clara", tag: "Mundo 1", kick: "El cuello de botella", tit: "Lo que cabe por el aire", mundo: 1 },
+  { b: 4, tema: "oscura", tag: "Mundo 2", kick: "DAC con cable", tit: "Los bits llegan completos", mundo: 2 },
+  { b: 5, tema: "clara", tag: "¿Se nota?", kick: "Tu oído", tit: "Lo que de verdad se oye" },
+  { b: 6, tema: "verde", tag: "La mirada crítica", kick: "La mirada crítica", tit: "Primero, lo que de verdad suena" },
+  { b: 7, tema: "verde", tag: "Infografía", kick: "La versión completa", tit: "Mírala en la web" },
+];
+const desde = (e) => B(e.b);
+const escenaDe = (t) => ESC.reduce((a, e, i) => (t >= desde(e) - 0.15 ? i : a), 0);
+
+const FRASES = []; { let f = []; PALABRAS.forEach((p, i) => { f.push(p); const resto = PALABRAS.slice(i + 1).findIndex((q) => /[.,:?;]$/.test(q[1])) + 1;
+  if (/[.,:?;]$/.test(p[1]) || (f.length >= 7 && resto > 2) || i === PALABRAS.length - 1) { FRASES.push(f); f = []; } }); }
+function subtitulos(t, tema) {
+  if (ESC[escenaDe(t)].sinSub) return "";
+  const idx = FRASES.findIndex((f, i) => t >= f[0][0] - 0.12 && (i === FRASES.length - 1 || t < FRASES[i + 1][0][0] - 0.12));
+  if (idx < 0) return "";
+  const k = tema === "clara" ? V : tema === "verde" ? T : M, base = tema === "clara" ? T : "#fff";
+  return FRASES[idx].map((p) => { const a = out(tramo(t, p[0] - 0.05, p[0] + 0.18));
+    return `<span style="color:${p[2] ? k : base};opacity:${0.16 + 0.84 * a};transform:translateY(${(1 - a) * 16}px)">${p[1]}</span>`; }).join("");
+}
+
+/* ===== Dibujo ===== */
+const defs = () => `<defs>
+  <radialGradient id="halo"><stop offset="0" stop-color="${M}" stop-opacity=".45"/><stop offset="1" stop-color="${M}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="haloA"><stop offset="0" stop-color="${AZ}" stop-opacity=".55"/><stop offset="1" stop-color="${AZ}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="haloR"><stop offset="0" stop-color="${R}" stop-opacity=".5"/><stop offset="1" stop-color="${R}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="haloB"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <filter id="sombra" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".18"/></filter>
+  <clipPath id="lupa"><circle cx="0" cy="0" r="118"/></clipPath></defs>`;
+const mono = (x, y, txt, color, op = 1, tam = 26, anchor = "middle") => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="JetBrains Mono" font-weight="700" font-size="${tam}" letter-spacing="3" fill="${color}" opacity="${op}">${txt}</text>`;
+const grande = (x, y, txt, color, op = 1, tam = 120, anchor = "middle") => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="Inter Tight" font-weight="900" font-size="${tam}" letter-spacing="-3" fill="${color}" opacity="${op}">${txt}</text>`;
+const pastilla = (x, y, txt, fondo, op = 1, tam = 30, color = "#fff") => { const w = txt.length * tam * 0.62 + 56;
+  return `<g opacity="${op}"><rect x="${x - w / 2}" y="${y - tam * 0.95}" width="${w}" height="${tam * 1.9}" rx="${tam * 0.95}" fill="${fondo}"/>
+    <text x="${x}" y="${y + tam * 0.36}" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="${tam}" letter-spacing="3" fill="${color}">${txt}</text></g>`; };
+// Trazo que se dibuja a la vista (k de 0 a 1).
+const trazo = (d, k, color, w = 6, op = 1, extra = "") => `<path d="${d}" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="${1 - cl(k)}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" opacity="${op}" ${extra}/>`;
+const flota = (t, f = 0, a = 10) => Math.sin(t * 1.1 + f) * a;
+const aparece = (k, x, y, cuerpo) => { const s = lerp(0.6, 1, rebote(k)); return `<g opacity="${cl(k * 2.5)}" transform="translate(${x} ${y}) scale(${s}) translate(${-x} ${-y})">${cuerpo}</g>`; };
+// Puntos de una curva de Bézier cúbica.
+const bez = (p0, p1, p2, p3, n = 24) => Array.from({ length: n + 1 }, (_, i) => { const u = i / n, a = (1 - u) ** 3, b = 3 * u * (1 - u) ** 2, c = 3 * u * u * (1 - u), d = u ** 3;
+  return [a * p0[0] + b * p1[0] + c * p2[0] + d * p3[0], a * p0[1] + b * p1[1] + c * p2[1] + d * p3[1]]; });
+const dBez = (p0, p1, p2, p3) => `M${p0} C${p1} ${p2} ${p3}`;
+function enCamino(pts, u) { const seg = []; let L = 0; for (let i = 1; i < pts.length; i++) { const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); seg.push(d); L += d; }
+  let r = cl(u) * L, j = 0; while (j < seg.length - 1 && r > seg[j]) { r -= seg[j]; j++; } const k = seg[j] ? r / seg[j] : 0;
+  return [lerp(pts[j][0], pts[j + 1][0], k), lerp(pts[j][1], pts[j + 1][1], k)]; }
+// Partículas (o bits 0/1) que viajan por una trayectoria.
+function particulas(pts, t, color, n = 6, r = 10, op = 1, vel = 0.5, bits = false) {
+  let s = ""; for (let i = 0; i < n; i++) { const u = (t * vel + i / n) % 1, [x, y] = enCamino(pts, u), a = op * Math.sin(u * Math.PI);
+    s += bits ? `<text x="${x}" y="${y + r * 0.35}" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="${r}" fill="${color}" opacity="${a}">${(i * 7 + 3) % 5 < 2 ? 0 : 1}</text>`
+      : `<circle cx="${x}" cy="${y}" r="${r}" fill="${color}" opacity="${a}"/>`; }
+  return s; }
+// Ondas de sonido que salen de (x,y) hacia dir (radianes).
+function ondas(x, y, dir, t, color, n = 4, largo = 260, op = 1, grosor = 7) {
+  let s = ""; for (let i = 0; i < n; i++) { const u = (t * 0.7 + i / n) % 1, d = u * largo, r = 30 + d * 0.3, cx = x + Math.cos(dir) * d, cy = y + Math.sin(dir) * d, a0 = dir - 0.6, a1 = dir + 0.6;
+    s += `<path d="M${cx + Math.cos(a0) * r} ${cy + Math.sin(a0) * r} A ${r} ${r} 0 0 1 ${cx + Math.cos(a1) * r} ${cy + Math.sin(a1) * r}" fill="none" stroke="${color}" stroke-width="${grosor}" stroke-linecap="round" opacity="${op * Math.sin(u * Math.PI)}"/>`; }
+  return s; }
+// Chip del DAC (protagonista del paso 1).
+const chipDAC = (x, y, s, t, brillo = 0) => { let p = ""; for (let j = 0; j < 5; j++) { const o = -80 + j * 40;
+    p += `<rect x="${-150}" y="${o - 6}" width="34" height="12" rx="4" fill="#9a9a94"/><rect x="${116}" y="${o - 6}" width="34" height="12" rx="4" fill="#9a9a94"/>`
+      + `<rect x="${o - 6}" y="${-150}" width="12" height="34" rx="4" fill="#9a9a94"/><rect x="${o - 6}" y="${116}" width="12" height="34" rx="4" fill="#9a9a94"/>`; }
+  return `<g transform="translate(${x} ${y}) scale(${s})">${p}<rect x="-120" y="-120" width="240" height="240" rx="30" fill="${T}"/>
+    <rect x="-104" y="-104" width="208" height="208" rx="22" fill="none" stroke="${M}" stroke-width="3" opacity="${0.35 + 0.65 * brillo}"/>
+    <text x="0" y="20" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="78" letter-spacing="-2" fill="#fff">DAC</text>
+    <text x="0" y="70" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="22" letter-spacing="3" fill="${M}">0101 → ∿</text></g>`; };
+
+function escena(t) {
+  let g = ""; const i = escenaDe(t), e = ESC[i], ini = desde(e), fin = i < ESC.length - 1 ? desde(ESC[i + 1]) : DUR;
+  const entra = out(tramo(t, ini - 0.1, ini + 0.7)), sale = 1 - ease(tramo(t, fin - 0.45, fin - 0.05));
+  const op = entra * sale, clara = e.tema === "clara";
+  let zoom = (1 + 0.025 * Math.sin(t * 0.35)) * lerp(1.07, 1, ease(tramo(t, ini, ini + 1.6)));
+  const k = (palabra, a = -0.2, b = 0.6, d = ini) => tramo(t, PAL(palabra, d) + a, PAL(palabra, d) + b);
+
+  if (i === 0) { // Portada: un celular en el cruce de los 2 mundos.
+    const kb = k("Bluetooth", -.3, .7), kd = k("DAC", -.3, .7), kc = k("cable", -.3, 1.0), km = k("mundos", -.5, .5), kt = k("cuál", -.3, .5);
+    const cy = 1230 + flota(t, 0, 8);
+    g += `<rect x="0" y="840" width="540" height="900" fill="url(#haloA)" opacity="${.55 * out(kb) * sale}"/><rect x="540" y="840" width="540" height="900" fill="url(#halo)" opacity="${.55 * out(kd) * sale}"/>`;
+    g += trazo("M540 860 L540 1720", out(tramo(t, .2, 1.6)), "#3a3a3a", 3, sale, `stroke-dasharray="1 1"`);
+    // Mundo 1: el aire.
+    if (kb > 0) { g += aparece(kb, 190, 1180, I.boton(190, 1180 + flota(t, 1, 10), 2.3, { rot: 10 }));
+      g += particulas([[470, 1180], [330, 1080], [235, 1150]], t, AZC, 6, 11, out(kb) * sale, .6) + ondas(470, 1200, Math.PI, t, AZC, 3, 160, out(kb) * sale, 6); }
+    // Mundo 2: cable, DAC y audífonos.
+    if (kd > 0) g += aparece(kd, 880, 1080, I.dac(880, 1080 + flota(t, 2, 6), 1.15, { perilla: lerp(-120, 40, out(kd)) }));
+    const c1 = [[600, 1330], [690, 1390], [790, 1260], [800, 1120]];
+    if (kc > 0) { g += trazo(dBez(...c1), out(kc), "#3a3a3a", 7, sale) + trazo(dBez(...c1), out(kc), V, 3, sale);
+      g += aparece(tramo(t, PAL("cable") + .2, PAL("cable") + .8), 880, 1360, I.diadema(880, 1360 + flota(t, 3, 6), 1.1, { color: V }));
+      g += particulas(bez(...c1), t, M, 5, 9, out(kc) * sale, .5);
+      g += trazo("M972 1100 C1010 1170 1000 1270 963 1446", out(tramo(t, PAL("cable") + .3, PAL("cable") + 1)), "#3a3a3a", 5, sale); }
+    g += `<circle cx="540" cy="${cy}" r="${260}" fill="url(#halo)" opacity="${.5 * sale}"/>`;
+    g += aparece(out(tramo(t, .1, .8)) * sale, 540, cy, I.celular(540, cy, 1.45, { avance: (t * 0.08) % 1 }));
+    if (kt > 0) g += `<circle cx="540" cy="${cy}" r="${200 + 70 * ((t * .9) % 1)}" fill="none" stroke="#fff" stroke-width="4" opacity="${(1 - (t * .9) % 1) * out(kt) * sale}"/>`;
+    g += pastilla(200, 1530, "MUNDO 1", AZ, out(km) * sale, 30) + mono(200, 1600, "BLUETOOTH", AZC, out(km) * sale, 24);
+    g += pastilla(880, 1530, "MUNDO 2", V, out(tramo(t, PAL("mundos") - .2, PAL("mundos") + .8)) * sale, 30) + mono(880, 1600, "CABLE + DAC", M, out(tramo(t, PAL("mundos") - .2, PAL("mundos") + .8)) * sale, 24);
+    if (kt > 0) g += mono(540, 1700, "¿EN CUÁL ESTÁS TÚ?", "#fff", out(kt) * sale, 28);
+  } else if (i === 1) { // El DAC: la escalera digital se vuelve onda.
+    const kdg = k("digital", -.3, 1.2), kbits = k("unos", -.2, .6), kdac = k("DAC", -.3, .5), ks = k("señal", -.3, 1.4), ka = k("mueve", -.3, .6), kt = k("Todo", -.3, .6);
+    const cy = 860, A = 105, fase = t * 140, dim = 1 - 0.55 * out(kt);
+    let esc = "", suave = "";
+    for (let x = 70; x <= 420; x += 6) { const xs = Math.floor((x - 70) / 35) * 35 + 70, y = cy - Math.round(A * Math.sin((xs - fase) / 62) / 26) * 26; esc += (x === 70 ? "M" : "L") + `${x} ${y}`; }
+    for (let x = 660; x <= 1010; x += 6) suave += (x === 660 ? "M" : "L") + `${x} ${cy - A * Math.sin((x - fase) / 62)}`;
+    g += `<g opacity="${dim}">` + trazo(esc, out(kdg), T, 7, op) + trazo(suave, out(ks), V, 9, op);
+    if (kbits > 0) { g += particulas([[60, 700], [420, 790]], t, V, 7, 34, op * out(kbits), .45, true) + particulas([[60, 1020], [420, 930]], t + .3, T, 7, 34, op * out(kbits), .45, true); }
+    g += mono(230, 1080, "DIGITAL", T, op * out(kdg), 26) + mono(850, 1080, "ANALÓGICO", V, op * out(ks), 26);
+    if (kdac > 0) g += `<g filter="url(#sombra)">${aparece(kdac * op, 540, cy, chipDAC(540, cy, lerp(.95, 1.02, .5 + .5 * Math.sin(t * 4)), t, ks))}</g>`;
+    if (kdac > 0) g += mono(540, cy + 205, "CONVERTIDOR", T, op * out(k("convertidor", -.2, .5)), 24);
+    g += `</g>`;
+    // Todo lo que suena: celular, audífono inalámbrico y audífonos con cable, cada uno con su DAC.
+    const pop = (kk, x, y, cuerpo, et) => kk > 0 ? aparece(kk * op, x, y, cuerpo) + pastilla(x, 1440, et, V, op * out(tramo(kk, .4, 1)), 22) : "";
+    const kh = ka, bota = 1 + 0.06 * Math.max(0, Math.sin(t * 9)) * out(ka);
+    if (kh > 0) g += aparece(kh * op, 860, 1290, `<g transform="translate(860 1290) scale(${bota}) translate(-860 -1290)">${I.diadema(860, 1290, 1.05, { color: V })}</g>`) + ondas(860, 1200, -Math.PI / 2, t, V, 3, 90, op * out(kh) * (1 - out(kt)), 5);
+    if (kt > 0) { g += pop(tramo(t, PAL("Todo") - .2, PAL("Todo") + .5), 220, 1280, I.celular(220, 1280, .8), "DAC") + pop(tramo(t, PAL("suena") - .2, PAL("suena") + .5), 540, 1270, I.boton(540, 1270, 2.1, { rayos: true }), "DAC");
+      g += pastilla(860, 1440, "DAC", V, op * out(tramo(t, PAL("uno.") - .2, PAL("uno.") + .4)), 22); }
+  } else if (i === 2) { // Mundo 1: celular → aire → audífono, y rayos X al audífono.
+    const kc = k("comprime", -.2, 1.0), ka = k("aire", -.6, .5), kd = k("DAC", -.3, 1.0), kbat = k("batería", -.3, .6);
+    const zx = ease(kd), cy = 990 + flota(t, 2, 6);
+    g += `<circle cx="540" cy="${cy}" r="${380 * entra}" fill="url(#haloA)" opacity="${.6 * op * (1 - zx * .4)}"/>`;
+    // Celular y Bluetooth se apartan cuando la cámara entra al audífono.
+    const fuera = 1 - zx;
+    g += `<g opacity="${op * fuera}" transform="translate(${-220 * zx} 0)">${I.celular(240, cy, 1.45, { avance: (t * .08) % 1 })}</g>`;
+    g += `<g opacity="${op * fuera}">${I.aire(540, cy - 10, 1.5 + .08 * Math.sin(t * 5), { color: AZC })}</g>`;
+    // La compresión: un bloque de barras que se aprieta y suelta bits rojos.
+    if (kc > 0 && fuera > 0) { const w = lerp(240, 90, ease(kc)), x0 = 240 - w / 2;
+      for (let j = 0; j < 8; j++) { const h = 50 + 60 * Math.abs(Math.sin(j * 1.7 + t * 3)); g += `<rect x="${x0 + j * w / 8}" y="${700 - h}" width="${w / 8 - 4}" height="${h}" rx="4" fill="${kc < .5 ? V : AZC}" opacity="${op * fuera * out(kc * 3)}"/>`; }
+      for (let j = 0; j < 6; j++) { const u = ((t * .9 + j / 6) % 1); g += `<rect x="${130 + j * 42 + (j % 2 ? 20 : -20) * u}" y="${660 + 260 * u * u}" width="16" height="16" rx="3" fill="${R}" opacity="${op * fuera * (1 - u) * out(kc * 2)}"/>`; }
+      g += mono(240, 560, "COMPRIME", AZC, op * fuera * out(kc * 2), 26); }
+    if (ka > 0 && fuera > 0) { g += particulas(bez([330, cy - 40], [430, cy - 200], [640, cy - 200], [760, cy - 40]), t, AZC, 8, 11, op * fuera * out(ka), .7);
+      g += ondas(560, cy, 0, t, AZC, 3, 170, op * fuera * out(ka), 6) + ondas(520, cy, Math.PI, t, AZC, 3, 170, op * fuera * out(ka) * .6, 6) + mono(540, cy + 170, "POR EL AIRE", AZC, op * fuera * out(ka), 26); }
+    // El audífono: de su lugar al centro, ampliado y con rayos X.
+    const bx = lerp(840, 520, zx), by = lerp(cy, 990, zx), bs = lerp(2.4, 5.2, zx);
+    g += `<circle cx="${bx}" cy="${by}" r="${lerp(120, 330, zx)}" fill="url(#haloB)" opacity="${op}"/>`;
+    g += `<g opacity="${op}">${I.boton(bx, by, bs, { rayos: kd > .35, rot: lerp(8, 0, zx) })}</g>`;
+    if (kd > .35) { const a = out(tramo(kd, .35, 1)), dx = bx + 3 * bs, dy = by - 3 * bs;
+      g += `<circle cx="${dx}" cy="${dy}" r="${95}" fill="none" stroke="${R}" stroke-width="5" stroke-dasharray="14 12" stroke-dashoffset="${-t * 40}" opacity="${op * a}"/>`;
+      g += trazo(`M${dx - 95} ${dy - 40} L${200} ${dy - 210}`, a, R, 4, op) + mono(190, dy - 228, "EL DAC", R, op * a, 30, "start"); }
+    if (kbat > 0) { const bx2 = bx + 17 * bs, by2 = by + 33 * bs, a = out(kbat);
+      g += `<circle cx="${bx2}" cy="${by2}" r="${70 + 8 * Math.sin(t * 6)}" fill="none" stroke="${OR}" stroke-width="5" opacity="${op * a}"/>`;
+      g += trazo(`M${bx2 + 70} ${by2 + 20} L${880} ${by2 + 120}`, a, OR, 4, op) + mono(890, by2 + 165, "BATERÍA", OR, op * a, 30, "end"); }
+  } else if (i === 3) { // El cuello de botella: un tubo ancho (CD) que se estrecha (Bluetooth).
+    const kt = k("cuello", -.3, 1.0), kcd = k("1.411", -.3, 1.2), ks = k("SBC", -.2, 1.0), kl = k("LDAC", -.2, 1.0), kp = k("pérdida", -.4, .5);
+    const capObj = lerp(lerp(1, 328 / 1411, ease(ks)), 990 / 1411, ease(kl)), cy = 880, H = 250, x0 = 60, xf = 470, xn = 610, x1 = 1020;
+    const hN = H * capObj;
+    const tubo = `M${x0} ${cy - H / 2} L${xf} ${cy - H / 2} C${xf + 70} ${cy - H / 2} ${xn - 70} ${cy - hN / 2} ${xn} ${cy - hN / 2} L${x1} ${cy - hN / 2}
+      M${x0} ${cy + H / 2} L${xf} ${cy + H / 2} C${xf + 70} ${cy + H / 2} ${xn - 70} ${cy + hN / 2} ${xn} ${cy + hN / 2} L${x1} ${cy + hN / 2}`;
+    g += `<path d="M${x0} ${cy - H / 2} L${xf} ${cy - H / 2} C${xf + 70} ${cy - H / 2} ${xn - 70} ${cy - hN / 2} ${xn} ${cy - hN / 2} L${x1} ${cy - hN / 2} L${x1} ${cy + hN / 2} L${xn} ${cy + hN / 2} C${xn - 70} ${cy + hN / 2} ${xf + 70} ${cy + H / 2} ${xf} ${cy + H / 2} L${x0} ${cy + H / 2} Z" fill="#F4F4F1" opacity="${op * out(kt)}"/>`;
+    // Partículas: las del centro caben; las de los bordes se caen en el embudo (se descartan).
+    const N = 70, va = 0.2;
+    for (let j = 0; j < N; j++) { const lane = (j * 0.618034) % 1, off = (lane - .5) * H * .84, u = (t * va + j / N) % 1, x = x0 + u * (x1 - x0);
+      const cabe = Math.abs(lane - .5) * 2 < capObj * .98; let px = x, py = cy + off, col = V, a = op * out(kt) * Math.min(1, u * 8, (1 - u) * 8);
+      if (x > xf) { if (cabe) { const f = ease(tramo(x, xf, xn)); py = cy + off * lerp(1, capObj, f); col = capObj < .99 && x > xn - 40 ? AZ : V; }
+        else { const tau = (x - xf) / ((x1 - x0) * va); px = xf + 60 * tau; py = cy + off + 1300 * tau * tau; col = R; a *= cl(1 - tau * 1.6); } }
+      if (a > 0.01) g += `<circle cx="${px}" cy="${py}" r="10" fill="${col}" opacity="${a}"/>`; }
+    g += `<path d="${tubo}" fill="none" stroke="${T}" stroke-width="6" stroke-linecap="round" opacity="${op}" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="${1 - out(kt)}"/>`;
+    // Cifras que cuentan.
+    g += grande(265, 700, fmt(1411 * out(kcd)), T, op * out(kcd * 3), 92) + mono(265, 742, "KBPS · CALIDAD CD", V, op * out(kcd * 3), 22);
+    const vb = lerp(lerp(1411, 328, ease(ks)), 990, ease(kl));
+    if (ks > 0) g += grande(820, 700, fmt(vb), AZ, op * out(ks * 3), 92) + mono(820, 742, kl > .3 ? "KBPS · LDAC" : "KBPS · SBC", AZ, op * out(ks * 3), 22);
+    if (ks > 0) g += mono(560, 1150, "SE DESCARTA", R, op * out(ks * 2), 24);
+    if (kp > 0) g += pastilla(820, cy + hN / 2 + 70, "CON PÉRDIDA", R, op * out(kp), 22);
+    // Barras: lo que cabe frente a la calidad CD.
+    const barra = (y, et, v, c, kk) => `${mono(84, y + 25, et, T, op * out(kk * 2), 24, "start")}<rect x="190" y="${y}" width="660" height="34" rx="17" fill="#EEEEE9" opacity="${op}"/>
+      <rect x="190" y="${y}" width="${660 * v / 1411 * out(kk)}" height="34" rx="17" fill="${c}" opacity="${op}"/>${mono(996, y + 26, fmt(v * out(kk)), c, op * out(kk * 2), 26, "end")}`;
+    g += barra(1250, "CD", 1411, R, kcd) + barra(1320, "SBC", 328, AZ, ks) + barra(1390, "LDAC", 990, AZ, kl);
+  } else if (i === 4) { // Mundo 2: celular → USB → DAC con amplificador → audífonos con cable.
+    const kc = k("cable", -.3, 1.2), kcomp = k("completos", -.3, 1.0), ku = k("USB", -.3, .5), kd = k("DAC", -.3, .6), kamp = k("amplificador", -.3, .8), kf = k("fuerza", -.3, .6), kn = k("comprimir", -.6, .5);
+    const cy = 960 + flota(t, 1, 5);
+    const c1 = [[190, 1120], [190, 1290], [400, 1260], [425, cy + 30]], c2 = [[668, cy + 20], [760, cy + 20], [780, 1150], [900, 1130]];
+    g += `<circle cx="540" cy="${cy}" r="${(320 + 30 * Math.sin(t * 3) * out(kf)) * entra}" fill="url(#halo)" opacity="${.6 * op}"/>`;
+    g += `<g opacity="${op}">${I.celular(190, cy, 1.3, { avance: (t * .08) % 1 })}</g>`;
+    g += trazo(dBez(...c1), out(kc), "#3a3a3a", 9, op) + trazo(dBez(...c1), out(kc), V, 3, op);
+    g += trazo(dBez(...c2) + " C1000 1110 1000 1040 988 1000", out(tramo(t, PAL("cable", ini) + .4, PAL("cable", ini) + 1.6)), "#3a3a3a", 7, op);
+    if (ku > 0) g += aparece(ku * op, 300, 1268, I.usb(300, 1268, 1.3, { texto: M }));
+    g += aparece(out(tramo(t, ini + .1, ini + .8)) * op, 540, cy, I.dac(540, cy, 1.6, { perilla: lerp(-130, 130, ease(kamp)), luz: kf > 0 && Math.sin(t * 12) > 0 ? "#fff" : M }));
+    if (kd > 0) g += mono(540, cy - 110, "DAC + AMPLIFICADOR", M, op * out(kd), 24);
+    g += aparece(out(tramo(t, ini + .3, ini + 1)) * op, 880, 900, I.diadema(880, 900 + 4 * Math.sin(t * 9) * out(kf), 1.35, { color: V }));
+    if (kcomp > 0) { g += particulas(bez(...c1), t, M, 7, 11, op * out(kcomp), .55) + particulas(bez(...c2), t + .2, M, 5, 10, op * out(kcomp), .55);
+      g += grande(500, 1405, fmt(1411 * out(kcomp)), M, op * out(kcomp * 3), 96, "end") + `<text x="525" y="1405" font-family="Inter Tight" font-weight="800" font-size="50" letter-spacing="-1" fill="#9a9a94" opacity="${op * out(kcomp * 3)}">de 1.411 kbps</text>`; }
+    if (kf > 0) g += ondas(880, 760, -Math.PI / 2, t * 1.4, M, 4, 150, op * out(kf), 7);
+    if (kn > 0) { const s = lerp(1.4, 1, rebote(kn)); g += `<g opacity="${op * out(kn * 2)}" transform="translate(540 1482) scale(${s}) rotate(-4)">
+      <rect x="-250" y="-40" width="500" height="80" rx="16" fill="none" stroke="${M}" stroke-width="5"/>${mono(0, 11, "✓ SIN RECOMPRIMIR", M, 1, 30)}</g>`; }
+  } else if (i === 5) { // ¿Se nota? La regla del oído y 2 ondas casi idénticas.
+    const ko = k("20.000", -.4, 1.2), kcd = k("22.050", -.6, 1.2), kh = k("Hi-Res", -.4, .8), kp = k("apenas", -.4, .6), kn = k("20", -.2, .6, PAL("análisis", ini));
+    const X = (hz) => 120 + 860 * hz / 24000, ya = 900;
+    g += trazo(`M120 ${ya} L980 ${ya}`, out(tramo(t, ini, ini + .8)), "#cfcfc8", 4, op);
+    for (let j = 0; j <= 24000; j += 4000) g += `<line x1="${X(j)}" y1="${ya}" x2="${X(j)}" y2="${ya + 16}" stroke="#9a9a94" stroke-width="3" opacity="${op}"/>` + mono(X(j), ya + 50, j ? `${j / 1000}k` : "0", "#737373", op, 20);
+    g += mono(980, ya + 86, "HERCIOS (HZ)", "#737373", op, 18, "end");
+    const fila = (y, et, hz, c, kk) => `${mono(120, y - 18, et, c, op * out(kk * 2), 22, "start")}<rect x="120" y="${y}" width="${(X(hz) - 120) * out(kk)}" height="46" rx="12" fill="${c}" opacity="${op}"/>
+      ${grande(Math.max(420, X(hz * out(kk))), y - 14, fmt(hz * out(kk)) + "\u2009Hz", c, op * out(kk * 3), 50, "end")}`;
+    g += fila(640, "TU OÍDO", 20000, V, ko) + fila(760, "CALIDAD CD", 22050, T, kcd);
+    if (ko > 0) g += `<g opacity="${op * out(ko)}">${I.oreja(560, 540 + flota(t, 1, 4), .8)}</g>`;
+    // Ondas CD y Hi-Res casi encima; la lupa muestra que la diferencia es pequeña.
+    if (kh > 0) { const cy = 1250, A = 120, onda = (dx, ex) => { let d = ""; for (let x = 100; x <= 980; x += 6) d += (x === 100 ? "M" : "L") + `${x} ${cy + ex - A * Math.sin((x - t * 90) / 70 + dx)}`; return d; };
+      g += trazo(onda(0, 0), out(kh), T, 7, op) + trazo(onda(.05, 4), out(tramo(kh, .3, 1)), V, 5, op);
+      g += mono(100, cy - 150, "CD", T, op * out(kh), 24, "start") + mono(240, cy - 150, "HI-RES", V, op * out(tramo(kh, .3, 1)), 24, "start");
+      if (kp > 0) { const lx = 560 + 140 * Math.sin(t * .8), ly = cy, a = op * out(kp), z = (d) => `<g transform="translate(${-lx * 3.5} ${-ly * 3.5}) scale(3.5)">${d}</g>`;
+        g += `<g opacity="${a}" transform="translate(${lx} ${ly})"><circle r="122" fill="#fff" stroke="${T}" stroke-width="7"/><g clip-path="url(#lupa)">${z(`<path d="${onda(0, 0)}" fill="none" stroke="${T}" stroke-width="2"/><path d="${onda(.05, 4)}" fill="none" stroke="${V}" stroke-width="1.5"/>`)}</g>
+          <path d="M86 86 L150 150" stroke="${T}" stroke-width="18" stroke-linecap="round"/></g>`;
+        g += mono(540, 1460, "DIFERENCIA PEQUEÑA", V, a, 28); }
+      if (kn > 0) g += mono(980, cy - 150, `${Math.round(20 * out(kn))} PRUEBAS · AES 2016`, "#737373", op * out(kn * 2), 20, "end"); }
+  } else if (i === 7) { // La infografía completa está en la web: la imagen sube y se recorre.
+    const ki = tramo(t, ini - .1, ini + 1.1), ku = k("tecnocriticos", -.3, .6), w = 360, h = w * 2149 / 1080, x = 540 - w / 2, y = 550 + (1 - out(ki)) * 300 + flota(t, 1, 6);
+    g += `<g opacity="${out(ki * 1.5)}" transform="rotate(${lerp(8, -3, out(ki))} 540 960)" filter="url(#sombra)"><rect x="${x - 14}" y="${y - 14}" width="${w + 28}" height="${h + 28}" rx="22" fill="#fff"/>
+      <image href="../../../img/infografias/2026-12-07-celular-o-dac.jpg" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice"/>
+      <rect x="${x}" y="${y + ((t * 220) % (h + 200)) - 100}" width="${w}" height="70" fill="#fff" opacity=".22"/></g>`;
+    if (ku > 0) { const s = lerp(1.3, 1, rebote(ku)); g += `<g opacity="${out(ku * 2)}" transform="translate(540 1410) scale(${s})"><rect x="-300" y="-52" width="600" height="104" rx="52" fill="${T}"/>
+      <text x="0" y="18" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="54" letter-spacing="-1" fill="#fff">tecnocriticos.com</text></g>`; }
+  } else { // Cierre verde: el DAC no hace milagros; el orden de lo que cuenta.
+    const kdac = k("DAC", -.3, .6), kbt = k("Bluetooth", -.3, .7), kr = k("Primero", -.4, .4), cy = 880;
+    const sube = ease(kr), top = 1 - sube;
+    if (kdac > 0 && top > 0) { const x = lerp(540, 330, ease(kbt));
+      g += `<g opacity="${top}">` + aparece(kdac, x, cy, I.dac(x, cy, 2.1, { perilla: 30 * Math.sin(t * 2) }));
+      for (let j = 0; j < 4; j++) { const a = j * Math.PI / 2 + t * .6, r = 230 + 10 * Math.sin(t * 3 + j); g += `<text x="${x + Math.cos(a) * r}" y="${cy + Math.sin(a) * r * .6 + 14}" text-anchor="middle" font-family="Inter Tight" font-size="40" fill="#fff" opacity="${.6 * out(kdac) * (1 - out(kbt))}">✦</text>`; }
+      if (kbt > 0) { g += aparece(kbt, 800, cy, I.boton(800, cy, 3, { rot: 8 })) + trazo(`M500 ${cy} L700 ${cy}`, out(kbt), "#fff", 6, 1, `stroke-dasharray="14 14"`);
+        g += `<path d="M570 ${cy - 40} l80 80 m0 -80 l-80 80" stroke="${T}" stroke-width="16" stroke-linecap="round" opacity="${out(tramo(kbt, .4, 1))}"/>` + mono(610, cy + 140, "NI PARTICIPA", "#fff", out(tramo(kbt, .4, 1)), 26); }
+      g += `</g>`; }
+    // Lo que cuenta primero: tarjetas que suben en orden.
+    [["audífonos", "Tus audífonos"], ["música", "La música"], ["cable", "El cable"]].forEach(([w, et], j) => { const kk = tramo(t, PAL(w, PAL("Primero", ini)) - .25, PAL(w, PAL("Primero", ini)) + .45);
+      if (kk <= 0) return; const y = 760 + j * 175 + (1 - out(kk)) * 80;
+      g += `<g opacity="${out(kk * 1.5)}" filter="url(#sombra)"><rect x="150" y="${y}" width="780" height="140" rx="28" fill="#fff"/>
+        <circle cx="240" cy="${y + 70}" r="44" fill="${V}"/><text x="240" y="${y + 90}" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="58" fill="#fff">${j + 1}</text>
+        <text x="320" y="${y + 92}" font-family="Inter Tight" font-weight="900" font-size="64" letter-spacing="-2" fill="${T}">${et}</text></g>`; });
+  }
+  return defs() + `<g transform="translate(540 960) scale(${zoom}) translate(-540 -960)">${g}</g>`;
+}
+
+window.render = (t) => {
+  const i = escenaDe(t), e = ESC[i];
+  const peso = (tema) => ESC.reduce((a, x, j) => { const ini = desde(x), fin = j < ESC.length - 1 ? desde(ESC[j + 1]) : DUR + 1;
+    return a + (x.tema === tema ? ease(tramo(t, ini - 0.35, ini + 0.05)) * (1 - ease(tramo(t, fin - 0.35, fin + 0.05))) : 0); }, 0);
+  document.getElementById("f-cla").style.opacity = cl(peso("clara")); document.getElementById("f-ver").style.opacity = cl(peso("verde"));
+  const clara = e.tema === "clara", verde = e.tema === "verde";
+  document.getElementById("esc").innerHTML = escena(t);
+  document.getElementById("logo").style.color = clara ? T : "#fff";
+  document.getElementById("chipborde").setAttribute("stroke", verde ? "#fff" : V);
+  const color = e.mundo === 1 ? (clara ? AZ : AZC) : e.mundo === 2 ? (clara ? V : M) : clara ? V : verde ? "#fff" : M;
+  const tag = document.getElementById("tag"); tag.textContent = e.tag; tag.style.color = color;
+  const ini = desde(e), cab = document.getElementById("cab"), sig = ESC[i + 1];
+  cab.style.opacity = sig ? 1 - ease(tramo(t, desde(sig) - 0.45, desde(sig) - 0.1)) : 1;
+  const kick = document.getElementById("kick"); kick.textContent = e.kick; kick.style.color = verde ? "#d6f5e8" : color; kick.style.opacity = out(tramo(t, ini + .05, ini + .45));
+  const tit = document.getElementById("tit"); tit.className = "tit" + (e.h1 ? " h1" : ""); tit.style.color = clara ? T : "#fff";
+  let menta = false, j = 0;
+  tit.innerHTML = e.tit.split(" ").map((w) => { if (w === "|") { menta = true; return ""; } const a = out(tramo(t, ini + 0.15 + j * 0.08, ini + 0.45 + j * 0.08)); j++;
+    return `<span style="opacity:${a};transform:translateY(${(1 - a) * 30}px);${menta ? `color:${M}` : ""}">${w}</span>`; }).join("");
+  document.getElementById("sub").innerHTML = subtitulos(t, e.tema);
+  document.getElementById("turb").setAttribute("seed", String(Math.floor(t * 24) % 97));
+  document.getElementById("barra").style.width = (t / DUR * 100) + "%";
+  document.getElementById("barra").style.background = verde ? "#fff" : V;
+};
+window.render(0);
+</script>
+</body>
+</html>
