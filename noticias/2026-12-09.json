@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-09",
+  "noticias": [
+    {
+      "id": "2026-12-09-sic-indaga-contratos-de-mantenimiento-de-radares-de-el-dorado",
+      "seccion": "Colombia",
+      "titular": "La SIC indaga la contratación del mantenimiento de los radares que guían El Dorado",
+      "entradilla": "Un radar está fuera de servicio y el otro funciona con capacidad reducida, según un informe técnico citado por la entidad.",
+      "lead": "La Superintendencia de Industria y Comercio abrió una indagación por posibles irregularidades en la contratación del mantenimiento de los radares de El Tablazo y El Dorado, que guían el tráfico aéreo del aeropuerto de Bogotá, según La República y Semana.",
+      "cuerpo": [
+        "La decisión la tomó la Delegatura para la Protección de la Competencia, a cargo de Sergio Estarita Jiménez, tras recibir una denuncia, según Semana. La SIC busca establecer si en la contratación se restringió la libre competencia y si hubo actuaciones para favorecer intereses particulares.",
+        "Según un informe técnico citado por la SIC, el radar de vigilancia de El Tablazo está fuera de servicio y el de El Dorado opera con capacidad reducida. La entidad advirtió que eso puede limitar el número de aterrizajes y despegues por hora y aumentar la congestión y las demoras.",
+        "Es una indagación: la SIC no ha formulado cargos ni sancionado a nadie, y los medios no informaron cuál es la empresa contratista ni el valor de los contratos. Estos radares permiten a los controladores ver la posición de los aviones en el espacio aéreo que sirve a El Dorado."
+      ],
+      "mirada": "Un radar apagado no es solo un problema técnico: si el contrato para repararlo falló por favoritismos, lo pagan los pasajeros en cada demora.",
+      "titular_corto": "SIC revisa radares de El Dorado",
+      "por_que_importa": "de esos radares depende cuántos vuelos pueden aterrizar y despegar por hora en El Dorado, y con eso las demoras de miles de viajeros.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Es una indagación: la SIC no ha formulado cargos ni impuesto sanciones."
+      },
+      "publicado": "2026-12-09T11:40:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-09-sic-indaga-contratos-de-mantenimiento-de-radares-de-el-dorado.jpg",
+        "alt": "Vista aérea del aeropuerto El Dorado, en Bogotá",
+        "autor": "Edgar Jiménez",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/63488671@N00/48768138608/"
+      },
+      "fuentes": [
+        {
+          "nombre": "La República",
+          "url": "https://www.larepublica.co/empresas/sic-abre-investigacion-por-contratacion-del-mantenimiento-de-radares-de-el-tablazo-y-el-dorado-4543150"
+        },
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/economia/empresas/articulo/sic-investiga-presuntas-irregularidades-en-contratacion-para-mantenimiento-de-radares-de-el-tablazo-y-el-dorado/202622/"
+        }
+      ]
+    }
+  ]
+}
