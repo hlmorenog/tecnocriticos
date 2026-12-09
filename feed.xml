@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Google mete agentes de IA en Gmail y Docs, algunos con correo y cuenta propios</title>
+   <link>https://tecnocriticos.com/n/2026-12-09-google-lleva-agentes-de-gemini-con-correo-propio-a-workspace.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-09-google-lleva-agentes-de-gemini-con-correo-propio-a-workspace.html</guid>
+   <pubDate>Wed, 09 Dec 2026 12:23:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Los llamados minis son compañeros de trabajo virtuales con su propio correo, calendario y Drive, que la empresa les asigna como a un empleado nuevo. Por qué importa: en las empresas que trabajan con Gmail y Docs, la IA pasa de sugerir textos a hacer tareas completas en nombre de sus empleados.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-09-google-lleva-agentes-de-gemini-con-correo-propio-a-workspace.jpg" length="120467" type="image/jpeg"/>
+  </item>
+  <item>
    <title>La SIC indaga la contratación del mantenimiento de los radares que guían El Dorado</title>
    <link>https://tecnocriticos.com/n/2026-12-09-sic-indaga-contratos-de-mantenimiento-de-radares-de-el-dorado.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-09-sic-indaga-contratos-de-mantenimiento-de-radares-de-el-dorado.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Wed, 02 Dec 2026 19:22:11 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>Seguirá al frente hasta que llegue su reemplazo y deja una plataforma que buscó rentabilidad con cambios e inteligencia artificial que molestaron a muchos streamers. Por qué importa: el cambio de mando en Twitch puede redefinir cómo se reparten los ingresos y cómo se usa la IA con el contenido de los creadores.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-dan-clancy-deja-la-direccion-de-twitch.jpg" length="72031" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>EE. UU. dice que empresas de IA le revelaron hallazgos que afectan parte del cifrado</title>
-   <link>https://tecnocriticos.com/n/2026-12-02-ee-uu-dice-que-empresas-de-ia-revelaron-hallazgos-que-afectan-el-cifrado.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-ee-uu-dice-que-empresas-de-ia-revelaron-hallazgos-que-afectan-el-cifrado.html</guid>
-   <pubDate>Wed, 02 Dec 2026 16:09:25 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>La NSA pide acelerar el paso a la criptografía poscuántica, aunque las agencias aclaran que no hay una amenaza inmediata ni generalizada. Por qué importa: el cifrado protege desde pagos hasta mensajes, y el gobierno de EE. UU. ya pone a la IA junto a la computación cuántica como riesgo para él.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-ee-uu-dice-que-empresas-de-ia-revelaron-hallazgos-que-afectan-el-cifrado.jpg" length="153947" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

@@ -2,6 +2,40 @@
   "fecha": "2026-12-09",
   "noticias": [
     {
+      "id": "2026-12-09-google-lleva-agentes-de-gemini-con-correo-propio-a-workspace",
+      "seccion": "IA y tecnología",
+      "titular": "Google mete agentes de IA en Gmail y Docs, algunos con correo y cuenta propios",
+      "entradilla": "Los llamados minis son compañeros de trabajo virtuales con su propio correo, calendario y Drive, que la empresa les asigna como a un empleado nuevo.",
+      "lead": "Google anunció el 9 de diciembre que lleva su agente Gemini a Gmail, Docs, Sheets, Slides, Drive y Chat para que haga tareas de varios pasos, y presentó los minis, agentes especializados que pueden tener cuenta y correo propios.",
+      "cuerpo": [
+        "Según el blog oficial de Google Workspace, el usuario le da un objetivo al agente en lugar de instrucciones paso a paso, y este trabaja entre las aplicaciones: por ejemplo, convierte un mes de correos de proveedores en una hoja de presupuesto u organiza una reunión con personas externas. Antes de enviar algo fuera de la empresa, pide la aprobación del usuario.",
+        "Los minis de equipo tienen su propia cuenta verificada, una dirección de correo, Drive, calendario y un computador en la nube. Empiezan sin acceso a los datos privados de nadie y hay que darles permisos como a un empleado nuevo. Google dice que el contenido de Workspace no se usa para entrenar sus modelos sin permiso y que en las empresas los administradores deben activar la creación de minis.",
+        "Los minis llegan primero en versión preliminar, y las demás funciones se irán activando en las próximas semanas. Google también presentó una consola para que las áreas de TI vigilen el uso y el gasto. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, empresa que compite con Google en IA, en su trabajo editorial."
+      ],
+      "mirada": "Un agente con correo y cuenta propios ya no es una herramienta: es un empleado sin contrato. Falta saber quién responde por sus errores.",
+      "titular_corto": "Agentes de IA en Gmail",
+      "por_que_importa": "en las empresas que trabajan con Gmail y Docs, la IA pasa de sugerir textos a hacer tareas completas en nombre de sus empleados.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Antes de enviar algo fuera de la empresa, el agente pide la aprobación del usuario, según Google."
+      },
+      "publicado": "2026-12-09T12:23:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-09-google-lleva-agentes-de-gemini-con-correo-propio-a-workspace.jpg",
+        "alt": "Letrero de Google frente a una de sus oficinas en Mountain View, California (imagen ilustrativa)",
+        "autor": "Drew Tarvin",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/drewtarvin/22968426513/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Google Workspace, blog oficial",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-sic-indaga-contratos-de-mantenimiento-de-radares-de-el-dorado",
       "seccion": "Colombia",
       "titular": "La SIC indaga la contratación del mantenimiento de los radares que guían El Dorado",
