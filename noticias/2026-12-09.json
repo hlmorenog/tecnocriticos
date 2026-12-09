@@ -2,6 +2,32 @@
   "fecha": "2026-12-09",
   "noticias": [
     {
+      "id": "2026-12-09-tencent-invertira-448-millones-de-euros-en-ubisoft",
+      "seccion": "Videojuegos y series",
+      "titular": "Tencent invertirá 448 millones de euros más en Ubisoft para ayudarle a pagar su deuda",
+      "entradilla": "La empresa china quedará con casi el 30 % de Vantage Studios, la filial de Ubisoft, según el comunicado de la compañía francesa.",
+      "lead": "Ubisoft anunció el 9 de diciembre que firmó un acuerdo vinculante para recibir una inversión de 448 millones de euros de Tencent, que usará sobre todo para refinanciar su deuda, según el comunicado oficial de la empresa francesa.",
+      "cuerpo": [
+        "La inversión tiene tres partes: 175 millones de euros en acciones nuevas de Vantage Studios, una filial de Ubisoft, con una valoración de 3.800 millones de euros antes del aporte; 175 millones en bonos convertibles de esa filial, y 98 millones en bonos convertibles de Ubisoft. Tencent quedaría con el 29,56 % de Vantage, que podría subir al 32,53 % si convierte todos los bonos.",
+        "Según Ubisoft, el dinero busca reforzar su liquidez, atender los próximos vencimientos de deuda y apoyar el lanzamiento de sus juegos, con la meta de volver a generar caja libre desde el año fiscal 2027-28. La junta directiva lo aprobó el 8 de diciembre y el cierre depende de la revisión de los reguladores, prevista para los próximos meses.",
+        "Ubisoft mantiene el control de Vantage, y el acuerdo amplía de dos a cuatro años el plazo en que no puede dejar de tener la mayoría de esa filial. Tencent ya tenía un acuerdo de accionistas en Vantage desde noviembre de 2025. Además, por un compromiso de 2022 con la familia Guillemot, fundadora de Ubisoft, no podrá convertir sus bonos si eso lo lleva a tener más del 9,99 % de la compañía antes de septiembre de 2030."
+      ],
+      "mirada": "Ubisoft conserva el control en el papel, pero cada rescate le da a Tencent más peso en el futuro de la empresa.",
+      "titular_corto": "Tencent rescata a Ubisoft",
+      "por_que_importa": "de este dinero depende que Ubisoft pueda pagar su deuda y sacar los juegos que tiene en camino.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "Tencent quedaría con el 29,56 % de Vantage Studios, y hasta el 32,53 % si convierte sus bonos."
+      },
+      "publicado": "2026-12-09T15:55:00-05:00",
+      "fuentes": [
+        {
+          "nombre": "Ubisoft, comunicado oficial (PDF)",
+          "url": "https://staticctf.ubisoft.com/8aefmxkxpxwl/1YxqsD2lzGGP0kvbkOhAzN/d50e4d1b5347d4c5ad87302aa3204a34/PR_09_12_2026_EN_-_vF.pdf"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-google-lleva-agentes-de-gemini-con-correo-propio-a-workspace",
       "seccion": "IA y tecnología",
       "titular": "Google mete agentes de IA en Gmail y Docs, algunos con correo y cuenta propios",
