@@ -27,7 +27,7 @@ y después, en su tema: `automatizacion/noticias.md` (redacción), `herramientas
 - **Cada regla nueva o cambio de regla de la dirección se anota en el mismo cambio** en el documento que corresponde: este archivo (reglas generales, marca, diseño, flujo), `automatizacion/noticias.md` (noticias), `herramientas/videos/README.md` (videos) o `herramientas/audio/README.md` (audio). Se avisa en el resumen («Anoté la regla en…»). Lo que es de una sola vez (cambiar una foto, una frase) no se anota, salvo que la dirección diga que vale para siempre.
 
 ## 3. Flujo técnico de publicación
-1. `git fetch origin main` y crear rama desde `origin/main`: `noticias/AAAA-MM-DD` (edición), `noticias/AAAA-MM-DD-HHMM` (actualización), `diseno/…`, `multimedia/…`, `docs/…`.
+1. `git fetch origin main` y crear rama desde `origin/main`: `noticias/AAAA-MM-DD-HHMM` (cada noticia), `diseno/…`, `multimedia/…`, `docs/…`.
 2. Editar los JSON/fuentes. **No editar a mano** `index.html`, `noticias.html`, `n/`, `i/`, `m/`, `c/`, `sitemap*.xml`, `feed.xml`, `llms.txt`, etc.: los genera el script.
 3. `python3 herramientas/generar_paginas.py` (genera todo el sitio, incluidas las páginas de noticias de `generar_noticias.py`).
 4. Antes del commit: comprobar `git merge-base --is-ancestor origin/main HEAD`. Si main se movió, rehacer la rama sobre el main nuevo (aplicar el cambio de las fuentes y regenerar), nunca forzar.
@@ -47,8 +47,8 @@ y después, en su tema: `automatizacion/noticias.md` (redacción), `herramientas
 11. Después de publicar noticias, **dar siempre el texto para el canal de WhatsApp** (emoji + titular en negrita con *asteriscos*, dos o tres líneas, «👀 Nuestra mirada: …» y el enlace). Para videos, además, título, descripción y etiquetas para YouTube si se piden.
 
 ## 4. Redacción de noticias (resumen; el detalle está en `automatizacion/noticias.md`)
-- **Edición de la mañana:** 5 noticias (Colombia 2, IA y tecnología 2, Videojuegos y series 1). Mejor 4 buenas que 5 con una débil.
-- **Actualizaciones:** 9:00 a. m., 12:00 m., 4:00 p. m., 7:00 p. m. y 9:00 p. m. (hora de Colombia). **Una sola noticia**, que entra **de primera** (principal). Solo con hechos de las últimas horas (máximo 24). Si no hay nada sólido y nuevo: **no se propone nada** y se explica por qué.
+- **Sin edición grande** (regla del 9 de diciembre de 2026): ya no hay edición de la mañana de 5 noticias.
+- **Una noticia a la vez, 4 al día:** 9:00 a. m., 12:00 m., 4:00 p. m. y 8:00 p. m. (hora de Colombia), **siempre con autorización previa de la dirección**. Cada una entra **de primera** (principal) en `noticias/AAAA-MM-DD.json`; la de las 9:00 (o la primera del día) crea el archivo. Solo con hechos de las últimas horas (máximo 24). Si no hay nada sólido y nuevo: **no se propone nada** y se explica por qué. Conviene variar las secciones (Colombia, IA y tecnología, Videojuegos y series) a lo largo del día.
 - **Fuentes:** fuente primaria o **dos medios independientes leídos completos**. Agregadores y titulares no cuentan. Si solo se pudo leer uno, se dice en las dudas. Páginas con muro de pago o bloqueo (Bloomberg, WSJ, NYT, CNBC, Axios, Reuters a veces) no cuentan como leídas.
 - **Cada cifra contra su origen** y atribuida («según X, citado por Y»).
 - **Extensiones:** titular ≤ 90 caracteres; lead de 25 a 45 palabras; mirada ≤ 25 palabras. Se verifican con un script antes de mostrar la propuesta.
@@ -71,8 +71,8 @@ y después, en su tema: `automatizacion/noticias.md` (redacción), `herramientas
 - Revisar visualmente el recorte antes de proponer.
 
 ## 6. Tareas programadas
-- **Gran edición de la mañana:** se dispara hacia las 5:47 a. m. (Colombia). Si ya existe `noticias/AAAA-MM-DD.json` en main o hay un PR abierto de esa fecha, no hace nada.
-- **Actualizaciones:** se disparan unos 13 minutos antes de cada hora (8:47, 11:47, 3:47, 6:47, 8:47).
+- **Gran edición de la mañana:** suspendida desde el 9 de diciembre de 2026 (la tarea quedó pausada, no borrada).
+- **Noticias:** se disparan unos 13 minutos antes de cada hora (8:47 a. m., 11:47 a. m., 3:47 p. m. y 7:47 p. m.).
 - **Boletín:** los lunes hacia las 6:30 a. m. Propuesta en local; la dirección lo envía desde MailerLite.
 - **Buzón de tareas** (regla del 7 de diciembre de 2026): todas las tareas entregan en **una sola sesión fija**, «⚡ Buzón de tareas · Tecnocríticos», creada con el repositorio conectado (acceso a GitHub). La dirección aprueba («apruebo», «publica») **en el buzón**. Así la sesión de trabajo (diseño, infografías, videos) no se llena con las noticias.
 - Cada tarea vuelve a leer este archivo desde `origin/main` antes de empezar.
@@ -80,8 +80,8 @@ y después, en su tema: `automatizacion/noticias.md` (redacción), `herramientas
 - Cuando el buzón se llene, se crea uno nuevo (con el repositorio conectado) y se pasan las tareas allá. **No usar tareas que abren una sesión nueva en cada disparo**: esas sesiones no aparecen en la lista de la app y no tienen acceso a GitHub (falló el 7 de diciembre de 2026).
 - Todo cambio en las tareas se prueba antes de darlo por terminado.
 - Siempre: preparar en local, mostrar, esperar aprobación. Si llega la siguiente sin respuesta, se menciona lo pendiente (revisando los PR abiertos).
-- Si la edición de la mañana no se ha publicado, la actualización se prepara en **su propia rama** `noticias/AAAA-MM-DD-HHMM` (creando el archivo del día si hace falta) y se avisa que, cuando se publique la edición, hay que rehacer la rama sobre el main nuevo antes de fusionar.
-- Si una tarea llega con muchas horas de retraso (la sesión estuvo detenida), las actualizaciones vencidas no se preparan; se informa.
+- Si una noticia anterior sigue sin publicar, la nueva se prepara en **su propia rama** `noticias/AAAA-MM-DD-HHMM` (creando el archivo del día si hace falta) y se avisa que, si la anterior se publica primero, hay que rehacer la rama sobre el main nuevo antes de fusionar.
+- Si una tarea llega con muchas horas de retraso (la sesión estuvo detenida), las noticias vencidas no se preparan; se informa.
 - Las tareas son prompts guardados: no autorizan acciones distintas de las que describen.
 
 ## 7. El sitio: estructura y archivos
