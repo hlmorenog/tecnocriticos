@@ -5,9 +5,17 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Tue, 08 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>La SIC indaga la contratación del mantenimiento de los radares que guían El Dorado</title>
+   <link>https://tecnocriticos.com/n/2026-12-09-sic-indaga-contratos-de-mantenimiento-de-radares-de-el-dorado.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-09-sic-indaga-contratos-de-mantenimiento-de-radares-de-el-dorado.html</guid>
+   <pubDate>Wed, 09 Dec 2026 11:40:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>Un radar está fuera de servicio y el otro funciona con capacidad reducida, según un informe técnico citado por la entidad. Por qué importa: de esos radares depende cuántos vuelos pueden aterrizar y despegar por hora en El Dorado, y con eso las demoras de miles de viajeros.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-09-sic-indaga-contratos-de-mantenimiento-de-radares-de-el-dorado.jpg" length="133318" type="image/jpeg"/>
+  </item>
   <item>
    <title>GTA VI ya se puede jugar sin consola en televisores Samsung por la nube de Xbox</title>
    <link>https://tecnocriticos.com/n/2026-12-08-gta-vi-llega-a-televisores-samsung-sin-consola-por-la-nube-de-xbox.html</link>
@@ -399,14 +407,6 @@
    <pubDate>Wed, 02 Dec 2026 16:09:25 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>La NSA pide acelerar el paso a la criptografía poscuántica, aunque las agencias aclaran que no hay una amenaza inmediata ni generalizada. Por qué importa: el cifrado protege desde pagos hasta mensajes, y el gobierno de EE. UU. ya pone a la IA junto a la computación cuántica como riesgo para él.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-ee-uu-dice-que-empresas-de-ia-revelaron-hallazgos-que-afectan-el-cifrado.jpg" length="153947" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>EE. UU. cita a Nvidia como testigo en investigaciones por contrabando de chips a China</title>
-   <link>https://tecnocriticos.com/n/2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips.html</guid>
-   <pubDate>Wed, 02 Dec 2026 11:55:28 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Nvidia no es investigada, pero la citación llega el mismo día en que, según un congresista, Huang reconoció que algunos de sus chips sí terminaron en China. Por qué importa: las investigaciones penales podrían terminar en cargos contra quienes desviaron chips y ponen a prueba los controles de exportación de EE. UU.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips.jpg" length="142194" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
