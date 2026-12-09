@@ -2,6 +2,42 @@
   "fecha": "2026-12-08",
   "noticias": [
     {
+      "id": "2026-12-08-gta-vi-llega-a-televisores-samsung-sin-consola-por-la-nube-de-xbox",
+      "seccion": "Videojuegos y series",
+      "titular": "GTA VI ya se puede jugar sin consola en televisores Samsung por la nube de Xbox",
+      "entradilla": "Microsoft lleva a la nube el que llama el juego más vendido en un lanzamiento en la historia de Xbox, en plena escasez de consolas.",
+      "lead": "Microsoft anunció el 8 de diciembre que Grand Theft Auto VI ya se puede jugar sin consola en televisores Samsung con la app de Xbox, por medio de Xbox Cloud Gaming, con solo un control y una buena conexión.",
+      "cuerpo": [
+        "Según Xbox Wire, el blog oficial de la marca, quienes ya compraron el juego en Xbox no tienen que pagarlo de nuevo. Pueden jugar con el tiempo de nube incluido en Game Pass, comprar tiempo de nube por separado o usar la versión gratuita con anuncios. La app está en algunos televisores Samsung de 2021 en adelante, y Microsoft recomienda una conexión de al menos 20 Mbps.",
+        "Microsoft describe a GTA VI como el juego más vendido en un lanzamiento en la historia de Xbox. También anunció que desde hoy GTA V, Red Dead Redemption 2 y otros juegos de Rockstar se pueden jugar en la nube. La empresa aclara que la disponibilidad, las formas de pago y los televisores compatibles varían según el país.",
+        "El anuncio llega mientras escasean las consolas nuevas en Estados Unidos tras el lanzamiento del juego: la tienda oficial de PlayStation habilitó reservas de PS5 reacondicionadas porque las nuevas aparecen agotadas, según Semana."
+      ],
+      "mirada": "La consola deja de ser requisito para GTA VI, pero no la conexión: sin internet rápido y estable, la nube no es alternativa.",
+      "titular_corto": "GTA VI sin consola",
+      "por_que_importa": "jugar sin comprar consola reduce la barrera de entrada, pero traslada la exigencia a la calidad del internet de cada hogar.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "La disponibilidad varía por país: Microsoft no detalla en qué mercados funciona."
+      },
+      "publicado": "2026-12-08T20:22:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-08-gta-vi-llega-a-televisores-samsung-sin-consola-por-la-nube-de-xbox.jpg",
+        "alt": "Control inalámbrico Xbox Elite Series 2 sobre su base de carga",
+        "autor": "Helmuhd Moreno",
+        "fuente": "Tecnocríticos"
+      },
+      "fuentes": [
+        {
+          "nombre": "Xbox Wire, anuncio oficial",
+          "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+        },
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/tecnologia/articulo/sony-toma-una-inesperada-decision-con-la-playstation-5-ante-la-falta-de-consolas-nuevas-en-estados-unidos/202633/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-reddit-restringe-a-adolescentes-en-todo-el-mundo-con-prediccion-de-edad",
       "seccion": "IA y tecnología",
       "titular": "Reddit limitará en todo el mundo las cuentas que su modelo crea de adolescentes",

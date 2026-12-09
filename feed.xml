@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>GTA VI ya se puede jugar sin consola en televisores Samsung por la nube de Xbox</title>
+   <link>https://tecnocriticos.com/n/2026-12-08-gta-vi-llega-a-televisores-samsung-sin-consola-por-la-nube-de-xbox.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-08-gta-vi-llega-a-televisores-samsung-sin-consola-por-la-nube-de-xbox.html</guid>
+   <pubDate>Tue, 08 Dec 2026 20:22:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>Microsoft lleva a la nube el que llama el juego más vendido en un lanzamiento en la historia de Xbox, en plena escasez de consolas. Por qué importa: jugar sin comprar consola reduce la barrera de entrada, pero traslada la exigencia a la calidad del internet de cada hogar.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-08-gta-vi-llega-a-televisores-samsung-sin-consola-por-la-nube-de-xbox.jpg" length="47389" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Reddit limitará en todo el mundo las cuentas que su modelo crea de adolescentes</title>
    <link>https://tecnocriticos.com/n/2026-12-08-reddit-restringe-a-adolescentes-en-todo-el-mundo-con-prediccion-de-edad.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-08-reddit-restringe-a-adolescentes-en-todo-el-mundo-con-prediccion-de-edad.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Wed, 02 Dec 2026 11:55:28 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Nvidia no es investigada, pero la citación llega el mismo día en que, según un congresista, Huang reconoció que algunos de sus chips sí terminaron en China. Por qué importa: las investigaciones penales podrían terminar en cargos contra quienes desviaron chips y ponen a prueba los controles de exportación de EE. UU.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-justicia-de-ee-uu-cita-a-nvidia-como-testigo-por-contrabando-de-chips.jpg" length="142194" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Tencent, Alibaba y ByteDance mueven parte de su presupuesto de Nvidia a chips chinos</title>
-   <link>https://tecnocriticos.com/n/2026-12-02-tencent-alibaba-y-bytedance-mueven-presupuesto-de-nvidia-a-chips-chinos.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-02-tencent-alibaba-y-bytedance-mueven-presupuesto-de-nvidia-a-chips-chinos.html</guid>
-   <pubDate>Wed, 02 Dec 2026 11:55:28 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Las nuevas restricciones de EE. UU. empujan a las grandes tecnológicas chinas hacia Huawei y sus propios chips, aunque estos todavía no alcanzan a Nvidia. Por qué importa: las restricciones de EE. UU. pueden terminar fortaleciendo a los fabricantes chinos de chips que buscaban frenar.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-02-tencent-alibaba-y-bytedance-mueven-presupuesto-de-nvidia-a-chips-chinos.jpg" length="165735" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
