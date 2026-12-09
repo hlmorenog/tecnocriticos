@@ -2,12 +2,14 @@
 
 > **Idioma con la dirección:** todos los mensajes, propuestas y resúmenes se escriben siempre en español (regla del 26 de noviembre de 2026).
 
-Estas son las instrucciones que sigue la tarea programada que prepara las noticias cada mañana.
+> **Desde el 9 de diciembre de 2026 no hay edición grande de la mañana** (regla de la dirección). Se publica **una noticia a la vez, 4 al día: 9:00 a. m., 12:00 m., 4:00 p. m. y 8:00 p. m.** (hora de Colombia), siempre con autorización previa de la dirección. Donde este documento habla de «la edición» o de «las 5 noticias», se aplica a cada noticia suelta.
+
+Estas son las instrucciones que siguen las tareas programadas que preparan las noticias.
 Si quieres cambiar el tono, los temas o la cantidad de noticias, edita este archivo: la tarea lo lee en cada ejecución.
 
 ## Objetivo
 
-Preparar la edición del día, con **5 noticias** en español, y dejarla como **pull request para que el director la revise**.
+Preparar **una noticia** en español para la hora que sigue (9:00, 12:00, 4:00 u 8:00) y dejarla lista para que el director la autorice.
 Nunca se publica directo en `main`.
 
 ## Secciones (usa exactamente estos nombres en el campo `seccion`)
@@ -18,7 +20,7 @@ Nunca se publica directo en `main`.
 | `IA y tecnología` | Inteligencia artificial, grandes tecnológicas, hardware, regulación internacional | 2 |
 | `Videojuegos y series` | Lanzamientos, industria del videojuego, plataformas de streaming, series y cine | 1 |
 
-Si un día no hay noticias sólidas para una sección, pasa el cupo a otra. Es mejor publicar 4 noticias buenas que 5 con una débil.
+Desde el 9 de diciembre de 2026 los cupos no son fijos: en cada hora se elige la noticia más relevante, procurando variar las secciones a lo largo del día. Es mejor no publicar que publicar una noticia débil.
 
 ## Cómo elegir y verificar
 
@@ -39,7 +41,7 @@ Si un día no hay noticias sólidas para una sección, pasa el cupo a otra. Es m
 
 Tecnocríticos es un medio serio. Estas reglas están por encima de cualquier cupo o prisa:
 
-1. **Actualizaciones solo con hechos de las últimas horas.** Una actualización (9:00, 12:00, 4:00, 7:00 o 9:00) debe contar algo ocurrido o publicado desde la actualización anterior, o como máximo en las últimas 24 horas. Si no hay nada sólido y nuevo, **no se propone ninguna noticia**: se informa a la dirección que no hubo y se termina. No se rellena con temas pendientes de días anteriores.
+1. **Actualizaciones solo con hechos de las últimas horas.** Cada noticia (9:00, 12:00, 4:00 u 8:00) debe contar algo ocurrido o publicado desde la actualización anterior, o como máximo en las últimas 24 horas. Si no hay nada sólido y nuevo, **no se propone ninguna noticia**: se informa a la dirección que no hubo y se termina. No se rellena con temas pendientes de días anteriores.
 2. **Fuentes leídas completas.** Cada noticia se apoya en la fuente primaria (comunicado oficial, documento, estudio, anuncio de la empresa) o en **dos medios independientes leídos completos**. Un resumen, un agregador o un titular no cuentan como fuente leída. Si solo se pudo leer un medio, se dice en las dudas a verificar.
 3. **Cada cifra, contra su origen.** Antes de mostrar la propuesta, se verifica cada número en la fuente original o se atribuye con precisión a quien lo reporta («según Bain, citado por CNBC»). No se presenta una cifra fuera de su contexto (por ejemplo, un dato global o de otro periodo como si fuera del día). Si no se puede confirmar, se quita.
 4. **Las normas del manual se cumplen antes de mostrar la propuesta:** titular de hasta 90 caracteres, lead de 25 a 45 palabras, mirada crítica de máximo 25 palabras.
@@ -104,7 +106,7 @@ Crea **un archivo por día**: `noticias/AAAA-MM-DD.json` (fecha de Colombia, UTC
 - `encuadre` es opcional: ponlo en `"completa"` solo para fotos de producto o verticales que no deben recortarse; si no, omítelo.
 - Ordena las noticias de la más a la menos importante: la primera aparece destacada en la portada.
 - **Noticia principal**: debe ser reciente para el lector (preferiblemente de las últimas 24 horas).
-- **Actualizaciones del día** (9:00, 12:00, 4:00, 7:00 y 9:00): cada actualización entra como **noticia principal**, es decir, en el primer lugar del archivo del día; las demás bajan un puesto. Por eso su foto debe cumplir la regla de la foto principal. Solo se proponen con hechos de las últimas horas (ver «Rigor»); si no los hay, no hay actualización.
+- **Noticias del día** (9:00, 12:00, 4:00 y 8:00): cada una entra como **noticia principal**, es decir, en el primer lugar del archivo del día (la primera del día lo crea); las demás bajan un puesto. Por eso su foto debe cumplir la regla de la foto principal. Solo se proponen con hechos de las últimas horas (ver «Rigor»); si no los hay, no hay actualización.
 - **Foto de la principal**: debe ser horizontal y llenar el formato 16:9. Las fotos verticales o con `"encuadre": "completa"` solo van en noticias secundarias.
 - Valida el JSON antes de guardarlo (por ejemplo con `python3 -m json.tool`).
 - Después, regenera el sitio: `python3 herramientas/generar_paginas.py`. Crea la página completa de cada noticia (`n/<id>.html`, que es la que leen Google, los buscadores con IA y las redes sociales), actualiza la portada y el listado, y rehace `sitemap.xml`, `sitemap-noticias.xml`, `feed.xml`, `robots.txt` y `llms.txt`. **Sin este paso, las noticias del día no existen para los buscadores** y se comparten sin foto ni titular.
@@ -126,14 +128,14 @@ Cada noticia lleva una foto **con licencia libre** y su crédito. La web muestra
 
 ## Entrega para revisión
 
-1. Crea la rama `noticias/AAAA-MM-DD` a partir de `main` actualizado.
-2. Haz commit del archivo de noticias, de sus fotos (`img/noticias/`) y de todo lo que regeneró `generar_paginas.py` (`n/`, `index.html`, `noticias.html`, `sitemap.xml`, `sitemap-noticias.xml`, `feed.xml`, `llms.txt` y demás), con el mensaje `Noticias del AAAA-MM-DD`. Revisa con `git status` que no haya cambios ajenos a la edición.
-3. Sube la rama (`git push -u origin noticias/AAAA-MM-DD`) y abre un **pull request hacia `main`** con la API REST de GitHub (GraphQL y `gh pr create` no están disponibles en estas sesiones):
-   `gh api repos/hlmorenog/tecnocriticos/pulls -f title='…' -f head='noticias/AAAA-MM-DD' -f base='main' -f body='…'`
+1. Crea la rama `noticias/AAAA-MM-DD-HHMM` a partir de `main` actualizado.
+2. Haz commit del archivo de noticias, de sus fotos (`img/noticias/`) y de todo lo que regeneró `generar_paginas.py` (`n/`, `index.html`, `noticias.html`, `sitemap.xml`, `sitemap-noticias.xml`, `feed.xml`, `llms.txt` y demás), con el mensaje `Noticia de las HH:MM del AAAA-MM-DD: <titular corto>`. Revisa con `git status` que no haya cambios ajenos a la noticia.
+3. Sube la rama (`git push -u origin noticias/AAAA-MM-DD-HHMM`) y abre un **pull request hacia `main`** con la API REST de GitHub (GraphQL y `gh pr create` no están disponibles en estas sesiones):
+   `gh api repos/hlmorenog/tecnocriticos/pulls -f title='…' -f head='noticias/AAAA-MM-DD-HHMM' -f base='main' -f body='…'`
    El pull request lleva:
-   - Título: `Noticias del <día> de <mes>`
+   - Título: `Noticia de las HH:MM del <día> de <mes>: <titular corto>`
    - Cuerpo: la lista de titulares con su sección y enlace a la fuente, el crédito de cada foto, y cualquier duda o dato que el director deba verificar.
-4. Si el archivo del día ya existe en `main` o ya hay un pull request abierto para esa fecha (`gh api "repos/hlmorenog/tecnocriticos/pulls?state=open"`), no crees otro.
+4. Si ya hay un pull request abierto para la misma hora (`gh api "repos/hlmorenog/tecnocriticos/pulls?state=open"`), no crees otro. Si el archivo del día ya existe en `main`, la noticia nueva se agrega de primera en ese archivo.
 5. Si una página de un medio de la lista no abre, prueba con otra noticia u otro medio de la lista. Si ninguna abre, no publiques nada e informa el bloqueo.
 
 El director revisa el pull request y pulsa **Merge** para publicar. Si quiere cambios, los pide en un comentario del pull request.
