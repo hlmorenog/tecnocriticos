@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-08-gta-vi-llega-a-televisores-samsung-sin-consola-por-la-nube-de-xbox.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-08T20:22:00-05:00</news:publication_date><news:title>GTA VI ya se puede jugar sin consola en televisores Samsung por la nube de Xbox</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-08-reddit-restringe-a-adolescentes-en-todo-el-mundo-con-prediccion-de-edad.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-08T15:50:00-05:00</news:publication_date><news:title>Reddit limitará en todo el mundo las cuentas que su modelo crea de adolescentes</news:title>
@@ -67,25 +71,5 @@
   <url><loc>https://tecnocriticos.com/n/2026-12-07-youtube-supera-a-la-tv-abierta-en-los-cinco-grandes-mercados-de-europa.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-07T10:36:00-05:00</news:publication_date><news:title>YouTube ya llega a más gente que la TV abierta en los cinco grandes mercados de Europa</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-06-el-fiscal-general-de-ee-uu-dice-que-no-ha-concluido-que-nvidia-violara-la-ley.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-06T22:54:00-05:00</news:publication_date><news:title>El fiscal general de EE. UU. dice que no ha concluido que Nvidia violara la ley</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-06-celulares-y-computadores-baratos-pagarian-iva-con-la-ley-de-rescate.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-06T12:06:00-05:00</news:publication_date><news:title>Los celulares y computadores más baratos pagarían IVA del 19 % con la Ley de Rescate</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-06-meta-dice-que-borro-1-5-millones-de-cuentas-de-menores-en-australia.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-06T12:06:00-05:00</news:publication_date><news:title>Meta dice que borró 1,5 millones de cuentas de menores de 16 años en Australia</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-06-los-ingresos-de-openai-se-estancaron-cerca-de-50-000-millones.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-06T12:06:00-05:00</news:publication_date><news:title>Los ingresos de OpenAI se estancaron cerca de 50.000 millones de dólares, según el WSJ</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-06-el-concierto-de-drake-en-fortnite-reunio-a-mas-de-19-millones-de-jugadores.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-06T12:06:00-05:00</news:publication_date><news:title>El concierto de Drake en Fortnite reunió a más de 19 millones de jugadores, un récord</news:title>
   </news:news></url>
 </urlset>
