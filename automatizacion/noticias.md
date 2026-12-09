@@ -14,13 +14,13 @@ Nunca se publica directo en `main`.
 
 ## Secciones (usa exactamente estos nombres en el campo `seccion`)
 
-| Sección | Qué cubre | Cupo diario |
+| Sección | Qué cubre | Hora |
 |---|---|---|
-| `Colombia` | Tecnología en Colombia: MinTIC, startups, conectividad, regulación, ciberseguridad, empresas y gobierno digital | 2 |
-| `IA y tecnología` | Inteligencia artificial, grandes tecnológicas, hardware, regulación internacional | 2 |
-| `Videojuegos y series` | Lanzamientos, industria del videojuego, plataformas de streaming, series y cine | 1 |
+| `Colombia` | Tecnología en Colombia: MinTIC, startups, conectividad, regulación, ciberseguridad, empresas y gobierno digital | 9:00 a. m. |
+| `IA y tecnología` | Inteligencia artificial, grandes tecnológicas, hardware, regulación internacional | 12:00 m. |
+| `Videojuegos y series` | Lanzamientos, industria del videojuego, plataformas de streaming, series y cine | 4:00 p. m. |
 
-Desde el 9 de diciembre de 2026 los cupos no son fijos: en cada hora se elige la noticia más relevante, procurando variar las secciones a lo largo del día. Es mejor no publicar que publicar una noticia débil.
+Regla de la dirección del 9 de diciembre de 2026: **una sección por hora**. A las 9:00 a. m., Colombia; a las 12:00 m., IA y tecnología; a las 4:00 p. m., Videojuegos y series; a las 8:00 p. m., **libre**: lo más fuerte del día en cualquier sección (a igualdad, Colombia). Si a una hora no hay nada sólido de su sección, se puede proponer una de otra sección, diciéndolo en la propuesta, o no proponer nada. Es mejor no publicar que publicar una noticia débil.
 
 ## Cómo elegir y verificar
 
