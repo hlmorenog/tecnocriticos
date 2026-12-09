@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Google mete agentes de IA en Gmail y Docs, algunos con correo y cuenta propios](https://tecnocriticos.com/n/2026-12-09-google-lleva-agentes-de-gemini-con-correo-propio-a-workspace.html): Los llamados minis son compañeros de trabajo virtuales con su propio correo, calendario y Drive, que la empresa les asigna como a un empleado nuevo.
 - [La SIC indaga la contratación del mantenimiento de los radares que guían El Dorado](https://tecnocriticos.com/n/2026-12-09-sic-indaga-contratos-de-mantenimiento-de-radares-de-el-dorado.html): Un radar está fuera de servicio y el otro funciona con capacidad reducida, según un informe técnico citado por la entidad.
 - [GTA VI ya se puede jugar sin consola en televisores Samsung por la nube de Xbox](https://tecnocriticos.com/n/2026-12-08-gta-vi-llega-a-televisores-samsung-sin-consola-por-la-nube-de-xbox.html): Microsoft lleva a la nube el que llama el juego más vendido en un lanzamiento en la historia de Xbox, en plena escasez de consolas.
 - [Reddit limitará en todo el mundo las cuentas que su modelo crea de adolescentes](https://tecnocriticos.com/n/2026-12-08-reddit-restringe-a-adolescentes-en-todo-el-mundo-con-prediccion-de-edad.html): La red social usará un modelo que estima la edad de cada cuenta y restringirá el chat, los perfiles públicos y el contenido para adultos a quienes crea menores de 18.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [El FBI alerta que atacantes usan agentes de IA para automatizar intrusiones](https://tecnocriticos.com/n/2026-12-07-fbi-alerta-que-atacantes-usan-agentes-de-ia-para-automatizar-intrusiones.html): El aviso describe ataques en los que sistemas de IA hacen casi solos el reconocimiento, el robo de credenciales y la extracción de datos.
 - [El 5G llega a 10,7 millones de accesos en Colombia y crece 77,9 % en un año](https://tecnocriticos.com/n/2026-12-07-el-5g-llega-a-10-7-millones-de-accesos-en-colombia.html): Ya es el 21,6 % de las conexiones de internet móvil del país, según las cifras de la CRC a junio de 2026.
 - [YouTube ya llega a más gente que la TV abierta en los cinco grandes mercados de Europa](https://tecnocriticos.com/n/2026-12-07-youtube-supera-a-la-tv-abierta-en-los-cinco-grandes-mercados-de-europa.html): Un estudio de Ampere Analysis muestra que el 75 % usa YouTube cada mes, frente al 72 % que ve canales de televisión abierta.
-- [El fiscal general de EE. UU. dice que no ha concluido que Nvidia violara la ley](https://tecnocriticos.com/n/2026-12-06-el-fiscal-general-de-ee-uu-dice-que-no-ha-concluido-que-nvidia-violara-la-ley.html): Todd Blanche afirmó que no sabe si Alice Huang es espía, mientras el senador Mark Warner dijo que el FBI tiene investigaciones en curso sobre ella.
 
 ## Datos
 
