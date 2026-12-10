@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-10",
+  "noticias": [
+    {
+      "id": "2026-12-10-sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas",
+      "seccion": "Colombia",
+      "titular": "La SIC ordena una inspección a Tigo por las alzas en sus planes y las trabas para cancelar",
+      "entradilla": "La entidad revisará también si el operador cumple las condiciones con las que aprobó su integración con Movistar.",
+      "lead": "La Superintendencia de Industria y Comercio ordenó el 9 de diciembre una visita de inspección a Tigo para verificar las alzas en sus planes móviles, las trabas para cancelar y el cumplimiento de las condiciones de su integración con Movistar.",
+      "cuerpo": [
+        "Según La República y El Colombiano, la decisión la tomaron los superintendentes delegados de Protección del Consumidor, Rocío Bonilla Ramírez, y de Protección de la Competencia, Sergio Estarita Jiménez. Tigo deberá entregar los soportes de los aumentos denunciados, y la SIC quiere saber cuánto subieron las tarifas, a cuántos usuarios, qué cambió en los planes y cómo se les avisó.",
+        "La Delegatura de Protección del Consumidor contrastará esas explicaciones con las facturas, los registros de notificación y el trámite de las cancelaciones. La de Competencia revisará si las decisiones comerciales cumplen la Resolución 94169 de 2025, con la que la SIC aprobó la integración con condiciones obligatorias.",
+        "Es una inspección: no es una sanción ni da por probado un incumplimiento, según La República. Si las pruebas lo ameritan, cada delegatura podrá abrir una actuación sancionatoria, con derecho a defensa. La medida llega después de que el vicepresidente del Senado, Alejandro Ocampo, pidiera revisar las alzas, que usuarios cifran entre 20 % y 50 %."
+      ],
+      "mirada": "Dos días después del pedido del Senado, la SIC se movió. La prueba real será si las condiciones de la fusión protegen la factura.",
+      "titular_corto": "SIC inspecciona a Tigo",
+      "por_que_importa": "de lo que encuentre la SIC depende si los usuarios de Tigo y la antigua Movistar pueden frenar alzas no avisadas y cancelar sin trabas.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "La inspección no es una sanción: si hay pruebas, la SIC podría abrir una actuación sancionatoria."
+      },
+      "publicado": "2026-12-10T09:20:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-10-sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas.jpg",
+        "alt": "Antenas de telefonía móvil en una torre (imagen ilustrativa)",
+        "autor": "Yumikember",
+        "licencia": "CC BY-SA 4.0",
+        "fuente": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Antennes_5G_o2_Munich.jpg"
+      },
+      "fuentes": [
+        {
+          "nombre": "La República",
+          "url": "https://www.larepublica.co/empresas/sic-ordeno-inspeccion-a-tigo-para-verificar-alzas-en-tarifas-y-trabas-en-cancelaciones-4543411"
+        },
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/negocios/sic-inspecciona-tigo-por-aumentos-planes-telefonia-LF44639507"
+        }
+      ]
+    }
+  ]
+}

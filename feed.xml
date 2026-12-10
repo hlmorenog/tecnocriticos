@@ -5,9 +5,17 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>La SIC ordena una inspección a Tigo por las alzas en sus planes y las trabas para cancelar</title>
+   <link>https://tecnocriticos.com/n/2026-12-10-sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-10-sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas.html</guid>
+   <pubDate>Thu, 10 Dec 2026 09:20:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>La entidad revisará también si el operador cumple las condiciones con las que aprobó su integración con Movistar. Por qué importa: de lo que encuentre la SIC depende si los usuarios de Tigo y la antigua Movistar pueden frenar alzas no avisadas y cancelar sin trabas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-10-sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas.jpg" length="70971" type="image/jpeg"/>
+  </item>
   <item>
    <title>Nvidia admite en su informe trimestral que la SEC, Justicia y Comercio la investigan</title>
    <link>https://tecnocriticos.com/n/2026-12-09-nvidia-revela-investigaciones-de-la-sec-justicia-y-comercio-en-su-informe-trimestral.html</link>
@@ -399,14 +407,6 @@
    <pubDate>Thu, 03 Dec 2026 14:44:22 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>El nuevo modelo responde en menos de medio segundo y llega con una función que permite replicar voces, justo antes del lanzamiento de las gafas de Google. Por qué importa: la traducción simultánea y los asistentes de voz rápidos pueden cambiar cómo hablamos con personas de otros idiomas y con las máquinas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-03-google-lanza-gemini-4-live-y-un-traductor-en-vivo-mas-rapido.jpg" length="104265" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Xbox acaba con los logros duplicados y abre pruebas de juegos a 10.000 jugadores</title>
-   <link>https://tecnocriticos.com/n/2026-12-03-xbox-acaba-con-los-logros-duplicados-y-abre-pruebas-a-10000-jugadores.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-03-xbox-acaba-con-los-logros-duplicados-y-abre-pruebas-a-10000-jugadores.html</guid>
-   <pubDate>Thu, 03 Dec 2026 14:44:22 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>Los cambios apuntan a los desarrolladores pequeños y a frenar los juegos que se publican varias veces solo para regalar puntos. Por qué importa: facilitar la llegada de estudios pequeños puede ampliar el catálogo de Xbox en un momento en que busca más juegos para su plataforma.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-03-xbox-acaba-con-los-logros-duplicados-y-abre-pruebas-a-10000-jugadores.jpg" length="59138" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
