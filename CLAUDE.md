@@ -95,7 +95,7 @@ y después, en su tema: `automatizacion/noticias.md` (redacción), `herramientas
   - Columnas: `COLUMNAS` en `generar_paginas.py` (la primera es la actual, en `columna.html`; las anteriores en `c/<slug>.html`) y el cuerpo en `herramientas/columnas/<slug>.html`.
   - La Mesa (pregunta de la semana, votos Sí/No/Tal vez): `MESA` en `generar_paginas.py`; el contador vive en Cloudflare (`herramientas/mesa-worker/`, se despliega con `desplegar.py`).
   - **Mesas anteriores** (regla del 7 de diciembre de 2026): al cambiar de semana, el resultado final de la mesa que cerró se congela en `MESAS_ANTERIORES` (votos leídos del contador) y se muestra debajo de la mesa activa. Quedan **las últimas 5**. El debate nuevo se agrega también en `DEBATES` del worker y se despliega antes de fusionar.
-  - Hype-ómetro: `hype/hype.json` (`revisado`, `criterios`, `temas`).
+  - Hype-ómetro: `hype/hype.json` (`revisado`, `criterios`, `temas`). **Escala de 0 a 10** por criterio (se admite medio punto) y **nota de realidad = promedio de los 5**; la promesa vale 10 y entre más baja la nota, más hype (regla del 10 de diciembre de 2026). Si no hay datos públicos o fechas prometidas, el criterio vale 5.
   - Manifiesto y menú: `MANIFIESTO` y `cabecera()` en `generar_paginas.py`.
   - Boletín (MailerLite): `boletin/AAAA-MM-DD.json` + `herramientas/generar_boletin.py`.
   - Archivo/buscador: `archivo.html` + `archivo.json`.
@@ -130,7 +130,7 @@ y después, en su tema: `automatizacion/noticias.md` (redacción), `herramientas
 
 ## 10. Videos
 - Estilo: `herramientas/videos/README.md`. Audio: `herramientas/audio/README.md`. Plantillas: `herramientas/videos/cine/` (`ejemplo-plegables.html`, `audifonos.html`), render con `cuadros.js`.
-- Formato vertical 1080×1920, 30 cps, **idealmente 1 minuto, máximo 1:30**. Escenas oscuras, claras y cierre verde con la mirada; subtítulos palabra por palabra; **logo nuevo**; barra de progreso verde.
+- Formato vertical 1080×1920, 30 cps, **idealmente 1 minuto, máximo 1:30**. Excepción (9 de diciembre de 2026): el **Hype-ómetro en video** es **16:9, unos 2:30 y un solo tema**, con el director a cámara sobre el estudio 3D (detalle en `herramientas/videos/README.md`). Escenas oscuras, claras y cierre verde con la mirada; subtítulos palabra por palabra; **logo nuevo**; barra de progreso verde.
 - **Voces:** la dirección y su esposa. Guion en bloques numerados con las cifras en números; se entrega **con la configuración del Hollyland**:
   - Hollyland Lark A1, **Mic 2**, a un palmo debajo de la barbilla; app: cancelación de ruido y reverberación **apagadas**, **mono**, ecualización neutra (primera opción), volumen **4 de 6**.
   - iPhone, Notas de voz: «Mejorar grabación» desactivado, sin «Aislamiento de voz».

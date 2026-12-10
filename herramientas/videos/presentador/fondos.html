@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Fondos para el video con presentador · Hype-ómetro</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Propuestas de fondo para los videos del Hype-ómetro con la dirección en cámara (1080×1920).
+   La silueta gris marca dónde iría el presentador; la tarjeta de arriba, una animación de ejemplo. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #111; }
+svg { display: block; }
+</style>
+</head>
+<body>
+<svg id="v" viewBox="0 0 1080 1920" width="1080" height="1920"></svg>
+<script>
+const V = "#00875A", M = "#7FD1B0", T = "#111111", R = "#C0392B", PIEDRAS = ["#C8553D", "#E3B23C", "#8E1B2C", "#1E9E5A", "#2F5DBA", "#E9EEF2", "#E07B2A", "#9A8878", "#8A4FB5", "#6FC3C9", "#2A2A2A", "#A0522D"];
+const chip = (x, y, s, borde = V) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="2.5" y="2.5" width="66.5" height="83.5" rx="16.25" fill="none" stroke="${borde}" stroke-width="5"/>${PIEDRAS.map((c, i) => `<circle cx="${18.75 + (i % 3) * 17}" cy="${18.75 + Math.floor(i / 3) * 17}" r="5.9" fill="${c}" stroke="#C9A227" stroke-width="1.7"/>`).join("")}</g>`;
+const marca = (claro, tag, verde) => `${chip(84, 64, 0.43, verde ? "#fff" : V)}<text x="126" y="99" font-family="Inter Tight" font-weight="900" font-size="52" letter-spacing="-1" fill="${claro ? T : "#fff"}">tecnocríticos</text>
+  <text x="996" y="94" text-anchor="end" font-family="JetBrains Mono" font-weight="700" font-size="22" letter-spacing="3" fill="${verde ? "#fff" : claro ? V : M}">${tag}</text>`;
+// Silueta de referencia del presentador (plano medio, de la cintura hacia arriba).
+const silueta = (color, op) => `<g opacity="${op}"><circle cx="540" cy="1060" r="128" fill="${color}"/><rect x="498" y="1170" width="84" height="90" rx="30" fill="${color}"/>
+  <path d="M170 1920 C170 1500 260 1300 540 1270 C820 1300 910 1500 910 1920 Z" fill="${color}"/>
+  <text x="540" y="1660" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" letter-spacing="4" fill="#fff" opacity=".85">TÚ AQUÍ</text></g>`;
+// Animación de ejemplo: tarjeta del Hype-ómetro con la barra de realidad y la distancia.
+const tarjeta = (oscura) => `<g transform="translate(110 300)"><rect width="860" height="300" rx="34" fill="${oscura ? "#1b1b1b" : "#fff"}" stroke="${oscura ? "#2e2e2e" : "#E4E4E0"}" stroke-width="2"/>
+  <text x="48" y="78" font-family="JetBrains Mono" font-weight="700" font-size="24" letter-spacing="3" fill="${oscura ? M : V}">⚡ HYPE-ÓMETRO · PUESTO 2</text>
+  <text x="48" y="150" font-family="Inter Tight" font-weight="900" font-size="58" letter-spacing="-2" fill="${oscura ? "#fff" : T}">Los robotaxis de Tesla</text>
+  <rect x="48" y="200" width="600" height="28" rx="14" fill="${oscura ? "#333" : "#E4E4E0"}"/><rect x="48" y="200" width="144" height="28" rx="14" fill="${V}"/>
+  <text x="812" y="232" text-anchor="end" font-family="Inter Tight" font-weight="900" font-size="72" letter-spacing="-2" fill="${R}">−76</text></g>`;
+// Medidor (el «hype-ómetro»): arco con marcas, tramo verde de realidad y aguja.
+function medidor(cx, cy, r, o) {
+  const p = (a, rr) => [cx + Math.cos(a) * rr, cy + Math.sin(a) * rr], A0 = Math.PI, A1 = 2 * Math.PI, arc = (a, b, rr) => { const [x0, y0] = p(a, rr), [x1, y1] = p(b, rr); return `M${x0} ${y0} A${rr} ${rr} 0 0 1 ${x1} ${y1}`; };
+  let s = `<path d="${arc(A0, A1, r)}" fill="none" stroke="${o.pista}" stroke-width="${o.grosor}" stroke-linecap="round"/>`;
+  s += `<path d="${arc(A0, A0 + Math.PI * o.real, r)}" fill="none" stroke="${o.verde}" stroke-width="${o.grosor}" stroke-linecap="round"/>`;
+  for (let i = 0; i <= 20; i++) { const a = A0 + Math.PI * i / 20, [x0, y0] = p(a, r + o.grosor), [x1, y1] = p(a, r + o.grosor + (i % 5 ? 18 : 36));
+    s += `<line x1="${x0}" y1="${y0}" x2="${x1}" y2="${y1}" stroke="${o.marcas}" stroke-width="${i % 5 ? 3 : 5}" stroke-linecap="round"/>`; }
+  if (o.aguja) { const a = A0 + Math.PI * o.aguja, [x, y] = p(a, r - 40); s += `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="${o.colorAguja}" stroke-width="10" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="22" fill="${o.colorAguja}"/>`; }
+  if (o.textos) s += `<text x="${cx - r - o.grosor}" y="${cy + 70}" text-anchor="start" font-family="JetBrains Mono" font-weight="700" font-size="26" letter-spacing="3" fill="${o.marcas}">REALIDAD</text><text x="${cx + r + o.grosor}" y="${cy + 70}" text-anchor="end" font-family="JetBrains Mono" font-weight="700" font-size="26" letter-spacing="3" fill="${o.marcas}">PROMESA</text>`;
+  return `<g opacity="${o.op}">${s}</g>`;
+}
+const puntos = (color, y1, op) => { let s = ""; for (let y = 160; y < y1; y += 30) for (let x = 20; x < 1080; x += 30) s += `<circle cx="${x}" cy="${y}" r="2.2" fill="${color}" opacity="${op * (1 - (y - 160) / (y1 - 160))}"/>`; return s; };
+
+const FONDOS = {
+  // 1. Estudio claro: blanco roto, puntos como la cabecera del Hype-ómetro y el medidor grande detrás.
+  claro: () => `<defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFBF8"/><stop offset="1" stop-color="#ECEBE5"/></linearGradient>
+      <radialGradient id="luz1" cx=".2" cy=".15" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+    <rect width="1080" height="1920" fill="url(#g1)"/>${puntos("#CFCEC7", 1500, .9)}<rect width="1080" height="1920" fill="url(#luz1)"/>
+    ${medidor(540, 1330, 440, { pista: "#E2E1DB", verde: "#BFE3D3", marcas: "#C9C8C1", grosor: 34, real: .24, aguja: .24, colorAguja: "#D6D5CE", textos: true, op: 1 })}
+    <rect x="0" y="1700" width="1080" height="8" fill="${V}" opacity=".9"/>`,
+  // 2. Estudio tinta: oscuro, halo menta detrás, anillos del medidor y luces lejanas con los colores de las piedras del logo.
+  tinta: () => { let b = ""; [[120, 420, 46], [930, 360, 38], [210, 900, 30], [880, 820, 54], [70, 1300, 36], [1010, 1240, 44], [330, 250, 24], [760, 230, 30], [990, 1550, 30], [90, 1640, 40]].forEach(([x, y, r], i) => b += `<circle cx="${x}" cy="${y}" r="${r}" fill="${PIEDRAS[i % 12]}" opacity=".16" filter="url(#suave)"/>`);
+    return `<defs><radialGradient id="g2" cx=".5" cy=".55" r=".75"><stop offset="0" stop-color="#1d2421"/><stop offset=".6" stop-color="#121212"/><stop offset="1" stop-color="#090909"/></radialGradient>
+      <radialGradient id="h2"><stop offset="0" stop-color="${M}" stop-opacity=".28"/><stop offset="1" stop-color="${M}" stop-opacity="0"/></radialGradient><filter id="suave"><feGaussianBlur stdDeviation="10"/></filter></defs>
+    <rect width="1080" height="1920" fill="url(#g2)"/>${b}<circle cx="540" cy="1150" r="620" fill="url(#h2)"/>
+    ${[560, 640, 720].map((r, i) => `<circle cx="540" cy="1250" r="${r}" fill="none" stroke="#2a2f2c" stroke-width="2" stroke-dasharray="${i === 1 ? "4 22" : "none"}"/>`).join("")}
+    ${medidor(540, 1250, 470, { pista: "#232825", verde: "#1f5a44", marcas: "#3d4a44", grosor: 26, real: .24, op: 1, textos: true })}
+    <rect x="0" y="1700" width="1080" height="220" fill="#000" opacity=".35"/>`; },
+  // 3. Sala Tecnocríticos: set ilustrado con ventana a las montañas, pantalla del ranking, listones de madera y una planta (fondo con profundidad de campo).
+  sala: () => { const hojas = [[-40, -120, -30], [30, -150, 10], [80, -90, 40], [-90, -60, -60], [10, -60, 0], [60, -20, 70], [-60, 10, -80]].map(([x, y, r]) => `<path d="M0 0 C-36 -40 -30 -110 0 -150 C30 -110 36 -40 0 0 Z" fill="#2f8f5f" transform="translate(${x} ${y}) rotate(${r})"/>`).join("");
+    let list = ""; for (let i = 0; i < 11; i++) list += `<rect x="${760 + i * 30}" y="0" width="20" height="1920" fill="${i % 2 ? "#C8A27C" : "#BF976F"}"/>`;
+    const barras = [[.12, 88], [.24, 76], [.24, 76], [.39, 61], [.51, 49], [.63, 37]].map(([k, d], i) => `<rect x="40" y="${70 + i * 52}" width="300" height="16" rx="8" fill="#D9D8D2"/><rect x="40" y="${70 + i * 52}" width="${300 * k}" height="16" rx="8" fill="${V}"/><text x="440" y="${86 + i * 52}" text-anchor="end" font-family="Inter Tight" font-weight="900" font-size="28" fill="${R}">−${d}</text>`).join("");
+    return `<defs><linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE6EE"/><stop offset="1" stop-color="#EEF5F1"/></linearGradient>
+      <linearGradient id="muro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3F1EC"/><stop offset="1" stop-color="#E6E3DC"/></linearGradient>
+      <radialGradient id="lamp"><stop offset="0" stop-color="#FFE7B8" stop-opacity=".75"/><stop offset="1" stop-color="#FFE7B8" stop-opacity="0"/></radialGradient>
+      <filter id="dof"><feGaussianBlur stdDeviation="4"/></filter></defs>
+    <g filter="url(#dof)"><rect width="1080" height="1920" fill="url(#muro)"/>
+      <g><rect x="-20" y="180" width="560" height="760" rx="10" fill="#fff"/><rect x="0" y="200" width="520" height="720" fill="url(#cielo)"/>
+        <path d="M0 760 L80 640 L150 690 L250 560 L340 650 L430 590 L520 680 L520 920 L0 920 Z" fill="#9CC3B0"/><path d="M0 830 L110 740 L200 790 L300 700 L420 780 L520 740 L520 920 L0 920 Z" fill="#7FAE97"/>
+        <rect x="255" y="200" width="10" height="720" fill="#fff"/><rect x="0" y="555" width="520" height="10" fill="#fff"/></g>
+      ${list}<rect x="790" y="420" width="250" height="160" rx="10" fill="#1b1b1b"/><g transform="translate(800 430) scale(.5)">${barras}</g>
+      <circle cx="960" cy="1180" r="340" fill="url(#lamp)"/><rect x="954" y="1080" width="12" height="700" fill="#2b2b2b"/><path d="M900 1080 L1020 1080 L990 1010 L930 1010 Z" fill="#E3B23C"/>
+      <rect x="0" y="1560" width="1080" height="360" fill="#D7D2C8"/><rect x="0" y="1560" width="1080" height="6" fill="#C9C2B5"/>
+      <g transform="translate(130 1560)"><path d="M-70 0 L70 0 L55 150 L-55 150 Z" fill="#EDE9E1" stroke="#cfc8bb" stroke-width="3"/>${hojas}</g>
+      ${chip(870, 640, 1.1)}</g>`; },
+  // 4. Verde Jade: el verde de la marca, con el medidor en líneas blancas y listones diagonales muy suaves.
+  verde: () => { let d = ""; for (let i = -20; i < 40; i++) d += `<rect x="${i * 70}" y="-200" width="22" height="2600" fill="#fff" opacity=".035" transform="rotate(20 540 960)"/>`;
+    return `<defs><radialGradient id="g4" cx=".5" cy=".4" r=".8"><stop offset="0" stop-color="#0a9a67"/><stop offset=".55" stop-color="#00875A"/><stop offset="1" stop-color="#005e3f"/></radialGradient></defs>
+    <rect width="1080" height="1920" fill="url(#g4)"/>${d}
+    ${medidor(540, 1300, 470, { pista: "#ffffff22", verde: "#ffffff55", marcas: "#ffffff66", grosor: 22, real: .24, aguja: .24, colorAguja: "#ffffff44", textos: true, op: 1 })}
+    <rect x="0" y="1700" width="1080" height="220" fill="#003d29" opacity=".25"/>`; },
+};
+const ETQ = { claro: ["1 · ESTUDIO CLARO", true], tinta: ["2 · ESTUDIO TINTA", false], sala: ["3 · SALA TECNOCRÍTICOS", true], verde: ["4 · VERDE JADE", false] };
+window.dibujar = (k, conSilueta = true, conTarjeta = true) => {
+  const [et, claro] = ETQ[k], verde = k === "verde";
+  document.getElementById("v").innerHTML = FONDOS[k]() + (conTarjeta ? tarjeta(!claro) : "") + (conSilueta ? silueta(claro ? "#9a9a94" : verde ? "#004d33" : "#3a3a3a", claro ? .75 : .9) : "") + marca(claro, "HYPE-ÓMETRO", verde)
+    + (conSilueta ? `<text x="540" y="1860" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" letter-spacing="4" fill="#fff" opacity=".9">${et}</text>` : "");
+};
+dibujar("claro");
+</script>
+</body>
+</html>

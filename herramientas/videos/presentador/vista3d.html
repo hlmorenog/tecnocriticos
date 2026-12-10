@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Vista previa de los estudios 3D · Hype-ómetro (16:9)</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Vista previa 1920×1080: fondo renderizado en 3D (estudio3d.py + brillo.py), silueta del presentador
+   y una tarjeta de ejemplo de las animaciones. Uso: vista3d.html?f=<ruta del fondo>&e=<etiqueta>&claro=1 */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #111; }
+svg { display: block; }
+</style>
+</head>
+<body>
+<svg id="v" viewBox="0 0 1920 1080" width="1920" height="1080"></svg>
+<script>
+const V = "#00875A", M = "#7FD1B0", T = "#111111", R = "#C0392B";
+const PIEDRAS = ["#C8553D", "#E3B23C", "#8E1B2C", "#1E9E5A", "#2F5DBA", "#E9EEF2", "#E07B2A", "#9A8878", "#8A4FB5", "#6FC3C9", "#2A2A2A", "#A0522D"];
+const chip = (x, y, s, borde = V) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="2.5" y="2.5" width="66.5" height="83.5" rx="16.25" fill="none" stroke="${borde}" stroke-width="5"/>${PIEDRAS.map((c, i) => `<circle cx="${18.75 + (i % 3) * 17}" cy="${18.75 + Math.floor(i / 3) * 17}" r="5.9" fill="${c}" stroke="#C9A227" stroke-width="1.7"/>`).join("")}</g>`;
+const q = new URLSearchParams(location.search), claro = q.get("claro") === "1";
+const fondo = q.get("f") || "", etiqueta = q.get("e") || "";
+// Silueta: cabeza centrada bajo el arco de neón, hombros hasta el borde inferior.
+const color = claro ? "#8f9a97" : "#3a3a3a";
+const silueta = `<g opacity="${claro ? .82 : .93}"><ellipse cx="960" cy="455" rx="96" ry="118" fill="${color}"/><rect x="922" y="555" width="76" height="80" rx="26" fill="${color}"/>
+  <path d="M610 1080 C610 760 720 640 960 620 C1200 640 1310 760 1310 1080 Z" fill="${color}"/>
+  <text x="960" y="900" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="26" letter-spacing="4" fill="#fff" opacity=".85">TÚ AQUÍ</text></g>`;
+// Tarjeta de ejemplo (animación sobre el video), a la izquierda del presentador.
+const os = !claro;
+const tarjeta = `<g transform="translate(96 660)"><rect width="700" height="250" rx="30" fill="${os ? "#141414" : "#fff"}" fill-opacity="${os ? .9 : .96}" stroke="${os ? "#2e2e2e" : "#E4E4E0"}" stroke-width="2"/>
+  <text x="40" y="66" font-family="JetBrains Mono" font-weight="700" font-size="21" letter-spacing="3" fill="${os ? M : V}">⚡ HYPE-ÓMETRO · PUESTO 2</text>
+  <text x="40" y="128" font-family="Inter Tight" font-weight="900" font-size="48" letter-spacing="-1.5" fill="${os ? "#fff" : T}">Los robotaxis de Tesla</text>
+  <rect x="40" y="168" width="470" height="24" rx="12" fill="${os ? "#333" : "#E4E4E0"}"/><rect x="40" y="168" width="113" height="24" rx="12" fill="${V}"/>
+  <text x="660" y="196" text-anchor="end" font-family="Inter Tight" font-weight="900" font-size="62" letter-spacing="-2" fill="${R}">−76</text></g>`;
+const marca = `<g opacity=".95">${chip(70, 52, 0.4)}<text x="110" y="85" font-family="Inter Tight" font-weight="900" font-size="46" letter-spacing="-0.9" fill="${claro ? T : "#fff"}">tecnocríticos</text></g>`;
+const pie = etiqueta ? `<g><rect x="${960 - etiqueta.length * 9.5 - 30}" y="990" width="${etiqueta.length * 19 + 60}" height="52" rx="26" fill="#111" fill-opacity=".8"/>
+  <text x="960" y="1025" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="24" letter-spacing="3" fill="#fff">${etiqueta}</text></g>` : "";
+document.getElementById("v").innerHTML = `<image href="${fondo}" x="0" y="0" width="1920" height="1080"/>` + silueta + tarjeta + marca + pie;
+</script>
+</body>
+</html>

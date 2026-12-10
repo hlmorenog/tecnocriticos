@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Fondos con neón para el video con presentador · Hype-ómetro</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script src="../../../infografias/dac-2026/ilustraciones.js"></script>
+<style>
+/* Segunda ronda de fondos (referencias de la dirección: estudio con repisas, marco de neón, muro de ladrillo con tubos).
+   Se toma el estilo, nunca el contenido: todo es ilustración propia con los colores de la marca. 1080×1920. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #111; }
+svg { display: block; }
+</style>
+</head>
+<body>
+<svg id="v" viewBox="0 0 1080 1920" width="1080" height="1920"></svg>
+<script>
+const V = "#00875A", M = "#7FD1B0", T = "#111111", R = "#C0392B", NV = "#19E39A", NM = "#8DF5CF", NA = "#3FA9FF";
+const PIEDRAS = ["#C8553D", "#E3B23C", "#8E1B2C", "#1E9E5A", "#2F5DBA", "#E9EEF2", "#E07B2A", "#9A8878", "#8A4FB5", "#6FC3C9", "#2A2A2A", "#A0522D"];
+let semilla = 7; const azar = () => (semilla = (semilla * 16807) % 2147483647) / 2147483647;
+const chip = (x, y, s, borde = V) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="2.5" y="2.5" width="66.5" height="83.5" rx="16.25" fill="none" stroke="${borde}" stroke-width="5"/>${PIEDRAS.map((c, i) => `<circle cx="${18.75 + (i % 3) * 17}" cy="${18.75 + Math.floor(i / 3) * 17}" r="5.9" fill="${c}" stroke="#C9A227" stroke-width="1.7"/>`).join("")}</g>`;
+const marca = (claro, tag) => `${chip(84, 64, 0.43)}<text x="126" y="99" font-family="Inter Tight" font-weight="900" font-size="52" letter-spacing="-1" fill="${claro ? T : "#fff"}">tecnocríticos</text>
+  <text x="996" y="94" text-anchor="end" font-family="JetBrains Mono" font-weight="700" font-size="22" letter-spacing="3" fill="${claro ? V : M}">${tag}</text>`;
+const silueta = (color, op) => `<g opacity="${op}"><circle cx="540" cy="1060" r="128" fill="${color}"/><rect x="498" y="1170" width="84" height="90" rx="30" fill="${color}"/>
+  <path d="M170 1920 C170 1500 260 1300 540 1270 C820 1300 910 1500 910 1920 Z" fill="${color}"/>
+  <text x="540" y="1660" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" letter-spacing="4" fill="#fff" opacity=".85">TÚ AQUÍ</text></g>`;
+const tarjeta = (oscura) => `<g transform="translate(110 300)"><rect width="860" height="300" rx="34" fill="${oscura ? "#161616" : "#fff"}" fill-opacity="${oscura ? .92 : 1}" stroke="${oscura ? "#2e2e2e" : "#E4E4E0"}" stroke-width="2"/>
+  <text x="48" y="78" font-family="JetBrains Mono" font-weight="700" font-size="24" letter-spacing="3" fill="${oscura ? M : V}">⚡ HYPE-ÓMETRO · PUESTO 2</text>
+  <text x="48" y="150" font-family="Inter Tight" font-weight="900" font-size="58" letter-spacing="-2" fill="${oscura ? "#fff" : T}">Los robotaxis de Tesla</text>
+  <rect x="48" y="200" width="600" height="28" rx="14" fill="${oscura ? "#333" : "#E4E4E0"}"/><rect x="48" y="200" width="144" height="28" rx="14" fill="${V}"/>
+  <text x="812" y="232" text-anchor="end" font-family="Inter Tight" font-weight="900" font-size="72" letter-spacing="-2" fill="${R}">−76</text></g>`;
+// Tubo o trazo de neón: resplandor detrás (tenue) y núcleo nítido.
+const neon = (d, color, ancho = 12, brillo = 1) => `<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="${d}" stroke="${color}" stroke-width="${ancho * 7}" opacity="${.22 * brillo}" filter="url(#b40)"/>
+  <path d="${d}" stroke="${color}" stroke-width="${ancho * 2.4}" opacity="${.55 * brillo}" filter="url(#b12)"/>
+  <path d="${d}" stroke="${color}" stroke-width="${ancho}"/><path d="${d}" stroke="#fff" stroke-width="${ancho * .35}" opacity=".85"/></g>`;
+const filtros = `<filter id="b40" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+  <filter id="b12" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12"/></filter>
+  <filter id="b6"><feGaussianBlur stdDeviation="6"/></filter><filter id="dof"><feGaussianBlur stdDeviation="3.5"/></filter>`;
+// Arco del hype-ómetro en neón (de «realidad» a «promesa»).
+const arcoNeon = (cx, cy, r, c1, c2) => { const p = (a) => `${cx + Math.cos(a) * r} ${cy + Math.sin(a) * r}`, a0 = Math.PI * 1.05, am = Math.PI * 1.3, a1 = Math.PI * 1.95;
+  let marcas = ""; for (let i = 0; i <= 10; i++) { const a = a0 + (a1 - a0) * i / 10; marcas += `M${cx + Math.cos(a) * (r + 30)} ${cy + Math.sin(a) * (r + 30)} L${cx + Math.cos(a) * (r + (i % 5 ? 52 : 70))} ${cy + Math.sin(a) * (r + (i % 5 ? 52 : 70))} `; }
+  return neon(`M${p(a0)} A${r} ${r} 0 0 1 ${p(am)}`, c1, 12) + neon(`M${p(am + .06)} A${r} ${r} 0 0 1 ${p(a1)}`, c2, 12, .8) + neon(marcas, c2, 5, .6); };
+
+const FONDOS = {
+  // A. Ladrillo y neón: muro oscuro de ladrillo, 2 tubos (menta y verde) y el arco del hype-ómetro en neón detrás de la cabeza.
+  ladrillo: () => { semilla = 7; let b = "";
+    for (let f = 0; f * 54 < 1600; f++) for (let c = -1; c * 128 < 1100; c++) { const x = c * 128 + (f % 2 ? 64 : 0), y = f * 54, g = 38 + Math.round(azar() * 16);
+      b += `<rect x="${x + 4}" y="${y + 4}" width="120" height="46" rx="5" fill="rgb(${g},${g + 2},${g + 2})"/><rect x="${x + 4}" y="${y + 4}" width="120" height="6" rx="3" fill="#fff" opacity=".04"/>`; }
+    return `<defs>${filtros}<linearGradient id="suelo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1d1c"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+      <radialGradient id="lI" cx=".14" cy=".45" r=".42"><stop offset="0" stop-color="${NM}" stop-opacity=".5"/><stop offset="1" stop-color="${NM}" stop-opacity="0"/></radialGradient>
+      <radialGradient id="lD" cx=".86" cy=".45" r=".42"><stop offset="0" stop-color="${NV}" stop-opacity=".45"/><stop offset="1" stop-color="${NV}" stop-opacity="0"/></radialGradient>
+      <linearGradient id="sombra" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".7"/><stop offset=".35" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+      <rect width="1080" height="1920" fill="#141615"/>${b}
+      <rect width="1080" height="1600" fill="url(#lI)" style="mix-blend-mode:screen"/><rect width="1080" height="1600" fill="url(#lD)" style="mix-blend-mode:screen"/><rect width="1080" height="1600" fill="url(#sombra)"/>
+      <rect y="1600" width="1080" height="320" fill="url(#suelo)"/>
+      <rect x="120" y="1600" width="60" height="300" fill="${NM}" opacity=".14" filter="url(#b12)"/><rect x="900" y="1600" width="60" height="300" fill="${NV}" opacity=".14" filter="url(#b12)"/>
+      ${neon("M150 330 L150 1560", NM, 16)}${neon("M930 330 L930 1560", NV, 16)}
+      ${arcoNeon(540, 1110, 330, NM, NV)}`; },
+  // B. Marco de neón: espacio negro y un marco que te encierra, en menta y verde, con el reflejo en el piso.
+  marco: () => `<defs>${filtros}<radialGradient id="niebla" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#14221c"/><stop offset="1" stop-color="#050505"/></radialGradient></defs>
+      <rect width="1080" height="1920" fill="url(#niebla)"/>
+      ${neon("M130 470 L130 1630 L700 1630", NM, 13)}${neon("M330 250 L950 250 L950 1320", NV, 13)}
+      <g opacity=".22" transform="translate(0 3280) scale(1 -1)" filter="url(#b6)">${neon("M130 1630 L700 1630", NM, 13)}</g>
+      `,
+  // C. Estudio con repisas: pared clara, repisa con luz verde por dentro, lámpara de globo, libros, una planta grande y un tubo menta. Desenfocado como fondo de cámara.
+  repisa: () => { semilla = 11; let cubos = "";
+    for (let f = 0; f < 4; f++) for (let c = 0; c < 2; c++) { const x = 20 + c * 175, y = 470 + f * 270;
+      cubos += `<rect x="${x}" y="${y}" width="160" height="250" fill="#1d3b31"/><rect x="${x}" y="${y}" width="160" height="250" fill="url(#cubo)"/>`; }
+    const libros = (x, y) => { let s = ""; let xx = x; [["#111", 22], ["#00875A", 18], ["#E9E7E1", 26], ["#2F5DBA", 16], ["#E3B23C", 20]].forEach(([c, w], i) => { const h = 120 + azar() * 50; s += `<rect x="${xx}" y="${y - h}" width="${w}" height="${h}" rx="3" fill="${c}"/>`; xx += w + 3; }); return s; };
+    const hoja = (x, y, r, s) => `<path d="M0 0 C-60 -50 -55 -150 0 -200 C55 -150 60 -50 0 0 Z" fill="#2f7d55" transform="translate(${x} ${y}) rotate(${r}) scale(${s})"/><path d="M0 0 L0 -190" stroke="#24664a" stroke-width="3" transform="translate(${x} ${y}) rotate(${r}) scale(${s})"/>`;
+    let planta = ""; [[0, -380, -10, 1.2], [-70, -300, -40, 1], [60, -330, 30, 1.1], [-120, -180, -70, .9], [90, -200, 60, 1], [-30, -520, 5, 1], [40, -460, 25, .9], [-90, -440, -30, .9], [120, -380, 50, .8]].forEach(([x, y, r, s]) => planta += hoja(x, y, r, s));
+    return `<defs>${filtros}<linearGradient id="pared" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8F4EF"/><stop offset=".6" stop-color="#DCEBF2"/><stop offset="1" stop-color="#CFE0EA"/></linearGradient>
+      <radialGradient id="cubo" cx=".5" cy=".2" r=".9"><stop offset="0" stop-color="${NM}" stop-opacity=".9"/><stop offset="1" stop-color="${V}" stop-opacity=".25"/></radialGradient>
+      <radialGradient id="globo"><stop offset="0" stop-color="#fff"/><stop offset=".7" stop-color="#FFF7E6"/><stop offset="1" stop-color="#FFF7E6" stop-opacity="0"/></radialGradient></defs>
+      <g filter="url(#dof)"><rect width="1080" height="1920" fill="url(#pared)"/>
+        <rect x="0" y="450" width="390" height="1150" fill="#F4F2EE"/>${cubos}
+        <g transform="translate(42 560)">${chip(10, 10, 1.4)}</g><rect x="215" y="485" width="130" height="200" rx="8" fill="#151515"/><g transform="translate(230 505) scale(.42)">${[[.12, "#C0392B"], [.24, "#C0392B"], [.39, "#C0392B"], [.63, "#C0392B"]].map(([k], i) => `<rect x="0" y="${i * 80}" width="230" height="26" rx="13" fill="#444"/><rect x="0" y="${i * 80}" width="${230 * k}" height="26" rx="13" fill="${V}"/>`).join("")}</g>
+        <circle cx="100" cy="1090" r="80" fill="url(#globo)"/><circle cx="100" cy="1090" r="160" fill="#FFF3D6" opacity=".35" filter="url(#b40)"/>
+        ${libros(205, 1210)}<g transform="translate(275 1380)">${DACI.diadema(0, 0, .9, { color: V })}</g>${libros(40, 1480)}${DACI.dac(280, 1520, .7)}
+        ${neon("M430 420 L430 1600", NM, 10, .9)}
+        <rect x="0" y="1600" width="1080" height="320" fill="#C9D3D0"/><rect x="0" y="1600" width="1080" height="5" fill="#B7C2BE"/>
+        <g transform="translate(980 1610)"><path d="M-90 0 L90 0 L70 190 L-70 190 Z" fill="#EDEBE6"/>${planta}</g></g>`; },
+};
+const ETQ = { ladrillo: ["A · LADRILLO Y NEÓN", false], marco: ["B · MARCO DE NEÓN", false], repisa: ["C · ESTUDIO CON REPISAS", true] };
+window.dibujar = (k, conSilueta = true, conTarjeta = true) => { const [et, claro] = ETQ[k];
+  document.getElementById("v").innerHTML = FONDOS[k]() + (conTarjeta ? tarjeta(!claro) : "") + (conSilueta ? silueta(claro ? "#8f9a97" : "#3a3a3a", claro ? .8 : .92) : "") + marca(claro, "HYPE-ÓMETRO")
+    + (conSilueta ? `<text x="540" y="1860" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" letter-spacing="4" fill="#fff" opacity=".9">${et}</text>` : ""); };
+dibujar("ladrillo");
+</script>
+</body>
+</html>
