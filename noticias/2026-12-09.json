@@ -2,6 +2,44 @@
   "fecha": "2026-12-09",
   "noticias": [
     {
+      "id": "2026-12-09-nvidia-revela-investigaciones-de-la-sec-justicia-y-comercio-en-su-informe-trimestral",
+      "seccion": "IA y tecnología",
+      "titular": "Nvidia admite en su informe trimestral que la SEC, Justicia y Comercio la investigan",
+      "entradilla": "El documento, entregado con retraso, también reconoce fallas graves en sus controles internos y dice que no puede estimar cuánto le costarían.",
+      "lead": "Nvidia presentó el 9 de diciembre ante la SEC su informe trimestral, entregado con retraso, y reveló que la SEC, el Departamento de Justicia, el de Comercio y varios estados investigan asuntos ligados a Megaspeed y a la empresa.",
+      "cuerpo": [
+        "Según CNBC, el informe dice que Justicia y Comercio revisan los vínculos con varios clientes, el cumplimiento de los controles de exportación y las relaciones y decisiones de su presidente ejecutivo, Jensen Huang; también las decisiones de la junta. La empresa dice que no puede estimar las posibles pérdidas por lo temprano de los procesos. Son investigaciones: no hay cargos contra Nvidia ni sus directivos.",
+        "Nvidia había pedido cinco días más para entregar el informe por fallas graves en sus controles internos de reporte financiero, que según CNBC están ligadas a las relaciones de altos directivos. La empresa dice que no obligaron a corregir estados financieros anteriores y que ya empezó a remediarlas. Es su primer informe trimestral tardío desde 2006, según CNBC.",
+        "Los números siguen fuertes: según el informe, Nvidia tuvo ingresos de 115.844 millones de dólares en el trimestre que cerró el 25 de octubre, el doble que un año antes, y ganó 65.287 millones. En otro documento, la empresa informó que Huang recibirá un salario de un dólar tras su regreso al cargo."
+      ],
+      "mirada": "Nvidia duplica ventas mientras la SEC, Justicia, Comercio y varios estados la investigan. La IA va bien; el gobierno de la empresa, no.",
+      "titular_corto": "Nvidia admite investigaciones",
+      "por_que_importa": "si las investigaciones hallan violaciones, Nvidia podría enfrentar multas que ella misma considera importantes y suspender o cancelar ventas, según CNBC.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Son investigaciones, no cargos: Nvidia dice que no puede estimar cuánto le costarían."
+      },
+      "publicado": "2026-12-09T19:55:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-09-nvidia-revela-investigaciones-de-la-sec-justicia-y-comercio-en-su-informe-trimestral.jpg",
+        "alt": "Letrero de Nvidia frente a su sede en Santa Clara, California",
+        "autor": "Will Buckner",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/willbuckner/50591924966/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Nvidia, formulario 10-Q ante la SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "nombre": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-tencent-invertira-448-millones-de-euros-en-ubisoft",
       "seccion": "Videojuegos y series",
       "titular": "Tencent invertirá 448 millones de euros más en Ubisoft para ayudarle a pagar su deuda",

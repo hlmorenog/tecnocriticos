@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Nvidia admite en su informe trimestral que la SEC, Justicia y Comercio la investigan](https://tecnocriticos.com/n/2026-12-09-nvidia-revela-investigaciones-de-la-sec-justicia-y-comercio-en-su-informe-trimestral.html): El documento, entregado con retraso, también reconoce fallas graves en sus controles internos y dice que no puede estimar cuánto le costarían.
 - [Tencent invertirá 448 millones de euros más en Ubisoft para ayudarle a pagar su deuda](https://tecnocriticos.com/n/2026-12-09-tencent-invertira-448-millones-de-euros-en-ubisoft.html): La empresa china quedará con casi el 30 % de Vantage Studios, la filial de Ubisoft, según el comunicado de la compañía francesa.
 - [Google mete agentes de IA en Gmail y Docs, algunos con correo y cuenta propios](https://tecnocriticos.com/n/2026-12-09-google-lleva-agentes-de-gemini-con-correo-propio-a-workspace.html): Los llamados minis son compañeros de trabajo virtuales con su propio correo, calendario y Drive, que la empresa les asigna como a un empleado nuevo.
 - [La SIC indaga la contratación del mantenimiento de los radares que guían El Dorado](https://tecnocriticos.com/n/2026-12-09-sic-indaga-contratos-de-mantenimiento-de-radares-de-el-dorado.html): Un radar está fuera de servicio y el otro funciona con capacidad reducida, según un informe técnico citado por la entidad.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [Un ciberataque frenó las 15 fábricas de baterías de LG Energy Solution](https://tecnocriticos.com/n/2026-12-07-ciberataque-frena-las-fabricas-de-baterias-de-lg-energy-solution.html): El fabricante surcoreano, proveedor de Tesla, GM y Hyundai, apagó sus redes y paró la producción en seis países.
 - [Compras en Temu o Shein de hasta 200 dólares pagarían IVA del 19 % con la Ley de Rescate](https://tecnocriticos.com/n/2026-12-07-compras-en-temu-y-shein-pagarian-iva-con-la-ley-de-rescate.html): El artículo aprobado en primer debate elimina la exclusión de IVA para los envíos postales y urgentes de bajo valor.
 - [El FBI alerta que atacantes usan agentes de IA para automatizar intrusiones](https://tecnocriticos.com/n/2026-12-07-fbi-alerta-que-atacantes-usan-agentes-de-ia-para-automatizar-intrusiones.html): El aviso describe ataques en los que sistemas de IA hacen casi solos el reconocimiento, el robo de credenciales y la extracción de datos.
-- [El 5G llega a 10,7 millones de accesos en Colombia y crece 77,9 % en un año](https://tecnocriticos.com/n/2026-12-07-el-5g-llega-a-10-7-millones-de-accesos-en-colombia.html): Ya es el 21,6 % de las conexiones de internet móvil del país, según las cifras de la CRC a junio de 2026.
 
 ## Datos
 
