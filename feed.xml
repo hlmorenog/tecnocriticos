@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Time elige a Dario Amodei, el jefe de Anthropic, como Persona del Año 2026</title>
+   <link>https://tecnocriticos.com/n/2026-12-10-time-elige-a-dario-amodei-de-anthropic-persona-del-ano.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-10-time-elige-a-dario-amodei-de-anthropic-persona-del-ano.html</guid>
+   <pubDate>Thu, 10 Dec 2026 12:31:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>La revista lo presenta como la figura que más marcó el año en la IA, y como alguien que encarna sus contradicciones. Por qué importa: por segundo año seguido, Time pone a la IA en el centro del año, y esta vez elige a quien más habla de sus riesgos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-10-time-elige-a-dario-amodei-de-anthropic-persona-del-ano.jpg" length="55970" type="image/jpeg"/>
+  </item>
+  <item>
    <title>La SIC ordena una inspección a Tigo por las alzas en sus planes y las trabas para cancelar</title>
    <link>https://tecnocriticos.com/n/2026-12-10-sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-10-sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Thu, 03 Dec 2026 14:44:22 -0500</pubDate>
    <category>Colombia</category>
    <description>El memorando busca fortalecer redes comunitarias de internet para acercar la salud a quienes siguen desconectados, pero por ahora no trae dinero ni proyectos definidos. Por qué importa: en las zonas rurales e indígenas sin internet, la telemedicina puede ser la única forma de ver a un especialista, pero depende de que la red exista.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-03-mintic-y-la-oea-firman-acuerdo-de-conectividad-para-telemedicina-rural.jpg" length="90924" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Google lanza Gemini 4 Live, una voz de IA tres veces más rápida, y un traductor en vivo</title>
-   <link>https://tecnocriticos.com/n/2026-12-03-google-lanza-gemini-4-live-y-un-traductor-en-vivo-mas-rapido.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-03-google-lanza-gemini-4-live-y-un-traductor-en-vivo-mas-rapido.html</guid>
-   <pubDate>Thu, 03 Dec 2026 14:44:22 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>El nuevo modelo responde en menos de medio segundo y llega con una función que permite replicar voces, justo antes del lanzamiento de las gafas de Google. Por qué importa: la traducción simultánea y los asistentes de voz rápidos pueden cambiar cómo hablamos con personas de otros idiomas y con las máquinas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-03-google-lanza-gemini-4-live-y-un-traductor-en-vivo-mas-rapido.jpg" length="104265" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

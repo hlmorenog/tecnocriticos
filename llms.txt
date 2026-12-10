@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Time elige a Dario Amodei, el jefe de Anthropic, como Persona del Año 2026](https://tecnocriticos.com/n/2026-12-10-time-elige-a-dario-amodei-de-anthropic-persona-del-ano.html): La revista lo presenta como la figura que más marcó el año en la IA, y como alguien que encarna sus contradicciones.
 - [La SIC ordena una inspección a Tigo por las alzas en sus planes y las trabas para cancelar](https://tecnocriticos.com/n/2026-12-10-sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas.html): La entidad revisará también si el operador cumple las condiciones con las que aprobó su integración con Movistar.
 - [Nvidia admite en su informe trimestral que la SEC, Justicia y Comercio la investigan](https://tecnocriticos.com/n/2026-12-09-nvidia-revela-investigaciones-de-la-sec-justicia-y-comercio-en-su-informe-trimestral.html): El documento, entregado con retraso, también reconoce fallas graves en sus controles internos y dice que no puede estimar cuánto le costarían.
 - [Tencent invertirá 448 millones de euros más en Ubisoft para ayudarle a pagar su deuda](https://tecnocriticos.com/n/2026-12-09-tencent-invertira-448-millones-de-euros-en-ubisoft.html): La empresa china quedará con casi el 30 % de Vantage Studios, la filial de Ubisoft, según el comunicado de la compañía francesa.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [El New York Times compra Letterboxd, la red social del cine, por 330 millones de dólares](https://tecnocriticos.com/n/2026-12-07-el-new-york-times-compra-letterboxd.html): Es la mayor compra del diario desde The Athletic, y lleva a la empresa de noticias al terreno de las películas y las reseñas de los usuarios.
 - [Tesla y SpaceX ponen fin a sus conversaciones de fusión por no acordar el precio](https://tecnocriticos.com/n/2026-12-07-tesla-y-spacex-terminan-sus-conversaciones-de-fusion.html): Las dos empresas que dirige Elon Musk informaron al regulador bursátil de EE. UU. que disolvieron los comités que negociaban una posible unión.
 - [Un ciberataque frenó las 15 fábricas de baterías de LG Energy Solution](https://tecnocriticos.com/n/2026-12-07-ciberataque-frena-las-fabricas-de-baterias-de-lg-energy-solution.html): El fabricante surcoreano, proveedor de Tesla, GM y Hyundai, apagó sus redes y paró la producción en seis países.
-- [Compras en Temu o Shein de hasta 200 dólares pagarían IVA del 19 % con la Ley de Rescate](https://tecnocriticos.com/n/2026-12-07-compras-en-temu-y-shein-pagarian-iva-con-la-ley-de-rescate.html): El artículo aprobado en primer debate elimina la exclusión de IVA para los envíos postales y urgentes de bajo valor.
 
 ## Datos
 

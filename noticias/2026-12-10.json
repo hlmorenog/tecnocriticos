@@ -2,6 +2,48 @@
   "fecha": "2026-12-10",
   "noticias": [
     {
+      "id": "2026-12-10-time-elige-a-dario-amodei-de-anthropic-persona-del-ano",
+      "seccion": "IA y tecnología",
+      "titular": "Time elige a Dario Amodei, el jefe de Anthropic, como Persona del Año 2026",
+      "entradilla": "La revista lo presenta como la figura que más marcó el año en la IA, y como alguien que encarna sus contradicciones.",
+      "lead": "La revista Time nombró el 10 de diciembre a Dario Amodei, cofundador y director ejecutivo de Anthropic, su Persona del Año 2026, según Deadline, TheWrap y ABC News.",
+      "cuerpo": [
+        "Según Deadline, el director de Time, Sam Jacobs, escribió que Amodei es el autor de este momento vertiginoso y que, como profeta de la era de la IA, también encarna sus contradicciones. TheWrap destaca que Amodei ha impulsado el auge de la IA mientras se convertía en una de las voces que más advierten sobre sus peligros. La revista dice que su perfil se basó en entrevistas con más de 40 personas.",
+        "La elección llega menos de un mes después de la salida a bolsa de Anthropic en el Nasdaq, el 19 de noviembre. En 2025, Time había elegido al colectivo de los arquitectos de la IA, que incluía a Amodei, Sam Altman, Elon Musk y Jensen Huang; en 2024, a Donald Trump.",
+        "Según TheWrap, Time advirtió en su anuncio que Salesforce, cuyo director ejecutivo, Marc Benioff, es dueño de la revista, es inversionista de Anthropic, y que Time tiene un acuerdo de licencias con OpenAI. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, la empresa que dirige Amodei, en su trabajo editorial."
+      ],
+      "mirada": "Time premia a quien más advierte sobre los riesgos de la IA el año en que llevó su empresa a bolsa. Esa es la contradicción.",
+      "titular_corto": "Amodei, Persona del Año",
+      "por_que_importa": "por segundo año seguido, Time pone a la IA en el centro del año, y esta vez elige a quien más habla de sus riesgos.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "El dueño de Time, Marc Benioff, dirige Salesforce, que es inversionista de Anthropic, según la propia revista."
+      },
+      "publicado": "2026-12-10T12:31:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-10-time-elige-a-dario-amodei-de-anthropic-persona-del-ano.jpg",
+        "alt": "Dario Amodei, director ejecutivo de Anthropic, en TechCrunch Disrupt 2023",
+        "autor": "TechCrunch",
+        "licencia": "CC BY 2.0",
+        "fuente": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/w/index.php?curid=148412072"
+      },
+      "fuentes": [
+        {
+          "nombre": "Deadline",
+          "url": "https://deadline.com/2026/12/dario-amodei-time-magazine-person-of-the-year-1237246591/"
+        },
+        {
+          "nombre": "TheWrap",
+          "url": "https://www.thewrap.com/media-platforms/journalism/time-person-of-the-year-2026-dario-amodei/"
+        },
+        {
+          "nombre": "ABC News",
+          "url": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas",
       "seccion": "Colombia",
       "titular": "La SIC ordena una inspección a Tigo por las alzas en sus planes y las trabas para cancelar",
