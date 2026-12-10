@@ -6,6 +6,13 @@ Reglas de la dirección (26 de noviembre de 2026):
 
 La duración y el audio siguen `herramientas/audio/README.md` (ideal 1 minuto, máximo 1:30; voz con la cadena aprobada).
 
+## Hype-ómetro en video (regla de la dirección, 9 de diciembre de 2026)
+- Es la excepción a la duración anterior: **formato horizontal 16:9 (1920×1080) y unos 2:30**, con **un solo tema por episodio**.
+- El director habla a cámara (iPhone horizontal 4K con gimbal, frente a una pared blanca); Claude reemplaza el fondo por el estudio 3D propio
+  (`presentador/estudio3d.py`, render con Blender/Cycles, resplandor con `presentador/brillo.py`) y anima encima tarjetas, puntajes y la barra de distancia.
+- Califica con los 5 criterios del Hype-ómetro (`hype/hype.json`), como escala orientativa de Tecnocríticos. **En video, cada criterio va de 0 a 10 y la nota final de realidad es el promedio** (regla del 10 de diciembre de 2026: «es más entendible para la gente»). La página `hype.html` usa la misma escala desde ese día.
+- Guiones en `guiones/`, con la guía de grabación de cámara y del Hollyland.
+
 ## La línea de diseño que no cambia
 - Inter Tight 900 para títulos, Inter para texto, JetBrains Mono en mayúsculas para etiquetas.
 - Verde #00875A, menta #7FD1B0, tinta #111111 y blanco. Rojo #C0392B para problemas o alertas.
