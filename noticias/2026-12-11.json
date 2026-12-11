@@ -2,6 +2,40 @@
   "fecha": "2026-12-11",
   "noticias": [
     {
+      "id": "2026-12-11-crc-propone-quitar-la-permanencia-minima-y-proteger-la-sim",
+      "seccion": "Colombia",
+      "titular": "La CRC propone quitar la permanencia mínima y pedir biometría para reponer la SIM",
+      "entradilla": "Es un proyecto en consulta pública hasta el 29 de diciembre. También obligaría a dar acceso directo a un asesor humano.",
+      "lead": "La Comisión de Regulación de Comunicaciones (CRC) publicó el 10 de diciembre un proyecto que prohibiría la permanencia mínima en internet fijo a los operadores que también tienen red móvil y exigiría verificación biométrica para reponer una SIM.",
+      "cuerpo": [
+        "El proyecto es la segunda fase de la revisión del Régimen de Protección de los Usuarios y está en consulta pública hasta el 29 de diciembre. La prohibición de la permanencia aplicaría a los operadores con espectro móvil que venden servicios fijos y móviles; las cláusulas ya firmadas seguirían vigentes hasta su vencimiento. Si cobran la instalación, tendrían que informar antes cuánto cuesta y separarla de la tarifa mensual.",
+        "Para reponer una SIM o cambiar de operador conservando el número, las empresas móviles tendrían que ofrecer verificación biométrica o una alternativa segura y gratuita, y avisar al usuario por un medio distinto de la línea. Las líneas prepago, que según la CRC sumaban 71,1 millones a junio, tendrían que confirmar sus datos una vez al año; tras cuatro meses y tres avisos, podrían quedar desactivadas de forma provisional.",
+        "La propuesta también obligaría a recibir reclamos por correo electrónico, a dar acceso directo a un asesor sin repetir el caso y a avisar cuándo atiende una inteligencia artificial. Las deudas por equipos u otros productos financiados no podrían causar la suspensión del servicio. Según la CRC, los operadores recibieron cerca de 1,6 millones de peticiones, quejas y reclamos en el primer semestre."
+      ],
+      "mirada": "Quitar la permanencia facilita cambiar de operador. Pero la actualización anual obligatoria de datos prepago puede dejar sin línea a quien no se entere.",
+      "titular_corto": "CRC propone quitar permanencias",
+      "por_que_importa": "la permanencia mínima frena el cambio de proveedor de internet, y el número celular, según la CRC, ya es una llave de acceso a cuentas bancarias.",
+      "dato": {
+        "etiqueta": "Opina",
+        "texto": "Los comentarios al proyecto se reciben hasta el 29 de diciembre en el correo modificacionrpu@crcom.gov.co."
+      },
+      "publicado": "2026-12-11T09:44:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-11-crc-propone-quitar-la-permanencia-minima-y-proteger-la-sim.jpg",
+        "alt": "Un módem y un router de internet en el piso de una casa, con sus cables (imagen ilustrativa)",
+        "autor": "Dennis Sylvester Hurd",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/dennissylvesterhurd/52102124404/"
+      },
+      "fuentes": [
+        {
+          "nombre": "CRC",
+          "url": "https://www.crcom.gov.co/es/noticias/proyectos-regulatorios/crc-propone-otorgar-usuarios-mayor-control-sobre-servicios-comunicaciones"
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-gta-vi-gana-el-juego-del-ano-en-the-game-awards-2026",
       "seccion": "Videojuegos y series",
       "titular": "GTA VI gana el Juego del Año en The Game Awards y se lleva 8 premios",
