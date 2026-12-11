@@ -2,6 +2,48 @@
   "fecha": "2026-12-11",
   "noticias": [
     {
+      "id": "2026-12-11-ingeniero-de-google-renuncia-y-acusa-a-la-empresa-de-romper-su-promesa-sobre-armas",
+      "seccion": "IA y tecnología",
+      "titular": "Ingeniero de Google renuncia y acusa a la empresa de romper su promesa sobre armas",
+      "entradilla": "Jeff Klingner trabajó 14 años en Google Traductor. Dice que le alarma la carrera por crear una IA que se mejore a sí misma.",
+      "lead": "Jeff Klingner, ingeniero de Google durante 14 años, renunció el 10 de diciembre con una carta pública en la que acusa a la empresa de romper su promesa de no desarrollar IA para armas autónomas y critica el ritmo de la IA.",
+      "cuerpo": [
+        "En la carta, publicada en el sitio Why I Left Google, Klingner recuerda que en 2018 firmó un compromiso contra las armas autónomas letales, como Jeff Dean y Demis Hassabis, y que los principios de IA de Google de ese año descartaban las armas hechas para herir. Según él, los principios de 2025 quitaron esa prohibición, y este año Google firmó un contrato con el Pentágono sin límite para ese uso.",
+        "También dice que le preocupa la carrera por crear una IA que mejore a la propia IA. Cuenta que dentro de Google vio enormes recursos dedicados a herramientas de programación con IA, con los mejores modelos asignados a los equipos de Gemini, y que la comunidad interna de seguridad de IA a la que se unió no logró cambiar nada.",
+        "Según The Next Web, un vocero de Google respondió a Business Insider que la empresa sigue comprometida con que la IA no se use en armas autónomas sin supervisión humana adecuada. TechCrunch cuenta que Klingner se suma a otros investigadores que este año dejaron laboratorios de IA, entre ellos Anthropic, por razones de seguridad. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, competidor de Google, en su trabajo editorial."
+      ],
+      "mirada": "La renuncia no prueba que Google use IA en armas. Pero sí muestra que una promesa pública de 2018 dejó de estar en sus principios.",
+      "titular_corto": "Renuncia en Google por la IA",
+      "por_que_importa": "es una voz desde dentro de uno de los laboratorios que más invierten en IA, y apunta a dos temas sin reglas claras: las armas y la IA que se mejora sola.",
+      "dato": {
+        "etiqueta": "Contexto",
+        "texto": "En 2025, Google quitó de sus principios de IA la prohibición de desarrollarla para armas, según la carta y TechCrunch."
+      },
+      "publicado": "2026-12-11T13:01:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-11-ingeniero-de-google-renuncia-y-acusa-a-la-empresa-de-romper-su-promesa-sobre-armas.jpg",
+        "alt": "Letrero luminoso de Google en una de sus oficinas (imagen ilustrativa)",
+        "autor": "sporst",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/sporst/43209325290"
+      },
+      "fuentes": [
+        {
+          "nombre": "Jeff Klingner, Why I Left Google",
+          "url": "https://whyileftgoogle.ai/"
+        },
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+        },
+        {
+          "nombre": "The Next Web",
+          "url": "https://thenextweb.com/news/google-engineer-resigns-klingner-ai-weapons-self-improving-ai"
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-netherrealm-anuncia-injustice-3-para-el-27-de-abril-de-2027",
       "seccion": "Videojuegos y series",
       "titular": "NetherRealm anuncia Injustice 3, que saldrá el 27 de abril de 2027",
