@@ -5,9 +5,17 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Thu, 10 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>GTA VI gana el Juego del Año en The Game Awards y se lleva 8 premios</title>
+   <link>https://tecnocriticos.com/n/2026-12-11-gta-vi-gana-el-juego-del-ano-en-the-game-awards-2026.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-11-gta-vi-gana-el-juego-del-ano-en-the-game-awards-2026.html</guid>
+   <pubDate>Fri, 11 Dec 2026 09:43:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>El juego de Rockstar ganó 8 de sus 9 nominaciones. Solo perdió dirección de arte, frente al remake de Zelda: Ocarina of Time. Por qué importa: por primera vez, Rockstar gana el máximo premio de la industria, con el juego que vendió 3.790 millones de dólares en su primer día, según Take-Two.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-11-gta-vi-gana-el-juego-del-ano-en-the-game-awards-2026.jpg" length="233505" type="image/jpeg"/>
+  </item>
   <item>
    <title>Time elige a Dario Amodei, el jefe de Anthropic, como Persona del Año 2026</title>
    <link>https://tecnocriticos.com/n/2026-12-10-time-elige-a-dario-amodei-de-anthropic-persona-del-ano.html</link>
@@ -399,14 +407,6 @@
    <pubDate>Thu, 03 Dec 2026 14:44:22 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Ahora también las fotos realistas creadas con IA deben llevar etiqueta, y quien no la ponga pierde alcance, aunque Meta admite que su detección falla. Por qué importa: las imágenes falsas hechas con IA son cada vez más difíciles de distinguir de las reales, y las recomendaciones deciden qué ve la mayoría.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-03-instagram-sacara-de-recomendaciones-el-contenido-realista-de-ia-sin-etiqueta.jpg" length="79200" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>MinTIC y la OEA firman un acuerdo para llevar telemedicina a zonas rurales e indígenas</title>
-   <link>https://tecnocriticos.com/n/2026-12-03-mintic-y-la-oea-firman-acuerdo-de-conectividad-para-telemedicina-rural.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-03-mintic-y-la-oea-firman-acuerdo-de-conectividad-para-telemedicina-rural.html</guid>
-   <pubDate>Thu, 03 Dec 2026 14:44:22 -0500</pubDate>
-   <category>Colombia</category>
-   <description>El memorando busca fortalecer redes comunitarias de internet para acercar la salud a quienes siguen desconectados, pero por ahora no trae dinero ni proyectos definidos. Por qué importa: en las zonas rurales e indígenas sin internet, la telemedicina puede ser la única forma de ver a un especialista, pero depende de que la red exista.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-03-mintic-y-la-oea-firman-acuerdo-de-conectividad-para-telemedicina-rural.jpg" length="90924" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
