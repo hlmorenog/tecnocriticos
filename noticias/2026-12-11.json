@@ -2,6 +2,72 @@
   "fecha": "2026-12-11",
   "noticias": [
     {
+      "id": "2026-12-11-netherrealm-anuncia-injustice-3-para-el-27-de-abril-de-2027",
+      "seccion": "Videojuegos y series",
+      "titular": "NetherRealm anuncia Injustice 3, que saldrá el 27 de abril de 2027",
+      "entradilla": "Llega casi diez años después de Injustice 2, que según su creador vendió más de 9 millones de copias.",
+      "lead": "NetherRealm Studios y Warner Bros. Games anunciaron Injustice 3 en The Game Awards, el 10 de diciembre. El juego de peleas con personajes de DC saldrá el 27 de abril de 2027 para PlayStation 5, Xbox Series X|S, Nintendo Switch 2 y PC.",
+      "cuerpo": [
+        "Según su sitio oficial, será la culminación de la saga: Superman endurece su control del mundo y Batman reúne a héroes y villanos contra el Régimen. ComicBook cuenta en el tráiler a Batman, Superman, Green Lantern, Constantine, Static Shock, Plastic Man, Killer Croc, Supergirl, Beast Boy y Batwoman. Quien lo reserve recibe a Harley Quinn y acceso a una beta; la edición Premium suma 7 personajes por DLC y 5 días de acceso anticipado.",
+        "Injustice 2 salió el 16 de mayo de 2017 para PS4 y Xbox One, y en noviembre de ese año para PC. Tuvo 28 luchadores de base y 10 por DLC, entre ellos Sub-Zero, Hellboy, Raiden y las Tortugas Ninja, que llegaron en el tercer paquete. Ganó mejor juego de peleas en The Game Awards 2017. En agosto, Ed Boon, cofundador de NetherRealm, dijo que ha vendido más de 9 millones de copias, según Gamereactor y LevelUp.",
+        "Todavía se juega: según SteamCharts, en los últimos 30 días promedió 223 jugadores simultáneos en Steam, con un pico de 421, lejos de su récord de 2.093. Nota de la redacción: en Tecnocríticos somos amantes de Injustice 2 y de sus DLC, como el equipo de las Tortugas Ninja."
+      ],
+      "mirada": "Tras el lanzamiento accidentado de Mortal Kombat 1, NetherRealm vuelve con su saga más querida. Tiene cuatro meses para demostrar que esta vez llega terminado.",
+      "titular_corto": "Llega Injustice 3",
+      "por_que_importa": "es la primera entrega de la saga en casi diez años, y la secuela de un juego que todavía tiene jugadores activos.",
+      "dato": {
+        "etiqueta": "9 millones",
+        "texto": "Copias vendidas de Injustice 2 desde 2017, según dijo Ed Boon en agosto de 2026."
+      },
+      "publicado": "2026-12-11T11:07:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-11-netherrealm-anuncia-injustice-3-para-el-27-de-abril-de-2027.jpg",
+        "alt": "Ed Boon, cofundador de NetherRealm Studios, en un panel de la Comic-Con de San Diego en 2023",
+        "autor": "Gage Skidmore",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/gageskidmore/53077676907/"
+      },
+      "videos_titulo": "Tráiler oficial",
+      "videos": [
+        {
+          "titulo": "Injustice 3: tráiler de presentación",
+          "youtube": "B1LBow_tlFU",
+          "descripcion": "Estreno mundial en The Game Awards 2026, del canal oficial de la ceremonia."
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Injustice 3 (sitio oficial)",
+          "url": "https://www.injustice.com/"
+        },
+        {
+          "nombre": "ComicBook",
+          "url": "https://comicbook.com/gaming/news/injustice-3-trailer-reveals-new-dc-comics-fighter/"
+        },
+        {
+          "nombre": "Player.one",
+          "url": "https://www.player.one/netherrealm-confirms-injustice-3-new-dc-characters-april-release-date-164807"
+        },
+        {
+          "nombre": "Gamereactor",
+          "url": "https://www.gamereactor.eu/injustice-2-has-sold-over-nine-million-copies-1760273/"
+        },
+        {
+          "nombre": "LevelUp",
+          "url": "https://www.levelup.com/en/news/mortal-kombat-could-take-a-break-injustice-2-sold-millions-of-copies-making-a-sequel-more-likely-than-ever/"
+        },
+        {
+          "nombre": "SteamCharts",
+          "url": "https://steamcharts.com/app/627270"
+        },
+        {
+          "nombre": "Wikipedia: Injustice 2",
+          "url": "https://en.wikipedia.org/wiki/Injustice_2"
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-crc-propone-quitar-la-permanencia-minima-y-proteger-la-sim",
       "seccion": "Colombia",
       "titular": "La CRC propone quitar la permanencia mínima y pedir biometría para reponer la SIM",
