@@ -1,0 +1,47 @@
+{
+  "fecha": "2026-12-11",
+  "noticias": [
+    {
+      "id": "2026-12-11-gta-vi-gana-el-juego-del-ano-en-the-game-awards-2026",
+      "seccion": "Videojuegos y series",
+      "titular": "GTA VI gana el Juego del Año en The Game Awards y se lleva 8 premios",
+      "entradilla": "El juego de Rockstar ganó 8 de sus 9 nominaciones. Solo perdió dirección de arte, frente al remake de Zelda: Ocarina of Time.",
+      "lead": "Grand Theft Auto VI, de Rockstar Games, ganó el Juego del Año en The Game Awards 2026, entregados la noche del 10 de diciembre en Los Ángeles, y se llevó 8 de los 9 premios a los que aspiraba.",
+      "cuerpo": [
+        "El juego salió el 19 de noviembre para PlayStation 5 y Xbox Series X|S y es la primera entrega principal de la saga desde GTA V, de 2013. Transcurre en Leonida, un estado ficticio inspirado en la Florida cuya mayor ciudad, Vice City, recrea Miami. Sigue a Jason Duval y Lucia Caminos, una pareja que vive del crimen y que, tras un golpe fallido, termina huyendo de la policía.",
+        "Además del Juego del Año, ganó mejor dirección, narrativa, banda sonora, diseño de audio, juego de acción y aventura y el premio del voto del público. Manni L. Perez, que interpreta a Lucia, ganó mejor actuación. Solo perdió dirección de arte, que fue para el remake de The Legend of Zelda: Ocarina of Time. Es el primer Juego del Año para Rockstar.",
+        "Entre los demás ganadores están Phantom Blade Zero (acción), Mina the Hollower (independiente), The Blood of Dawnwalker (rol), Pokémon Pokopia (familia y simulación) y Big Walk (impacto y multijugador). The Witcher IV fue elegido el juego más esperado, y la película Resident Evil, la mejor adaptación."
+      ],
+      "mirada": "Ocho premios para un juego con tres semanas a la venta: el veredicto llegó antes de que muchos jugadores terminaran la historia.",
+      "titular_corto": "GTA VI, Juego del Año",
+      "por_que_importa": "por primera vez, Rockstar gana el máximo premio de la industria, con el juego que vendió 3.790 millones de dólares en su primer día, según Take-Two.",
+      "dato": {
+        "etiqueta": "8 de 9",
+        "texto": "GTA VI solo perdió dirección de arte, que ganó el remake de Zelda: Ocarina of Time."
+      },
+      "publicado": "2026-12-11T09:43:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-11-gta-vi-gana-el-juego-del-ano-en-the-game-awards-2026.jpg",
+        "alt": "Sede del estudio Rockstar North en Edimburgo, Escocia (imagen ilustrativa)",
+        "autor": "Discott",
+        "licencia": "CC0",
+        "fuente": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:20231022_Rockstar_North.jpg"
+      },
+      "fuentes": [
+        {
+          "nombre": "Automaton",
+          "url": "https://automaton-media.com/en/news/the-game-awards-2026-all-winners-updated-in-real-time/"
+        },
+        {
+          "nombre": "DayOne",
+          "url": "https://playday.one/2026/12/11/here-are-all-the-winners-from-the-game-awards-2026/"
+        },
+        {
+          "nombre": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+        }
+      ]
+    }
+  ]
+}

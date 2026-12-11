@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-11-gta-vi-gana-el-juego-del-ano-en-the-game-awards-2026.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-11T09:43:00-05:00</news:publication_date><news:title>GTA VI gana el Juego del Año en The Game Awards y se lleva 8 premios</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-10-time-elige-a-dario-amodei-de-anthropic-persona-del-ano.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-10T12:31:00-05:00</news:publication_date><news:title>Time elige a Dario Amodei, el jefe de Anthropic, como Persona del Año 2026</news:title>
@@ -23,37 +27,5 @@
   <url><loc>https://tecnocriticos.com/n/2026-12-09-sic-indaga-contratos-de-mantenimiento-de-radares-de-el-dorado.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-09T11:40:00-05:00</news:publication_date><news:title>La SIC indaga la contratación del mantenimiento de los radares que guían El Dorado</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-08-gta-vi-llega-a-televisores-samsung-sin-consola-por-la-nube-de-xbox.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-08T20:22:00-05:00</news:publication_date><news:title>GTA VI ya se puede jugar sin consola en televisores Samsung por la nube de Xbox</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-08-reddit-restringe-a-adolescentes-en-todo-el-mundo-con-prediccion-de-edad.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-08T15:50:00-05:00</news:publication_date><news:title>Reddit limitará en todo el mundo las cuentas que su modelo crea de adolescentes</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-08-pew-15-de-los-estadounidenses-ya-se-informa-con-chatbots-de-ia.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-08T12:23:00-05:00</news:publication_date><news:title>El 15 % de los estadounidenses ya se informa con chatbots de IA, según Pew</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-08-new-york-times-demanda-a-la-ia-de-spacex-por-entrenar-grok-con-sus-articulos.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-08T12:22:00-05:00</news:publication_date><news:title>The New York Times demanda a la IA de SpaceX por entrenar a Grok con sus artículos</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-08-la-ue-designa-a-aws-y-azure-como-guardianes-de-acceso.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-08T12:21:00-05:00</news:publication_date><news:title>La UE pone a la nube de Amazon y Microsoft bajo las reglas de los guardianes digitales</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-08-usuarios-de-tigo-denuncian-alzas-y-senador-pide-a-la-sic-revisarlas.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-08T12:21:00-05:00</news:publication_date><news:title>Usuarios de Tigo denuncian alzas en sus planes y un senador pide a la SIC revisarlas</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-08-openai-pide-desestimar-demandas-por-tiroteo-de-tumbler-ridge.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-08T12:21:00-05:00</news:publication_date><news:title>OpenAI sostiene que no tenía el deber de alertar a la policía en el caso de Tumbler Ridge</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-08-shakira-llega-a-fortnite-infinite.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-08T12:21:00-05:00</news:publication_date><news:title>Shakira llega a Fortnite como personaje del pase de batalla de la nueva temporada</news:title>
   </news:news></url>
 </urlset>
