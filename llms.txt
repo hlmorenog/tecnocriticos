@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [NetherRealm anuncia Injustice 3, que saldrá el 27 de abril de 2027](https://tecnocriticos.com/n/2026-12-11-netherrealm-anuncia-injustice-3-para-el-27-de-abril-de-2027.html): Llega casi diez años después de Injustice 2, que según su creador vendió más de 9 millones de copias.
 - [La CRC propone quitar la permanencia mínima y pedir biometría para reponer la SIM](https://tecnocriticos.com/n/2026-12-11-crc-propone-quitar-la-permanencia-minima-y-proteger-la-sim.html): Es un proyecto en consulta pública hasta el 29 de diciembre. También obligaría a dar acceso directo a un asesor humano.
 - [GTA VI gana el Juego del Año en The Game Awards y se lleva 8 premios](https://tecnocriticos.com/n/2026-12-11-gta-vi-gana-el-juego-del-ano-en-the-game-awards-2026.html): El juego de Rockstar ganó 8 de sus 9 nominaciones. Solo perdió dirección de arte, frente al remake de Zelda: Ocarina of Time.
 - [Time elige a Dario Amodei, el jefe de Anthropic, como Persona del Año 2026](https://tecnocriticos.com/n/2026-12-10-time-elige-a-dario-amodei-de-anthropic-persona-del-ano.html): La revista lo presenta como la figura que más marcó el año en la IA, y como alguien que encarna sus contradicciones.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [California propone poner evaluadores del Estado dentro de las grandes empresas de IA](https://tecnocriticos.com/n/2026-12-07-california-propone-auditores-dentro-de-las-empresas-de-ia.html): El proyecto AB 1 también daría al Estado un interruptor de emergencia para suspender el entrenamiento, el uso o el lanzamiento de un modelo.
 - [Reino Unido subirá a 16 años la edad mínima para usar redes sociales desde mayo de 2027](https://tecnocriticos.com/n/2026-12-07-reino-unido-prohibira-redes-sociales-a-menores-de-16-desde-mayo-de-2027.html): La norma alcanzaría a YouTube, TikTok, Instagram, X, Discord y Pinterest, entre otras, y obligará a verificar la edad de forma efectiva.
 - [La filtración de DoorDash, hecha con herramientas de IA, expuso 274 millones de correos](https://tecnocriticos.com/n/2026-12-07-doordash-filtracion-274-millones-de-correos.html): El servicio Have I Been Pwned cargó los datos y le puso cifra a un ataque que la empresa atribuyó a herramientas automáticas de IA.
-- [El New York Times compra Letterboxd, la red social del cine, por 330 millones de dólares](https://tecnocriticos.com/n/2026-12-07-el-new-york-times-compra-letterboxd.html): Es la mayor compra del diario desde The Athletic, y lleva a la empresa de noticias al terreno de las películas y las reseñas de los usuarios.
 
 ## Datos
 
