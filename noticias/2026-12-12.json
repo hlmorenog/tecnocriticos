@@ -2,6 +2,48 @@
   "fecha": "2026-12-12",
   "noticias": [
     {
+      "id": "2026-12-12-maryland-declara-emergencia-por-ciberataque-con-ia-a-su-sistema-de-desempleo",
+      "seccion": "IA y tecnología",
+      "titular": "Maryland declara emergencia por un ciberataque con IA a su sistema de desempleo",
+      "entradilla": "El ataque forma parte de una ola contra los sistemas de desempleo de al menos 17 estados de EE. UU., según medios locales.",
+      "lead": "El gobernador de Maryland, Wes Moore, declaró el 11 de diciembre un estado de emergencia por lo que describió como un ciberataque coordinado e impulsado por IA, que dejó fuera de línea el portal estatal del seguro de desempleo.",
+      "cuerpo": [
+        "Según WMAR y The Daily Record, el portal, llamado BEACON, se apagó el martes para proteger los datos de los usuarios y no tiene fecha de regreso. Unas 16.000 personas reciben hoy el seguro; cerca del 10 %, unas 1.600, no recibió el pago de esta semana porque no alcanzó a certificar su solicitud antes del apagón. Tampoco se aceptan solicitudes nuevas.",
+        "El Daily Record dice que es la primera declaración de emergencia en Maryland por un incidente de ciberseguridad, y que Maryland es uno de los 17 estados que se sabe fueron afectados. La declaración permite mover recursos con rapidez, y Moore activó una unidad de ciberseguridad de la Guardia Nacional.",
+        "Las autoridades aún investigan si se expusieron datos personales. La secretaria de Tecnología, Katie Savage, explicó que cada estado usa un proveedor distinto, por lo que el ataque se ve diferente en cada uno. No se ha explicado cómo se usó la IA en el ataque."
+      ],
+      "mirada": "Que la IA ataque es noticia; que el blanco sea el pago de desempleo antes de Navidad muestra quién paga primero: los más vulnerables.",
+      "titular_corto": "Emergencia en Maryland por IA",
+      "por_que_importa": "es la primera emergencia que Maryland declara por un ciberataque, y golpea un servicio del que dependen miles de personas en plena temporada navideña.",
+      "dato": {
+        "etiqueta": "Golpe",
+        "texto": "Unas 1.600 personas en Maryland no recibieron su pago de desempleo esta semana, según el gobernador."
+      },
+      "publicado": "2026-12-12T11:54:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-12-maryland-declara-emergencia-por-ciberataque-con-ia-a-su-sistema-de-desempleo.jpg",
+        "alt": "Servidores con cables en un rack de un centro de datos (imagen ilustrativa)",
+        "autor": "Lindsay Holmwood",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/auxesis/4380518581/"
+      },
+      "fuentes": [
+        {
+          "nombre": "WMAR",
+          "url": "https://www.wmar2news.com/local/state-of-emergency-cyberattack-maryland-unemployment-system-dec-10-2026"
+        },
+        {
+          "nombre": "The Daily Record",
+          "url": "https://thedailyrecord.com/2026/12/12/moore-declares-emergency-ai-cyberattack-maryland-unemployment/"
+        },
+        {
+          "nombre": "WBAL",
+          "url": "https://www.wbaltv.com/article/maryland-unemployment-portal-cyberattack-governor-responds/74675403"
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-mintic-abre-consulta-para-proteger-a-ninos-en-entornos-digitales",
       "seccion": "Colombia",
       "titular": "MinTIC abre consulta para crear una política que proteja a niños en el mundo digital",
