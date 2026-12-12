@@ -130,6 +130,30 @@
         {"nombre": "RTÉ", "url": "https://www.rte.ie/lifestyle/living/2026/1124/1599707-foldable-phones-apple-iphone-duo-vs-samsung-galaxy-z-fold-8/"},
         {"nombre": "MakeUseOf", "url": "https://www.makeuseof.com/i-used-galaxy-z-fold-8-still-beats-iphone-duo/"}
       ]
+    },
+    {
+      "id": "gta-vi-en-la-nube",
+      "tema": "GTA VI en la nube, sin consola",
+      "veredicto": "La nube existe, solo que no para Colombia.",
+      "promesa": {"texto": "Jugar GTA VI sin consola: basta un televisor Samsung, la app de Xbox, un control y una conexión de 20 megas o más.", "quien": "Microsoft, en Xbox Wire", "fecha": "8 de diciembre de 2026"},
+      "realidad": "Funciona en televisores Samsung de 2021 en adelante: con Game Pass Ultimate trae 15 horas de nube al mes, se pueden comprar 10 horas por 3,99 dólares o jugar gratis con anuncios. Aún no hay pruebas independientes de cómo se ve ni de cuánto retraso tiene. Y según la tabla oficial de Xbox, ni el juego en la nube ni la app para televisores están disponibles en Colombia.",
+      "puntos": {
+        "disponible": [7, "Existe y se puede usar hoy, aunque con límites: solo en algunos países, en televisores Samsung y con horas contadas."],
+        "funciona": [4, "Aún no hay pruebas independientes de la imagen ni del retraso de GTA VI en la nube."],
+        "plazos": [5, "Microsoft no prometió fechas, así que queda en la mitad."],
+        "uso": [4, "No hay cifras públicas de cuánta gente lo juega en la nube."],
+        "colombia": [0, "Según la tabla oficial de Xbox, ni la nube ni la app para televisores están disponibles aquí."]
+      },
+      "noticias": ["2026-12-08-gta-vi-llega-a-televisores-samsung-sin-consola-por-la-nube-de-xbox", "2026-12-11-gta-vi-gana-el-juego-del-ano-en-the-game-awards-2026"],
+      "enlaces": [],
+      "video": "2026-12-11-hype-ometro-01-gta-vi-sin-consola",
+      "fuentes": [
+        {"nombre": "Xbox Wire: GTA VI en televisores Samsung", "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"},
+        {"nombre": "Xbox: países y servicios disponibles", "url": "https://www.xbox.com/en-US/regions"},
+        {"nombre": "Xbox: Cloud Gaming", "url": "https://www.xbox.com/en-US/cloud-gaming"},
+        {"nombre": "Xbox Wire: cambios en Cloud Gaming", "url": "https://news.xbox.com/en-us/2026/09/03/xbox-cloud-gaming-changes/"},
+        {"nombre": "CRC: Data Flash 2026-007, calidad del internet fijo", "url": "https://www.postdata.gov.co/sites/default/files/2026-07/Data-Flash_2026-007_QoE_Fijo-4T2025_0.pdf"}
+      ]
     }
   ]
 }

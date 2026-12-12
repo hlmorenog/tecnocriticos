@@ -735,3 +735,39 @@
   buscarCarriles();
   window.addEventListener("load", buscarCarriles); // la infografía interactiva arma su menú después
 })();
+
+// Hype-ómetro en video: capítulos, saltos a un momento (#t=95) y avance del capítulo activo
+(() => {
+  const v = document.querySelector("[data-hyv-video]");
+  if (!v) return;
+  const grupos = [...document.querySelectorAll("[data-hyv-caps]")].map((g) => [...g.querySelectorAll("[data-hyv-cap]")]);
+  const ir = (t, jugar) => {
+    v.currentTime = t;
+    if (jugar) v.play().catch(() => {});
+    const r = v.getBoundingClientRect();
+    if (r.top < 0 || r.bottom > innerHeight) v.scrollIntoView({ behavior: "smooth", block: "center" });
+  };
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-hyv-ir]");
+    if (!b) return;
+    e.preventDefault();
+    ir(+b.dataset.hyvIr, true);
+  });
+  const pinta = () => {
+    const t = v.currentTime, d = v.duration || 0;
+    grupos.forEach((caps) => caps.forEach((c, i) => {
+      const a = +c.dataset.hyvIr, b = caps[i + 1] ? +caps[i + 1].dataset.hyvIr : d || a + 1;
+      const p = Math.max(0, Math.min(1, (t - a) / (b - a)));
+      c.classList.toggle("activo", t >= a && t < b);
+      c.classList.toggle("visto", t >= b);
+      c.style.setProperty("--p", p.toFixed(3));
+    }));
+  };
+  ["timeupdate", "seeked", "loadedmetadata"].forEach((ev) => v.addEventListener(ev, pinta));
+  pinta();
+  const m = location.hash.match(/^#t=(\d+)/);
+  if (m) {
+    if (v.readyState >= 1) ir(+m[1], false);
+    else v.addEventListener("loadedmetadata", () => ir(+m[1], false), { once: true });
+  }
+})();
