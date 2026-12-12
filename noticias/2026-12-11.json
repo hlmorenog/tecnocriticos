@@ -2,6 +2,56 @@
   "fecha": "2026-12-11",
   "noticias": [
     {
+      "id": "2026-12-11-lady-gaga-sera-la-gobernadora-de-cintra-en-the-witcher-4",
+      "seccion": "Videojuegos y series",
+      "titular": "Lady Gaga será la gobernadora de Cintra en The Witcher 4, que apunta a 2028",
+      "entradilla": "CD Projekt Red también sumó a Matthew Lewis y Travis Fimmel, y mostró un nuevo tráiler cinemático en The Game Awards.",
+      "lead": "CD Projekt Red anunció el 10 de diciembre, en The Game Awards, que Lady Gaga interpretará a Aurelia Vanderhoff en The Witcher 4, un juego que espera lanzar en 2028 para PlayStation 5, Xbox Series X|S y PC.",
+      "cuerpo": [
+        "Según el comunicado del estudio, Aurelia es la gobernadora nilfgaardiana de Cintra, la tierra natal de Ciri, y esconde un secreto monstruoso. Muchos medios la describen como vampira, pero CD Projekt no lo ha confirmado. Según VideoGamer, que cita a PinkNews, Gaga aporta tanto la voz como la captura de movimiento.",
+        "Matthew Lewis será Tankred Thyssen, rey de Kovir, y Travis Fimmel será Zayin, un brujo veterano de la Escuela del Grifo. El tráiler, llamado World on the Brink, muestra a Ciri como bruja mientras la magia se desbarata en el Continente. Geralt de Rivia aparece para guiarla, y Cintra será por primera vez una región explorable en un juego de la saga.",
+        "El video es cinemático, no muestra jugabilidad, y el estudio no ha dado una fecha exacta ni un precio. El juego ya se puede agregar a la lista de deseos en GOG, Steam, Epic Games Store, Battle.net y las tiendas de PlayStation y Xbox. The Witcher 3, de 2015, ganó esa misma noche como mejor juego en curso."
+      ],
+      "mirada": "Una estrella pop vende titulares, pero el juego sigue sin mostrar jugabilidad ni fecha. Por ahora, lo que hay es expectativa para 2028.",
+      "titular_corto": "Lady Gaga en The Witcher 4",
+      "por_que_importa": "es la primera entrega de una nueva saga con Ciri como protagonista, y ganó como el juego más esperado en The Game Awards.",
+      "dato": {
+        "etiqueta": "Nuevo",
+        "texto": "Cintra, la tierra natal de Ciri, será explorable por primera vez en un juego de The Witcher."
+      },
+      "publicado": "2026-12-11T16:00:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-11-lady-gaga-sera-la-gobernadora-de-cintra-en-the-witcher-4.jpg",
+        "alt": "Lady Gaga canta en un concierto del festival SXSW en Austin, en 2014",
+        "autor": "Nathan Malone",
+        "licencia": "CC0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/nathanmalone/13236136855/"
+      },
+      "videos_titulo": "Tráiler oficial",
+      "videos": [
+        {
+          "titulo": "The Witcher 4: World on the Brink",
+          "youtube": "9m71sMCwWFU",
+          "descripcion": "Tráiler cinemático presentado en The Game Awards 2026, del canal oficial de The Witcher."
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "CD Projekt Red",
+          "url": "https://www.cdprojekt.com/en/media/news/lady-gaga-matthew-lewis-and-travis-fimmel-join-the-witcher-4-cinematic-trailer-revealed-at-the-game-awards/"
+        },
+        {
+          "nombre": "Gamereactor",
+          "url": "https://www.gamereactor.eu/witcher-4-lady-gaga-aurelia-vanderhoff/"
+        },
+        {
+          "nombre": "VideoGamer",
+          "url": "https://www.videogamer.com/news/witcher-4-lady-gaga-trailer-2028-release/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-ingeniero-de-google-renuncia-y-acusa-a-la-empresa-de-romper-su-promesa-sobre-armas",
       "seccion": "IA y tecnología",
       "titular": "Ingeniero de Google renuncia y acusa a la empresa de romper su promesa sobre armas",
