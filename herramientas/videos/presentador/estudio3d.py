@@ -283,14 +283,63 @@ if VAR == "noche":  # panel de listones retroiluminado detrás del presentador
     caja("panel_fondo", (0, 2.962, 1.4), (1.96, 0.012, 2.8), mat("fieltro", "#0c0c0c", rug=1.0))
     for xx in (-0.99, 0.99): caja("led_panel", (xx, 2.985, 1.4), (0.01, 0.01, 2.8), LED_C)  # luz que se escapa por los lados
 
-# ---------- Centro: el arco del hype-ómetro en neón (detrás de la cabeza) ----------
-cx, cz, r = 0.0, 1.55, 0.55; y0 = 2.915 if VAR == "noche" else 2.96
-a0, am, a1 = math.radians(195), math.radians(245), math.radians(345)
-def arco(a, b, n=40): return [(cx + r * math.cos(a + (b - a) * i / n), y0, cz - r * math.sin(a + (b - a) * i / n)) for i in range(n + 1)]
-curva("neon_real", arco(a0, am), 0.011, NEON); curva("neon_promesa", arco(am + 0.05, a1), 0.011, NEON2)
-for i in range(11):
-    a = a0 + (a1 - a0) * i / 10; l1, l2 = r + 0.06, r + (0.11 if i % 5 else 0.15)
-    curva("marca", [(cx + l1 * math.cos(a), y0, cz - l1 * math.sin(a)), (cx + l2 * math.cos(a), y0, cz - l2 * math.sin(a))], 0.006, NEON2)
+# ---------- Centro: el logo de Tecnocríticos en letras iluminadas, sobre la cabeza del presentador ----------
+# Logo nuevo: chip de 12 piedras en marco verde + «tecnocríticos» en Inter Tight 900, con las proporciones del sitio
+# (chip de .554 × .686 em, separado .308 em, apoyado en la línea base y bajado .015 em). Piedras sin brillos.
+# Va sobre un tablero negro mate (pedido de la dirección, 12 de diciembre de 2026).
+def logo_iluminado(cx, y, em, z_arriba, z_abajo, encendido=True):
+    base_z = (z_arriba + z_abajo) / 2 - 0.33 * em  # el logo queda centrado en el tablero
+    fuente = bpy.data.fonts.load(f"{TEX}/InterTight-Black.ttf")
+    cu = bpy.data.curves.new("palabra", "FONT"); cu.font = fuente; cu.body = "tecnocríticos"; cu.size = em
+    cu.space_character = 0.965  # ≈ −0,02 em entre letras
+    cu.extrude = 0.011; cu.bevel_depth = 0.0015; cu.bevel_resolution = 2
+    o = bpy.data.objects.new("palabra", cu); bpy.context.collection.objects.link(o); o.rotation_euler = (math.pi / 2, 0, 0)
+    bpy.context.view_layer.update(); ancho_txt = o.dimensions.x
+    u = 0.554 * em / 71.5; ancho = 0.554 * em + 0.308 * em + ancho_txt; x0 = cx - ancho / 2
+    o.location = (x0 + 0.862 * em, y, base_z)
+    cara = (mat("letra_luz", "#000000", emis="#F2FFF8", fuerza=2.4) if encendido else mat("letra_tinta", "#111111", rug=0.6))
+    o.data.materials.append(cara)
+    zb = base_z - 0.015 * em
+    def pt(sx, sy): return (x0 + (sx - 14.25) * u, y, zb + (94.25 - sy) * u)
+    # Marco del chip: tubo verde redondeado (como un neón).
+    x1, y1, w, h, rr = 16.75, 8.25, 66.5, 83.5, 16.25; puntos = []
+    for (ccx, ccy, a_ini) in ((x1 + w - rr, y1 + rr, -90), (x1 + w - rr, y1 + h - rr, 0), (x1 + rr, y1 + h - rr, 90), (x1 + rr, y1 + rr, 180)):
+        for i in range(13):
+            a = math.radians(a_ini + 90 * i / 12); puntos.append(pt(ccx + rr * math.cos(a), ccy + rr * math.sin(a)))
+    marco = mat("chip_luz", "#00875A", rug=0.6, emis="#00875A", fuerza=1.2) if encendido else mat("chip_verde", "#00875A", rug=0.5)
+    curva("chip_marco", puntos, 2.5 * u, marco, cerrada=True)
+    colores = ["#C8553D", "#E3B23C", "#8E1B2C", "#1E9E5A", "#2F5DBA", "#E9EEF2", "#E07B2A", "#9A8878", "#8A4FB5", "#6FC3C9", "#2A2A2A", "#A0522D"]
+    oro = mat("piedra_oro", "#C9A227", rug=1.0, emis="#C9A227" if encendido else None, fuerza=0.5 if encendido else 0)
+    for k, (sx, sy) in enumerate([(sx, sy) for sy in (24.5, 41.5, 58.5, 75.5) for sx in (33, 50, 67)]):
+        px, py, pz = pt(sx, sy)
+        cil("piedra_borde", (px, py + 0.002, pz), 6.75 * u, 0.006, oro, rot=(math.pi / 2, 0, 0), v=32)
+        c = colores[k]; m = mat(f"piedra{k}", c, rug=1.0, emis=c if encendido else None, fuerza=0.45 if encendido else 0)
+        m.node_tree.nodes["Principled BSDF"].inputs["Specular IOR Level"].default_value = 0.0  # sin brillos
+        cil("piedra", (px, py - 0.002, pz), 5.9 * u, 0.008, m, rot=(math.pi / 2, 0, 0), v=32)
+    oro.node_tree.nodes["Principled BSDF"].inputs["Specular IOR Level"].default_value = 0.0
+    if encendido:  # halo con la forma de las letras: una copia luminosa escondida detrás, que ilumina los listones
+        ch = bpy.data.curves.new("halo", "FONT"); ch.font = fuente; ch.body = cu.body; ch.size = em; ch.space_character = cu.space_character
+        ch.extrude = 0.001
+        oh = bpy.data.objects.new("halo", ch); bpy.context.collection.objects.link(oh); oh.rotation_euler = (math.pi / 2, 0, 0)
+        oh.location = (o.location.x, y + 0.017, base_z); oh.data.materials.append(mat("halo_luz", "#000000", emis="#9FF0CF", fuerza=22))
+    # Tablero negro mate detrás del logo (separado de los listones), con luz que se escapa por sus bordes.
+    tw, th, tz = ancho + 0.42 * em, z_arriba - z_abajo, (z_arriba + z_abajo) / 2
+    tb = mat("tablero", "#030303", rug=0.8); tb.node_tree.nodes["Principled BSDF"].inputs["Specular IOR Level"].default_value = 0.15
+    caja("tablero_logo", (cx, y + 0.0325, tz), (tw, 0.025, th), tb, 0.008)
+    if encendido:
+        caja("tablero_luz", (cx, y + 0.05, tz), (tw - 0.04, 0.004, th - 0.04), mat("tablero_luz", "#000000", emis="#9FF0CF", fuerza=5))
+    return ancho
+
+# El tablero se alinea en cámara con los entrepaños de las estanterías (pedido de la dirección, 12 de diciembre de 2026):
+# su borde de arriba con el tope de la estantería y el de abajo con la parte baja del entrepaño de la fila superior.
+# Como el tablero está más atrás que el frente de la estantería, las alturas se proyectan desde la cámara.
+CAM_Y, CAM_Z = -1.6, 1.28
+def en_linea(z, y_de, y_a): return CAM_Z + (z - CAM_Z) * (y_a - CAM_Y) / (y_de - CAM_Y)
+Y_LOGO = 2.86 if VAR == "noche" else 2.91
+Y_EST = 2.78 - 0.34 / 2                    # frente de las estanterías
+Y_TAB = Y_LOGO + 0.02                      # cara del tablero
+Z_TOPE, Z_ENTREPANO = 0.0125 + 5 * 0.42 + 0.015, 0.0125 + 4 * 0.42 - 0.015
+logo_iluminado(0.0, Y_LOGO, 0.30, en_linea(Z_TOPE, Y_EST, Y_TAB), en_linea(Z_ENTREPANO, Y_EST, Y_TAB), encendido=(VAR != "dia"))
 
 # ---------- Derecha: escritorio, dos repisas flotantes llenas y estantería alta ----------
 DX = 1.58
@@ -323,6 +372,15 @@ if VAR == "ladrillo":  # tubos verticales de neón como en la referencia
         cil("tubo", (xx, 2.93, 1.45), 0.014, 2.3, m); cil("tubo_base", (xx, 2.93, 0.15), 0.03, 0.3, NEGRO)
 
 # ---------- Luces de estudio profesional ----------
+if VAR != "dia":  # iluminación de set: la pared central más contrastada, con abanicos de luz y el logo como protagonista
+    P["principal"] *= 0.45; P["relleno"] *= 0.6
+    for xx in (-0.66, 0.66):  # dos cañones que rozan los listones desde el techo
+        bpy.ops.object.light_add(type="SPOT", location=(xx, 2.78, 3.15)); sp = bpy.context.object; sp.rotation_euler = (math.radians(9), 0, 0)
+        sp.data.energy = 210; sp.data.color = hexa("#FFD6A0")[:3]; sp.data.spot_size = math.radians(38); sp.data.spot_blend = 0.85; sp.data.shadow_soft_size = 0.03
+    bpy.ops.object.light_add(type="SPOT", location=(0, 2.55, 3.15)); sp = bpy.context.object; sp.rotation_euler = (math.radians(20), 0, 0)
+    sp.data.energy = 55; sp.data.color = hexa("#FFE7C8")[:3]; sp.data.spot_size = math.radians(30); sp.data.spot_blend = 0.9; sp.data.shadow_soft_size = 0.03  # luz sobre el logo
+    caja("led_zocalo", (0, 2.9, 0.015), (1.9, 0.01, 0.01), mat("led_zocalo", "#000000", emis="#FFC98A", fuerza=12))  # luz que sube desde el piso
+    luz_area((0, 2.88, 0.03), (math.radians(172), 0, 0), 1.9, 40, "#FFC98A", tam_y=0.02)
 luz_area((0, -1.4, 2.7), (math.radians(62), 0, 0), 3.0, P["principal"], "#fff4e8", tam_y=1.6)  # luz principal grande y suave
 luz_area((-2.4, 0.2, 2.0), (math.radians(75), 0, math.radians(-55)), 1.4, P["relleno"], "#fff1e0")  # relleno desde la izquierda
 luz_area((2.4, 0.2, 2.0), (math.radians(75), 0, math.radians(55)), 1.4, P["relleno"], "#eef6f2")  # relleno desde la derecha
@@ -340,8 +398,8 @@ if VAR == "dia":  # ventana fuera de cuadro a la izquierda, con persiana
         o = caja("persiana", (0, 0, 0), (0.9, 0.003, 0.028), BLANCO); o.rotation_euler = q.to_euler(); o.location = c0 + q @ Vector((0, 0, k * 0.04))
 
 # ---------- Cámara: 16:9, a la altura del pecho, desenfoque como en un estudio ----------
-bpy.ops.object.camera_add(location=(0, -1.6, 1.28), rotation=(math.radians(90), 0, 0)); cam = bpy.context.object; esc.camera = cam
-cam.data.lens = 30; cam.data.dof.use_dof = True; cam.data.dof.focus_distance = 1.7; cam.data.dof.aperture_fstop = float(os.environ.get("FSTOP", 3.2))
+bpy.ops.object.camera_add(location=(0, CAM_Y, CAM_Z), rotation=(math.radians(90), 0, 0)); cam = bpy.context.object; esc.camera = cam
+cam.data.lens = 30; cam.data.dof.use_dof = True; cam.data.dof.focus_distance = float(os.environ.get("FOCO", 1.7)); cam.data.dof.aperture_fstop = float(os.environ.get("FSTOP", 3.2))
 if os.environ.get("RECORTE"):  # x0,y0,x1,y1 en fracciones (y desde abajo): para pruebas de detalle
     esc.render.use_border = True; esc.render.use_crop_to_border = True
     esc.render.border_min_x, esc.render.border_min_y, esc.render.border_max_x, esc.render.border_max_y = map(float, os.environ["RECORTE"].split(","))

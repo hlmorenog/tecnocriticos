@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Video · Hype-ómetro #1 · GTA VI sin consola: ¿y en Colombia?</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script src="hype-ometro-01-datos.js"></script>
+<style>
+/* Capa gráfica del Hype-ómetro en video (16:9, fondo transparente). Debajo van el estudio 3D y el director recortado
+   (ver herramientas/videos/README.md, «Hype-ómetro en video»). */
+:root { --tinta:#111111; --acento:#00875A; --menta:#7FD1B0; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: transparent; font-family: Inter, sans-serif; }
+#lienzo { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+svg#esc { position: absolute; inset: 0; }
+#cierre { position: absolute; inset: 0; background: radial-gradient(1400px 900px at 50% 40%, #0a9a67 0%, #00875A 55%, #006b47 100%); opacity: 0; }
+.marca { position: absolute; top: 44px; left: 60px; right: 60px; display: flex; justify-content: space-between; align-items: center; }
+/* Logo nuevo: chip de piedras + palabra, Inter Tight 900 a −0,02em (mismas proporciones del sitio). */
+.logo { font: 900 40px 'Inter Tight'; letter-spacing: -.02em; display: flex; align-items: baseline; gap: .308em; color: #fff; text-shadow: 0 2px 14px rgba(0,0,0,.35); }
+.logo__simbolo { height: .686em; width: .554em; flex: none; display: block; overflow: visible; align-self: baseline; transform: translateY(.015em); }
+.tag { font: 700 18px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; color: #fff; background: rgba(17,17,17,.72); border: 1px solid rgba(127,209,176,.45); padding: 10px 18px; border-radius: 999px; }
+.tag b { color: var(--menta); font-weight: 700; }
+#sub { position: absolute; left: 160px; right: 160px; bottom: 58px; text-align: center; font: 800 46px/1.2 'Inter Tight'; letter-spacing: -.02em; color: #fff;
+  text-shadow: 0 2px 4px rgba(0,0,0,.55), 0 0 26px rgba(0,0,0,.55); }
+#sub span { display: inline-block; margin: 0 .11em; }
+.barra-prog { position: absolute; left: 0; bottom: 0; height: 8px; background: var(--acento); }
+</style>
+</head>
+<body>
+<div id="lienzo">
+  <div id="cierre"></div>
+  <svg id="esc" viewBox="0 0 1920 1080"></svg>
+  <div class="marca" id="marca"><div class="logo" id="logo"><svg class="logo__simbolo" id="chip" viewBox="14.25 5.75 71.5 88.5" aria-hidden="true" focusable="false"><rect x="16.75" y="8.25" width="66.50" height="83.50" rx="16.25" fill="none" id="chipborde" stroke="#00875A" stroke-width="5"/><circle cx="33" cy="24.5" r="5.9" fill="#C8553D" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="24.5" r="5.9" fill="#E3B23C" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="24.5" r="5.9" fill="#8E1B2C" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="41.5" r="5.9" fill="#1E9E5A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="41.5" r="5.9" fill="#2F5DBA" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="41.5" r="5.9" fill="#E9EEF2" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="58.5" r="5.9" fill="#E07B2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="58.5" r="5.9" fill="#9A8878" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="58.5" r="5.9" fill="#8A4FB5" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="75.5" r="5.9" fill="#6FC3C9" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="75.5" r="5.9" fill="#2A2A2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="75.5" r="5.9" fill="#A0522D" stroke="#C9A227" stroke-width="1.7"/></svg><span>tecnocríticos</span></div><div class="tag" id="tag">Hype-ómetro <b>#1</b> · GTA VI en la nube</div></div>
+  <div id="sub"></div>
+  <div class="barra-prog" id="barra"></div>
+</div>
+<script>
+const V = "#00875A", M = "#7FD1B0", T = "#111111", R = "#C0392B", RC = "#F08A7E", OR = "#E3B23C", G = "#9a9a94";
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const out = (x) => 1 - Math.pow(1 - cl(x), 3);
+const rebote = (x) => { x = cl(x); const c = 1.70158 * 1.4; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const tramo = (t, a, b) => cl((t - a) / (b - a));
+const lerp = (a, b, k) => a + (b - a) * k;
+const dec = (n, d = 1) => n.toFixed(d).replace(".", ",");
+
+/* ===== Locución: texto del guion (guiones/2026-12-09-hype-ometro-01.md) y tiempos reales de la mezcla ===== */
+let PALABRAS = [], INI = [], n = 0;
+BLOQUES.forEach((b) => { const ws = b.split(" "); INI.push(n ? TIEMPOS[n] - 0.3 : 0);
+  ws.forEach((w) => { PALABRAS.push([TIEMPOS[n], w.replace(/\*/g, ""), w.includes("*") ? 1 : 0]); n++; }); });
+const COLA = 3.4; // tarjeta final verde después de la voz
+const DUR = DUR_AUDIO + COLA; window.DURACION = DUR;
+const B = (i) => INI[i];
+const limpia = (s) => s.toLowerCase().replace(/^[¿]/, "");
+const PAL = (txt, desde = 0) => { const p = PALABRAS.find((q) => q[0] >= desde - 0.01 && limpia(q[1]).startsWith(txt.toLowerCase())); return p ? p[0] : desde; };
+const bloqueDe = (t) => INI.reduce((a, x, i) => (t >= x - 0.1 ? i : a), 0);
+
+const FRASES = []; { let f = []; PALABRAS.forEach((p, i) => { f.push(p); const resto = PALABRAS.slice(i + 1).findIndex((q) => /[.,:?;]$/.test(q[1])) + 1;
+  if (/[.,:?;]$/.test(p[1]) || (f.length >= 7 && resto > 2) || i === PALABRAS.length - 1) { FRASES.push(f); f = []; } }); }
+function subtitulos(t) {
+  if (t > DUR_AUDIO + 0.2) return "";
+  const idx = FRASES.findIndex((f, i) => t >= f[0][0] - 0.12 && (i === FRASES.length - 1 || t < FRASES[i + 1][0][0] - 0.12));
+  if (idx < 0) return "";
+  const fin = FRASES[idx][FRASES[idx].length - 1][0];
+  if (idx === FRASES.length - 1 && t > fin + 1.2) return "";
+  return FRASES[idx].map((p) => { const a = out(tramo(t, p[0] - 0.05, p[0] + 0.18));
+    return `<span style="color:${p[2] ? M : "#fff"};opacity:${0.18 + 0.82 * a};transform:translateY(${(1 - a) * 14}px)">${p[1]}</span>`; }).join("");
+}
+
+/* ===== Dónde va el director (lo lee el compositor: x = centro, s = escala, anclado abajo) ===== */
+const CENTRO = { x: 960, s: 0.84 }, LADO = { x: 560, s: 0.76 };
+function estados() {
+  return [[0, CENTRO], [PAL("Esto", B(0)) - 0.2, LADO], [B(8) - 0.1, LADO], [PAL("Cuando", B(8)) - 0.3, CENTRO]];
+}
+window.persona = (t) => { const E = estados(); let i = 0; while (i < E.length - 1 && t >= E[i + 1][0]) i++;
+  const a = E[i][1], b = i ? E[i - 1][1] : a, k = ease(tramo(t, E[i][0], E[i][0] + 0.7));
+  return { x: lerp(b.x, a.x, k), s: lerp(b.s, a.s, k) }; };
+
+/* ===== Piezas de dibujo ===== */
+const PX = 1050, PY = 150, PW = 810, PH = 700; // tarjeta lateral
+const txt = (x, y, s, { tam = 30, peso = 800, color = "#fff", fam = "Inter Tight", anchor = "start", op = 1, ls = -0.5 } = {}) =>
+  `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="${fam}" font-weight="${peso}" font-size="${tam}" letter-spacing="${ls}" fill="${color}" opacity="${op}">${s}</text>`;
+const mono = (x, y, s, color = M, op = 1, tam = 20, anchor = "start") => txt(x, y, s, { tam, peso: 700, color, fam: "JetBrains Mono", anchor, op, ls: 2.5 });
+const sube = (k, cuerpo, dy = 26) => k <= 0 ? "" : `<g opacity="${out(k * 1.6)}" transform="translate(0 ${(1 - out(k)) * dy})">${cuerpo}</g>`;
+const aparece = (k, x, y, cuerpo) => { if (k <= 0) return ""; const s = lerp(0.6, 1, rebote(k)); return `<g opacity="${cl(k * 2.5)}" transform="translate(${x} ${y}) scale(${s}) translate(${-x} ${-y})">${cuerpo}</g>`; };
+const trazo = (d, k, color, w = 6, op = 1, extra = "") => `<path d="${d}" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="${1 - cl(k)}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" opacity="${op}" ${extra}/>`;
+const tarjeta = (op, kick, tit, menta = "", alto = PH, x = PX, y = PY, w = PW) => `<g opacity="${op}">
+  <rect x="${x}" y="${y}" width="${w}" height="${alto}" rx="30" fill="#111" fill-opacity=".9" stroke="#fff" stroke-opacity=".09"/>
+  <rect x="${x}" y="${y + 34}" width="6" height="40" rx="3" fill="${V}"/>
+  ${mono(x + 46, y + 62, kick)}
+  ${txt(x + 46, y + 128, tit, { tam: 52, peso: 900, ls: -1.6 })}${menta ? txt(x + 46, y + 188, menta, { tam: 52, peso: 900, ls: -1.6, color: M }) : ""}</g>`;
+const fila = (x, y, w, icono, s, k, color = "#fff") => sube(k, `<rect x="${x}" y="${y}" width="${w}" height="86" rx="18" fill="#fff" fill-opacity=".06"/>
+  <g transform="translate(${x + 50} ${y + 43})">${icono}</g>${txt(x + 100, y + 54, s, { tam: 31, peso: 700, color })}`);
+const visto = (c = M) => `<circle r="20" fill="${c}"/><path d="M-9 0 l6 7 l12 -13" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
+const equis = (c = R) => `<circle r="20" fill="${c}"/><path d="M-7 -7 l14 14 M7 -7 l-14 14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>`;
+const preg = (c = OR) => `<circle r="20" fill="${c}"/><text y="9" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="27" fill="#111">?</text>`;
+// Íconos propios (trazos simples).
+const icTV = (c = M) => `<rect x="-22" y="-16" width="44" height="28" rx="4" fill="none" stroke="${c}" stroke-width="4"/><path d="M-10 18 h20" stroke="${c}" stroke-width="4" stroke-linecap="round"/>`;
+const icApp = (c = M) => `<g fill="${c}"><rect x="-18" y="-18" width="15" height="15" rx="4"/><rect x="3" y="-18" width="15" height="15" rx="4"/><rect x="-18" y="3" width="15" height="15" rx="4"/><rect x="3" y="3" width="15" height="15" rx="4" opacity=".55"/></g>`;
+const icMando = (c = M) => `<path d="M-22 -8 q0 -9 9 -9 h26 q9 0 9 9 l4 16 q2 9 -6 10 q-5 0 -9 -6 l-3 -4 h-20 l-3 4 q-4 6 -9 6 q-8 -1 -6 -10 z" fill="none" stroke="${c}" stroke-width="4" stroke-linejoin="round"/><path d="M-12 -4 v8 M-16 0 h8" stroke="${c}" stroke-width="3.5" stroke-linecap="round"/><circle cx="12" cy="-2" r="2.8" fill="${c}"/><circle cx="7" cy="3" r="2.8" fill="${c}"/>`;
+const icWifi = (c = M) => `<g fill="none" stroke="${c}" stroke-width="4" stroke-linecap="round"><path d="M-20 -4 q20 -18 40 0"/><path d="M-12 4 q12 -10 24 0"/></g><circle cy="12" r="4" fill="${c}"/>`;
+const icReloj = (c = M) => `<circle r="18" fill="none" stroke="${c}" stroke-width="4"/><path d="M0 -9 v10 l7 5" fill="none" stroke="${c}" stroke-width="4" stroke-linecap="round"/>`;
+const icNube = (c = M) => `<path d="M-20 10 q-10 0 -10 -9 q0 -9 10 -9 q2 -12 15 -12 q12 0 15 11 q11 0 11 10 q0 9 -11 9 z" fill="none" stroke="${c}" stroke-width="4" stroke-linejoin="round"/>`;
+function enCamino(pts, u) { const seg = []; let L = 0; for (let i = 1; i < pts.length; i++) { const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); seg.push(d); L += d; }
+  let r = cl(u) * L, j = 0; while (j < seg.length - 1 && r > seg[j]) { r -= seg[j]; j++; } const k = seg[j] ? r / seg[j] : 0;
+  return [lerp(pts[j][0], pts[j + 1][0], k), lerp(pts[j][1], pts[j + 1][1], k)]; }
+function particulas(pts, t, color, n = 6, r = 8, op = 1, vel = 0.5) {
+  let s = ""; for (let i = 0; i < n; i++) { const u = (t * vel + i / n) % 1, [x, y] = enCamino(pts, u); s += `<circle cx="${x}" cy="${y}" r="${r}" fill="${color}" opacity="${op * Math.sin(u * Math.PI)}"/>`; }
+  return s; }
+// Barra de puntaje de 0 a 10.
+const barra10 = (x, y, w, v, k, color = M) => `<rect x="${x}" y="${y}" width="${w}" height="14" rx="7" fill="#fff" fill-opacity=".12"/>
+  <rect x="${x}" y="${y}" width="${Math.max(0.001, w * v / 10 * out(k))}" height="14" rx="7" fill="${color}"/>`;
+
+/* ===== Escenas por bloque ===== */
+function escena(t) {
+  const b = bloqueDe(t), ini = B(b), fin = b < 8 ? B(b + 1) : DUR_AUDIO + 0.4;
+  const op = out(tramo(t, ini - 0.05, ini + 0.5)) * (1 - ease(tramo(t, fin - 0.4, fin - 0.05)));
+  const k = (w, a = -0.2, d = 0.6, desde = ini) => tramo(t, PAL(w, desde) + a, PAL(w, desde) + d);
+  const fl = (f = 0) => Math.sin(t * 1.2 + f) * 4;
+  let g = "";
+
+  if (b === 0) { // Apertura: título y la distancia entre promesa y realidad.
+    const kn = tramo(t, 0.4, 1.1) * (1 - tramo(t, 5.2, 5.8));
+    if (kn > 0) g += `<g opacity="${out(kn)}" transform="translate(${(1 - out(kn)) * -40} 0)"><rect x="60" y="760" width="520" height="108" rx="20" fill="#111" fill-opacity=".86"/>
+      <rect x="60" y="760" width="8" height="108" rx="4" fill="${V}"/>${txt(96, 810, "Helmuhd Moreno", { tam: 38, peso: 900, ls: -1 })}${mono(96, 846, "DIRECTOR DE TECNOCRÍTICOS", M, 1, 18)}</g>`;
+    const kt = k("esto", -0.1, 0.6), kd = k("distancia", -0.2, 0.9), kp = k("promete", -0.2, 0.6), kv = k("pasa", -0.3, 0.6);
+    if (kt > 0) {
+      g += tarjeta(op * out(kt), "HYPE-ÓMETRO · EPISODIO 1", "GTA VI sin consola:", "¿y en Colombia?", 560);
+      // La distancia: promesa a la derecha, realidad por descubrir.
+      const y = PY + 380, x0 = PX + 60, x1 = PX + PW - 60;
+      g += sube(kd, `<rect x="${x0}" y="${y}" width="${x1 - x0}" height="16" rx="8" fill="#fff" fill-opacity=".12"/>
+        ${trazo(`M${x0 + 40} ${y + 8} H${x1 - 40}`, kd, OR, 6, 1, 'stroke-dasharray="0.02 0.02"')}`);
+      g += aparece(kp, x1 - 8, y + 8, `<circle cx="${x1 - 8}" cy="${y + 8}" r="20" fill="${V}"/>${mono(x1 - 8, y + 70, "PROMESA", M, 1, 20, "middle")}`);
+      g += aparece(kv, x0 + 8, y + 8, `<circle cx="${x0 + 8}" cy="${y + 8}" r="20" fill="#fff"/>${mono(x0 + 8, y + 70, "REALIDAD", "#fff", 1, 20, "middle")}`);
+      g += sube(kd, txt((x0 + x1) / 2, y - 26, "La distancia es el hype", { tam: 30, peso: 800, color: OR, anchor: "middle" }));
+    }
+  }
+
+  if (b === 1) { // La promesa.
+    g += tarjeta(op, "LA PROMESA · XBOX WIRE", "GTA VI, sin consola");
+    g += sube(k("8", -0.2, 0.5), mono(PX + 46, PY + 186, "MICROSOFT · 8 DE DICIEMBRE DE 2026", "#cfcfca", 1, 20));
+    const rows = [["samsung", icTV(), "Un televisor Samsung"], ["app", icApp(), "La app de Xbox"], ["control", icMando(), "Un control"]];
+    rows.forEach(([w, ic, s], j) => { g += fila(PX + 46, PY + 228 + j * 100, PW - 92, ic, s, k(w, -0.3, 0.4)); });
+    const kc = k("conexión", -0.2, 0.5), kv = tramo(t, PAL("20", ini) - 0.4, PAL("20", ini) + 0.5);
+    g += fila(PX + 46, PY + 528, PW - 92, icWifi(), `Conexión de ${Math.round(20 * out(kv))} Mbps o más`, kc);
+    g += sube(k("escasean", -0.3, 0.5), `<g transform="translate(0 ${fl()})"><rect x="${PX + 46}" y="${PY + PH + 22}" width="${PW - 92}" height="64" rx="32" fill="${OR}" fill-opacity=".16" stroke="${OR}" stroke-opacity=".6"/>
+      ${txt(PX + PW / 2, PY + PH + 64, "Llega cuando escasean las consolas en EE. UU.", { tam: 25, peso: 700, color: "#f5d78a", anchor: "middle" })}</g>`);
+  }
+
+  if (b === 2) { // Cómo funciona: el camino del juego.
+    g += tarjeta(op, "CÓMO FUNCIONA", "El juego corre lejos", "de tu casa");
+    const sx = PX + 150, sy = PY + 360, tx = PX + PW - 150, ty = PY + 360;
+    const ks = k("computador", -0.4, 0.4), kvid = k("video", -0.4, 0.8), kbot = k("botones", -0.4, 0.8), kcon = k("conexión", -0.2, 0.6);
+    // Servidor
+    g += aparece(cl(ks + k("casa", -0.2, 0.4)), sx, sy, `<g transform="translate(${sx} ${sy + fl()})"><rect x="-80" y="-70" width="160" height="140" rx="16" fill="#1b1f1d" stroke="${M}" stroke-width="3"/>
+      ${[-40, -5, 30].map((y) => `<rect x="-58" y="${y - 8}" width="116" height="22" rx="5" fill="#fff" fill-opacity=".08"/><circle cx="42" cy="${y + 3}" r="4" fill="${M}" opacity="${0.4 + 0.6 * (Math.sin(t * 6 + y) > 0)}"/>`).join("")}
+      </g>${mono(sx, sy + 112, "MICROSOFT", M, 1, 18, "middle")}`);
+    // Televisor y control
+    g += aparece(cl(kvid + 0.001 * 0), tx, ty, `<g transform="translate(${tx} ${ty + fl(1)})"><rect x="-90" y="-60" width="180" height="110" rx="10" fill="#1b1f1d" stroke="#fff" stroke-width="3"/>
+      <rect x="-78" y="-48" width="156" height="86" rx="4" fill="${V}" fill-opacity=".35"/><path d="M-20 58 h40" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>${mono(tx, ty + 112, "TU TELEVISOR", "#fff", 1, 18, "middle")}`);
+    const mx = tx, my = ty + 190;
+    g += aparece(kbot, mx, my, `<g transform="translate(${mx} ${my}) scale(1.6)">${icMando("#fff")}</g>`);
+    // Camino de ida (video) y de vuelta (botones)
+    const ida = [[sx + 85, sy - 30], [(sx + tx) / 2, sy - 90], [tx - 95, ty - 30]];
+    const vuelta = [[mx - 55, my], [sx + 100, my], [sx + 100, sy + 60]];
+    const anchoCon = 3 + 5 * out(kcon);
+    if (kvid > 0) { g += trazo(`M${ida[0]} Q${ida[1]} ${ida[2]}`, kvid, M, anchoCon, 0.8); if (kvid >= 1) g += particulas(Array.from({ length: 21 }, (_, i) => { const u = i / 20; return [(1 - u) ** 2 * ida[0][0] + 2 * u * (1 - u) * ida[1][0] + u * u * ida[2][0], (1 - u) ** 2 * ida[0][1] + 2 * u * (1 - u) * ida[1][1] + u * u * ida[2][1]]; }), t, M, 6, 7, 1, 0.55);
+      g += sube(kvid, mono((sx + tx) / 2, sy - 110, "VIDEO →", M, 1, 20, "middle")); }
+    if (kbot > 0) { g += trazo(`M${vuelta.map((p) => p.join(" ")).join(" L")}`, kbot, "#fff", anchoCon, 0.7); if (kbot >= 1) g += particulas(vuelta, t, "#fff", 5, 6, 1, 0.45);
+      g += sube(kbot, mono((sx + tx) / 2, my + 52, "← BOTONES", "#fff", 1, 20, "middle")); }
+    const kcab = k("cable", -0.3, 0.4), kwi = k("wifi", -0.3, 0.4);
+    g += aparece(kcab, PX + 230, PY + PH - 56, `<rect x="${PX + 60}" y="${PY + PH - 92}" width="340" height="70" rx="35" fill="${V}"/>${txt(PX + 230, PY + PH - 46, "Cable de red", { tam: 30, peso: 800, anchor: "middle" })}`);
+    g += aparece(kwi, PX + PW - 230, PY + PH - 56, `<rect x="${PX + PW - 400}" y="${PY + PH - 92}" width="340" height="70" rx="35" fill="${V}"/>${txt(PX + PW - 230, PY + PH - 46, "Wifi de 5 GHz", { tam: 30, peso: 800, anchor: "middle" })}`);
+  }
+
+  if (b === 3) { // Lo que hay.
+    g += tarjeta(op, "LO QUE HAY · DONDE HAY SERVICIO", "Cómo se juega hoy");
+    g += fila(PX + 46, PY + 168, PW - 92, icTV(), "Televisores Samsung de 2021 en adelante", k("funciona", -0.2, 0.5));
+    g += fila(PX + 46, PY + 268, PW - 92, visto(), "Si ya lo compraste en Xbox, no lo pagas", k("compraste", -0.3, 0.5));
+    const planes = [["ultimate", "15 h", "al mes", "con Game Pass Ultimate"], ["comprar", "10 h", "por US$3,99", "compra aparte"], ["gratis", "Gratis", "con anuncios", "sin suscripción"]];
+    planes.forEach(([w, a, bb, c], j) => { const x = PX + 46 + j * 246, y = PY + 400, kk = k(w, -0.3, 0.5);
+      g += aparece(kk, x + 113, y + 130, `<rect x="${x}" y="${y}" width="226" height="260" rx="22" fill="${j === 0 ? V : "#fff"}" fill-opacity="${j === 0 ? 1 : 0.07}" stroke="#fff" stroke-opacity=".1"/>
+        ${txt(x + 113, y + 100, a, { tam: 62, peso: 900, anchor: "middle", ls: -2 })}${txt(x + 113, y + 150, bb, { tam: 26, peso: 700, anchor: "middle", color: j === 0 ? "#fff" : M })}
+        ${txt(x + 113, y + 214, c, { tam: 19, peso: 600, anchor: "middle", color: "#cfcfca", fam: "Inter" })}`); });
+    g += sube(k("ultimate", 0, 0.6), mono(PX + 46, PY + PH - 20, "PRECIOS EN DÓLARES · XBOX.COM", G, 1, 16));
+  }
+
+  if (b === 4) { // Lo que falta.
+    g += tarjeta(op, "LO QUE FALTA", "Sin pruebas", "independientes");
+    g += fila(PX + 46, PY + 240, PW - 92, preg(), "¿Cómo se ve GTA VI en la nube?", k("cómo", -0.3, 0.5));
+    g += fila(PX + 46, PY + 340, PW - 92, preg(), "¿Cuánto retraso hay al oprimir?", k("retraso", -0.3, 0.5));
+    // Del botón a la pantalla: un pulso que tarda en llegar.
+    const kr = k("oprimir", -0.2, 0.6), y = PY + 520, x0 = PX + 110, x1 = PX + PW - 110;
+    if (kr > 0) { const u = ((t - PAL("oprimir", ini)) * 0.6) % 1;
+      g += sube(kr, `<g transform="translate(${x0} ${y}) scale(1.4)">${icMando("#fff")}</g><g transform="translate(${x1} ${y})">${icTV("#fff")}</g>
+        <path d="M${x0 + 60} ${y} H${x1 - 60}" stroke="#fff" stroke-opacity=".25" stroke-width="4" stroke-dasharray="4 12" stroke-linecap="round"/>
+        <circle cx="${lerp(x0 + 60, x1 - 60, ease(u))}" cy="${y}" r="10" fill="${OR}"/>${txt((x0 + x1) / 2, y - 30, "¿? ms", { tam: 34, peso: 900, color: OR, anchor: "middle" })}`); }
+    const kd = k("disfrutarlo", -0.3, 0.4), ks = k("sufrirlo", -0.3, 0.4);
+    g += aparece(kd, PX + 230, PY + PH - 50, `<rect x="${PX + 60}" y="${PY + PH - 86}" width="340" height="70" rx="35" fill="${V}"/>${txt(PX + 230, PY + PH - 40, "Disfrutarlo", { tam: 30, peso: 800, anchor: "middle" })}`);
+    g += aparece(ks, PX + PW - 230, PY + PH - 50, `<rect x="${PX + PW - 400}" y="${PY + PH - 86}" width="340" height="70" rx="35" fill="${R}"/>${txt(PX + PW - 230, PY + PH - 40, "Sufrirlo", { tam: 30, peso: 800, anchor: "middle" })}`);
+  }
+
+  if (b === 5) { // Colombia: la tabla oficial de Xbox, redibujada.
+    g += tarjeta(op, "COLOMBIA · TABLA OFICIAL DE XBOX", "¿Hay nube aquí?", "", PH + 90);
+    const cx1 = PX + 520, cx2 = PX + 690, y0 = PY + 190;
+    g += sube(k("xbox", -0.2, 0.5), `${mono(cx1, y0, "NUBE", G, 1, 18, "middle")}${mono(cx2, y0, "APP EN TV", G, 1, 18, "middle")}`);
+    const paises = [["Colombia", 0, 0, "colombia", "tampoco"], ["México", 1, 1, "méxico"], ["Argentina", 1, 1, "argentina"], ["Brasil", 1, 1, "brasil"], ["Chile", 0, 0, "chile"], ["Perú", 0, 0, "perú"]];
+    paises.forEach(([p, a, bb, w, w2], j) => { const y = y0 + 30 + j * 78, kk = k(w, -0.3, 0.4), kk2 = w2 ? k(w2, -0.2, 0.4) : kk, col = j === 0;
+      g += sube(kk, `<rect x="${PX + 46}" y="${y}" width="${PW - 92}" height="66" rx="14" fill="${col ? R : "#fff"}" fill-opacity="${col ? 0.22 : 0.05}" ${col ? `stroke="${R}" stroke-opacity=".7"` : ""}/>
+        ${txt(PX + 76, y + 44, p, { tam: 30, peso: col ? 900 : 700 })}<g transform="translate(${cx1} ${y + 33})">${a ? visto() : equis()}</g>`);
+      g += aparece(kk2, cx2, y + 33, `<g transform="translate(${cx2} ${y + 33})">${bb ? visto() : equis()}</g>`); });
+    g += sube(k("game", -0.3, 0.5), `<rect x="${PX + 46}" y="${PY + 690}" width="${PW - 92}" height="2" fill="#fff" fill-opacity=".1"/>${txt(PX + 46, PY + 728, "Game Pass sí se vende aquí, pero sin nube", { tam: 27, peso: 700, color: M })}`);
+    g += sube(k("xbox", 0, 0.6), mono(PX + 46, PY + PH + 62, "FUENTE: XBOX.COM/REGIONS · CONSULTADA EL 9 DE DIC. DE 2026", G, 1, 15));
+  }
+
+  if (b === 6) { // La conexión en Colombia (CRC).
+    g += tarjeta(op, "¿Y LA CONEXIÓN?", "Internet fijo en Colombia", "", PH + 70);
+    const kn = tramo(t, PAL("200", ini) - 0.5, PAL("200", ini) + 0.9);
+    g += sube(kn, `${txt(PX + 46, PY + 290, `${dec(207.7 * out(kn))}`, { tam: 120, peso: 900, ls: -4, color: M })}${txt(PX + 46 + 330, PY + 290, "Mbps", { tam: 44, peso: 800 })}
+      ${mono(PX + 46, PY + 330, "VELOCIDAD TÍPICA DE DESCARGA (MEDIANA)", "#cfcfca", 1, 17)}`);
+    const kx = k("veces", -0.3, 0.9), bx = PX + 46, bw = PW - 92, y = PY + 380;
+    g += sube(kx, `${txt(bx, y + 30, "Lo que pide Microsoft: 20 Mbps", { tam: 24, peso: 700, color: "#cfcfca", fam: "Inter" })}
+      <rect x="${bx}" y="${y + 46}" width="${bw * 20 / 207.7}" height="22" rx="6" fill="#fff"/>
+      <rect x="${bx}" y="${y + 82}" width="${bw * out(kx)}" height="22" rx="6" fill="${V}"/>${txt(bx + bw, y + 30, "10 veces más", { tam: 26, peso: 900, color: M, anchor: "end" })}`);
+    g += fila(PX + 46, PY + 520, PW - 92, `<circle r="20" fill="${OR}"/>${txt(0, 9, "!", { tam: 27, peso: 900, color: "#111", anchor: "middle" })}`, "1 de cada 10 mediciones: menos de 24 Mbps", k("mediciones", -0.4, 0.4), "#fff");
+    const kc = k("conexión", -0.2, 0.4, PAL("24", ini)), ksv = k("servicio", -0.2, 0.4);
+    g += aparece(kc, PX + 230, PY + PH - 46, `<rect x="${PX + 60}" y="${PY + PH - 82}" width="340" height="70" rx="35" fill="${V}"/>${txt(PX + 230, PY + PH - 36, "Conexión: sí", { tam: 30, peso: 800, anchor: "middle" })}`);
+    g += aparece(ksv, PX + PW - 230, PY + PH - 46, `<rect x="${PX + PW - 400}" y="${PY + PH - 82}" width="340" height="70" rx="35" fill="${R}"/>${txt(PX + PW - 230, PY + PH - 36, "Servicio: no", { tam: 30, peso: 800, anchor: "middle" })}`);
+    g += sube(kn, mono(PX + 46, PY + PH + 44, "FUENTE: CRC, DATA FLASH 2026-007 (4.º TRIMESTRE DE 2025)", G, 1, 15));
+  }
+
+  if (b === 7) { // La calificación: 5 preguntas de 0 a 10 y el promedio.
+    const kf = k("nota", -0.3, 0.6);
+    g += tarjeta(op, "LA CALIFICACIÓN · DE 0 A 10", "Hype-ómetro", "", PH + 40);
+    const crit = [["¿Ya existe?", 7, "existe", "7"], ["¿Funciona como prometen?", 4, "funciona", "4"], ["¿Cumplió las fechas?", 5, "cumplió", "5"], ["¿La gente lo usa?", 4, "gente", "4"], ["¿Te sirve hoy en Colombia?", 0, "sirve", "0"]];
+    let d = ini;
+    crit.forEach(([q, v, w, num], j) => { const y = PY + 180 + j * 86, kq = k(w, -0.4, 0.3, d); d = PAL(w, d); const tn = PAL(num, d); d = tn;
+      const kv = tramo(t, tn - 0.15, tn + 0.5), col = v >= 6 ? M : v >= 4 ? OR : RC;
+      g += sube(kq, `${txt(PX + 46, y + 30, q, { tam: 28, peso: 700, color: kf > 0 ? "#cfcfca" : "#fff" })}${barra10(PX + 46, y + 48, 560, v, kv, col)}
+        ${txt(PX + PW - 46, y + 62, kv > 0 ? String(v) : "", { tam: 54, peso: 900, color: col, anchor: "end", ls: -2, op: out(kv * 2) })}`); });
+    // Nota final: promedio de los 5.
+    const y = PY + 640;
+    g += sube(kf, `<rect x="${PX + 46}" y="${y}" width="${PW - 92}" height="2" fill="#fff" fill-opacity=".12"/>
+      ${mono(PX + 46, y + 48, "NOTA DE REALIDAD (PROMEDIO)", M, 1, 19)}
+      ${txt(PX + PW - 46, y + 82, `${Math.round(4 * out(tramo(t, PAL("4", PAL("nota", ini)) - 0.3, PAL("4", PAL("nota", ini)) + 0.4)))}<tspan font-size="40" fill="#cfcfca">/10</tspan>`, { tam: 92, peso: 900, color: OR, anchor: "end", ls: -3 })}`);
+  }
+
+  if (b === 8) { // Cierre: la mirada.
+    const kn = k("nube", -0.3, 0.6), ku = k("tecnocriticos", -0.3, 0.6);
+    if (kn > 0) { const x = 460, w = 1000, y = 120;
+      g += `<g opacity="${op}">${sube(kn, `<rect x="${x}" y="${y}" width="${w}" height="160" rx="30" fill="${V}"/>
+        ${mono(x + 44, y + 52, "LA MIRADA CRÍTICA", "#d6f5e8", 1, 18)}${txt(x + 44, y + 116, "La nube existe, solo que no para Colombia.", { tam: 44, peso: 900, ls: -1.4 })}`)}</g>`; }
+    if (ku > 0) g += `<g opacity="${op}">${aparece(ku, 1560, 700, `<rect x="1330" y="660" width="460" height="80" rx="40" fill="#111" fill-opacity=".9" stroke="${M}" stroke-opacity=".7"/>${txt(1560, 712, "tecnocriticos.com", { tam: 36, peso: 900, anchor: "middle", ls: -1 })}`)}</g>`;
+  }
+
+  // Tarjeta final verde.
+  const kc = tramo(t, DUR_AUDIO + 0.1, DUR_AUDIO + 0.7);
+  if (kc > 0) { const ki = tramo(t, DUR_AUDIO + 0.4, DUR_AUDIO + 1.2);
+    g += `<g opacity="${out(ki * 1.4)}" transform="translate(0 ${(1 - out(ki)) * 30})">
+      ${mono(960, 420, "HYPE-ÓMETRO · EPISODIO 1", "#d6f5e8", 1, 24, "middle")}
+      ${txt(960, 530, "GTA VI en la nube: 4/10", { tam: 96, peso: 900, anchor: "middle", ls: -3 })}
+      ${txt(960, 610, "La promesa va muy por delante de lo que hay.", { tam: 40, peso: 700, anchor: "middle", color: "#e6f7ef", fam: "Inter" })}
+      <rect x="710" y="680" width="500" height="88" rx="44" fill="#fff"/>${txt(960, 738, "tecnocriticos.com", { tam: 40, peso: 900, anchor: "middle", color: T, ls: -1 })}</g>`; }
+  return g;
+}
+
+window.render = (t) => {
+  document.getElementById("esc").innerHTML = escena(t);
+  const kc = tramo(t, DUR_AUDIO + 0.1, DUR_AUDIO + 0.7);
+  document.getElementById("cierre").style.opacity = ease(kc);
+  document.getElementById("chipborde").setAttribute("stroke", kc > 0.5 ? "#fff" : V);
+  document.getElementById("sub").innerHTML = subtitulos(t);
+  document.getElementById("barra").style.width = (cl(t / DUR) * 100) + "%";
+  document.getElementById("barra").style.background = kc > 0.5 ? "#fff" : V;
+};
+window.render(0);
+</script>
+</body>
+</html>
