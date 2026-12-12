@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-11-lady-gaga-sera-la-gobernadora-de-cintra-en-the-witcher-4.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-11T16:00:00-05:00</news:publication_date><news:title>Lady Gaga será la gobernadora de Cintra en The Witcher 4, que apunta a 2028</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-11-ingeniero-de-google-renuncia-y-acusa-a-la-empresa-de-romper-su-promesa-sobre-armas.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-11T13:01:00-05:00</news:publication_date><news:title>Ingeniero de Google renuncia y acusa a la empresa de romper su promesa sobre armas</news:title>
@@ -23,21 +27,5 @@
   <url><loc>https://tecnocriticos.com/n/2026-12-10-sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-10T09:20:00-05:00</news:publication_date><news:title>La SIC ordena una inspección a Tigo por las alzas en sus planes y las trabas para cancelar</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-09-nvidia-revela-investigaciones-de-la-sec-justicia-y-comercio-en-su-informe-trimestral.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-09T19:55:00-05:00</news:publication_date><news:title>Nvidia admite en su informe trimestral que la SEC, Justicia y Comercio la investigan</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-09-tencent-invertira-448-millones-de-euros-en-ubisoft.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-09T15:55:00-05:00</news:publication_date><news:title>Tencent invertirá 448 millones de euros más en Ubisoft para ayudarle a pagar su deuda</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-09-google-lleva-agentes-de-gemini-con-correo-propio-a-workspace.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-09T12:23:00-05:00</news:publication_date><news:title>Google mete agentes de IA en Gmail y Docs, algunos con correo y cuenta propios</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-09-sic-indaga-contratos-de-mantenimiento-de-radares-de-el-dorado.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-09T11:40:00-05:00</news:publication_date><news:title>La SIC indaga la contratación del mantenimiento de los radares que guían El Dorado</news:title>
   </news:news></url>
 </urlset>
