@@ -1,0 +1,39 @@
+{
+  "fecha": "2026-12-12",
+  "noticias": [
+    {
+      "id": "2026-12-12-mintic-abre-consulta-para-proteger-a-ninos-en-entornos-digitales",
+      "seccion": "Colombia",
+      "titular": "MinTIC abre consulta para crear una política que proteja a niños en el mundo digital",
+      "entradilla": "Los comentarios se reciben hasta el 26 de diciembre. El Ministerio aclara que no busca sacar a los menores de las plataformas.",
+      "lead": "El Ministerio TIC publicó el 11 de diciembre un documento de consulta para formular la política pública de entornos digitales sanos y seguros para niñas, niños y adolescentes. Cualquier persona puede comentarlo entre el 12 y el 26 de diciembre.",
+      "cuerpo": [
+        "Según el Ministerio, la consulta busca definir prioridades, responsabilidades, programas, fuentes de financiación, metas e indicadores para prevenir y atender riesgos como el ciberacoso, la explotación y el abuso sexual facilitados por tecnologías, la captación digital, las prácticas comerciales manipuladoras y el uso problemático de los servicios digitales.",
+        "El documento plantea 13 preguntas sobre esos riesgos, la alfabetización mediática, la formación de familias, docentes y autoridades, la cooperación con la industria, la inclusión territorial, la participación de los propios menores y la financiación. MinTIC aclara que no propone excluir a niños y adolescentes de los entornos digitales ni dejar la protección solo en manos de las familias.",
+        "El documento está en el sitio web del Ministerio, y los comentarios se reciben por correo electrónico hasta el 26 de diciembre. Los resultados servirán como insumo para el diagnóstico y el plan de acción de la futura política. El enfoque contrasta con el de Reino Unido, que subirá a 16 años la edad mínima para usar redes sociales."
+      ],
+      "mirada": "Es una consulta, no una política. Dos semanas en plena temporada navideña es poco tiempo para que familias y colegios opinen sobre un tema así.",
+      "titular_corto": "Consulta por niños en internet",
+      "por_que_importa": "de esta consulta saldrá la política que definirá qué deben hacer el Estado, las familias, los colegios y las plataformas para proteger a los menores en internet.",
+      "dato": {
+        "etiqueta": "Plazo",
+        "texto": "La consulta está abierta del 12 al 26 de diciembre de 2026 en el sitio web de MinTIC."
+      },
+      "publicado": "2026-12-12T10:58:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-12-mintic-abre-consulta-para-proteger-a-ninos-en-entornos-digitales.jpg",
+        "alt": "Niño usando un celular (imagen ilustrativa)",
+        "autor": "Shixart1985",
+        "licencia": "CC BY 2.0",
+        "fuente": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Child_uses_smartphone_to_play_games_at_home_closeup.jpg"
+      },
+      "fuentes": [
+        {
+          "nombre": "MinTIC",
+          "url": "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/442763:MinTIC-abre-consulta-publica-para-construir-politica-integral-de-proteccion-de-ninos-y-jovenes-en-los-entornos-digitales"
+        }
+      ]
+    }
+  ]
+}

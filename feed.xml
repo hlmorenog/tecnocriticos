@@ -5,9 +5,17 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Fri, 11 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>MinTIC abre consulta para crear una política que proteja a niños en el mundo digital</title>
+   <link>https://tecnocriticos.com/n/2026-12-12-mintic-abre-consulta-para-proteger-a-ninos-en-entornos-digitales.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-12-mintic-abre-consulta-para-proteger-a-ninos-en-entornos-digitales.html</guid>
+   <pubDate>Sat, 12 Dec 2026 10:58:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>Los comentarios se reciben hasta el 26 de diciembre. El Ministerio aclara que no busca sacar a los menores de las plataformas. Por qué importa: de esta consulta saldrá la política que definirá qué deben hacer el Estado, las familias, los colegios y las plataformas para proteger a los menores en internet.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-12-mintic-abre-consulta-para-proteger-a-ninos-en-entornos-digitales.jpg" length="58133" type="image/jpeg"/>
+  </item>
   <item>
    <title>OpenAI lanza GPT-6.3 Astra, que entiende audio y video sin pasarlos a texto</title>
    <link>https://tecnocriticos.com/n/2026-12-11-openai-lanza-gpt-6-3-astra-que-entiende-audio-y-video-de-forma-nativa.html</link>
@@ -399,14 +407,6 @@
    <pubDate>Thu, 03 Dec 2026 21:53:24 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>La Academia aceptó cobrar menos que lo que le paga Disney a cambio de una transmisión gratuita en todo el mundo y del control de sus patrocinios. Por qué importa: desde 2029 la ceremonia del Óscar se podrá ver gratis por internet en todo el mundo, incluida Colombia.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-03-youtube-pagara-415-millones-de-dolares-por-los-premios-oscar.jpg" length="43735" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Twitch nombra a Stephen Gillett, presidente de la junta de Discord, como nuevo director</title>
-   <link>https://tecnocriticos.com/n/2026-12-03-twitch-nombra-a-stephen-gillett-como-nuevo-director-ejecutivo.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-03-twitch-nombra-a-stephen-gillett-como-nuevo-director-ejecutivo.html</guid>
-   <pubDate>Thu, 03 Dec 2026 18:52:59 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>Un día después del anuncio de salida de Dan Clancy, la plataforma de Amazon elige a un ejecutivo de fuera que promete escuchar antes de cambiar nada. Por qué importa: quien dirija Twitch decide cuánto ganan los creadores y qué se hace con su contenido, incluido su uso para entrenar IA.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-03-twitch-nombra-a-stephen-gillett-como-nuevo-director-ejecutivo.jpg" length="76736" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
