@@ -1,6 +1,163 @@
 {
   "piezas": [
     {
+      "id": "2026-12-11-hype-ometro-01-gta-vi-sin-consola",
+      "fecha": "2026-12-11",
+      "publicado": "2026-12-11T22:53:00-05:00",
+      "seccion": "Videojuegos y series",
+      "formato": "programa",
+      "serie": "hype-ometro",
+      "episodio": 1,
+      "hype": "gta-vi-en-la-nube",
+      "titulo": "GTA VI sin consola: ¿y en Colombia?",
+      "entradilla": "Microsoft promete GTA VI sin consola, desde la nube y en televisores Samsung. Lo medimos con el Hype-ómetro: la promesa existe, pero en Colombia no hay servicio. Nota de realidad: 4 de 10.",
+      "descripcion": "Primer episodio del Hype-ómetro en video: Helmuhd Moreno, director de Tecnocríticos, mide la promesa de jugar GTA VI sin consola por la nube de Xbox. Qué se necesita, cuánto cuesta, qué falta por probar y por qué, según la tabla oficial de Xbox, el servicio no está disponible en Colombia. Nota de realidad: 4 de 10.",
+      "mirada": "La consola dejó de ser requisito, pero el país donde vives sigue contando: la nube existe, solo que no para Colombia.",
+      "texto": [
+        "## La promesa",
+        "El 8 de diciembre de 2026, Microsoft anunció en Xbox Wire que GTA VI ya se puede jugar sin consola en televisores Samsung: con la app de Xbox, un control y una conexión de 20 megas o más.",
+        "## Cómo funciona",
+        "El juego no corre en tu casa, sino en un computador de Microsoft. Al televisor llega un video y desde el control viajan los botones que oprimes. Por eso la conexión lo es todo: Microsoft recomienda cable de red o wifi de 5 GHz.",
+        "## Lo que hay y lo que falta",
+        "Funciona en televisores Samsung de 2021 en adelante. Game Pass Ultimate trae 15 horas de nube al mes; también se pueden comprar 10 horas por 3,99 dólares o jugar gratis con anuncios. Todavía no hay pruebas independientes de cómo se ve GTA VI en la nube ni de cuánto retraso hay entre oprimir un botón y verlo en pantalla.",
+        "## Colombia",
+        "Según la tabla oficial de Xbox, el juego en la nube no está disponible en Colombia, y tampoco la app de Xbox para televisores. Sí está en México, Argentina y Brasil; Chile y Perú están como Colombia. Según la CRC, la mediana de descarga del internet fijo en el país es de 207,7 Mbps, aunque el 10 % de las mediciones más lentas no llega a 23,7 Mbps.",
+        "## La calificación",
+        "¿Ya existe? 7. ¿Funciona como prometen? 4. ¿Cumplió las fechas? 5. ¿La gente lo usa? 4. ¿Te sirve hoy en Colombia? 0. Nota de realidad: 4 de 10 (promedio de los cinco criterios; escala orientativa de Tecnocríticos)."
+      ],
+      "capitulos": [
+        {
+          "t": 0,
+          "titulo": "Apertura"
+        },
+        {
+          "t": 15.4,
+          "titulo": "La promesa"
+        },
+        {
+          "t": 42.8,
+          "titulo": "Cómo funciona"
+        },
+        {
+          "t": 72.1,
+          "titulo": "Lo que hay"
+        },
+        {
+          "t": 91.6,
+          "titulo": "Lo que falta"
+        },
+        {
+          "t": 109.8,
+          "titulo": "Colombia"
+        },
+        {
+          "t": 131.7,
+          "titulo": "¿Y la conexión?"
+        },
+        {
+          "t": 153.4,
+          "titulo": "La calificación"
+        },
+        {
+          "t": 197.5,
+          "titulo": "La mirada crítica"
+        }
+      ],
+      "momentos": {
+        "disponible": 162.0,
+        "funciona": 166.5,
+        "plazos": 173.5,
+        "uso": 178.3,
+        "colombia": 183.8,
+        "nota": 187.6
+      },
+      "transcripcion": [
+        {
+          "t": 0,
+          "titulo": "Apertura",
+          "texto": "¿Se puede jugar GTA VI sin consola? Microsoft dice que sí. En Colombia, la respuesta es otra. Esto es el Hype-ómetro de Tecnocríticos. Nosotros medimos la distancia entre lo que promete la tecnología y lo que de verdad pasa."
+        },
+        {
+          "t": 15.4,
+          "titulo": "La promesa",
+          "texto": "El 8 de diciembre, Microsoft anunció que GTA VI ya se puede jugar sin consola, en televisor Samsung. Pero, ¿qué pasa? Necesitamos la Xbox App y un control, y obviamente una conexión más o menos de 20 megas o más. Y esto llega realmente cuando las consolas se escasean, y justamente cuando en los premios de los videojuegos del año GTA VI se llevó 8 de 9 estatuillas, o de 9 premios… ya, 9 nominaciones, y tuvo 8 premios."
+        },
+        {
+          "t": 42.8,
+          "titulo": "Cómo funciona",
+          "texto": "Ahora, ¿qué pasa? La idea es muy, muy sencilla: el juego básicamente no corre en nuestra casa, no corre en nuestros computadores o no corre en nuestras consolas, sino que corre en un computador de Microsoft, y llega al televisor un video, y pues desde nuestro control viajan los botones que oprimimos. Y por eso la conexión lo es todo. ¿Qué es lo que pasa? Microsoft recomienda un cable de red, de wifi, o digamos de alta velocidad, básicamente más de 5 GHz."
+        },
+        {
+          "t": 72.1,
+          "titulo": "Lo que hay",
+          "texto": "Funciona en televisor Samsung desde el 2021 en adelante. Ahora, si ya compraste el juego en Xbox, pues no lo pagas otra vez. Con Game Pass Ultimate, que trae 15 horas de nube al mes. También se pueden comprar unas 10 horas por 3,99, y jugar el videojuego. Ahora, ¿puedes jugar gratis? Sí, pero con anuncios."
+        },
+        {
+          "t": 91.6,
+          "titulo": "Lo que falta",
+          "texto": "¿Pero qué es lo que pasa? Todavía no hay pruebas independientes de cómo se ve GTA VI en la nube, ni de cuánto retraso hay entre oprimir un botón y que se ejecute la acción que hacemos. Ahora, lo que pasa es que en un juego de acción, ese retraso es la diferencia entre disfrutarlo y sufrirlo."
+        },
+        {
+          "t": 109.8,
+          "titulo": "Colombia",
+          "texto": "Y aquí viene lo importante: según la tabla oficial de Xbox, el juego en la nube no está disponible en Colombia, y tampoco la app de Xbox para televisores. ¿Qué pasa? Game Pass sí se vende aquí, pero sin nube. Y así, digamos que puede estar en México, en Argentina y Brasil, que sí lo tienen, pero Chile y Perú están como nosotros."
+        },
+        {
+          "t": 131.7,
+          "titulo": "¿Y la conexión?",
+          "texto": "¿Qué es lo curioso? Según la CRC, la velocidad típica del internet fijo en Colombia ya pasa las 200 megas. Es básicamente 10 veces más de lo que pide Microsoft para jugar el juego, pero pues obviamente en una de cada 10 mediciones no llega ni a 24. Conexión hay, aunque no para todos; servicio no hay."
+        },
+        {
+          "t": 153.4,
+          "titulo": "La calificación",
+          "texto": "Ahora, la calificación de Tecnocríticos. El Hype-ómetro hace 5 preguntas, y cada una se califica de 0 a 10. ¿Ya existe? Sí, aunque con límites, entonces es una puntuación de 7. ¿Funciona como prometen? Pues aún no hay pruebas, vamos a darle un 4. ¿Cumplió las fechas? No prometieron ninguna, así que vamos a dejarlo en la mitad, le vamos a dejar un 5. ¿La gente lo usa? Pues no hay cifras, entonces vamos a dejar un 4. ¿Sirve hoy en Colombia? No, entonces la calificación ahí es un 0. Ahora, nota de realidad: esto nos da un 4 sobre 10. Básicamente, la promesa va muy por delante de lo que de verdad hay."
+        },
+        {
+          "t": 197.5,
+          "titulo": "La mirada crítica",
+          "texto": "La consola sí dejó de ser un requisito, pero el país donde vive sigue contando. La nube existe, solo que pues para Colombia no funciona. Cuando llegue, seguramente lo vamos a probar y lo pondremos a prueba. El Hype-ómetro completo está en tecnocriticos.com."
+        }
+      ],
+      "video": {
+        "archivo": "media/2026-12-11-hype-ometro-01-gta-vi-sin-consola.mp4",
+        "poster": "media/2026-12-11-hype-ometro-01-gta-vi-sin-consola-poster.jpg",
+        "duracion": "3:38",
+        "segundos": 218,
+        "ancho": 1920,
+        "alto": 1080
+      },
+      "fuentes": [
+        {
+          "nombre": "Xbox Wire: GTA VI en televisores Samsung (8 de diciembre de 2026)",
+          "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+        },
+        {
+          "nombre": "Xbox: países y servicios disponibles (consultada el 9 de diciembre de 2026)",
+          "url": "https://www.xbox.com/en-US/regions"
+        },
+        {
+          "nombre": "Xbox: Cloud Gaming, horas y precios",
+          "url": "https://www.xbox.com/en-US/cloud-gaming"
+        },
+        {
+          "nombre": "Xbox Wire: cambios en Cloud Gaming (3 de septiembre de 2026)",
+          "url": "https://news.xbox.com/en-us/2026/09/03/xbox-cloud-gaming-changes/"
+        },
+        {
+          "nombre": "Semana: escasez de consolas en EE. UU.",
+          "url": "https://www.semana.com/tecnologia/articulo/sony-toma-una-inesperada-decision-con-la-playstation-5-ante-la-falta-de-consolas-nuevas-en-estados-unidos/202633/"
+        },
+        {
+          "nombre": "Wikipedia: The Game Awards 2026",
+          "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+        },
+        {
+          "nombre": "CRC: Data Flash 2026-007, calidad del internet fijo (4.º trimestre de 2025)",
+          "url": "https://www.postdata.gov.co/sites/default/files/2026-07/Data-Flash_2026-007_QoE_Fijo-4T2025_0.pdf"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-celular-bluetooth-o-dac-con-cable",
       "fecha": "2026-12-09",
       "seccion": "IA y tecnología",

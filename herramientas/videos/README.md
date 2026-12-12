@@ -26,6 +26,14 @@ La duración y el audio siguen `herramientas/audio/README.md` (ideal 1 minuto, m
   - Los subtítulos y los tiempos de las tarjetas salen de **lo que de verdad dice** (transcripción revisada a mano), no del guion.
   - Las tarjetas se ajustan a lo que cuenta. Si agrega un dato, una cifra o una afirmación que no está en el guion, se verifica con su fuente antes de publicar
     y se le avisa en las dudas; si no se puede verificar, se le propone cortarlo o matizarlo.
+- **Publicación en el sitio** (pedido de la dirección, 11 de diciembre de 2026: «diseñemos esta sección de manera súper especial»):
+  - Cada episodio va en `multimedia/piezas.json` con `"formato": "programa"`, `"serie": "hype-ometro"`, `episodio`, `hype` (id de la ficha en `hype/hype.json`),
+    `capitulos` (segundo de inicio y título de cada bloque), `momentos` (segundo en que se dice cada nota), `transcripcion`, `mirada` y `video` (con `segundos`, `ancho` y `alto`).
+  - El episodio tiene **su propia página** (`m/<id>.html`, función `pagina_episodio`): escena oscura con el reproductor 16:9, línea de capítulos que avanza con el video,
+    medidor de la nota, las 5 preguntas con su salto al momento del video, la mirada crítica, transcripción, fuentes y el ranking. Los enlaces `#t=95` abren el video en ese segundo.
+  - La ficha del tema entra en `hype/hype.json` con las mismas notas del video y `"video": "<id del episodio>"`. Los episodios salen en una franja propia en `hype.html`,
+    en Videos (fila «Hype-ómetro en video», antes de los verticales) y en el bloque del Hype-ómetro de la portada. No entran en «Explicado en imágenes» (es para videos verticales).
+  - Video web en `media/<id>.mp4` (H.264 a 60 cps, menos de 100 MB, unos 3,5 Mbps en dos pasadas) y portada 16:9 de 1600×900 con el director, el título y la nota.
 
 ## La línea de diseño que no cambia
 - Inter Tight 900 para títulos, Inter para texto, JetBrains Mono en mayúsculas para etiquetas.

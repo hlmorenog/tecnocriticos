@@ -44,11 +44,11 @@ const tramo = (t, a, b) => cl((t - a) / (b - a));
 const lerp = (a, b, k) => a + (b - a) * k;
 const dec = (n, d = 1) => n.toFixed(d).replace(".", ",");
 
-/* ===== Locución: texto del guion (guiones/2026-12-09-hype-ometro-01.md) y tiempos reales de la mezcla ===== */
+/* ===== Locución: lo que de verdad dice el director (transcripción revisada a mano) y el tiempo de cada palabra ===== */
 let PALABRAS = [], INI = [], n = 0;
 BLOQUES.forEach((b) => { const ws = b.split(" "); INI.push(n ? TIEMPOS[n] - 0.3 : 0);
   ws.forEach((w) => { PALABRAS.push([TIEMPOS[n], w.replace(/\*/g, ""), w.includes("*") ? 1 : 0]); n++; }); });
-const COLA = 3.4; // tarjeta final verde después de la voz
+const COLA = 3.6; // tarjeta final verde después de la voz
 const DUR = DUR_AUDIO + COLA; window.DURACION = DUR;
 const B = (i) => INI[i];
 const limpia = (s) => s.toLowerCase().replace(/^[¿]/, "");
@@ -67,14 +67,10 @@ function subtitulos(t) {
     return `<span style="color:${p[2] ? M : "#fff"};opacity:${0.18 + 0.82 * a};transform:translateY(${(1 - a) * 14}px)">${p[1]}</span>`; }).join("");
 }
 
-/* ===== Dónde va el director (lo lee el compositor: x = centro, s = escala, anclado abajo) ===== */
-const CENTRO = { x: 960, s: 0.84 }, LADO = { x: 560, s: 0.76 };
-function estados() {
-  return [[0, CENTRO], [PAL("Esto", B(0)) - 0.2, LADO], [B(8) - 0.1, LADO], [PAL("Cuando", B(8)) - 0.3, CENTRO]];
-}
-window.persona = (t) => { const E = estados(); let i = 0; while (i < E.length - 1 && t >= E[i + 1][0]) i++;
-  const a = E[i][1], b = i ? E[i - 1][1] : a, k = ease(tramo(t, E[i][0], E[i][0] + 0.7));
-  return { x: lerp(b.x, a.x, k), s: lerp(b.s, a.s, k) }; };
+/* ===== El director va fijo, centrado debajo del letrero del set, todo el video (pedido de la dirección, 12 dic. 2026).
+   Las tarjetas van a su lado, en el espacio libre, sin moverlo ni cambiarle el tamaño. ===== */
+window.persona = () => ({ x: 0, s: 1 });
+const ZONA = { x: 44, y: 150, s: 0.79 }; // dónde y a qué escala van las tarjetas (diseñadas a 810 px de ancho)
 
 /* ===== Piezas de dibujo ===== */
 const PX = 1050, PY = 150, PW = 810, PH = 700; // tarjeta lateral
@@ -117,11 +113,11 @@ function escena(t) {
   const op = out(tramo(t, ini - 0.05, ini + 0.5)) * (1 - ease(tramo(t, fin - 0.4, fin - 0.05)));
   const k = (w, a = -0.2, d = 0.6, desde = ini) => tramo(t, PAL(w, desde) + a, PAL(w, desde) + d);
   const fl = (f = 0) => Math.sin(t * 1.2 + f) * 4;
-  let g = "";
+  let g = "", fuera = "";
 
   if (b === 0) { // Apertura: título y la distancia entre promesa y realidad.
     const kn = tramo(t, 0.4, 1.1) * (1 - tramo(t, 5.2, 5.8));
-    if (kn > 0) g += `<g opacity="${out(kn)}" transform="translate(${(1 - out(kn)) * -40} 0)"><rect x="60" y="760" width="520" height="108" rx="20" fill="#111" fill-opacity=".86"/>
+    if (kn > 0) fuera += `<g opacity="${out(kn)}" transform="translate(${(1 - out(kn)) * -40} 0)"><rect x="60" y="760" width="520" height="108" rx="20" fill="#111" fill-opacity=".86"/>
       <rect x="60" y="760" width="8" height="108" rx="4" fill="${V}"/>${txt(96, 810, "Helmuhd Moreno", { tam: 38, peso: 900, ls: -1 })}${mono(96, 846, "DIRECTOR DE TECNOCRÍTICOS", M, 1, 18)}</g>`;
     const kt = k("esto", -0.1, 0.6), kd = k("distancia", -0.2, 0.9), kp = k("promete", -0.2, 0.6), kv = k("pasa", -0.3, 0.6);
     if (kt > 0) {
@@ -145,12 +141,14 @@ function escena(t) {
     g += fila(PX + 46, PY + 528, PW - 92, icWifi(), `Conexión de ${Math.round(20 * out(kv))} Mbps o más`, kc);
     g += sube(k("escasean", -0.3, 0.5), `<g transform="translate(0 ${fl()})"><rect x="${PX + 46}" y="${PY + PH + 22}" width="${PW - 92}" height="64" rx="32" fill="${OR}" fill-opacity=".16" stroke="${OR}" stroke-opacity=".6"/>
       ${txt(PX + PW / 2, PY + PH + 64, "Llega cuando escasean las consolas en EE. UU.", { tam: 25, peso: 700, color: "#f5d78a", anchor: "middle" })}</g>`);
+    g += sube(k("premios", -0.3, 0.5, PAL("escasean", ini)), `<g transform="translate(0 ${fl(2)})"><rect x="${PX + 46}" y="${PY + PH + 100}" width="${PW - 92}" height="64" rx="32" fill="${V}" fill-opacity=".9"/>
+      ${txt(PX + PW / 2, PY + PH + 142, "The Game Awards: 8 premios de 9 nominaciones", { tam: 25, peso: 800, anchor: "middle" })}</g>`);
   }
 
   if (b === 2) { // Cómo funciona: el camino del juego.
     g += tarjeta(op, "CÓMO FUNCIONA", "El juego corre lejos", "de tu casa");
     const sx = PX + 150, sy = PY + 360, tx = PX + PW - 150, ty = PY + 360;
-    const ks = k("computador", -0.4, 0.4), kvid = k("video", -0.4, 0.8), kbot = k("botones", -0.4, 0.8), kcon = k("conexión", -0.2, 0.6);
+    const ks = k("microsoft", -0.4, 0.4), kvid = k("video", -0.4, 0.8), kbot = k("botones", -0.4, 0.8), kcon = k("conexión", -0.2, 0.6);
     // Servidor
     g += aparece(cl(ks + k("casa", -0.2, 0.4)), sx, sy, `<g transform="translate(${sx} ${sy + fl()})"><rect x="-80" y="-70" width="160" height="140" rx="16" fill="#1b1f1d" stroke="${M}" stroke-width="3"/>
       ${[-40, -5, 30].map((y) => `<rect x="-58" y="${y - 8}" width="116" height="22" rx="5" fill="#fff" fill-opacity=".08"/><circle cx="42" cy="${y + 3}" r="4" fill="${M}" opacity="${0.4 + 0.6 * (Math.sin(t * 6 + y) > 0)}"/>`).join("")}
@@ -245,14 +243,14 @@ function escena(t) {
       ${txt(PX + PW - 46, y + 82, `${Math.round(4 * out(tramo(t, PAL("4", PAL("nota", ini)) - 0.3, PAL("4", PAL("nota", ini)) + 0.4)))}<tspan font-size="40" fill="#cfcfca">/10</tspan>`, { tam: 92, peso: 900, color: OR, anchor: "end", ls: -3 })}`);
   }
 
-  if (b === 8) { // Cierre: la mirada.
-    const kn = k("nube", -0.3, 0.6), ku = k("tecnocriticos", -0.3, 0.6);
-    if (kn > 0) { const x = 460, w = 1000, y = 120;
-      g += `<g opacity="${op}">${sube(kn, `<rect x="${x}" y="${y}" width="${w}" height="160" rx="30" fill="${V}"/>
-        ${mono(x + 44, y + 52, "LA MIRADA CRÍTICA", "#d6f5e8", 1, 18)}${txt(x + 44, y + 116, "La nube existe, solo que no para Colombia.", { tam: 44, peso: 900, ls: -1.4 })}`)}</g>`; }
-    if (ku > 0) g += `<g opacity="${op}">${aparece(ku, 1560, 700, `<rect x="1330" y="660" width="460" height="80" rx="40" fill="#111" fill-opacity=".9" stroke="${M}" stroke-opacity=".7"/>${txt(1560, 712, "tecnocriticos.com", { tam: 36, peso: 900, anchor: "middle", ls: -1 })}`)}</g>`;
+  if (b === 8) { // Cierre: la mirada, en el mismo espacio de las tarjetas.
+    const kn = k("nube", -0.3, 0.6), ku = k("tecnocriticos", -0.3, 0.6), x = ZONA.x, w = 640, y = ZONA.y;
+    if (kn > 0) fuera += `<g opacity="${op}">${sube(kn, `<rect x="${x}" y="${y}" width="${w}" height="238" rx="26" fill="${V}"/>
+        ${mono(x + 38, y + 50, "LA MIRADA CRÍTICA", "#d6f5e8", 1, 17)}${txt(x + 38, y + 118, "La nube existe,", { tam: 50, peso: 900, ls: -1.6 })}${txt(x + 38, y + 180, "solo que no para Colombia.", { tam: 50, peso: 900, ls: -1.6 })}`)}</g>`;
+    if (ku > 0) fuera += `<g opacity="${op}">${aparece(ku, x + 230, y + 310, `<rect x="${x}" y="${y + 270}" width="460" height="80" rx="40" fill="#111" fill-opacity=".9" stroke="${M}" stroke-opacity=".7"/>${txt(x + 230, y + 322, "tecnocriticos.com", { tam: 36, peso: 900, anchor: "middle", ls: -1 })}`)}</g>`;
   }
 
+  g = (b <= 7 ? `<g transform="translate(${ZONA.x} ${ZONA.y}) scale(${ZONA.s}) translate(${-PX} ${-PY})">${g}</g>` : "") + fuera;
   // Tarjeta final verde.
   const kc = tramo(t, DUR_AUDIO + 0.1, DUR_AUDIO + 0.7);
   if (kc > 0) { const ki = tramo(t, DUR_AUDIO + 0.4, DUR_AUDIO + 1.2);

@@ -304,7 +304,10 @@ def bloque_hype():
     datos = cargar_hype()
     filas = "".join(f"""<div class="hyp"><h4><a href="hype.html#{t['id']}">{esc(t['tema'])}</a></h4>{barra_hype(t)}<p>{esc(t['veredicto'])}</p></div>"""
                     for t in datos["temas"][:4])
-    return f"""<section class="hype" id="hype" data-quitar="2"><h3>⚡ Hype-ómetro <span class="meta">promesa vs. realidad</span></h3>{filas}
+    eps = episodios_hype()
+    video = (f'<a class="hype__video" href="{url_pieza(eps[0])}"><img src="{esc(eps[0]["video"]["poster"])}" alt="" loading="lazy">'
+             f'<span><small>▶ Nuevo · en video · {esc(eps[0]["video"].get("duracion", ""))}</small><b>{esc(eps[0]["titulo"])}</b></span></a>') if eps else ""
+    return f"""<section class="hype" id="hype" data-quitar="2"><h3>⚡ Hype-ómetro <span class="meta">promesa vs. realidad</span></h3>{video}{filas}
   <div class="hype__ley"><span><i style="background:#D6D6D0"></i>Promesa</span><span><i style="background:var(--acento)"></i>Realidad</span><span>Nota de realidad, de 0 a 10</span></div>
   <a class="hype__mas" href="hype.html">Ver las {len(datos['temas'])} fichas y el método →</a></section>"""
 
@@ -314,6 +317,7 @@ def pagina_hype():
     temas = datos["temas"]
     crit = datos["criterios"]
     noticias = {n["id"]: n for n in cargar_noticias()}
+    eps = {e["id"]: e for e in episodios_hype()}
     metodo = "".join(f'<li><b>{esc(c[1])}</b><span>{esc(c[2])}</span></li>' for c in crit)
     ranking = "".join(f"""<a class="hyx-rk" href="#{t['id']}" style="--r:{t['pct']}%"><span class="hyx-rk__n">{i}</span><span class="hyx-rk__t">{esc(t['tema'])}</span>
    <span class="hyx-rk__b"><i></i></span><b>{nota(t['nota'])}/10</b></a>""" for i, t in enumerate(temas, 1))
@@ -324,6 +328,10 @@ def pagina_hype():
         rel = [f'<li><a href="{url_noticia(noticias[i])}">{esc(noticias[i]["titular"])}</a></li>' for i in t["noticias"] if i in noticias]
         rel += [f'<li><a href="{esc(e["url"])}">{esc(e["titulo"])}</a></li>' for e in t["enlaces"]]
         rel_html = f'<div class="hyx-rel"><h4>En Tecnocríticos</h4><ul>{"".join(rel)}</ul></div>' if rel else ""
+        ep = eps.get(t.get("video"))
+        envideo = (f'<a class="hyx-envideo" href="{url_pieza(ep)}"><span class="hyx-envideo__img"><img src="{esc(ep["video"]["poster"])}" alt="" loading="lazy"><i aria-hidden="true"></i></span>'
+                   f'<span><small>Hype-ómetro en video · Episodio {ep.get("episodio", "")} · {esc(ep["video"].get("duracion", ""))}</small>'
+                   f'<b>Mira esta ficha explicada por el director de Tecnocríticos →</b></span></a>') if ep else ""
         fuentes = "".join(f'<li><a href="{esc(f["url"])}" rel="noopener" target="_blank">{esc(f["nombre"])}</a></li>' for f in t["fuentes"])
         pr = t["promesa"]
         fichas.append(f"""<article class="hyx-ficha" id="{t['id']}">
@@ -334,6 +342,7 @@ def pagina_hype():
    <div class="hyx-caja hyx-caja--pro"><h4>Lo que se prometió</h4><p>{esc(pr['texto'])}</p><small>{esc(pr['quien'])} · {esc(pr['fecha'])}</small></div>
    <div class="hyx-caja"><h4>Lo que hay</h4><p>{esc(t['realidad'])}</p></div>
   </div>
+  {envideo}
   <table class="hyx-tabla"><caption>Cómo llegamos a {nota(t['nota'])} de 10 (promedio de los cinco criterios)</caption>{filas}</table>
   {rel_html}
   <div class="hyx-fuentes"><h4>Fuentes</h4><ul>{fuentes}</ul></div>
@@ -349,6 +358,7 @@ def pagina_hype():
   <p>Cada tecnología llega con una promesa. Aquí la medimos contra lo que de verdad entrega, con cinco criterios, puntajes a la vista y fuentes para comprobarlo. Entre más baja la nota, más hype.</p>
   <p class="hyx-rev">Última revisión: {rev}</p>
  </div></section>
+ {banda_programa()}
  <div class="w hyx-cuerpo">
   <section class="hyx-ranking"><h2>El ranking</h2><p class="hyx-sub">De más a menos hype. La barra verde es la nota de realidad; lo que le falta para llegar a 10 es el hype.</p>{ranking}</section>
   <section class="hyx-metodo" id="metodo"><h2>Cómo medimos</h2>
@@ -461,6 +471,8 @@ def bloque_explicado(noticias):
     limite = (date.fromisoformat(noticias[0]["fecha"]) - timedelta(days=7)).isoformat() if noticias else ""
     candidatos = []
     for p in cargar_piezas():  # los explicadores van primero: ganan si empatan en fecha con una noticia
+        if es_programa(p):
+            continue  # el Hype-ómetro en video (16:9) tiene su propia franja; este bloque es para videos verticales
         candidatos.append({"fecha": p["fecha"], "titulo": p["titulo"], "url": url_pieza(p),
                            "video": p.get("video") or {}, "infografia": p.get("infografia") or {}, "mas": "Ver la pieza completa"})
     for i in cargar_infografias():
@@ -523,7 +535,8 @@ def piezas_multimedia(noticias):
             x = p.get(tipo) or {}
             if x.get("archivo") and (RAIZ / x["archivo"]).is_file():
                 res.append({"tipo": tipo, **x, "titulo": p["titulo"], "seccion": p["seccion"], "fecha": p["fecha"],
-                            "url": url_pieza(p), "entradilla": p.get("entradilla", ""), "grupo": p["id"]})
+                            "url": url_pieza(p), "entradilla": p.get("entradilla", ""), "grupo": p["id"],
+                            "descripcion": p.get("descripcion", ""), "programa": es_programa(p)})
     for n in noticias:
         mm = n.get("multimedia") or {}
         for tipo in ("video", "infografia"):
@@ -565,7 +578,7 @@ def tarjeta_mmz(p, grande=False):
 
 
 def pagina_multimedia():
-    piezas = [p for p in piezas_multimedia(cargar_noticias()) if p["tipo"] == "video"]
+    piezas = [p for p in piezas_multimedia(cargar_noticias()) if p["tipo"] == "video" and not p.get("programa")]
     videos = piezas
     dest = videos[0] if videos else None
     heroe = ""
@@ -583,6 +596,12 @@ def pagina_multimedia():
   </div>"""
     fila_v = "".join(tarjeta_mmz(p) for p in videos)
     filas = ""
+    eps = episodios_hype()
+    if eps:  # el Hype-ómetro en video va primero, en su propia fila horizontal
+        temas = {t["id"]: t for t in cargar_hype()["temas"]}
+        filas += (f'<section class="mmz__fila mmz__fila--prog"><div class="mmz__fila-cab"><h2>⚡ Hype-ómetro en video</h2>'
+                  f'<span>{len(eps)} episodio{"s" if len(eps) != 1 else ""} · formato horizontal</span></div>'
+                  f'<div class="mmz__carril mmz__carril--prog">{"".join(tarjeta_episodio(e, temas) for e in eps)}</div></section>')
     if fila_v:
         filas += f'<section class="mmz__fila"><div class="mmz__fila-cab"><h2>Videos</h2><span>{len(videos)} piezas · formato vertical</span></div><div class="mmz__carril">{fila_v}</div></section>'
     filas += ('<a class="mmz__ainf" href="infografias.html"><span class="mmz__kick">Sección aparte</span>'
@@ -613,8 +632,194 @@ def pagina_multimedia():
 """ + pie())
 
 
+# ---------------------------------------------------------------- Hype-ómetro en video (el programa, 16:9)
+def es_programa(p):
+    """Episodio del Hype-ómetro en video: horizontal (16:9), con el director a cámara. No va con los videos verticales."""
+    return p.get("formato") == "programa"
+
+
+def episodios_hype():
+    """Episodios publicados (con su video en media/), del más reciente al más antiguo."""
+    return [p for p in cargar_piezas() if es_programa(p) and (p.get("video") or {}).get("archivo")
+            and (RAIZ / p["video"]["archivo"]).is_file()]
+
+
+def mmss(t):
+    return f"{int(t) // 60}:{int(t) % 60:02d}"
+
+
+def medidor_hype(n):
+    """Medidor semicircular de 0 a 10 con aguja (la nota de realidad)."""
+    import math
+    largo = math.pi * 120
+    marcas = ""
+    for i in range(11):
+        a = math.pi * (1 - i / 10)
+        r1 = 100 if i % 5 == 0 else 106
+        marcas += (f'<line x1="{150 + r1 * math.cos(a):.1f}" y1="{150 - r1 * math.sin(a):.1f}" '
+                   f'x2="{150 + 112 * math.cos(a):.1f}" y2="{150 - 112 * math.sin(a):.1f}"/>')
+    return (f'<svg class="hyv-med" viewBox="0 0 300 170" role="img" aria-label="Nota de realidad: {nota(n)} de 10">'
+            f'<path class="hyv-med__fondo" d="M30 150 A120 120 0 0 1 270 150"/>'
+            f'<path class="hyv-med__valor" d="M30 150 A120 120 0 0 1 270 150" style="--l:{largo:.1f};--v:{largo * n / 10:.1f}"/>'
+            f'<g class="hyv-med__marcas">{marcas}</g>'
+            f'<text x="30" y="168">0</text><text x="150" y="22">5</text><text x="270" y="168">10</text>'
+            f'<g class="hyv-med__aguja" style="--a:{-90 + 18 * n:.1f}deg"><path d="M146 150 L150 62 L154 150 Z"/><circle cx="150" cy="150" r="9"/></g></svg>')
+
+
+def tarjeta_episodio(p, temas, clase="hyv-ep"):
+    """Tarjeta horizontal de un episodio (portada 16:9, duración, número y nota)."""
+    v = p["video"]
+    t = temas.get(p.get("hype"))
+    nt = f'<span class="{clase}__nota"><b>{nota(t["nota"])}</b>/10</span>' if t else ""
+    return (f'<a class="{clase}" href="{url_pieza(p)}"><span class="{clase}__img"><img src="{esc(v["poster"])}" alt="{esc(p["titulo"])}" loading="lazy">'
+            f'<span class="{clase}__play" aria-hidden="true"></span><span class="{clase}__dur">{esc(v.get("duracion", ""))}</span></span>'
+            f'<span class="{clase}__txt"><span class="{clase}__num">Episodio {p.get("episodio", "")} · {fecha_larga(p["fecha"])}</span>'
+            f'<b>{esc(p["titulo"])}</b>{nt}</span></a>')
+
+
+def banda_programa(clase_extra=""):
+    """Franja oscura «Hype-ómetro en video» con los episodios (para hype.html)."""
+    eps = episodios_hype()
+    if not eps:
+        return ""
+    temas = {t["id"]: t for t in cargar_hype()["temas"]}
+    tarjetas = "".join(tarjeta_episodio(p, temas) for p in eps)
+    n = len(eps)
+    return f"""<section class="hyv-banda{clase_extra}" id="en-video"><div class="w">
+  <div class="hyv-banda__cab"><span class="hyv-pill"><i></i>Hype-ómetro en video</span>
+   <h2>Lo medimos <em>frente a la cámara</em></h2>
+   <p>Un tema por episodio: la promesa, lo que de verdad hay, las cinco preguntas y la nota de realidad, con el director de Tecnocríticos en nuestro estudio.</p>
+   <span class="hyv-banda__n">{n} episodio{"s" if n != 1 else ""} · formato horizontal</span></div>
+  <div class="hyv-banda__eps">{tarjetas}</div>
+ </div></section>"""
+
+
+def pagina_episodio(p):
+    """Página especial de un episodio del Hype-ómetro en video: m/<id>.html."""
+    v = p["video"]
+    datos_h = cargar_hype()
+    temas = datos_h["temas"]
+    t = next((x for x in temas if x["id"] == p.get("hype")), None)
+    crit = datos_h["criterios"]
+    dur = v.get("segundos") or 0
+    caps = p.get("capitulos") or []
+    noticias = {n["id"]: n for n in cargar_noticias()}
+    url = url_pieza(p)
+
+    # Línea de tiempo (escritorio) y lista de capítulos (celular)
+    linea, lista = "", ""
+    for i, c in enumerate(caps):
+        fin = caps[i + 1]["t"] if i + 1 < len(caps) else dur
+        linea += (f'<button type="button" class="hyv-seg" style="flex:{max(fin - c["t"], 1):.1f}" data-hyv-ir="{c["t"]}" data-hyv-cap>'
+                  f'<i></i><span>{esc(c["titulo"])}</span><small>{mmss(c["t"])}</small></button>')
+        lista += (f'<li><button type="button" data-hyv-ir="{c["t"]}" data-hyv-cap><i></i><small>{mmss(c["t"])}</small>'
+                  f'<span>{esc(c["titulo"])}</span></button></li>')
+
+    # Veredicto, promesa y las 5 preguntas (de hype/hype.json)
+    veredicto = preguntas = ""
+    if t:
+        mom = p.get("momentos") or {}
+        filas = ""
+        for i, c in enumerate(crit, 1):
+            pt, por_que = t["puntos"][c[0]]
+            ir = (f'<button type="button" class="hyv-q__ir" data-hyv-ir="{mom[c[0]]}">▶ Verlo en el video · {mmss(mom[c[0]])}</button>'
+                  if c[0] in mom else "")
+            filas += f"""<li class="hyv-q" style="--r:{round(pt * 10)}%">
+    <span class="hyv-q__n">{i}</span>
+    <div class="hyv-q__txt"><h3>{esc(c[1])}</h3><p>{esc(por_que)}</p>{ir}</div>
+    <div class="hyv-q__pt"><b>{nota(pt)}</b><span>/10</span><span class="hyv-q__barra"><i></i></span></div></li>"""
+        pr = t["promesa"]
+        veredicto = f"""<section class="hyv-ver">
+   <div class="hyv-ver__med">
+    <span class="hyv-pill hyv-pill--osc"><i></i>Nota de realidad</span>
+    {medidor_hype(t["nota"])}
+    <div class="hyv-ver__nota"><b>{nota(t["nota"])}</b><span>/10</span></div>
+    <p>{esc(t["veredicto"])}</p>
+    <small>La promesa vale 10. Entre más baja la nota, más hype.</small>
+   </div>
+   <div class="hyv-ver__dos">
+    <div class="hyv-caja hyv-caja--pro"><h4>Lo que se prometió</h4><p>{esc(pr["texto"])}</p><small>{esc(pr["quien"])} · {esc(pr["fecha"])}</small></div>
+    <div class="hyv-caja"><h4>Lo que hay</h4><p>{esc(t["realidad"])}</p></div>
+   </div>
+  </section>"""
+        preguntas = f"""<section class="hyv-preg"><div class="hyv-tit"><span class="hyx-kick">La calificación</span><h2>Las 5 preguntas del Hype-ómetro</h2>
+   <p>Cada una se califica de 0 a 10 y la nota de realidad es el promedio. Escala orientativa de Tecnocríticos.</p></div>
+   <ol class="hyv-qs">{filas}</ol>
+   <div class="hyv-suma"><span>Promedio de las 5</span><b>{" + ".join(nota(t["puntos"][c[0]][0]) for c in crit)} = {nota(sum(t["puntos"][c[0]][0] for c in crit))} ÷ 5 = {nota(t["nota"])}</b>
+    {f'<button type="button" class="hyv-q__ir" data-hyv-ir="{(p.get("momentos") or {})["nota"]}">▶ Oír el veredicto · {mmss((p.get("momentos") or {})["nota"])}</button>' if (p.get("momentos") or {}).get("nota") else ""}</div>
+  </section>"""
+
+    mirada = (f'<section class="hyv-mirada"><span class="hyv-pill"><i></i>La mirada crítica</span><p>{esc(p["mirada"])}</p></section>'
+              if p.get("mirada") else "")
+    trans = "".join(f'<div class="hyv-tr__b"><button type="button" class="hyv-tr__t" data-hyv-ir="{b["t"]}">{mmss(b["t"])}</button>'
+                    f'<div><h3>{esc(b["titulo"])}</h3><p>{esc(b["texto"])}</p></div></div>' for b in p.get("transcripcion", []))
+    transcripcion = (f'<section class="hyv-tr"><details><summary><span class="hyx-kick">Transcripción</span>'
+                     f'<b>Lee todo lo que se dice en el video</b><i aria-hidden="true">+</i></summary>{trans}</details></section>') if trans else ""
+    rel = []
+    if t:
+        rel += [f'<li><a href="{url_noticia(noticias[i])}"><span>Noticia</span>{esc(noticias[i]["titular"])}</a></li>' for i in t["noticias"] if i in noticias]
+        rel.append(f'<li><a href="hype.html#{t["id"]}"><span>Ficha</span>{esc(t["tema"])} en el Hype-ómetro</a></li>')
+    relacion = f'<section class="hyv-rel"><h2>Para seguir</h2><ul>{"".join(rel)}</ul></section>' if rel else ""
+    fuentes = "".join(f'<li><a href="{esc(f["url"])}" target="_blank" rel="noopener">{esc(f.get("nombre") or f["url"])}</a></li>' for f in p.get("fuentes", []))
+    ranking = "".join(f"""<a class="hyx-rk{' hyv-aqui' if x is t else ''}" href="hype.html#{x['id']}" style="--r:{x['pct']}%"><span class="hyx-rk__n">{i}</span><span class="hyx-rk__t">{esc(x['tema'])}</span>
+   <span class="hyx-rk__b"><i></i></span><b>{nota(x['nota'])}/10</b></a>""" for i, x in enumerate(temas, 1))
+    otros = [e for e in episodios_hype() if e["id"] != p["id"]]
+    mas_eps = (f'<div class="hyv-banda__eps hyv-otros">{"".join(tarjeta_episodio(e, {x["id"]: x for x in temas}) for e in otros)}</div>' if otros else "")
+
+    datos = {"@type": "VideoObject", "name": p["titulo"], "description": p.get("descripcion") or p.get("entradilla", ""),
+             "uploadDate": p.get("publicado") or p["fecha"], "duration": f"PT{dur // 60}M{dur % 60}S",
+             "thumbnailUrl": [f"{SITIO}/{v['poster']}"], "contentUrl": f"{SITIO}/{v['archivo']}", "inLanguage": "es-CO",
+             "width": v.get("ancho", 1920), "height": v.get("alto", 1080),
+             "hasPart": [{"@type": "Clip", "name": c["titulo"], "startOffset": int(c["t"]),
+                          "endOffset": int(caps[i + 1]["t"]) if i + 1 < len(caps) else dur, "url": f"{SITIO}/{url}#t={int(c['t'])}"}
+                         for i, c in enumerate(caps)],
+             "publisher": {k: x for k, x in ORGANIZACION.items() if k in ("@type", "@id", "name", "url", "logo")}}
+    imagen = (v["poster"], 1600, 900, esc(p["titulo"]))
+    og_video = (f'\n  <meta property="og:video" content="{SITIO}/{v["archivo"]}">'
+                f'\n  <meta property="og:video:secure_url" content="{SITIO}/{v["archivo"]}">'
+                f'\n  <meta property="og:video:type" content="video/mp4">'
+                f'\n  <meta property="og:video:width" content="{v.get("ancho", 1920)}">\n  <meta property="og:video:height" content="{v.get("alto", 1080)}">')
+    titulo_pag = f"Hype-ómetro #{p.get('episodio', '')}: {p['titulo']}"
+    return (cabeza(f"{titulo_pag} — Tecnocríticos", p.get("entradilla", ""), "video.other", url, titulo_pag,
+                   imagen=imagen, jsonld=datos, base=True, extra=og_video)
+            + cabecera("hype")
+            + f"""<main class="hyv">
+ <section class="hyv-escena"><div class="w">
+  <nav class="miga" aria-label="Ruta"><a href="index.html">Hoy</a> / <a href="hype.html">Hype-ómetro</a> / <a href="hype.html#en-video">En video</a></nav>
+  <div class="hyv-meta"><span class="hyv-pill"><i></i>Hype-ómetro en video</span><span>Episodio {p.get('episodio', '')}</span><span>{fecha_larga(p['fecha'])}</span><span>{esc(v.get('duracion', ''))}</span></div>
+  <h1>{esc(p['titulo'])}</h1>
+  <p class="hyv-entra">{esc(p.get('entradilla', ''))}</p>
+  <div class="hyv-pantalla"><video data-hyv-video controls playsinline preload="metadata" poster="{esc(v['poster'])}" aria-label="{esc(titulo_pag)}">
+   <source src="{esc(v['archivo'])}" type="video/mp4"></video></div>
+  <div class="hyv-linea" data-hyv-caps aria-label="Capítulos">{linea}</div>
+  <details class="hyv-caps" data-hyv-caps><summary>Capítulos <span>{len(caps)}</span></summary><ol>{lista}</ol></details>
+  <div class="hyv-acc">
+   <a class="mmz__btn mmz__btn--si" href="{esc(v['archivo'])}" download>↓ Descargar el video</a>{boton_enviar({"tipo": "video", "archivo": v["archivo"], "titulo": p["titulo"], "url": url}, "mmz__btn")}
+   <a class="mmz__btn" href="{YOUTUBE}" target="_blank" rel="noopener">▶ YouTube · @tecnocriticos</a>
+  </div>
+  <div class="compartir compartir--oscuro" data-compartir></div>
+ </div></section>
+ <div class="w hyv-cuerpo">
+  {veredicto}
+  {preguntas}
+  {mirada}
+  {transcripcion}
+  {relacion}
+  <section class="hyv-fuentes"><h2>Fuentes</h2><ul>{fuentes}</ul></section>
+  <section class="hyv-rk"><div class="hyv-tit"><span class="hyx-kick">El ranking</span><h2>Dónde queda frente a las otras promesas</h2>
+   <p>De más a menos hype. La barra verde es la nota de realidad.</p></div>{ranking}
+   <a class="hype__mas" href="hype.html">Ver todas las fichas y el método →</a></section>
+  {mas_eps}
+ </div>
+</main>
+{boletin()}
+""" + pie())
+
+
 def pagina_pieza(p):
     """Página propia de un explicador: m/<id>.html (para buscadores y para compartir)."""
+    if es_programa(p):
+        return pagina_episodio(p)
     v = p.get("video") or {}
     ig = p.get("infografia") or {}
     # Texto largo opcional: lista de párrafos; los que empiezan con «## » son subtítulos.
