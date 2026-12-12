@@ -2,6 +2,44 @@
   "fecha": "2026-12-12",
   "noticias": [
     {
+      "id": "2026-12-12-filtracion-en-apexx-expone-datos-de-500-000-pasajeros-de-ryanair",
+      "seccion": "IA y tecnología",
+      "titular": "Filtración en Apexx, que procesa pagos, expone datos de 500.000 pasajeros de Ryanair",
+      "entradilla": "Jet2 y Virgin Atlantic también tienen clientes afectados. En 23 casos de Jet2 se accedió a datos de pago.",
+      "lead": "Ryanair informó el 11 de diciembre que los nombres, datos de contacto y códigos de reserva de unos 500.000 pasajeros quedaron expuestos en una filtración en Apexx, la empresa que procesa sus pagos. Dice que no se tomaron datos de pago.",
+      "cuerpo": [
+        "Según la aerolínea, citada por The Irish News y 3News, el incidente ocurrió en los sistemas de Apexx y no en los de Ryanair. De acuerdo con notificaciones a clientes que vio el sitio BleepingComputer, el intruso llegó a una base de datos de Apexx hacia el 3 de diciembre. Ryanair suspendió los pagos con Apexx y reportó el caso a la autoridad de protección de datos de Irlanda.",
+        "Jet2 dijo que el mismo incidente afectó a unos 75.000 de sus clientes y que en 23 casos se accedió a datos de pago. Según 3News, Virgin Atlantic habló de unos 100 clientes afectados, sin datos de pago. Apexx dijo que detectó un incidente en parte de sus sistemas, que lo contuvo rápido y que especialistas investigan su alcance.",
+        "Ryanair pidió desconfiar de mensajes inesperados sobre las reservas y recordó que nunca pide el número completo de la tarjeta ni el código de seguridad. Según 3News, con nombres, contactos y códigos de reserva, los delincuentes pueden armar mensajes falsos que parecen reales."
+      ],
+      "mirada": "A la aerolínea no la hackearon, pero a sus pasajeros sí los expusieron. Cada proveedor externo es una puerta más que el cliente no ve.",
+      "titular_corto": "Filtración expone a pasajeros",
+      "por_que_importa": "los datos de un viajero pueden quedar expuestos por un proveedor del que nunca ha oído hablar, y eso abre la puerta a estafas con reservas reales.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Ryanair dice que nunca pide por mensaje el número completo de la tarjeta ni el código de seguridad."
+      },
+      "publicado": "2026-12-12T15:53:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-12-filtracion-en-apexx-expone-datos-de-500-000-pasajeros-de-ryanair.jpg",
+        "alt": "Un Boeing 737 de Ryanair en aproximación para aterrizar",
+        "autor": "Riik@mctr",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/riikkeary/52239912387/"
+      },
+      "fuentes": [
+        {
+          "nombre": "The Irish News",
+          "url": "https://www.irishnews.com/news/ireland/ryanair-and-jet2-hit-by-data-breach-involving-575000-passengers-HEIFBNALB5LPRA3EMJCBQLBHBQ/"
+        },
+        {
+          "nombre": "3News",
+          "url": "https://3news.com/tech/ryanair-apexx-data-breach-passengers"
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-maryland-declara-emergencia-por-ciberataque-con-ia-a-su-sistema-de-desempleo",
       "seccion": "IA y tecnología",
       "titular": "Maryland declara emergencia por un ciberataque con IA a su sistema de desempleo",

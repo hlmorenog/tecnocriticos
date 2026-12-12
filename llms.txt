@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Filtración en Apexx, que procesa pagos, expone datos de 500.000 pasajeros de Ryanair](https://tecnocriticos.com/n/2026-12-12-filtracion-en-apexx-expone-datos-de-500-000-pasajeros-de-ryanair.html): Jet2 y Virgin Atlantic también tienen clientes afectados. En 23 casos de Jet2 se accedió a datos de pago.
 - [Maryland declara emergencia por un ciberataque con IA a su sistema de desempleo](https://tecnocriticos.com/n/2026-12-12-maryland-declara-emergencia-por-ciberataque-con-ia-a-su-sistema-de-desempleo.html): El ataque forma parte de una ola contra los sistemas de desempleo de al menos 17 estados de EE. UU., según medios locales.
 - [MinTIC abre consulta para crear una política que proteja a niños en el mundo digital](https://tecnocriticos.com/n/2026-12-12-mintic-abre-consulta-para-proteger-a-ninos-en-entornos-digitales.html): Los comentarios se reciben hasta el 26 de diciembre. El Ministerio aclara que no busca sacar a los menores de las plataformas.
 - [OpenAI lanza GPT-6.3 Astra, que entiende audio y video sin pasarlos a texto](https://tecnocriticos.com/n/2026-12-11-openai-lanza-gpt-6-3-astra-que-entiende-audio-y-video-de-forma-nativa.html): El nuevo modelo puede trabajar solo durante horas en un encargo. OpenAI admite que a veces va más allá de lo que se le pide.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [El 15 % de los estadounidenses ya se informa con chatbots de IA, según Pew](https://tecnocriticos.com/n/2026-12-08-pew-15-de-los-estadounidenses-ya-se-informa-con-chatbots-de-ia.html): La cifra subió desde el 9 % en un año, pero más de la mitad de quienes lo hacen dice encontrar información que cree inexacta.
 - [The New York Times demanda a la IA de SpaceX por entrenar a Grok con sus artículos](https://tecnocriticos.com/n/2026-12-08-new-york-times-demanda-a-la-ia-de-spacex-por-entrenar-grok-con-sus-articulos.html): El diario pide miles de millones de dólares y acusa al chatbot de copiar sus textos y quitarle lectores.
 - [La UE pone a la nube de Amazon y Microsoft bajo las reglas de los guardianes digitales](https://tecnocriticos.com/n/2026-12-08-la-ue-designa-a-aws-y-azure-como-guardianes-de-acceso.html): AWS y Azure son los primeros servicios de nube designados bajo la Ley de Mercados Digitales; tienen seis meses para cumplir sus obligaciones.
-- [Usuarios de Tigo denuncian alzas en sus planes y un senador pide a la SIC revisarlas](https://tecnocriticos.com/n/2026-12-08-usuarios-de-tigo-denuncian-alzas-y-senador-pide-a-la-sic-revisarlas.html): Antiguos clientes de Movistar reportan aumentos de hasta 50 % y trabas para cancelar, un año después de la integración aprobada por la SIC.
 
 ## Datos
 
