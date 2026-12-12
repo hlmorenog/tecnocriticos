@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Filtración en Apexx, que procesa pagos, expone datos de 500.000 pasajeros de Ryanair</title>
+   <link>https://tecnocriticos.com/n/2026-12-12-filtracion-en-apexx-expone-datos-de-500-000-pasajeros-de-ryanair.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-12-filtracion-en-apexx-expone-datos-de-500-000-pasajeros-de-ryanair.html</guid>
+   <pubDate>Sat, 12 Dec 2026 15:53:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Jet2 y Virgin Atlantic también tienen clientes afectados. En 23 casos de Jet2 se accedió a datos de pago. Por qué importa: los datos de un viajero pueden quedar expuestos por un proveedor del que nunca ha oído hablar, y eso abre la puerta a estafas con reservas reales.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-12-filtracion-en-apexx-expone-datos-de-500-000-pasajeros-de-ryanair.jpg" length="92345" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Maryland declara emergencia por un ciberataque con IA a su sistema de desempleo</title>
    <link>https://tecnocriticos.com/n/2026-12-12-maryland-declara-emergencia-por-ciberataque-con-ia-a-su-sistema-de-desempleo.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-12-maryland-declara-emergencia-por-ciberataque-con-ia-a-su-sistema-de-desempleo.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Fri, 04 Dec 2026 09:10:31 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Los asistentes proactivos de OpenAI, que hasta ahora eran de los planes más caros, llegan a la suscripción de 20 dólares al mes y también a Europa. Por qué importa: los agentes que actúan por su cuenta dejan de ser un lujo de los planes caros y llegan a la suscripción de 20 dólares al mes.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-04-openai-lleva-sus-agentes-dots-al-plan-plus-de-chatgpt.jpg" length="24683" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Activision compra el estudio Methodical Games para que desarrolle el próximo Halo</title>
-   <link>https://tecnocriticos.com/n/2026-12-04-activision-compra-methodical-games-para-desarrollar-el-proximo-halo.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-04-activision-compra-methodical-games-para-desarrollar-el-proximo-halo.html</guid>
-   <pubDate>Fri, 04 Dec 2026 09:10:31 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>Microsoft confía el futuro de Halo a un equipo de veteranos de Call of Duty y Titanfall que todavía no ha lanzado ningún juego. Por qué importa: Halo es una de las sagas insignia de Xbox, y quien la desarrolle define buena parte del futuro de la marca.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-04-activision-compra-methodical-games-para-desarrollar-el-proximo-halo.jpg" length="165765" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

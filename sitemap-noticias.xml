@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-12-filtracion-en-apexx-expone-datos-de-500-000-pasajeros-de-ryanair.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-12T15:53:00-05:00</news:publication_date><news:title>Filtración en Apexx, que procesa pagos, expone datos de 500.000 pasajeros de Ryanair</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-12-maryland-declara-emergencia-por-ciberataque-con-ia-a-su-sistema-de-desempleo.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-12T11:54:00-05:00</news:publication_date><news:title>Maryland declara emergencia por un ciberataque con IA a su sistema de desempleo</news:title>
