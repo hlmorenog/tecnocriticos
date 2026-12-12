@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://tecnocriticos.com/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://tecnocriticos.com/noticias.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tecnocriticos.com/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://tecnocriticos.com/noticias.html</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://tecnocriticos.com/columna.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tecnocriticos.com/c/2026-11-23-compraste-una-caja-no-un-videojuego.html</loc><lastmod>2026-11-23</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://tecnocriticos.com/c/2026-11-16-nadie-nos-pidio-permiso-para-el-futuro.html</loc><lastmod>2026-11-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
@@ -20,7 +20,7 @@
   <url><loc>https://tecnocriticos.com/privacidad.html</loc><lastmod>2026-12-12</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://tecnocriticos.com/multimedia.html</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/infografias.html</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://tecnocriticos.com/archivo.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://tecnocriticos.com/archivo.html</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://tecnocriticos.com/hype.html</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-12-07-celular-o-dac.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-12-06-tipos-de-audifonos.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -32,6 +32,7 @@
   <url><loc>https://tecnocriticos.com/i/2026-11-26-colombia-digital-2027.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-26-iphone-duo-vs-galaxy-z-fold-8-interactiva.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://tecnocriticos.com/i/2026-11-26-plataformas-de-streaming.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://tecnocriticos.com/n/2026-12-12-mintic-abre-consulta-para-proteger-a-ninos-en-entornos-digitales.html</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-12-mintic-abre-consulta-para-proteger-a-ninos-en-entornos-digitales.jpg</image:loc></image:image></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-11-openai-lanza-gpt-6-3-astra-que-entiende-audio-y-video-de-forma-nativa.html</loc><lastmod>2026-12-11</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-11-openai-lanza-gpt-6-3-astra-que-entiende-audio-y-video-de-forma-nativa.jpg</image:loc></image:image></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-11-lady-gaga-sera-la-gobernadora-de-cintra-en-the-witcher-4.html</loc><lastmod>2026-12-11</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-11-lady-gaga-sera-la-gobernadora-de-cintra-en-the-witcher-4.jpg</image:loc></image:image></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-11-ingeniero-de-google-renuncia-y-acusa-a-la-empresa-de-romper-su-promesa-sobre-armas.html</loc><lastmod>2026-12-11</lastmod><image:image><image:loc>https://tecnocriticos.com/img/noticias/2026-12-11-ingeniero-de-google-renuncia-y-acusa-a-la-empresa-de-romper-su-promesa-sobre-armas.jpg</image:loc></image:image></url>
