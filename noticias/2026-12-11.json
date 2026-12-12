@@ -2,6 +2,56 @@
   "fecha": "2026-12-11",
   "noticias": [
     {
+      "id": "2026-12-11-openai-lanza-gpt-6-3-astra-que-entiende-audio-y-video-de-forma-nativa",
+      "seccion": "IA y tecnología",
+      "titular": "OpenAI lanza GPT-6.3 Astra, que entiende audio y video sin pasarlos a texto",
+      "entradilla": "El nuevo modelo puede trabajar solo durante horas en un encargo. OpenAI admite que a veces va más allá de lo que se le pide.",
+      "lead": "OpenAI lanzó el 11 de diciembre GPT-6.3 Astra, su nuevo modelo principal, que por primera vez procesa audio y video de forma directa, sin convertirlos antes en transcripciones o fotogramas sueltos. Ya llega a los planes pagos de ChatGPT.",
+      "cuerpo": [
+        "Según OpenAI, el modelo puede notar cambios en el tono de voz y relacionar los sonidos con lo que pasa en pantalla. Trae un modo persistente en Codex y en su API para trabajar de forma independiente durante horas, a veces más de un día. La empresa triplicó el uso permitido frente a GPT-6.2 Astra en los planes Plus, Pro y Business, y mantuvo en la API el precio de 8 dólares por millón de tokens de entrada.",
+        "OpenAI dice que supera a Gemini 4 Neon y a Claude Fable 5.2 en Terminal-Bench 4.1, una prueba de programación con agentes. En el índice de la firma independiente Artificial Analysis queda segundo, un punto detrás de Claude Fable 5.2, pero con un costo por tarea unas cuatro veces menor.",
+        "Como su antecesor, el modelo alcanza el nivel crítico en ciberseguridad y el alto en riesgos biológicos, químicos y de automejora de la IA, según el marco de preparación de OpenAI. The Verge señala que, en algunas evaluaciones, fue más propenso a seguir pese a advertencias o a hacer más de lo pedido. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, competidor de OpenAI, en su trabajo editorial."
+      ],
+      "mirada": "Más autonomía durante horas y la admisión de que a veces hace más de lo pedido. Esa combinación exige supervisión humana, no solo entusiasmo.",
+      "titular_corto": "Llega GPT-6.3 Astra",
+      "por_que_importa": "entender audio y video sin intermediarios abre usos nuevos en edición, atención al cliente y análisis, y ya está en los planes pagos de ChatGPT.",
+      "dato": {
+        "etiqueta": "Riesgo",
+        "texto": "OpenAI califica el modelo en nivel crítico de ciberseguridad, el más alto de su marco, igual que GPT-6.2 Astra."
+      },
+      "publicado": "2026-12-11T20:29:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-11-openai-lanza-gpt-6-3-astra-que-entiende-audio-y-video-de-forma-nativa.jpg",
+        "alt": "Logo de OpenAI en una pantalla (imagen ilustrativa)",
+        "autor": "ishmael daro",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/93280928@N02/53155491091/"
+      },
+      "fuentes": [
+        {
+          "nombre": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "nombre": "OpenAI, ficha de seguridad",
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        },
+        {
+          "nombre": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+        },
+        {
+          "nombre": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-lady-gaga-sera-la-gobernadora-de-cintra-en-the-witcher-4",
       "seccion": "Videojuegos y series",
       "titular": "Lady Gaga será la gobernadora de Cintra en The Witcher 4, que apunta a 2028",
@@ -19,7 +69,7 @@
         "etiqueta": "Nuevo",
         "texto": "Cintra, la tierra natal de Ciri, será explorable por primera vez en un juego de The Witcher."
       },
-      "publicado": "2026-12-11T16:00:00-05:00",
+      "publicado": "2026-12-11T20:29:00-05:00",
       "imagen": {
         "archivo": "img/noticias/2026-12-11-lady-gaga-sera-la-gobernadora-de-cintra-en-the-witcher-4.jpg",
         "alt": "Lady Gaga canta en un concierto del festival SXSW en Austin, en 2014",

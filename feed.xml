@@ -9,10 +9,18 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>OpenAI lanza GPT-6.3 Astra, que entiende audio y video sin pasarlos a texto</title>
+   <link>https://tecnocriticos.com/n/2026-12-11-openai-lanza-gpt-6-3-astra-que-entiende-audio-y-video-de-forma-nativa.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-11-openai-lanza-gpt-6-3-astra-que-entiende-audio-y-video-de-forma-nativa.html</guid>
+   <pubDate>Fri, 11 Dec 2026 20:29:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>El nuevo modelo puede trabajar solo durante horas en un encargo. OpenAI admite que a veces va más allá de lo que se le pide. Por qué importa: entender audio y video sin intermediarios abre usos nuevos en edición, atención al cliente y análisis, y ya está en los planes pagos de ChatGPT.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-11-openai-lanza-gpt-6-3-astra-que-entiende-audio-y-video-de-forma-nativa.jpg" length="65386" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Lady Gaga será la gobernadora de Cintra en The Witcher 4, que apunta a 2028</title>
    <link>https://tecnocriticos.com/n/2026-12-11-lady-gaga-sera-la-gobernadora-de-cintra-en-the-witcher-4.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-11-lady-gaga-sera-la-gobernadora-de-cintra-en-the-witcher-4.html</guid>
-   <pubDate>Fri, 11 Dec 2026 16:00:00 -0500</pubDate>
+   <pubDate>Fri, 11 Dec 2026 20:29:00 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>CD Projekt Red también sumó a Matthew Lewis y Travis Fimmel, y mostró un nuevo tráiler cinemático en The Game Awards. Por qué importa: es la primera entrega de una nueva saga con Ciri como protagonista, y ganó como el juego más esperado en The Game Awards.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-11-lady-gaga-sera-la-gobernadora-de-cintra-en-the-witcher-4.jpg" length="112308" type="image/jpeg"/>
   </item>
@@ -399,14 +407,6 @@
    <pubDate>Thu, 03 Dec 2026 18:52:59 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>Un día después del anuncio de salida de Dan Clancy, la plataforma de Amazon elige a un ejecutivo de fuera que promete escuchar antes de cambiar nada. Por qué importa: quien dirija Twitch decide cuánto ganan los creadores y qué se hace con su contenido, incluido su uso para entrenar IA.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-03-twitch-nombra-a-stephen-gillett-como-nuevo-director-ejecutivo.jpg" length="76736" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>DeepSeek podrá dejar de publicar en abierto sus modelos más potentes por seguridad</title>
-   <link>https://tecnocriticos.com/n/2026-12-03-deepseek-podra-dejar-de-publicar-en-abierto-sus-modelos-mas-potentes.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-03-deepseek-podra-dejar-de-publicar-en-abierto-sus-modelos-mas-potentes.html</guid>
-   <pubDate>Thu, 03 Dec 2026 16:35:45 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>La empresa china que popularizó la IA de pesos abiertos dice que sigue comprometida con ese modelo, pero se reserva frenar los lanzamientos que considere demasiado peligrosos. Por qué importa: los modelos abiertos de DeepSeek los usan empresas y desarrolladores en todo el mundo, incluida Colombia, porque son gratuitos y se pueden instalar en equipos propios.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-03-deepseek-podra-dejar-de-publicar-en-abierto-sus-modelos-mas-potentes.jpg" length="27321" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
