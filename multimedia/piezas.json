@@ -1,6 +1,86 @@
 {
   "piezas": [
     {
+      "id": "2026-12-12-chatgpt-gemini-y-claude-frente-a-frente",
+      "fecha": "2026-12-12",
+      "seccion": "IA y tecnología",
+      "titulo": "ChatGPT, Gemini y Claude: las 3 IA frente a frente",
+      "entradilla": "Un récord, un error de 100.000 millones y una empresa que nació de otra: la historia, los usuarios, la ciencia y los puntos fuertes de las 3 IA más famosas, en 90 segundos.",
+      "descripcion": "Video explicador que compara ChatGPT, Gemini y Claude: ChatGPT llegó a 100 millones de usuarios en 2 meses, un récord según UBS; Bard, el antecesor de Gemini, se equivocó en su primer anuncio y Alphabet perdió unos 100.000 millones de dólares en bolsa en un día; Anthropic, la empresa de Claude, la fundaron exempleados de OpenAI. Muestra cuánta gente las usa según cada empresa, sus logros científicos y para qué sirve cada una.",
+      "texto": [
+        "## Tres orígenes",
+        "ChatGPT llegó en noviembre de 2022 y en 2 meses sumó 100 millones de usuarios, un récord según un cálculo del banco UBS. Gemini nació en 2023 como Bard: en su primer anuncio se equivocó sobre el telescopio James Webb, y Alphabet, la dueña de Google, perdió unos 100.000 millones de dólares en bolsa ese día, según Reuters y NPR. Claude llegó ese mismo año; lo hace Anthropic, fundada por exempleados de OpenAI que querían poner primero la seguridad.",
+        "## Cuánta gente las usa",
+        "Según OpenAI, ChatGPT tiene 1.200 millones de usuarios a la semana: como si 1 de cada 7 personas del planeta la abriera (equivalencia de Tecnocríticos con datos de la ONU). Gemini pasó los 1.000 millones de usuarios, según Google. Anthropic no publica la cifra de Claude. Las cifras no se miden igual.",
+        "## Ya hacen ciencia",
+        "Los creadores de AlphaFold, de Google DeepMind, ganaron el Nobel de Química de 2024. OpenAI asegura haber resuelto un problema matemático abierto desde 1969, aún sin revisión de otros matemáticos. Y con Claude se anunció una demostración de la hipótesis de Riemann, según Nature.",
+        "## Para qué sirve cada una",
+        "ChatGPT tiene agentes que trabajan solos. Gemini vive en Gmail y traduce en vivo más de 70 idiomas. Claude, según Anthropic, lidera en programación. Las 3 funcionan en Colombia, tienen versión gratis y su plan estándar cuesta unos 20 dólares al mes.",
+        "## La mirada crítica",
+        "No hay una mejor para todo: elige por lo que haces, no por la marca.",
+        "Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, la empresa que hace Claude, en su trabajo editorial."
+      ],
+      "video": {
+        "archivo": "media/2026-12-12-chatgpt-gemini-y-claude-frente-a-frente.mp4",
+        "poster": "media/2026-12-12-chatgpt-gemini-y-claude-frente-a-frente-poster.jpg",
+        "duracion": "90 s"
+      },
+      "infografia": {
+        "archivo": "img/infografias/2026-12-12-chatgpt-gemini-claude.jpg",
+        "alt": "Infografía que compara ChatGPT, de OpenAI; Gemini, de Google, y Claude, de Anthropic. ChatGPT llegó el 30 de noviembre de 2022 y tiene 4 años; Gemini llegó como Bard el 21 de marzo de 2023 y Claude, el 14 de marzo de 2023. Barras de usuarios según cada empresa: ChatGPT, 1.200 millones a la semana; Gemini, 1.000 millones; Claude, sin cifra pública. En un año, ChatGPT creció 50 % y Gemini 54 %. Una línea de tiempo muestra los modelos lanzados entre septiembre y diciembre de 2026: GPT-6.2 y GPT-6.3 Astra; Gemini 4 Argon, Hydrogen, Neon y Live; Claude Opus, Sonnet y Haiku 5.5 y Fable y Mythos 5.2. Seis tareas indican qué destaca cada empresa: programar, Claude; correo y documentos, Gemini; voz, Gemini; audio y video, ChatGPT; agentes, ChatGPT; ciencia, empate. Al final, los planes mensuales en dólares, la mirada crítica y una nota de transparencia."
+      },
+      "fuentes": [
+        {
+          "nombre": "Reuters (en Euronews): ChatGPT, 100 millones de usuarios en 2 meses según UBS",
+          "url": "https://www.euronews.com/next/2023/02/02/openai-chatgpt"
+        },
+        {
+          "nombre": "NPR: el error de Bard y la caída de 100.000 millones de Alphabet",
+          "url": "https://www.npr.org/2023/02/09/1155650909/google-chatbot--error-bard-shares"
+        },
+        {
+          "nombre": "OpenAI: DevDay 2026 (1.200 millones de usuarios semanales, Dots)",
+          "url": "https://openai.com/index/devday-2026-recap/"
+        },
+        {
+          "nombre": "9to5Google: resultados de Alphabet del tercer trimestre de 2026",
+          "url": "https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/"
+        },
+        {
+          "nombre": "NPR: la salida a bolsa de Anthropic",
+          "url": "https://www.npr.org/2026/11/19/nx-s1-6042558/anthropic-ipo-breaks-records-100-billion"
+        },
+        {
+          "nombre": "Premio Nobel de Química 2024",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+        },
+        {
+          "nombre": "OpenAI: preprint sobre el exponente de la multiplicación de matrices",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
+        },
+        {
+          "nombre": "Nature: la hipótesis de Riemann y Claude",
+          "url": "https://www.nature.com/articles/d41586-026-03812-7"
+        },
+        {
+          "nombre": "Enter.co: Lean y Mathlib certifican la demostración hecha con Claude",
+          "url": "https://www.enter.co/especiales/dev/claude-hipotesis-riemann-prueba-verificada/"
+        },
+        {
+          "nombre": "Google: Gemini 4 Live y Live Translate",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        },
+        {
+          "nombre": "Anthropic: Claude Opus 5.5",
+          "url": "https://www.anthropic.com/claude-opus-5-5"
+        },
+        {
+          "nombre": "ONU: población mundial",
+          "url": "https://population.un.org/wpp/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-hype-ometro-01-gta-vi-sin-consola",
       "fecha": "2026-12-11",
       "publicado": "2026-12-11T22:53:00-05:00",

@@ -1,6 +1,175 @@
 {
   "infografias": [
     {
+      "id": "2026-12-12-chatgpt-gemini-claude",
+      "fecha": "2026-12-12",
+      "seccion": "IA y tecnología",
+      "titulo": "ChatGPT, Gemini y Claude: las 3 IA frente a frente",
+      "entradilla": "Qué edad tiene cada una, quién está detrás, cuánta gente las usa, cuánto crecieron, cuáles son sus modelos más nuevos, para qué sirve cada una según su empresa y cuánto cuestan. Con duelo, viaje en el tiempo y calculadora de precios.",
+      "archivo": "img/infografias/2026-12-12-chatgpt-gemini-claude.jpg",
+      "alt": "Infografía que compara ChatGPT, de OpenAI; Gemini, de Google, y Claude, de Anthropic. ChatGPT llegó el 30 de noviembre de 2022 y tiene 4 años; Gemini llegó como Bard el 21 de marzo de 2023 y Claude, el 14 de marzo de 2023. Barras de usuarios según cada empresa: ChatGPT, 1.200 millones a la semana; Gemini, 1.000 millones; Claude, sin cifra pública. En un año, ChatGPT creció 50 % y Gemini 54 %. Una línea de tiempo muestra los modelos lanzados entre septiembre y diciembre de 2026: GPT-6.2 y GPT-6.3 Astra; Gemini 4 Argon, Hydrogen, Neon y Live; Claude Opus, Sonnet y Haiku 5.5 y Fable y Mythos 5.2. Seis tareas indican qué destaca cada empresa: programar, Claude; correo y documentos, Gemini; voz, Gemini; audio y video, ChatGPT; agentes, ChatGPT; ciencia, empate. Al final, los planes mensuales en dólares, la mirada crítica y una nota de transparencia.",
+      "ancho": 1080,
+      "alto": 2080,
+      "interactiva": {
+        "html": "infografias/ia-2026/app.html",
+        "css": [
+          "infografias/drones-2026/app.css",
+          "infografias/electricos-2026/app.css",
+          "infografias/ia-2026/app.css"
+        ],
+        "js": [
+          "infografias/ia-2026/datos.js",
+          "infografias/ia-2026/app.js"
+        ]
+      },
+      "texto": [
+        "## Cómo leer esta infografía",
+        "Compara los 3 asistentes de inteligencia artificial más conocidos: ChatGPT, de OpenAI; Gemini, de Google, y Claude, de Anthropic. Las cifras de usuarios, los modelos y los precios son los que publica cada empresa, revisados el 12 de diciembre de 2026.",
+        "## La edad",
+        "ChatGPT es el mayor: OpenAI lo abrió al público el 30 de noviembre de 2022. Claude llegó el 14 de marzo de 2023 y Gemini, el 21 de marzo de 2023, con el nombre de Bard, que cambió en febrero de 2024. OpenAI nació en diciembre de 2015; Anthropic, en enero de 2021, fundada por exmiembros de OpenAI, y Google, en 1998.",
+        "## Cuánta gente las usa",
+        "Según OpenAI, ChatGPT tiene 1.200 millones de usuarios a la semana (DevDay, 29 de septiembre de 2026). Según Alphabet, la app de Gemini pasó los 1.000 millones de usuarios (28 de octubre de 2026). Anthropic no publica cuántos usuarios tiene Claude. Las cifras no se miden igual: contar usuarios a la semana es más exigente que contarlos en total. Desde octubre de 2025, ChatGPT creció 50 % (de 800 a 1.200 millones) y Gemini, 54 % (de 650 a 1.000 millones), según cálculos de Tecnocríticos con las cifras de cada empresa. Anthropic salió a bolsa el 19 de noviembre de 2026 y recaudó más de 107.000 millones de dólares, la mayor salida a bolsa de la historia, según NPR.",
+        "## Datos curiosos",
+        "ChatGPT llegó a 100 millones de usuarios en 2 meses, la app de consumo que más rápido había crecido según un cálculo del banco UBS. En su primer anuncio, en febrero de 2023, Bard se equivocó sobre el telescopio James Webb y Alphabet perdió unos 100.000 millones de dólares en bolsa ese día, según Reuters y NPR. Los 1.200 millones de usuarios semanales de ChatGPT equivalen a 1 de cada 7 habitantes del planeta (cálculo de Tecnocríticos con la cifra de la ONU). OpenAI factura a un ritmo de 50.000 millones de dólares al año, según el Wall Street Journal, citado por TechCrunch.",
+        "Las 3 empresas mostraron logros científicos: Demis Hassabis y John Jumper, de Google DeepMind, ganaron la mitad del Nobel de Química de 2024 por AlphaFold; OpenAI publicó un preprint, aún sin revisión de pares, que asegura resolver un problema de la multiplicación de matrices abierto desde 1969, y Levent Alpöge, de Anthropic, anunció una demostración de la hipótesis de Riemann hecha con Claude, según Nature.",
+        "## Los modelos",
+        "Entre septiembre y diciembre de 2026 salieron al menos 10 modelos de las 3 empresas. OpenAI lanzó GPT-6.3 Astra el 11 de diciembre, que percibe audio y video directamente. Google lanzó la familia Gemini 4: Argon, Hydrogen, Neon y Live. Anthropic lanzó Claude Opus, Sonnet y Haiku 5.5, y Fable y Mythos 5.2.",
+        "## Para qué sirve cada una",
+        "Según lo que anuncia cada empresa, y no según pruebas de Tecnocríticos: Anthropic promociona a Claude sobre todo para programar; Gemini vive dentro de Gmail, Docs y las herramientas de Google y es quien más mostró sobre voz en tiempo real; ChatGPT apuesta por los agentes Dots y por entender audio y video con GPT-6.3 Astra. En ciencia, las 3 mostraron hallazgos este año.",
+        "## Precios",
+        "Las 3 tienen versión gratis y funcionan en Colombia. El plan estándar cuesta unos 20 dólares al mes en Estados Unidos: ChatGPT Plus, Google AI Pro (US$19,99) y Claude Pro (US$17 al mes si se paga el año). Google tiene además AI Plus, de US$4,99, y AI Ultra, desde US$99,99; Claude tiene Max, de US$100, y Ultra, de US$200.",
+        "## La mirada crítica",
+        "Sus planes estándar cuestan lo mismo. No hay una mejor para todo: elige por lo que haces y dónde trabajas, no por la marca.",
+        "Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, la empresa que hace Claude, en su trabajo editorial. Esta comparación se apoya en lo que publica cada empresa, atribuye cada afirmación y no declara un ganador."
+      ],
+      "fuentes": [
+        {
+          "nombre": "OpenAI: DevDay 2026 (1.200 millones de usuarios semanales, Dots)",
+          "url": "https://openai.com/index/devday-2026-recap/"
+        },
+        {
+          "nombre": "OpenAI: GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "nombre": "TechCrunch: ChatGPT llega a 800 millones de usuarios semanales (2025)",
+          "url": "https://techcrunch.com/2025/10/06/sam-altman-says-chatgpt-has-hit-800m-weekly-active-users/"
+        },
+        {
+          "nombre": "TechCrunch: ChatGPT llega a 900 millones de usuarios semanales (2026)",
+          "url": "https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users"
+        },
+        {
+          "nombre": "9to5Google: resultados de Alphabet del tercer trimestre de 2026",
+          "url": "https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/"
+        },
+        {
+          "nombre": "Alphabet: resultados del segundo trimestre de 2026 (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000066/googexhibit991q22026.htm"
+        },
+        {
+          "nombre": "Google: Gemini 4 Argon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+        },
+        {
+          "nombre": "Google: Gemini 4 Hydrogen",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "nombre": "The Rundown AI: Gemini 4 Neon",
+          "url": "https://www.therundown.ai/news/google-gemini-4-neon-release"
+        },
+        {
+          "nombre": "Google: Gemini 4 Live y Live Translate",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        },
+        {
+          "nombre": "Google Workspace: agente Gemini y minis",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+        },
+        {
+          "nombre": "Anthropic: Claude Opus 5.5",
+          "url": "https://www.anthropic.com/claude-opus-5-5"
+        },
+        {
+          "nombre": "Anthropic: Claude Sonnet 5.5",
+          "url": "https://www.anthropic.com/claude-sonnet-5-5"
+        },
+        {
+          "nombre": "Anthropic: noticias (Haiku 5.5, Fable y Mythos 5.2, salida a bolsa)",
+          "url": "https://www.anthropic.com/news"
+        },
+        {
+          "nombre": "NPR: la salida a bolsa de Anthropic",
+          "url": "https://www.npr.org/2026/11/19/nx-s1-6042558/anthropic-ipo-breaks-records-100-billion"
+        },
+        {
+          "nombre": "Nature: la hipótesis de Riemann y Claude",
+          "url": "https://www.nature.com/articles/d41586-026-03812-7"
+        },
+        {
+          "nombre": "Reuters (en Euronews): ChatGPT, 100 millones de usuarios en 2 meses según UBS",
+          "url": "https://www.euronews.com/next/2023/02/02/openai-chatgpt"
+        },
+        {
+          "nombre": "NPR: el error de Bard y la caída de 100.000 millones de Alphabet",
+          "url": "https://www.npr.org/2023/02/09/1155650909/google-chatbot--error-bard-shares"
+        },
+        {
+          "nombre": "Premio Nobel de Química 2024",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+        },
+        {
+          "nombre": "Enter.co: Lean y Mathlib certifican la demostración hecha con Claude",
+          "url": "https://www.enter.co/especiales/dev/claude-hipotesis-riemann-prueba-verificada/"
+        },
+        {
+          "nombre": "OpenAI: preprint sobre el exponente de la multiplicación de matrices",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
+        },
+        {
+          "nombre": "TechCrunch: los ingresos anualizados de OpenAI rondan los 50.000 millones",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        },
+        {
+          "nombre": "ONU: población mundial",
+          "url": "https://population.un.org/wpp/"
+        },
+        {
+          "nombre": "Planes: ChatGPT Plus",
+          "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus"
+        },
+        {
+          "nombre": "Planes: Google AI",
+          "url": "https://gemini.google/subscriptions/"
+        },
+        {
+          "nombre": "Planes: Claude",
+          "url": "https://claude.com/pricing"
+        },
+        {
+          "nombre": "Países: OpenAI",
+          "url": "https://help.openai.com/en/articles/7947663"
+        },
+        {
+          "nombre": "Países: Gemini",
+          "url": "https://support.google.com/gemini/answer/13575153"
+        },
+        {
+          "nombre": "Países: Anthropic",
+          "url": "https://www.anthropic.com/supported-countries"
+        },
+        {
+          "nombre": "Wikipedia: ChatGPT, OpenAI, Google Gemini, Claude y Anthropic",
+          "url": "https://en.wikipedia.org/wiki/ChatGPT"
+        }
+      ],
+      "relacionada": {
+        "titulo": "Mira el video: ChatGPT, Gemini y Claude, frente a frente",
+        "url": "m/2026-12-12-chatgpt-gemini-y-claude-frente-a-frente.html"
+      }
+    },
+    {
       "id": "2026-12-07-celular-o-dac",
       "fecha": "2026-12-07",
       "seccion": "IA y tecnología",

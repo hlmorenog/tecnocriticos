@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>ChatGPT, Gemini y Claude — versión en imagen</title>
+<!-- Plantilla para generar la imagen descargable con Playwright. No se publica como página. -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root { --tinta:#111; --tinta2:#3d3d3a; --suave:#6b6b66; --linea:#E4E4E0; --papel:#F4F4F1; --acento:#00875A; --menta:#7FD1B0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1080px; background: #fff; font-family: Inter, sans-serif; color: var(--tinta); }
+.lienzo { padding: 52px 56px 36px; }
+.top { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--tinta); padding-bottom: 16px; }
+.logo { font: 900 40px 'Inter Tight'; letter-spacing: -.02em; display: flex; align-items: baseline; gap: .308em; }
+.logo__simbolo { height: .686em; width: .554em; flex: none; display: block; overflow: visible; align-self: baseline; transform: translateY(.015em); }
+.tag { font: 700 15px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; color: var(--acento); }
+.kicker { font: 700 15px 'JetBrains Mono'; letter-spacing: .12em; text-transform: uppercase; color: var(--suave); margin: 26px 0 10px; }
+h1 { font: 900 58px/1 'Inter Tight'; letter-spacing: -.04em; } h1 em { font-style: normal; color: var(--acento); }
+.sub { font: 400 20px/1.45 Inter; color: var(--tinta2); margin-top: 12px; }
+h2 { font: 800 24px 'Inter Tight'; letter-spacing: -.02em; margin: 28px 0 10px; display: flex; gap: 12px; align-items: baseline; }
+h2 span { font: 700 14px 'JetBrains Mono'; color: var(--acento); }
+.nota { font: 400 12.5px/1.45 Inter; color: var(--suave); margin-top: 8px; }
+.f { display: inline-block; vertical-align: -2px; }
+.cartas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 22px; }
+.carta { border-top: 7px solid var(--c); background: var(--claro); border-radius: 0 0 12px 12px; padding: 14px 16px 12px; }
+.carta h3 { font: 900 30px/1 'Inter Tight'; letter-spacing: -.02em; display: flex; gap: 10px; align-items: center; }
+.carta .emp { font: 500 13px 'JetBrains Mono'; color: var(--suave); margin-top: 4px; }
+.carta .edad { margin: 12px 0 8px; background: var(--tinta); color: #fff; border-radius: 8px; padding: 8px 10px; }
+.carta .edad small { display: block; font: 700 10.5px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; color: var(--menta); }
+.carta .edad b { font: 800 19px 'Inter Tight'; }
+.carta dl div { border-top: 1px solid rgba(0,0,0,.09); padding: 6px 0; }
+.carta dt { font: 700 10.5px 'JetBrains Mono'; letter-spacing: .1em; text-transform: uppercase; color: var(--suave); }
+.carta dd { font: 400 14px/1.35 Inter; color: var(--tinta2); } .carta dd strong { color: var(--tinta); font-family: 'Inter Tight'; }
+.dos { display: grid; grid-template-columns: 1.25fr 1fr; gap: 26px; }
+.us { display: grid; gap: 10px; }
+.us div { display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: center; }
+.us span:first-child { font: 800 16px 'Inter Tight'; display: flex; gap: 6px; align-items: center; }
+.us .p { height: 26px; background: #F1F1EE; border-radius: 0 6px 6px 0; overflow: hidden; position: relative; }
+.us .p i { display: block; height: 100%; border-radius: 0 6px 6px 0; }
+.us .p em { position: absolute; left: 10px; top: 4px; font: 800 14px 'Inter Tight'; font-style: normal; color: #fff; }
+.us .p.sin em { color: var(--suave); }
+.crec { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.crec div { border-left: 5px solid var(--c); background: var(--papel); border-radius: 0 8px 8px 0; padding: 10px 12px; }
+.crec b { font: 900 38px/1 'Inter Tight'; letter-spacing: -.03em; } .crec p { font: 400 13px/1.35 Inter; color: var(--tinta2); margin-top: 4px; }
+.carrera { position: relative; border: 1px solid var(--linea); border-radius: 12px; padding: 8px 24px 30px 120px; }
+.carril { position: relative; height: 50px; border-bottom: 1px dashed var(--linea); }
+.carril > span { position: absolute; right: 100%; margin-right: 14px; top: 16px; font: 800 14px 'Inter Tight'; white-space: nowrap; display: flex; gap: 6px; align-items: center; }
+.punto { position: absolute; top: 25px; width: 16px; height: 16px; transform: translate(-50%, -50%); display: block; }
+.punto i { display: block; width: 16px; height: 16px; border-radius: 50%; background: var(--c); border: 3px solid #fff; box-shadow: 0 0 0 1.5px var(--c); }
+.punto em { position: absolute; left: 50%; transform: translateX(-50%); top: -17px; font: 700 11px 'Inter Tight'; font-style: normal; white-space: nowrap; color: var(--tinta2); }
+.punto.bajo em { top: 18px; }
+.eje { position: absolute; bottom: -24px; transform: translateX(-50%); font: 500 11px 'JetBrains Mono'; color: var(--suave); }
+.carrera .in { position: relative; }
+.tareas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px 12px; }
+.tareas div { border-left: 5px solid var(--c, #BDBDB8); background: var(--papel); border-radius: 0 8px 8px 0; padding: 9px 12px; }
+.tareas b { font: 800 15.5px 'Inter Tight'; display: block; } .tareas p { font: 400 12.5px/1.35 Inter; color: var(--tinta2); margin-top: 3px; }
+.tareas small { font: 700 11.5px 'JetBrains Mono'; color: var(--suave); display: flex; gap: 5px; align-items: center; margin-top: 4px; }
+.planes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.planes div { border-top: 5px solid var(--c); background: var(--papel); border-radius: 0 0 10px 10px; padding: 10px 14px; }
+.planes h4 { font: 900 17px 'Inter Tight'; display: flex; gap: 7px; align-items: center; margin-bottom: 4px; }
+.planes li { list-style: none; display: flex; justify-content: space-between; border-top: 1px solid var(--linea); padding: 5px 0; font: 600 14px 'Inter Tight'; }
+.planes li b { font: 700 14px 'JetBrains Mono'; }
+.mirada { margin-top: 26px; background: var(--tinta); color: #fff; border-radius: 10px; padding: 20px 26px; display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: center; }
+.mirada .lab { font: 700 14px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; color: var(--menta); }
+.mirada p { font: 700 21px/1.35 'Inter Tight'; }
+.transp { margin-top: 12px; font: 400 13.5px/1.45 Inter; color: var(--tinta2); border-left: 4px solid var(--suave); background: var(--papel); padding: 10px 14px; border-radius: 0 8px 8px 0; }
+.ver { margin-top: 16px; font: 700 17px 'Inter Tight'; color: var(--acento); }
+.pie { margin-top: 18px; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; padding-top: 14px; border-top: 1px solid var(--linea); }
+.pie .fuentes { font: 400 12.5px/1.5 Inter; color: var(--suave); max-width: 800px; }
+.pie .url { font: 700 16px 'JetBrains Mono'; white-space: nowrap; }
+</style>
+<script src="datos.js"></script>
+</head>
+<body>
+<div class="lienzo">
+  <div class="top"><div class="logo"><svg class="logo__simbolo" viewBox="14.25 5.75 71.5 88.5" aria-hidden="true" focusable="false"><rect x="16.75" y="8.25" width="66.50" height="83.50" rx="16.25" fill="none" stroke="#00875A" stroke-width="5"/><circle cx="33" cy="24.5" r="5.9" fill="#C8553D" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="24.5" r="5.9" fill="#E3B23C" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="24.5" r="5.9" fill="#8E1B2C" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="41.5" r="5.9" fill="#1E9E5A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="41.5" r="5.9" fill="#2F5DBA" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="41.5" r="5.9" fill="#E9EEF2" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="58.5" r="5.9" fill="#E07B2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="58.5" r="5.9" fill="#9A8878" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="58.5" r="5.9" fill="#8A4FB5" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="75.5" r="5.9" fill="#6FC3C9" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="75.5" r="5.9" fill="#2A2A2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="75.5" r="5.9" fill="#A0522D" stroke="#C9A227" stroke-width="1.7"/></svg><span>tecnocríticos</span></div><div class="tag">Infografía · IA y tecnología</div></div>
+  <div class="kicker">Diciembre de 2026 · Edad, usuarios, modelos y precios</div>
+  <h1>ChatGPT, Gemini y Claude: <em>las 3 IA frente a frente</em></h1>
+  <p class="sub">Quién está detrás de cada una, cuánta gente las usa, sus modelos más nuevos, para qué sirve cada una según su empresa y cuánto cuestan.</p>
+  <div class="cartas" id="cartas"></div>
+  <div class="dos">
+    <div><h2><span>01</span> Cuánta gente las usa</h2><div class="us" id="us"></div>
+      <p class="nota">Millones de usuarios según cada empresa: OpenAI los cuenta a la semana (29 sep. 2026) y Google, en total (28 oct. 2026). No se miden igual. Anthropic no publica la cifra de Claude.</p></div>
+    <div><h2><span>02</span> Crecimiento en un año</h2><div class="crec" id="crec"></div>
+      <p class="nota">De octubre de 2025 a la cifra más reciente. Cálculo de Tecnocríticos. Anthropic salió a bolsa el 19 de noviembre: la mayor salida a bolsa de la historia, según NPR.</p></div>
+  </div>
+  <h2><span>03</span> La carrera de los modelos, de septiembre a diciembre de 2026</h2>
+  <div class="carrera"><div class="in" id="carrera"></div></div>
+  <h2><span>04</span> ¿Para qué? Lo que más destaca cada empresa</h2>
+  <div class="tareas" id="tareas"></div>
+  <p class="nota">Según lo que anuncia cada empresa; no es una prueba de Tecnocríticos.</p>
+  <h2><span>05</span> Planes al mes, en dólares</h2>
+  <div class="planes" id="planes"></div>
+  <p class="nota">Precios para Estados Unidos. En Colombia el cobro llega en pesos y depende del banco y los impuestos. Las 3 funcionan en Colombia y tienen versión gratis.</p>
+  <div class="mirada"><div class="lab">La mirada<br>crítica</div><p>Sus planes estándar cuestan lo mismo. No hay una mejor para todo: elige por lo que haces y dónde trabajas, no por la marca.</p></div>
+  <p class="transp"><b>Nota de transparencia:</b> Tecnocríticos usa herramientas de Anthropic, la empresa que hace Claude, en su trabajo editorial. Esta comparación se apoya en lo que publica cada empresa y no declara un ganador.</p>
+  <p class="ver">La versión interactiva, con el duelo, el viaje en el tiempo y la calculadora de precios, está en tecnocriticos.com/infografias</p>
+  <div class="pie">
+    <div class="fuentes">Fuentes: OpenAI, Google y Alphabet, Anthropic (anuncios, páginas de precios y de países), TechCrunch, 9to5Google, NPR, Nature y Wikipedia. Datos revisados el 12 de diciembre de 2026.</div>
+    <div class="url">tecnocriticos.com</div>
+  </div>
+</div>
+<script>
+const D = window.IA, M = D.marcas, O = ["chatgpt", "gemini", "claude"];
+const MES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"], M3 = ["ene.", "feb.", "mar.", "abr.", "may.", "jun.", "jul.", "ago.", "sep.", "oct.", "nov.", "dic."];
+const FORMA = { chatgpt: '<circle cx="10" cy="10" r="8"/>', gemini: '<path d="M10 1.5 18.5 10 10 18.5 1.5 10Z"/>', claude: '<rect x="2.5" y="2.5" width="15" height="15" rx="4"/>' };
+const f = (m, t = 16) => `<svg class="f" viewBox="0 0 20 20" width="${t}" height="${t}" style="fill:${M[m].c}">${FORMA[m]}</svg>`;
+const fd = (iso) => { const [a, m, d] = iso.split("-").map(Number); return new Date(a, m - 1, d || 1); };
+const num = (n) => Number(n).toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+const HOY = new Date(2026, 11, 12);
+const edad = (iso) => { const n = fd(iso); let a = HOY.getFullYear() - n.getFullYear(), m = HOY.getMonth() - n.getMonth(); if (HOY.getDate() < n.getDate()) m--; if (m < 0) { a--; m += 12; } return `${a} años${m ? ` y ${m} ${m === 1 ? "mes" : "meses"}` : ""}`; };
+document.getElementById("cartas").innerHTML = O.map((m) => { const x = M[m]; return `<div class="carta" style="--c:${x.c};--claro:${x.claro}"><h3>${f(m, 26)}${x.n}</h3><p class="emp">de ${x.emp}</p>
+  <div class="edad"><small>Edad</small><b>${edad(x.nace)}</b></div>
+  <dl><div><dt>Llegó</dt><dd>${x.naceT}</dd></div><div><dt>Modelo más nuevo</dt><dd><strong>${x.modelo}</strong></dd></div><div><dt>Plan estándar</dt><dd><strong>${x.precio}</strong> ${x.precioD}</dd></div></dl></div>`; }).join("");
+const u = { chatgpt: 1200, gemini: 1000 };
+document.getElementById("us").innerHTML = O.map((m) => `<div><span>${f(m, 13)}${M[m].n}</span><span class="p${u[m] ? "" : " sin"}">${u[m] ? `<i style="width:${u[m] / 1200 * 100}%;background:${M[m].c}"></i>` : ""}<em>${u[m] ? `${num(u[m])} M${m === "chatgpt" ? " a la semana" : ""}` : "Sin cifra pública"}</em></span></div>`).join("");
+document.getElementById("crec").innerHTML = ["chatgpt", "gemini"].map((m) => { const P = D.usuarios[m].p, a = P.find((p) => p.a.startsWith("2025-10")), b = P[P.length - 1];
+  return `<div style="--c:${M[m].c}"><b>+${Math.round((b.v / a.v - 1) * 100)} %</b><p>${f(m, 12)} <strong>${M[m].n}</strong>: de ${num(a.v)} a ${num(b.v)} millones</p></div>`; }).join("");
+const R0 = fd("2026-09-15"), R1 = fd("2026-12-20"), rx = (iso) => ((fd(iso) - R0) / (R1 - R0) * 100).toFixed(2);
+document.getElementById("carrera").innerHTML = ["2026-10-01", "2026-11-01", "2026-12-01"].map((a) => `<span class="eje" style="left:${rx(a)}%">${M3[fd(a).getMonth()]}</span>`).join("")
+  + O.map((m) => `<div class="carril"><span>${f(m, 13)}${M[m].n}</span>${D.modelos[m].map((x, i) => `<span class="punto${i % 2 ? " bajo" : ""}" style="left:${rx(x.a)}%;--c:${M[m].c}"><i></i><em>${x.n.replace("Claude ", "").replace("Gemini 4 ", "4 ")}</em></span>`).join("")}</div>`).join("");
+document.getElementById("tareas").innerHTML = D.tareas.map((t) => `<div style="--c:${t.destaca ? M[t.destaca].c : "#BDBDB8"}"><b>${t.t}</b><small>${t.destaca ? `${f(t.destaca, 11)} ${M[t.destaca].n}` : "Empate"}</small><p>${t.por}</p></div>`).join("");
+document.getElementById("planes").innerHTML = O.map((m) => `<div style="--c:${M[m].c}"><h4>${f(m, 14)}${M[m].n}</h4><ul>${D.planes[m].map((p) => `<li><span>${p.n}</span><b>${p.p === null ? "sin confirmar" : p.p === 0 ? "Gratis" : `US$${String(p.p).replace(".", ",")}`}</b></li>`).join("")}</ul></div>`).join("");
+</script>
+</body>
+</html>

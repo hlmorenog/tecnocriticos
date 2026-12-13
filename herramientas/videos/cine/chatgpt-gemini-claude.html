@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Video · ChatGPT, Gemini y Claude frente a frente</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Línea de diseño de los videos de Tecnocríticos (ver herramientas/videos/README.md). Voz: la esposa del director. */
+:root { --tinta:#111111; --acento:#00875A; --menta:#7FD1B0; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--tinta); font-family: Inter, sans-serif; }
+#lienzo { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+.fondo { position: absolute; inset: 0; }
+#f-osc { background: radial-gradient(1000px 800px at 50% 45%, #1b1f1d 0%, #111 60%, #0b0b0b 100%); }
+#f-cla { background: #fff; } #f-ver { background: radial-gradient(1100px 900px at 50% 40%, #0a9a67 0%, #00875A 55%, #006b47 100%); }
+svg#esc { position: absolute; inset: 0; }
+#grano { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .03; pointer-events: none; mix-blend-mode: overlay; }
+.marca { position: absolute; top: 72px; left: 84px; right: 84px; display: flex; justify-content: space-between; align-items: center; }
+/* Logo nuevo: chip de piedras + palabra, Inter Tight 900 a −0,02em (mismas proporciones del sitio). */
+.logo { font: 900 52px 'Inter Tight'; letter-spacing: -.02em; display: flex; align-items: baseline; gap: .308em; }
+.logo__simbolo { height: .686em; width: .554em; flex: none; display: block; overflow: visible; align-self: baseline; transform: translateY(.015em); }
+.tag { font: 700 22px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; }
+#cab { position: absolute; left: 84px; right: 84px; top: 230px; }
+.kick { font: 700 30px 'JetBrains Mono'; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 22px; }
+.tit { font: 900 84px/1.04 'Inter Tight'; letter-spacing: -.035em; }
+.tit.h1 { font-size: 104px; line-height: 1; }
+.tit span { display: inline-block; margin-right: .22em; }
+#sub { position: absolute; left: 84px; right: 84px; top: 1560px; text-align: center; font: 800 54px/1.2 'Inter Tight'; letter-spacing: -.02em; }
+#sub span { display: inline-block; margin: 0 .11em; }
+.barra-prog { position: absolute; left: 0; bottom: 0; height: 10px; background: var(--acento); }
+</style>
+</head>
+<body>
+<div id="lienzo">
+  <div class="fondo" id="f-osc"></div><div class="fondo" id="f-cla"></div><div class="fondo" id="f-ver"></div>
+  <svg id="esc" viewBox="0 0 1080 1920"></svg>
+  <svg id="grano" viewBox="0 0 1080 1920" preserveAspectRatio="none"><filter id="ruido"><feTurbulence id="turb" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/></filter><rect width="1080" height="1920" filter="url(#ruido)"/></svg>
+  <div class="marca"><div class="logo" id="logo"><svg class="logo__simbolo" id="chip" viewBox="14.25 5.75 71.5 88.5" aria-hidden="true" focusable="false"><rect x="16.75" y="8.25" width="66.50" height="83.50" rx="16.25" fill="none" id="chipborde" stroke="#00875A" stroke-width="5"/><circle cx="33" cy="24.5" r="5.9" fill="#C8553D" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="24.5" r="5.9" fill="#E3B23C" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="24.5" r="5.9" fill="#8E1B2C" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="41.5" r="5.9" fill="#1E9E5A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="41.5" r="5.9" fill="#2F5DBA" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="41.5" r="5.9" fill="#E9EEF2" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="58.5" r="5.9" fill="#E07B2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="58.5" r="5.9" fill="#9A8878" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="58.5" r="5.9" fill="#8A4FB5" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="75.5" r="5.9" fill="#6FC3C9" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="75.5" r="5.9" fill="#2A2A2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="75.5" r="5.9" fill="#A0522D" stroke="#C9A227" stroke-width="1.7"/></svg><span>tecnocríticos</span></div><div class="tag" id="tag"></div></div>
+  <div id="cab"><div class="kick" id="kick"></div><div class="tit" id="tit"></div></div>
+  <div id="sub"></div>
+  <div class="barra-prog" id="barra"></div>
+</div>
+<script>
+/* Protagonistas (los mismos de la infografía ia-2026): ChatGPT en azul (círculo), Gemini en morado (rombo), Claude en naranja (cuadro).
+   Las figuras son propias de Tecnocríticos, no los logos de las marcas. */
+const V = "#00875A", M = "#7FD1B0", T = "#111111", R = "#C0392B", OR = "#E3B23C";
+const COL = { chatgpt: ["#2F6FED", "#6E9BFF"], gemini: ["#8A4FB5", "#B98BE0"], claude: ["#D9773A", "#F0A26B"] };
+const NOM = { chatgpt: "ChatGPT", gemini: "Gemini", claude: "Claude" };
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const out = (x) => 1 - Math.pow(1 - cl(x), 3);
+const rebote = (x) => { x = cl(x); const c = 1.70158 * 1.4; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const tramo = (t, a, b) => cl((t - a) / (b - a));
+const lerp = (a, b, k) => a + (b - a) * k;
+const fmt = (n) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+
+/* ===== Locución =====  Texto del guion (herramientas/videos/guiones/2026-12-12-chatgpt-gemini-claude.md, bloques 1, 2, 3, 4, 5, 8, 9 y 11); * = palabra clave. */
+const BLOQUES = [
+  "Una rompió récords*, a otra un error* le costó a Google una fortuna* y la tercera la fundaron exempleados* de la primera. ChatGPT*, Gemini* y Claude*, frente a frente.",
+  "ChatGPT* llegó en noviembre de 2022* y en 2* meses* sumó 100* millones* de usuarios: un récord*, según el banco UBS.",
+  "Gemini* nació en 2023* como Bard*. En su primer anuncio se equivocó* sobre un telescopio*, y Google perdió 100.000* millones* de dólares en bolsa en un día*.",
+  "Claude* llegó ese mismo año. Lo hace Anthropic*, fundada por exempleados* de OpenAI* que querían poner primero la seguridad*.",
+  "Hoy ChatGPT* tiene 1.200* millones* de usuarios a la semana*, según OpenAI: como si 1* de cada 7* personas del planeta la abriera. Gemini* pasó los 1.000* millones, según Google. Anthropic* no publica su cifra*.",
+  "Y ya hacen ciencia*: los creadores de AlphaFold*, de Google, ganaron un Nobel*. OpenAI* asegura haber resuelto un problema matemático de 1969*. Y con Claude* se anunció una prueba de la hipótesis* de Riemann*, según Nature.",
+  "ChatGPT* tiene agentes* que trabajan solos*. Gemini* vive en Gmail* y traduce en vivo más de 70* idiomas*. Claude*, según Anthropic, lidera en programación*.",
+  "No hay una mejor para todo*: elige por lo que haces*, no por la marca*. Compáralas en tecnocriticos.com*.",
+];
+/* Tiempos reales de cada palabra en la mezcla final (voz de la esposa del director, regrabación del 13 de diciembre, 18 % más rápida).
+   Si se cambia la grabación, se vuelven a sacar; con null se estiman por sílabas. */
+const TIEMPOS = [0.27, 0.52, 0.98, 1.8, 1.94, 2.32, 2.66, 2.9, 3.08, 3.42, 3.52, 3.68, 3.94, 4.5, 4.9, 5.04, 5.58, 5.84, 6.36, 6.98, 7.16, 7.26, 8.09, 9.04, 9.34, 9.7, 10.22, 10.36, 10.54, 11.6, 12.16, 12.34, 12.5, 12.94, 13.24, 13.88, 14.54, 14.66, 14.82, 15.1, 15.5, 15.78, 16.12, 16.32, 17.1, 17.22, 17.56, 17.98, 18.18, 18.48, 19.94, 20.3, 20.84, 21.04, 21.58, 22.14, 23.07, 23.18, 23.32, 23.54, 24.02, 24.26, 24.82, 25.08, 25.22, 25.86, 26.3, 26.6, 27.37, 27.88, 28.38, 28.48, 28.76, 29.04, 29.36, 29.58, 29.7, 30.68, 31.02, 31.26, 31.5, 31.72, 32.6, 32.76, 32.96, 33.46, 33.98, 34.2, 34.76, 35.0, 35.6, 36.14, 36.5, 36.76, 37.2, 37.36, 38.68, 38.94, 39.92, 40.32, 40.94, 41.4, 41.66, 42.02, 42.22, 42.3, 43.14, 43.42, 44.3, 44.68, 44.94, 45.2, 45.4, 45.58, 45.96, 46.38, 46.62, 47.04, 47.4, 48.37, 48.82, 49.32, 49.58, 49.8, 50.72, 50.94, 51.86, 52.36, 52.74, 53.16, 53.3, 54.37, 54.46, 54.68, 54.84, 55.84, 55.94, 56.4, 56.62, 57.2, 57.46, 57.74, 58.46, 58.66, 59.62, 60.14, 61.06, 61.42, 61.84, 61.94, 62.18, 62.84, 63.08, 64.1, 65.2, 65.4, 65.74, 65.98, 66.46, 66.64, 66.98, 67.48, 67.6, 68.14, 68.3, 68.76, 69.08, 70.26, 70.88, 71.32, 71.74, 71.98, 72.42, 73.2, 73.54, 73.92, 74.34, 74.62, 75.04, 75.44, 75.6, 75.8, 76.08, 76.24, 76.56, 77.58, 78.14, 78.26, 79.02, 79.4, 79.5, 80.04, 81.0, 81.16, 81.3, 81.56, 81.78, 82.68, 83.1, 83.54, 83.68, 83.84, 84.6, 84.78, 85.0, 85.12, 85.9, 86.5, 86.68];
+const DUR_AUDIO = 89.61; // duración de la mezcla final
+const DICHO = { "2": "dos", "2022": "dos mil veintidos", "2023": "dos mil veintitres", "100": "cien", "100.000": "cien mil", "1.200": "mil doscientos", "1.000": "mil", "1": "una", "7": "siete", "1969.": "mil novecientos sesenta y nueve", "70": "setenta", "UBS.": "u be ese", "tecnocriticos.com.": "tecnocriticos punto com" };
+const silabas = (w) => { const s = (DICHO[w.replace("*", "")] || w).toLowerCase().replace(/[^a-záéíóúüñ ]/g, ""); return Math.max(1, (s.match(/[aeiouáéíóúü]+/g) || []).length); };
+function estimar() { const r = []; let t = 0.35;
+  BLOQUES.forEach((b, i) => { if (i) t += 0.6; b.split(" ").forEach((w) => { r.push(+t.toFixed(2)); t += 0.05 + 0.132 * silabas(w);
+    if (/[.:?;]\*?$/.test(w)) t += 0.32; else if (/,\*?$/.test(w)) t += 0.16; }); }); return r; }
+const TT = TIEMPOS || estimar();
+let PALABRAS = [], INI = [], n = 0;
+BLOQUES.forEach((b) => { const ws = b.split(" "); INI.push(n ? Math.max(0, TT[n] - 0.35) : 0);
+  ws.forEach((w) => { PALABRAS.push([TT[n], w.replace("*", ""), w.includes("*") ? 1 : 0]); n++; }); });
+const DUR = TIEMPOS ? DUR_AUDIO : +(TT[TT.length - 1] + 2.4).toFixed(2); window.DURACION = DUR;
+const B = (i) => INI[i];
+const PAL = (txt, desde = 0) => { const p = PALABRAS.find((q) => q[0] >= desde - 0.01 && q[1].toLowerCase().replace(/^[¿]/, "").startsWith(txt.toLowerCase())); return p ? p[0] : desde; };
+
+const ESC = [
+  { b: 0, tema: "oscura", tag: "Explicado · IA", kick: "Inteligencia artificial sin fanatismo", tit: "ChatGPT, Gemini y Claude: | frente a frente", h1: true, sinSub: true },
+  { b: 1, tema: "clara", tag: "ChatGPT · 2022", kick: "El récord", tit: "100 millones en 2 meses", m: "chatgpt" },
+  { b: 2, tema: "oscura", tag: "Gemini · 2023", kick: "El error más caro", tit: "Una respuesta de 100.000 millones", m: "gemini" },
+  { b: 3, tema: "clara", tag: "Claude · 2023", kick: "La que nació de otra", tit: "Exempleados de OpenAI", m: "claude" },
+  { b: 4, tema: "oscura", tag: "Usuarios", kick: "Cuánta gente las usa", tit: "1 de cada 7 personas" },
+  { b: 5, tema: "clara", tag: "Ciencia", kick: "Ya hacen ciencia", tit: "Un Nobel, una matriz y Riemann" },
+  { b: 6, tema: "oscura", tag: "Puntos fuertes", kick: "Para qué sirve cada una", tit: "Cada una tiene su fuerte" },
+  { b: 7, tema: "verde", tag: "La mirada crítica", kick: "La mirada crítica", tit: "No hay una mejor para todo" },
+];
+const desde = (e) => B(e.b);
+const escenaDe = (t) => ESC.reduce((a, e, i) => (t >= desde(e) - 0.15 ? i : a), 0);
+
+const FRASES = []; { let f = []; PALABRAS.forEach((p, i) => { f.push(p); const resto = PALABRAS.slice(i + 1).findIndex((q) => /[.,:?;]$/.test(q[1])) + 1;
+  if (/[.,:?;]$/.test(p[1]) || (f.length >= 7 && resto > 2) || i === PALABRAS.length - 1) { FRASES.push(f); f = []; } }); }
+function subtitulos(t, tema) {
+  if (ESC[escenaDe(t)].sinSub) return "";
+  const idx = FRASES.findIndex((f, i) => t >= f[0][0] - 0.12 && (i === FRASES.length - 1 || t < FRASES[i + 1][0][0] - 0.12));
+  if (idx < 0) return "";
+  const k = tema === "clara" ? V : tema === "verde" ? T : M, base = tema === "clara" ? T : "#fff";
+  return FRASES[idx].map((p) => { const a = out(tramo(t, p[0] - 0.05, p[0] + 0.18));
+    return `<span style="color:${p[2] ? k : base};opacity:${0.16 + 0.84 * a};transform:translateY(${(1 - a) * 16}px)">${p[1]}</span>`; }).join("");
+}
+
+/* ===== Dibujo ===== */
+const defs = () => `<defs>
+  ${Object.entries(COL).map(([m, c]) => `<radialGradient id="h-${m}"><stop offset="0" stop-color="${c[1]}" stop-opacity=".5"/><stop offset="1" stop-color="${c[1]}" stop-opacity="0"/></radialGradient>`).join("")}
+  <radialGradient id="halo"><stop offset="0" stop-color="${M}" stop-opacity=".45"/><stop offset="1" stop-color="${M}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="haloR"><stop offset="0" stop-color="${R}" stop-opacity=".5"/><stop offset="1" stop-color="${R}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="haloB"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <filter id="sombra" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".18"/></filter></defs>`;
+const mono = (x, y, txt, color, op = 1, tam = 26, anchor = "middle") => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="JetBrains Mono" font-weight="700" font-size="${tam}" letter-spacing="3" fill="${color}" opacity="${op}">${txt}</text>`;
+const grande = (x, y, txt, color, op = 1, tam = 120, anchor = "middle") => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="Inter Tight" font-weight="900" font-size="${tam}" letter-spacing="-3" fill="${color}" opacity="${op}">${txt}</text>`;
+const texto = (x, y, txt, color, op = 1, tam = 40, anchor = "start", peso = 800) => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="Inter Tight" font-weight="${peso}" font-size="${tam}" letter-spacing="-1" fill="${color}" opacity="${op}">${txt}</text>`;
+const pastilla = (x, y, txt, fondo, op = 1, tam = 30, color = "#fff") => { const w = txt.length * tam * 0.62 + 56;
+  return `<g opacity="${op}"><rect x="${x - w / 2}" y="${y - tam * 0.95}" width="${w}" height="${tam * 1.9}" rx="${tam * 0.95}" fill="${fondo}"/>
+    <text x="${x}" y="${y + tam * 0.36}" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="${tam}" letter-spacing="3" fill="${color}">${txt}</text></g>`; };
+const trazo = (d, k, color, w = 6, op = 1, extra = "") => `<path d="${d}" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="${1 - cl(k)}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" opacity="${op}" ${extra}/>`;
+const flota = (t, f = 0, a = 10) => Math.sin(t * 1.1 + f) * a;
+const aparece = (k, x, y, cuerpo) => { const s = lerp(0.6, 1, rebote(k)); return `<g opacity="${cl(k * 2.5)}" transform="translate(${x} ${y}) scale(${s}) translate(${-x} ${-y})">${cuerpo}</g>`; };
+const bez = (p0, p1, p2, p3, n = 24) => Array.from({ length: n + 1 }, (_, i) => { const u = i / n, a = (1 - u) ** 3, b = 3 * u * (1 - u) ** 2, c = 3 * u * u * (1 - u), d = u ** 3;
+  return [a * p0[0] + b * p1[0] + c * p2[0] + d * p3[0], a * p0[1] + b * p1[1] + c * p2[1] + d * p3[1]]; });
+const dBez = (p0, p1, p2, p3) => `M${p0} C${p1} ${p2} ${p3}`;
+function enCamino(pts, u) { const seg = []; let L = 0; for (let i = 1; i < pts.length; i++) { const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); seg.push(d); L += d; }
+  let r = cl(u) * L, j = 0; while (j < seg.length - 1 && r > seg[j]) { r -= seg[j]; j++; } const k = seg[j] ? r / seg[j] : 0;
+  return [lerp(pts[j][0], pts[j + 1][0], k), lerp(pts[j][1], pts[j + 1][1], k)]; }
+function particulas(pts, t, color, n = 6, r = 10, op = 1, vel = 0.5) {
+  let s = ""; for (let i = 0; i < n; i++) { const u = (t * vel + i / n) % 1, [x, y] = enCamino(pts, u), a = op * Math.sin(u * Math.PI); s += `<circle cx="${x}" cy="${y}" r="${r}" fill="${color}" opacity="${a}"/>`; }
+  return s; }
+// Figura de cada protagonista: círculo (ChatGPT), rombo (Gemini) y cuadro redondeado (Claude), con su color.
+function ficha(m, x, y, s = 1, color) { const c = color || COL[m][0];
+  const f = m === "chatgpt" ? `<circle cx="0" cy="0" r="80" fill="${c}"/>` : m === "gemini" ? `<path d="M0 -92 L92 0 L0 92 L-92 0Z" fill="${c}"/>` : `<rect x="-74" y="-74" width="148" height="148" rx="34" fill="${c}"/>`;
+  return `<g transform="translate(${x} ${y}) scale(${s})">${f}<circle cx="0" cy="0" r="26" fill="#fff" opacity=".22"/></g>`; }
+const halo = (m, x, y, r, op) => `<circle cx="${x}" cy="${y}" r="${r}" fill="url(#h-${m})" opacity="${op}"/>`;
+const persona = (x, y, s, c, op = 1) => `<g transform="translate(${x} ${y}) scale(${s})" opacity="${op}"><circle cx="0" cy="-34" r="18" fill="${c}"/><path d="M-30 30 C-30 -4 30 -4 30 30 Z" fill="${c}"/></g>`;
+
+function escena(t) {
+  let g = ""; const i = escenaDe(t), e = ESC[i], ini = desde(e), fin = i < ESC.length - 1 ? desde(ESC[i + 1]) : DUR;
+  const entra = out(tramo(t, ini - 0.1, ini + 0.7)), sale = 1 - ease(tramo(t, fin - 0.45, fin - 0.05));
+  const op = entra * sale, clara = e.tema === "clara";
+  let zoom = (1 + 0.025 * Math.sin(t * 0.35)) * lerp(1.07, 1, ease(tramo(t, ini, ini + 1.6)));
+  const k = (palabra, a = -0.2, b = 0.6, d = ini) => tramo(t, PAL(palabra, d) + a, PAL(palabra, d) + b);
+  const c = (m) => COL[m][clara ? 0 : 1];
+
+  if (i === 0) { // Portada: las 3 fichas; récord, error y la que nació de la primera.
+    const kr = k("récords", -.3, .7), ke = k("error", -.3, .6), kf = k("fortuna", -.3, .6), kt = k("tercera", -.3, .6), kx = k("exempleados", -.4, 1.2);
+    const kn = ["ChatGPT", "Gemini", "Claude"].map((w) => k(w, -.2, .5, PAL("primera")));
+    const X = [220, 540, 860], Y = 1180;
+    ["chatgpt", "gemini", "claude"].forEach((m, j) => { const ka = out(tramo(t, .15 + j * .25, .75 + j * .25)) * sale; if (ka <= 0) return;
+      let x = X[j], y = Y + flota(t, j * 2, 10), s = 1 + .12 * rebote(kn[j]) - .12 * out(kn[j]);
+      if (m === "chatgpt") y -= 90 * ease(kr) * (1 - ease(kn[0]));
+      if (m === "gemini" && ke > 0 && kn[1] <= 0) x += 14 * Math.sin(t * 40) * (1 - out(tramo(ke, .6, 1))) * out(ke);
+      g += halo(m, x, y, 230, .7 * ka) + aparece(ka, x, y, ficha(m, x, y, s));
+      if (kn[j] > 0) g += pastilla(x, Y + 190, NOM[m].toUpperCase(), COL[m][0], out(kn[j]) * sale, 26); });
+    // Récord: flecha que sube.
+    if (kr > 0) { const a = out(kr) * sale * (1 - out(kn[0])); g += trazo(`M220 ${Y + 60} L220 ${Y - 300}`, out(kr), COL.chatgpt[1], 8, a) + `<path d="M190 ${Y - 270} L220 ${Y - 310} L250 ${Y - 270}" fill="none" stroke="${COL.chatgpt[1]}" stroke-width="8" stroke-linecap="round" opacity="${a}"/>` + mono(220, Y - 340, "RÉCORD", COL.chatgpt[1], a, 26); }
+    // Error: equis roja y la cifra que se pierde.
+    if (ke > 0) { const a = out(ke) * sale * (1 - out(kn[1])); g += `<path d="M500 ${Y - 40} l80 80 m0 -80 l-80 80" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity="${a}"/>`;
+      if (kf > 0) g += mono(540, Y - 170, "−US$100.000 M", "#FF7A6B", out(kf) * a, 30); }
+    // La tercera nace de la primera: partículas de ChatGPT a Claude.
+    if (kx > 0) { const p = bez([260, Y - 60], [400, Y - 330], [700, Y - 330], [820, Y - 70]); const a = sale * (1 - out(kn[2]) * .6);
+      g += trazo(dBez([260, Y - 60], [400, Y - 330], [700, Y - 330], [820, Y - 70]), out(kx), "#5a5a5a", 4, a, `stroke-dasharray="1 1"`) + particulas(p, t, COL.claude[1], 7, 10, out(kx) * a, .6);
+      g += mono(540, Y - 340, "EXEMPLEADOS DE OPENAI", COL.claude[1], out(kx) * a * (1 - out(ke) * 0) * (kt > 0 ? 1 : 0), 24); }
+    if (kn[2] > 0) g += mono(540, Y + 330, "FRENTE A FRENTE", "#fff", out(k("frente", -.2, .5, PAL("Claude", PAL("primera")))) * sale, 30);
+  } else if (i === 1) { // ChatGPT: de 0 a 100 millones en 2 meses, y la comparación de UBS.
+    const kc = k("ChatGPT", -.3, .6), kn = k("noviembre", -.2, .8), kd = k("meses", -.6, .6), ku = k("100", -.3, 1.6), kr = k("récord", -.3, .8), kb = k("UBS", -.4, .5);
+    const cy = 700, sube = ease(kr);
+    g += halo("chatgpt", 230, cy - 20, 200, .25 * op) + aparece(kc * op, 230, cy - 20, ficha("chatgpt", 230, cy - 20 + flota(t, 0, 6), .85));
+    g += grande(860, cy + 40, `${fmt(100 * out(ku))} M`, T, op * out(ku * 3), 150, "end") + mono(860, cy + 90, "USUARIOS · ENE. 2023", c("chatgpt"), op * out(ku * 3), 24, "end");
+    // Calendario: de noviembre de 2022 a enero de 2023.
+    const L = 110, Rr = 970, yc = 880, kk = out(kn), avance = ease(tramo(t, PAL("meses", ini) - .6, PAL("sumó", ini) + .4));
+    if (kn > 0) { g += trazo(`M${L} ${yc} L${Rr} ${yc}`, kk, "#cfcfc8", 6, op);
+      [["NOV. 2022", L], ["DIC.", (L + Rr) / 2], ["ENE. 2023", Rr]].forEach(([et, x], j) => { g += `<circle cx="${x}" cy="${yc}" r="12" fill="${T}" opacity="${op * out(tramo(kn, j * .2, j * .2 + .5))}"/>` + mono(x, yc + 52, et, "#737373", op * out(tramo(kn, j * .2, j * .2 + .5)), 22, j === 0 ? "start" : j === 2 ? "end" : "middle"); });
+      g += trazo(`M${L} ${yc} L${Rr} ${yc}`, avance, c("chatgpt"), 10, op) + (kd > 0 ? `<circle cx="${lerp(L, Rr, avance)}" cy="${yc}" r="22" fill="${c("chatgpt")}" opacity="${op}"/>` : "");
+      if (kd > 0) g += pastilla(540, yc + 120, "2 MESES", c("chatgpt"), op * out(kd), 26); }
+    // Tiempo hasta 100 millones de usuarios, según UBS: la barra más corta es la más rápida.
+    const filas = [["ChatGPT", 2, c("chatgpt")], ["TikTok", 9, "#9a9a94"], ["Instagram", 30, "#9a9a94"]];
+    if (kr > 0) { g += mono(110, 1110, "MESES HASTA 100 MILLONES", T, op * out(kr), 24, "start");
+      filas.forEach(([et, v, col], j) => { const kk2 = tramo(kr, j * .15, j * .15 + .7), y = 1150 + j * 95;
+        g += texto(110, y + 40, et, T, op * out(kk2 * 2), 36) + `<rect x="340" y="${y + 8}" width="620" height="42" rx="21" fill="#EEEEE9" opacity="${op}"/><rect x="340" y="${y + 8}" width="${Math.max(42, 620 * v / 30 * out(kk2))}" height="42" rx="21" fill="${col}" opacity="${op * out(kk2 * 3)}"/>`
+          + mono(j ? 960 : 340 + Math.max(42, 620 * v / 30) + 18, y + 40, `${Math.round(v * out(kk2))} ${v === 1 ? "MES" : "MESES"}`, j ? "#737373" : col, op * out(kk2 * 2), 24, j ? "end" : "start"); });
+      g += mono(960, 1470, "SEGÚN UBS (2023)", "#737373", op * out(kb), 20, "end"); }
+  } else if (i === 2) { // Gemini nació como Bard: el anuncio con el error del telescopio y la caída en bolsa.
+    const kb = k("Bard", -.3, .6), ka = k("anuncio", -.3, .8), ke = k("equivocó", -.3, .5), kt = k("telescopio", -.4, .9), kp = k("perdió", -.3, 1.6), kc = k("100.000", -.3, 1.4), kd = k("día", -.3, .5);
+    const arriba = ease(tramo(t, PAL("Google", PAL("telescopio", ini)) - .2, PAL("Google", PAL("telescopio", ini)) + .6));
+    // Ficha de Gemini con su primer nombre.
+    const fx = 220, fy = 700 + flota(t, 1, 6) - 40 * arriba;
+    g += halo("gemini", fx, fy, 200, .6 * op) + aparece(out(tramo(t, ini, ini + .6)) * op, fx, fy, ficha("gemini", fx, fy, .8));
+    if (kb > 0) g += pastilla(fx, fy + 140, "BARD", COL.gemini[0], op * out(kb), 26);
+    // El anuncio: burbuja con la respuesta y el sello rojo.
+    const by = 640 - 40 * arriba, ba = op * out(ka) * (1 - .55 * arriba);
+    if (ka > 0) { g += `<g opacity="${ba}"><rect x="390" y="${by - 90}" width="600" height="190" rx="30" fill="#1f1f1f" stroke="#3a3a3a" stroke-width="3"/><path d="M400 ${by + 40} L360 ${by + 70} L420 ${by + 70}Z" fill="#1f1f1f"/>
+      ${texto(425, by - 20, "James Webb: la primera foto", "#fff", 1, 34)}${texto(425, by + 30, "de un planeta fuera del sistema solar", "#cfcfc8", 1, 26, "start", 600)}</g>`;
+      if (ke > 0) { const s = lerp(1.6, 1, rebote(ke)); g += `<g opacity="${ba * out(ke * 2)}" transform="translate(840 ${by + 150}) scale(${s}) rotate(-8)"><rect x="-120" y="-38" width="240" height="76" rx="12" fill="none" stroke="#FF7A6B" stroke-width="6"/>${mono(0, 12, "✗ FALSO", "#FF7A6B", 1, 32)}</g>`; } }
+    // El telescopio (ilustración propia): tubo y espejo de hexágonos.
+    if (kt > 0 && arriba < .5) { const a = op * out(kt) * (1 - out(arriba * 2.2)), tx = 300, ty = 960;
+      let hex = ""; for (let j = 0; j < 7; j++) { const an = j * Math.PI / 3, r = j ? 34 : 0, hx = tx + Math.cos(an) * r, hy = ty + Math.sin(an) * r; hex += `<path d="${Array.from({ length: 6 }, (_, q) => `${q ? "L" : "M"}${hx + 17 * Math.cos(q * Math.PI / 3 + Math.PI / 6)} ${hy + 17 * Math.sin(q * Math.PI / 3 + Math.PI / 6)}`).join("")}Z" fill="${OR}" opacity=".9"/>`; }
+      g += `<g opacity="${a}" transform="rotate(${-8 + 3 * Math.sin(t)} ${tx} ${ty})">${hex}<path d="M${tx - 80} ${ty + 70} L${tx + 80} ${ty + 70} L${tx + 40} ${ty + 120} L${tx - 40} ${ty + 120}Z" fill="#cfcfc8"/></g>` + mono(tx, ty + 170, "TELESCOPIO JAMES WEBB", OR, a, 22);
+      for (let j = 0; j < 5; j++) { const u = (t * .5 + j / 5) % 1; g += `<circle cx="${tx + 160 + 520 * u}" cy="${ty - 60 - 60 * Math.sin(j * 2.1)}" r="${3 + 3 * Math.sin(j)}" fill="#fff" opacity="${a * Math.sin(u * Math.PI)}"/>`; } }
+    // La caída en bolsa: línea que se derrumba y cifra que cuenta.
+    if (kp > 0) { const px0 = 120, px1 = 960, py = 1080, pts = Array.from({ length: 30 }, (_, j) => { const u = j / 29; return [lerp(px0, px1, u), py + 18 * Math.sin(j * 1.3) + (u > .55 ? 260 * ease((u - .55) / .45) : 0)]; });
+      const d = pts.map((p, j) => `${j ? "L" : "M"}${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join("");
+      g += `<rect x="${px0}" y="${py - 70}" width="${px1 - px0}" height="420" fill="url(#haloR)" opacity="${.5 * op * out(kp)}"/>` + trazo(d, out(kp), "#FF7A6B", 9, op);
+      g += mono(px0, py - 90, "ALPHABET EN BOLSA · 8 FEB. 2023", "#cfcfc8", op * out(kp * 2), 22, "start");
+      if (kc > 0) g += grande(960, 1460, `−US$${fmt(100000 * out(kc))} M`, "#FF7A6B", op * out(kc * 3), 104, "end");
+      if (kd > 0) g += pastilla(250, 1250, "EN UN DÍA", R, op * out(kd), 26); }
+  } else if (i === 3) { // Claude: Anthropic nace de exempleados de OpenAI y pone primero la seguridad.
+    const kc = k("Claude", -.3, .6), ka = k("Anthropic", -.3, .7), kx = k("exempleados", -.3, 1.4), ko = k("OpenAI", -.3, .6), ks = k("seguridad", -.4, 1.0);
+    const oy = 880 + flota(t, 0, 6), ay = 880 + flota(t, 2, 6);
+    g += `<g filter="url(#sombra)">${aparece(ko * op, 260, oy, `<circle cx="260" cy="${oy}" r="140" fill="#fff" stroke="${COL.chatgpt[0]}" stroke-width="8"/>${texto(260, oy + 14, "OpenAI", T, 1, 50, "middle", 900)}`)}</g>`;
+    if (ko > 0) g += mono(260, oy + 200, "2015", COL.chatgpt[0], op * out(ko), 26);
+    g += `<g filter="url(#sombra)">${aparece(ka * op, 800, ay, `<rect x="640" y="${ay - 140}" width="320" height="280" rx="60" fill="#fff" stroke="${COL.claude[0]}" stroke-width="8"/>${texto(800, ay + 14, "Anthropic", T, 1, 50, "middle", 900)}`)}</g>`;
+    if (ka > 0) g += mono(800, ay + 200, "2021", COL.claude[0], op * out(ka), 26);
+    if (kx > 0) { const p = bez([400, oy - 30], [500, oy - 230], [560, ay - 230], [640, ay - 40]); g += trazo(dBez([400, oy - 30], [500, oy - 230], [560, ay - 230], [640, ay - 40]), out(kx), "#cfcfc8", 5, op, `stroke-dasharray="1 1"`);
+      for (let j = 0; j < 4; j++) { const u = (t * .45 + j / 4) % 1, [x, y] = enCamino(p, u); g += persona(x, y + 10, .55, COL.claude[0], op * out(kx) * Math.sin(u * Math.PI)); }
+      g += mono(530, oy - 250, "EXEMPLEADOS", COL.claude[0], op * out(kx), 24); }
+    // Escudo de la seguridad alrededor de Anthropic.
+    if (ks > 0) { const sx = 800, sy = ay - 330, d = `M${sx} ${sy - 80} L${sx + 70} ${sy - 52} L${sx + 70} ${sy + 10} C${sx + 70} ${sy + 55} ${sx + 35} ${sy + 82} ${sx} ${sy + 96} C${sx - 35} ${sy + 82} ${sx - 70} ${sy + 55} ${sx - 70} ${sy + 10} L${sx - 70} ${sy - 52}Z`;
+      g += `<path d="${d}" fill="${COL.claude[0]}" opacity="${.15 * op * out(ks)}"/>` + trazo(d, out(ks), COL.claude[0], 8, op) + trazo(`M${sx - 28} ${sy + 8} L${sx - 6} ${sy + 32} L${sx + 34} ${sy - 18}`, out(tramo(ks, .5, 1)), COL.claude[0], 9, op);
+      g += mono(800, ay + 260, "LA SEGURIDAD, PRIMERO", COL.claude[0], op * out(ks), 24); }
+    // Claude, el asistente, sale de Anthropic.
+    g += aparece(kc * op, 540, 1290, ficha("claude", 540, 1290 + flota(t, 3, 5), .62)) + mono(540, 1420, "CLAUDE · MARZO DE 2023", COL.claude[0], op * out(kc), 24);
+  } else if (i === 4) { // Usuarios: 1.200 millones a la semana, 1 de cada 7 personas, y las barras.
+    const kc = k("1.200", -.3, 1.6), ks = k("semana", -.3, .5), kp = k("siete", -.6, .8), kg = k("Gemini", -.3, .5), km = k("1.000", -.3, 1.2), ka = k("Anthropic", -.3, .5), kf = k("cifra", -.3, .5);
+    const barras = ease(tramo(t, PAL("Gemini", ini) - .4, PAL("Gemini", ini) + .4));
+    g += `<circle cx="540" cy="760" r="${320 * entra}" fill="url(#h-chatgpt)" opacity="${.45 * op}"/>`;
+    g += grande(540, 760 - 60 * barras, `${fmt(1200 * out(kc))} M`, "#fff", op * out(kc * 3), 170) + mono(540, 820 - 60 * barras, "CHATGPT · A LA SEMANA · SEGÚN OPENAI", COL.chatgpt[1], op * out(ks), 24);
+    // 7 personas: una se enciende.
+    if (kp > 0 && barras < 1) { for (let j = 0; j < 7; j++) { const x = 180 + j * 120, on = j === 3, a = op * out(tramo(kp, j * .07, j * .07 + .4)) * (1 - barras);
+        g += persona(x, 1060 + (on ? -10 * Math.abs(Math.sin(t * 3)) : 0), 1.5, on ? COL.chatgpt[1] : "#4a4a4a", a); }
+      g += mono(540, 1190, "1 DE CADA 7 HABITANTES DEL PLANETA", "#fff", op * out(kp) * (1 - barras), 24) + mono(540, 1230, "EQUIVALENCIA DE TECNOCRÍTICOS CON DATOS DE LA ONU", "#8a8a85", op * out(kp) * (1 - barras), 18); }
+    // Las barras: ChatGPT y Gemini no se miden igual; Claude no tiene cifra pública.
+    if (barras > 0) { const fila = (y, m, v, et, kk) => { const w = 560 * v / 1200 * out(kk); return `${ficha(m, 150, y + 24, .28)}${texto(200, y + 38, NOM[m], "#fff", op * barras, 38)}
+        <rect x="420" y="${y + 4}" width="560" height="44" rx="22" fill="#2a2a2a" opacity="${op * barras}"/>${v ? `<rect x="420" y="${y + 4}" width="${w}" height="44" rx="22" fill="${COL[m][1]}" opacity="${op * barras}"/>` : ""}
+        ${mono(v ? 420 + Math.max(w, 0) - 14 : 440, y + 36, et, v ? T : "#9a9a94", op * barras * (v ? out(kk * 2) : out(ka)), 22, v ? "end" : "start")}`; };
+      g += fila(1000, "chatgpt", 1200, "1.200 M · SEMANA", 1) + fila(1110, "gemini", 1000, `${fmt(1000 * out(km))} M · TOTAL`, km) + fila(1220, "claude", 0, "SIN CIFRA PÚBLICA", ka);
+      if (kf > 0) g += mono(540, 1360, "NO SE MIDEN IGUAL", "#9a9a94", op * out(kf), 22); }
+  } else if (i === 5) { // Ciencia: tres tarjetas, una por empresa, cada una con su ilustración propia.
+    const kn = k("Nobel", -.6, .6), ko = k("OpenAI", -.3, .7), k69 = k("1969", -.4, .6), kc = k("Claude", -.3, .7), kr = k("Riemann", -.4, .6), kna = k("Nature", -.3, .5);
+    const tarjeta = (y, m, kk, ico, t1, t2, t3) => { if (kk <= 0) return ""; const yy = y + (1 - out(kk)) * 80;
+      return `<g opacity="${op * out(kk * 1.5)}" filter="url(#sombra)"><rect x="80" y="${yy}" width="920" height="230" rx="30" fill="#fff"/><rect x="80" y="${yy}" width="14" height="230" rx="7" fill="${COL[m][0]}"/>
+        ${ico(240, yy + 115)}${mono(380, yy + 62, t1, COL[m][0], 1, 22, "start")}${texto(380, yy + 120, t2, T, 1, 46)}${texto(380, yy + 172, t3, "#737373", 1, 28, "start", 600)}</g>`; };
+    // AlphaFold: una proteína que se pliega y la medalla.
+    const prot = (x, y) => { let d = ""; for (let j = 0; j <= 40; j++) { const u = j / 40, a = u * Math.PI * 4 + t * .8; d += `${j ? "L" : "M"}${x - 90 + 180 * u} ${y + 55 * Math.sin(a) * (1 - .6 * u) * out(kn)}`; }
+      return `<circle cx="${x}" cy="${y}" r="98" fill="#F4F4F1"/><path d="${d}" fill="none" stroke="${COL.gemini[0]}" stroke-width="9" stroke-linecap="round"/><circle cx="${x + 62}" cy="${y - 62}" r="30" fill="${OR}"/><text x="${x + 62}" y="${y - 52}" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="28" fill="#fff">N</text>`; };
+    // Matrices: una cuadrícula que se llena.
+    const matriz = (x, y) => { let s = `<circle cx="${x}" cy="${y}" r="98" fill="#F4F4F1"/>`; for (let a = 0; a < 3; a++) for (let b = 0; b < 3; b++) { const on = out(tramo(t, PAL("problema", ini) + (a * 3 + b) * .08, PAL("problema", ini) + (a * 3 + b) * .08 + .3));
+        s += `<rect x="${x - 66 + b * 46}" y="${y - 66 + a * 46}" width="40" height="40" rx="8" fill="${COL.chatgpt[0]}" opacity="${.18 + .82 * on}"/>`; } return s; };
+    // Riemann: la letra zeta y su línea crítica.
+    const zeta = (x, y) => `<circle cx="${x}" cy="${y}" r="98" fill="#F4F4F1"/><line x1="${x + 20}" y1="${y - 80}" x2="${x + 20}" y2="${y + 80}" stroke="${COL.claude[0]}" stroke-width="4" stroke-dasharray="8 8" stroke-dashoffset="${-t * 30}"/>
+      <text x="${x - 14}" y="${y + 40}" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="120" fill="${COL.claude[0]}">ζ</text>`;
+    g += tarjeta(560, "gemini", kn, prot, "GOOGLE DEEPMIND", "Nobel por AlphaFold", "Química, 2024");
+    g += tarjeta(830, "chatgpt", ko, matriz, "OPENAI LO ASEGURA", `Un problema de ${k69 > 0 ? "1969" : "…"}`, "Aún sin revisión de otros matemáticos");
+    g += tarjeta(1100, "claude", kc, zeta, "CON CLAUDE · SEGÚN NATURE", kr > 0 ? "Hipótesis de Riemann" : "Una prueba…", "Una demostración anunciada");
+    void kna;
+  } else if (i === 6) { // Puntos fuertes: agentes, Gmail y traducción, programación.
+    const ka = k("agentes", -.4, .6), kg = k("Gemini", -.3, .6), km = k("Gmail", -.3, .6), kt = k("traduce", -.3, .6), k70 = k("70", -.3, 1.0), kc = k("Claude", -.3, .6), kp = k("programación", -.4, .6);
+    const kch = out(tramo(t, ini - .1, ini + .6));
+    const fila = (y, m, kk, ico, t1, t2) => { if (kk <= 0) return ""; const x0 = 80 + (1 - out(kk)) * -80;
+      return `<g opacity="${op * out(kk * 1.5)}">${halo(m, x0 + 130, y, 160, .5)}${ficha(m, x0 + 130, y + flota(t, y, 4), .7)}${mono(x0 + 270, y - 30, t1, COL[m][1], 1, 22, "start")}${texto(x0 + 270, y + 30, t2, "#fff", 1, 50)}${ico}</g>`; };
+    // Agentes: un círculo de tareas que se van marcando solas.
+    let ag = ""; if (ka > 0) for (let j = 0; j < 6; j++) { const an = j * Math.PI / 3 + t * .9, x = 880 + Math.cos(an) * 70, y = 700 + Math.sin(an) * 70, hecho = ((t * 1.2 + j / 6) % 1) > .5;
+      ag += `<circle cx="${x}" cy="${y}" r="16" fill="${hecho ? COL.chatgpt[1] : "#3a3a3a"}"/>`; }
+    // Gmail y traducción en vivo.
+    const pal = ["Hola", "Hello", "Olá", "Bonjour", "Ciao", "Hallo"], w = pal[Math.floor(t * 1.5) % pal.length];
+    const tr = kt > 0 ? `<g opacity="${out(kt)}"><rect x="800" y="${960 - 46}" width="190" height="80" rx="24" fill="${COL.gemini[1]}"/>${texto(895, 970, w, T, 1, 36, "middle", 900)}</g>` : "";
+    const sobre = km > 0 ? `<g opacity="${out(km)}" transform="translate(${tr ? 0 : 60} 0)"><rect x="660" y="${960 - 40}" width="110" height="76" rx="10" fill="none" stroke="#fff" stroke-width="5"/><path d="M660 ${920} L715 ${965} L770 ${920}" fill="none" stroke="#fff" stroke-width="5"/></g>` : "";
+    // Código que se escribe.
+    let co = ""; if (kc > 0) { co += `<rect x="760" y="1140" width="230" height="160" rx="18" fill="#1d1d1d" stroke="#3a3a3a" stroke-width="3"/>`; for (let j = 0; j < 4; j++) { const ww = [150, 110, 170, 90][j] * out(tramo(t, PAL("Claude", ini) + j * .25, PAL("Claude", ini) + j * .25 + .5)); co += `<rect x="${790 + (j % 2) * 20}" y="${1172 + j * 30}" width="${ww}" height="12" rx="6" fill="${j % 2 ? COL.claude[1] : "#8a8a85"}"/>`; } }
+    g += fila(700, "chatgpt", kch, ag, "CHATGPT", "Agentes solos") + fila(960, "gemini", kg, sobre + tr, "GEMINI", k70 > 0 ? `+${Math.round(70 * out(k70))} idiomas` : "Vive en Gmail") + fila(1220, "claude", kc, co, "CLAUDE · SEGÚN ANTHROPIC", kp > 0 ? "Programación" : "Lidera en…");
+    void ka;
+  } else { // Cierre verde: la balanza queda pareja; luego la infografía en la web.
+    const kb = tramo(t, ini, ini + 1), kh = k("haces", -.3, .6), km = k("marca", -.3, .6), ki = k("Compáralas", -.4, 1.1), ku = k("tecnocriticos", -.3, .6);
+    const fuera = ease(ki), cy = 860;
+    if (fuera < 1) { const a = 1 - fuera, ang = 6 * Math.sin(t * 2.2) * (1 - out(tramo(t, ini + .4, ini + 2.2)));
+      g += `<g opacity="${a * out(kb)}"><path d="M540 ${cy + 40} L490 ${cy + 260} L590 ${cy + 260}Z" fill="#fff"/><g transform="rotate(${ang} 540 ${cy + 40})"><rect x="140" y="${cy + 30}" width="800" height="16" rx="8" fill="#fff"/>
+        ${["chatgpt", "gemini", "claude"].map((m, j) => ficha(m, 220 + j * 320, cy - 40, .62)).join("")}</g></g>`;
+      if (kh > 0) g += pastilla(540, cy + 370, "POR LO QUE HACES", T, a * out(kh), 28);
+      if (km > 0) g += pastilla(540, cy + 470, "NO POR LA MARCA", "#fff", a * out(km), 28, T); }
+    if (ki > 0) { const w = 330, h = w * 2080 / 1080, x = 540 - w / 2, y = 520 + (1 - out(ki)) * 300 + flota(t, 1, 6);
+      g += `<g opacity="${out(ki * 1.5)}" transform="rotate(${lerp(8, -3, out(ki))} 540 960)" filter="url(#sombra)"><rect x="${x - 14}" y="${y - 14}" width="${w + 28}" height="${h * .62 + 28}" rx="22" fill="#fff"/>
+        <svg x="${x}" y="${y}" width="${w}" height="${h * .62}" viewBox="0 0 ${w} ${h * .62}"><image href="../../../img/infografias/2026-12-12-chatgpt-gemini-claude.jpg" x="0" y="${-((t * 40) % (h * .38))}" width="${w}" height="${h}"/></svg></g>`;
+      g += mono(540, 1300, "LAS 3 FUNCIONAN EN COLOMBIA · VERSIÓN GRATIS", "#fff", out(ki), 22) + mono(540, 1340, "PLAN ESTÁNDAR: UNOS US$20 AL MES", "#fff", out(ki), 22); }
+    if (ku > 0) { const s = lerp(1.3, 1, rebote(ku)); g += `<g opacity="${out(ku * 2)}" transform="translate(540 1440) scale(${s})"><rect x="-300" y="-52" width="600" height="104" rx="52" fill="${T}"/>
+      <text x="0" y="18" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="54" letter-spacing="-1" fill="#fff">tecnocriticos.com</text></g>`; }
+    // Nota de transparencia, siempre visible en el cierre.
+    g += `<g opacity="${out(kb)}">${mono(540, 1790, "NOTA DE TRANSPARENCIA: TECNOCRÍTICOS USA HERRAMIENTAS", "#d6f5e8", 1, 19)}${mono(540, 1822, "DE ANTHROPIC, LA EMPRESA QUE HACE CLAUDE.", "#d6f5e8", 1, 19)}</g>`;
+    zoom = 1 + 0.015 * Math.sin(t * 0.35);
+  }
+  return defs() + `<g transform="translate(540 960) scale(${zoom}) translate(-540 -960)">${g}</g>`;
+}
+
+window.render = (t) => {
+  const i = escenaDe(t), e = ESC[i];
+  const peso = (tema) => ESC.reduce((a, x, j) => { const ini = desde(x), fin = j < ESC.length - 1 ? desde(ESC[j + 1]) : DUR + 1;
+    return a + (x.tema === tema ? ease(tramo(t, ini - 0.35, ini + 0.05)) * (1 - ease(tramo(t, fin - 0.35, fin + 0.05))) : 0); }, 0);
+  document.getElementById("f-cla").style.opacity = cl(peso("clara")); document.getElementById("f-ver").style.opacity = cl(peso("verde"));
+  const clara = e.tema === "clara", verde = e.tema === "verde";
+  document.getElementById("esc").innerHTML = escena(t);
+  document.getElementById("logo").style.color = clara ? T : "#fff";
+  document.getElementById("chipborde").setAttribute("stroke", verde ? "#fff" : V);
+  const color = e.m ? COL[e.m][clara ? 0 : 1] : clara ? V : verde ? "#fff" : M;
+  const tag = document.getElementById("tag"); tag.textContent = e.tag; tag.style.color = color;
+  const ini = desde(e), cab = document.getElementById("cab"), sig = ESC[i + 1];
+  cab.style.opacity = sig ? 1 - ease(tramo(t, desde(sig) - 0.45, desde(sig) - 0.1)) : 1;
+  const kick = document.getElementById("kick"); kick.textContent = e.kick; kick.style.color = verde ? "#d6f5e8" : color; kick.style.opacity = out(tramo(t, ini + .05, ini + .45));
+  const tit = document.getElementById("tit"); tit.className = "tit" + (e.h1 ? " h1" : ""); tit.style.color = clara ? T : "#fff";
+  let menta = false, j = 0;
+  tit.innerHTML = e.tit.split(" ").map((w) => { if (w === "|") { menta = true; return ""; } const a = out(tramo(t, ini + 0.15 + j * 0.08, ini + 0.45 + j * 0.08)); j++;
+    return `<span style="opacity:${a};transform:translateY(${(1 - a) * 30}px);${menta ? `color:${M}` : ""}">${w}</span>`; }).join("");
+  document.getElementById("sub").innerHTML = subtitulos(t, e.tema);
+  document.getElementById("turb").setAttribute("seed", String(Math.floor(t * 24) % 97));
+  document.getElementById("barra").style.width = (t / DUR * 100) + "%";
+  document.getElementById("barra").style.background = verde ? "#fff" : V;
+};
+window.render(0);
+</script>
+</body>
+</html>
