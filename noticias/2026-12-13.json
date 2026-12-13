@@ -1,0 +1,47 @@
+{
+  "fecha": "2026-12-13",
+  "noticias": [
+    {
+      "id": "2026-12-13-anthropic-pregunto-a-490-000-usuarios-que-quieren-de-la-ia",
+      "seccion": "IA y tecnología",
+      "titular": "Anthropic preguntó a 490.000 usuarios qué quieren de la IA: en América Latina, acceso",
+      "entradilla": "En Norteamérica, Europa y Asia oriental lo más pedido fue una IA más segura. Las entrevistas las hizo Claude a usuarios de Claude.",
+      "lead": "Anthropic publicó el 12 de diciembre los resultados de entrevistas a 490.074 usuarios de Claude sobre qué quieren de la inteligencia artificial. En América Latina y África, lo más pedido fue mejor acceso: precios más bajos, más funciones y más uso.",
+      "cuerpo": [
+        "Según la empresa, en Norteamérica, Europa, Asia oriental y Oceanía la petición más común fue una IA más segura o desarrollada con más cuidado, mientras que en América Latina, África, Medio Oriente y el sur de Asia fue un mejor acceso. En el África subsahariana, la gente dijo cuatro veces más que en Norteamérica que la IA es demasiado cara.",
+        "El 76 % de quienes hablaron de su propia economía dijo que la IA la mejoró, pero más del 80 % de las historias sobre otras personas eran negativas. En América Latina, lo que más quieren proteger de la IA es el trabajo, y lo que más quieren que cambie es la educación.",
+        "Las entrevistas, de unos 15 minutos, las hizo entre el 29 de septiembre y el 7 de octubre una herramienta que usa a Claude, y solo participaron usuarios de Claude con cuentas de al menos dos semanas. Claude también agrupó y clasificó las respuestas, que luego revisó el equipo. Por eso no representa a toda la población. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic en su trabajo editorial."
+      ],
+      "mirada": "Que en América Latina se pida más acceso habla del precio de la IA, pero el estudio escuchó a sus clientes, no al público.",
+      "titular_corto": "América Latina pide acceso a IA",
+      "por_que_importa": "muestra una brecha: mientras en los países ricos se pide frenar la IA, en la región se pide poder usarla y pagarla.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Solo participaron usuarios de Claude, y la propia IA de Anthropic clasificó las respuestas."
+      },
+      "publicado": "2026-12-13T11:55:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-13-anthropic-pregunto-a-490-000-usuarios-que-quieren-de-la-ia.jpg",
+        "alt": "Manos escribiendo en el teclado de un portátil (imagen ilustrativa)",
+        "autor": "Image Catalog",
+        "licencia": "CC0 1.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/image-catalog/21713977623/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Anthropic Institute: Your thoughts on AI",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/"
+        },
+        {
+          "nombre": "Anthropic Institute: análisis completo",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+        },
+        {
+          "nombre": "Anthropic Institute: sobre el estudio (método y limitaciones)",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/about/"
+        }
+      ]
+    }
+  ]
+}
