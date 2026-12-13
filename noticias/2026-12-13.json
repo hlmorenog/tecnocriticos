@@ -2,6 +2,64 @@
   "fecha": "2026-12-13",
   "noticias": [
     {
+      "id": "2026-12-13-injustice-3-ya-esta-en-preventa-precios-en-colombia",
+      "seccion": "Videojuegos y series",
+      "titular": "Injustice 3 ya está en preventa: en Steam y Xbox cuesta 208.999 pesos en Colombia",
+      "entradilla": "La edición Premium vale 312.999 pesos. En la PlayStation Store, el precio para Colombia está en dólares.",
+      "lead": "Injustice 3, de NetherRealm Studios y Warner Bros. Games, ya se puede reservar en Steam, Xbox y PlayStation. En Colombia, la edición estándar cuesta 208.999 pesos en Steam y Xbox, y la Premium, 312.999 pesos, según las tiendas.",
+      "cuerpo": [
+        "La preventa abrió el 10 de diciembre, la noche del anuncio en The Game Awards, y el juego sale el 27 de abril de 2027 para PlayStation 5, Xbox Series X|S, Nintendo Switch 2 y PC (Steam y Epic Games Store). En la PlayStation Store de Colombia los precios aparecen en dólares: 69,99 por la estándar y 109,99 por la Premium, así que el costo final en pesos depende de la tasa de cambio y de los cobros del banco. Steam solo publica requisitos mínimos parciales para PC: Windows 10 de 64 bits, 8 GB de RAM, DirectX 12 y 100 GB de espacio; el procesador y la tarjeta gráfica siguen pendientes.",
+        "Según la página oficial, toda reserva trae a Harley Quinn como personaje jugable y acceso a una beta planeada para marzo de 2027 en PS5, Xbox Series y PC. En Switch 2, la beta es solo para América y exige reservar antes del 22 de marzo. La Premium (física y digital) suma cinco días de acceso anticipado desde el 22 de abril, siete luchadores por DLC, una apariencia de Hal Jordan para Green Lantern y 1.000 cristales fuente, la moneda del juego. La edición de coleccionista, solo física, agrega una escultura de Batman y Superman, una apariencia de Batman inspirada en Arkham Knight, una caja metálica, tres láminas y cartas coleccionables.",
+        "Para las tiendas físicas, Warner Bros. pide consultar a cada vendedor: la edición de coleccionista solo llega a algunas tiendas y regiones, mientras haya existencias, y la beta puede requerir un código. El 13 de diciembre, los buscadores de Alkosto y Falabella en Colombia todavía no mostraban Injustice 3. Quien reserve en una tienda física debería preguntar si la reserva incluye el código de la beta."
+      ],
+      "mirada": "Reservar cuatro meses antes, sin reseñas ni requisitos completos para PC, es pagar por confianza. La beta de marzo es el verdadero gancho.",
+      "titular_corto": "Injustice 3 ya en preventa",
+      "por_que_importa": "en Steam y Xbox el precio en pesos ya está fijado, pero en PlayStation depende del dólar.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "208.999 pesos cuesta la edición estándar en Steam y Xbox para Colombia."
+      },
+      "publicado": "2026-12-13T17:33:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-13-injustice-3-ya-esta-en-preventa-precios-en-colombia.jpg",
+        "alt": "Ed Boon, cofundador de NetherRealm Studios, en un panel de la Comic-Con de San Diego en 2023 (imagen ilustrativa)",
+        "autor": "Gage Skidmore",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/gageskidmore/53077676907/"
+      },
+      "videos_titulo": "Tráiler oficial",
+      "videos": [
+        {
+          "titulo": "Injustice 3: tráiler de presentación",
+          "youtube": "B1LBow_tlFU",
+          "descripcion": "Estreno mundial en The Game Awards 2026, del canal oficial de la ceremonia."
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Injustice 3: preguntas frecuentes (sitio oficial)",
+          "url": "https://www.injustice.com/page/faq"
+        },
+        {
+          "nombre": "Steam: Injustice 3",
+          "url": "https://store.steampowered.com/app/4266320/"
+        },
+        {
+          "nombre": "Xbox Store Colombia",
+          "url": "https://www.xbox.com/es-CO/search/results?q=injustice+3"
+        },
+        {
+          "nombre": "PlayStation Store Colombia",
+          "url": "https://store.playstation.com/es-co/search/injustice%203"
+        },
+        {
+          "nombre": "Outsider Gaming",
+          "url": "https://outsidergaming.com/injustice-3-release-date/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-anthropic-pregunto-a-490-000-usuarios-que-quieren-de-la-ia",
       "seccion": "IA y tecnología",
       "titular": "Anthropic preguntó a 490.000 usuarios qué quieren de la IA: en América Latina, acceso",
