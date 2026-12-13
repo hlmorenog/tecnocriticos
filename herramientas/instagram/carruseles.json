@@ -1,0 +1,939 @@
+{
+  "_nota": "Carruseles de Instagram (1080 × 1350). Cada cifra sale de la infografía publicada y de sus fuentes. Tipos de lámina: portada, dato, lista, mirada, cta. *texto* va en verde en los títulos.",
+  "carruseles": [
+    {
+      "id": "2026-12-12-chatgpt-gemini-claude",
+      "infografia": "i/2026-12-12-chatgpt-gemini-claude.html",
+      "pie": "Fuentes: OpenAI, Alphabet y Anthropic",
+      "laminas": [
+        {
+          "tipo": "portada",
+          "kicker": "Infografía · IA",
+          "titulo": "ChatGPT, Gemini y Claude: *las 3 IA frente a frente*",
+          "sub": "Edad, usuarios, modelos y precios, según lo que publica cada empresa."
+        },
+        {
+          "tipo": "lista",
+          "kicker": "Cuándo llegaron al público",
+          "titulo": "La edad",
+          "filas": [
+            [
+              "ChatGPT (OpenAI)",
+              "30/11/2022"
+            ],
+            [
+              "Claude (Anthropic)",
+              "14/03/2023"
+            ],
+            [
+              "Gemini (Google)",
+              "21/03/2023"
+            ]
+          ],
+          "nota": "Gemini nació como Bard y cambió de nombre en febrero de 2024."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "1.200 M",
+          "frase": "de usuarios a la semana tiene ChatGPT, según OpenAI.",
+          "nota": "DevDay, 29 de septiembre de 2026. Es 1 de cada 7 habitantes del planeta (cálculo de Tecnocríticos con datos de la ONU).",
+          "tam": "m"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "1.000 M",
+          "frase": "de usuarios pasó la app de Gemini, según Alphabet.",
+          "nota": "Anthropic no publica cuántos usuarios tiene Claude. Las cifras no se miden igual.",
+          "tam": "m"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "2 meses",
+          "frase": "tardó ChatGPT en llegar a 100 millones de usuarios, según un cálculo del banco UBS.",
+          "tam": "m"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "10",
+          "frase": "modelos nuevos, por lo menos, lanzaron las 3 empresas entre septiembre y diciembre de 2026."
+        },
+        {
+          "tipo": "lista",
+          "kicker": "Plan estándar en EE. UU., al mes",
+          "titulo": "Cuestan casi lo mismo",
+          "filas": [
+            [
+              "ChatGPT Plus",
+              "~US$20"
+            ],
+            [
+              "Google AI Pro",
+              "US$19,99"
+            ],
+            [
+              "Claude Pro",
+              "US$17*"
+            ]
+          ],
+          "nota": "*Pagando el año. Las 3 tienen versión gratis y funcionan en Colombia."
+        },
+        {
+          "tipo": "mirada",
+          "texto": "No hay una mejor para todo: elige por lo que haces y dónde trabajas, no por la marca."
+        },
+        {
+          "tipo": "cta",
+          "titulo": "La infografía completa",
+          "texto": "Con duelo, viaje en el tiempo y calculadora de precios. También en video. Nota: usamos herramientas de Anthropic.",
+          "url": "tecnocriticos.com/infografias"
+        }
+      ],
+      "alt": [
+        "Portada: ChatGPT, Gemini y Claude, las 3 IA frente a frente.",
+        "ChatGPT llegó el 30 de noviembre de 2022; Claude, el 14 de marzo de 2023; Gemini, como Bard, el 21 de marzo de 2023.",
+        "ChatGPT tiene 1.200 millones de usuarios a la semana, según OpenAI.",
+        "La app de Gemini pasó los 1.000 millones de usuarios, según Alphabet; Anthropic no publica los de Claude.",
+        "ChatGPT llegó a 100 millones de usuarios en 2 meses, según un cálculo de UBS.",
+        "Las 3 empresas lanzaron por lo menos 10 modelos entre septiembre y diciembre de 2026.",
+        "El plan estándar cuesta unos 20 dólares al mes en las 3; las 3 tienen versión gratis.",
+        "La mirada crítica: no hay una mejor para todo; elige por lo que haces, no por la marca.",
+        "La infografía interactiva completa está en tecnocriticos.com/infografias. Enlace en la bio."
+      ],
+      "texto": "ChatGPT, Gemini o Claude: ¿cuál usar? 🤖\n\nCuándo nacieron, cuánta gente las usa, qué modelos lanzaron y cuánto cuestan, según lo que publica cada empresa. Spoiler: sus planes estándar cuestan casi lo mismo, así que elige por lo que haces, no por la marca.\n\n🔗 La infografía interactiva completa, con duelo, viaje en el tiempo y calculadora de precios, está en el enlace de nuestra bio: tecnocriticos.com/infografias\n\nFuentes: OpenAI, Alphabet, Anthropic, UBS (vía Reuters) y la ONU.\n\nNota de transparencia: Tecnocríticos usa herramientas de Anthropic, la empresa que hace Claude, en su trabajo editorial. Esta comparación no declara un ganador.\n\n#InteligenciaArtificial #ChatGPT #Gemini #Claude #Tecnocríticos"
+    },
+    {
+      "id": "2026-11-26-colombia-digital-2027",
+      "infografia": "i/2026-11-26-colombia-digital-2027.html",
+      "pie": "Fuente: DataReportal, Digital 2027: Colombia",
+      "laminas": [
+        {
+          "tipo": "portada",
+          "kicker": "Infografía · Colombia",
+          "titulo": "Así vive Colombia *en internet*",
+          "sub": "6 cifras del informe Digital 2027 que hablan de nosotros."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "48 h 38",
+          "frase": "pasa conectado a la semana, en promedio, un internauta colombiano.",
+          "nota": "Encuesta de GWI a internautas de 16 años o más, segundo trimestre de 2026."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "25 h 11",
+          "frase": "a la semana en redes sociales y video. El promedio del mundo es de 19 h 18.",
+          "nota": "Horas y minutos por semana."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "93,1 %",
+          "frase": "de los internautas usa WhatsApp: la red más usada del país.",
+          "tam": "m"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "2 h 19",
+          "frase": "al día por usuario en TikTok, la app en la que más tiempo pasamos.",
+          "nota": "Similarweb, agosto de 2026."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "91,6 %",
+          "frase": "usó alguna inteligencia artificial en el último mes. Solo el 6 % paga por una.",
+          "tam": "m"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "10,3 M",
+          "frase": "de colombianos siguen sin internet: casi 1 de cada 5.",
+          "nota": "19,1 % de una población de 54,1 millones (Naciones Unidas)."
+        },
+        {
+          "tipo": "mirada",
+          "texto": "El país conectado avanza más rápido que el país incluido."
+        },
+        {
+          "tipo": "cta",
+          "titulo": "La infografía completa",
+          "texto": "Sitios más visitados, redes, búsquedas, dispositivos e IA, en versión interactiva.",
+          "url": "tecnocriticos.com/infografias"
+        }
+      ],
+      "alt": [
+        "Portada: Así vive Colombia en internet. 6 cifras del informe Digital 2027.",
+        "48 horas y 38 minutos a la semana pasa conectado, en promedio, un internauta colombiano.",
+        "25 horas y 11 minutos a la semana en redes sociales y video; el promedio mundial es de 19 horas y 18 minutos.",
+        "El 93,1 % de los internautas colombianos usa WhatsApp, la red más usada del país.",
+        "2 horas y 19 minutos al día por usuario en TikTok.",
+        "El 91,6 % usó alguna inteligencia artificial en el último mes; solo el 6 % paga por una.",
+        "10,3 millones de colombianos siguen sin internet, casi 1 de cada 5.",
+        "La mirada crítica: el país conectado avanza más rápido que el país incluido.",
+        "La infografía interactiva completa está en tecnocriticos.com/infografias. Enlace en la bio."
+      ],
+      "texto": "¿Cuántas horas pasamos los colombianos en internet? 🇨🇴📱\n\n48 horas a la semana conectados, WhatsApp en 93 de cada 100 internautas y 9 de cada 10 usando IA. Pero 10,3 millones de colombianos siguen sin internet.\n\nDesliza para ver las cifras del informe Digital 2027 explicadas para Colombia.\n\n🔗 La infografía interactiva completa, con los sitios más visitados y las redes que más usamos, está en el enlace de nuestra bio: tecnocriticos.com/infografias\n\nFuente: DataReportal, «Digital 2027: Colombia» (5 de noviembre de 2026), con datos de GWI, Similarweb y Naciones Unidas.\n\n#Colombia #Internet #RedesSociales #InteligenciaArtificial #Tecnocríticos"
+    },
+    {
+      "id": "2026-11-30-nintendo-playstation-xbox",
+      "infografia": "i/2026-11-30-nintendo-playstation-xbox.html",
+      "pie": "Fuentes: Sony, Nintendo y Microsoft",
+      "laminas": [
+        {
+          "tipo": "portada",
+          "kicker": "Infografía · Videojuegos",
+          "titulo": "Nintendo, PlayStation y Xbox: *43 años* de consolas",
+          "sub": "Cuánto vendió cada una y en qué se equivocaron las tres."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "+160 M",
+          "frase": "PlayStation 2 sigue siendo la consola más vendida de la historia.",
+          "nota": "Más de 160 millones de unidades, según Sony (al 31 de marzo de 2012)."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "157,2 M",
+          "frase": "Nintendo Switch: la más vendida de Nintendo y la segunda de la historia.",
+          "nota": "Según Nintendo, al 30 de septiembre de 2026.",
+          "tam": "m"
+        },
+        {
+          "tipo": "lista",
+          "kicker": "Millones de unidades",
+          "titulo": "Las que pasaron los 100 millones",
+          "filas": [
+            [
+              "PlayStation 2",
+              "+160"
+            ],
+            [
+              "Nintendo Switch",
+              "157,2"
+            ],
+            [
+              "PlayStation 4",
+              "117,2"
+            ],
+            [
+              "PlayStation",
+              "+102,4"
+            ],
+            [
+              "Wii",
+              "101,6"
+            ],
+            [
+              "PlayStation 5",
+              "+100"
+            ]
+          ],
+          "nota": "Cifras de cada empresa. «+» = Sony las reporta como «más de»."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "13,56 M",
+          "frase": "vendió la Wii U, justo después del éxito de la Wii, que vendió 101,6 millones.",
+          "tam": "m"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "¿?",
+          "frase": "Microsoft ya no publica cuántas Xbox Series X|S ha vendido.",
+          "nota": "La cifra de unos 58 millones de Xbox One tampoco es oficial."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "17",
+          "frase": "errores caros de las tres marcas, del Virtual Boy a Concord. En la infografía están todos."
+        },
+        {
+          "tipo": "mirada",
+          "texto": "Ganar una generación nunca aseguró la siguiente."
+        },
+        {
+          "tipo": "cta",
+          "titulo": "La infografía completa",
+          "texto": "Ventas, vida útil, controles, nube, negocio y los 17 errores, en versión interactiva.",
+          "url": "tecnocriticos.com/infografias"
+        }
+      ],
+      "alt": [
+        "Portada: Nintendo, PlayStation y Xbox: 43 años de consolas.",
+        "PlayStation 2, la consola más vendida de la historia: más de 160 millones.",
+        "Nintendo Switch: 157,2 millones, la más vendida de Nintendo y la segunda de la historia.",
+        "Lista de consolas que pasaron los 100 millones: PlayStation 2, Nintendo Switch, PlayStation 4, PlayStation, Wii y PlayStation 5.",
+        "La Wii U vendió 13,56 millones, después de los 101,6 millones de la Wii.",
+        "Microsoft ya no publica las ventas de Xbox Series X|S.",
+        "17 errores caros de Nintendo, PlayStation y Xbox.",
+        "La mirada crítica: ganar una generación nunca aseguró la siguiente.",
+        "La infografía interactiva completa está en tecnocriticos.com/infografias. Enlace en la bio."
+      ],
+      "texto": "43 años de guerra de consolas en un carrusel 🎮\n\nLa PS2 sigue siendo la reina con más de 160 millones, la Switch le pisa los talones y Microsoft ya ni publica sus ventas. Y un dato: ganar una generación nunca aseguró la siguiente.\n\n🔗 La infografía interactiva completa, con controles, nube, negocio y los 17 errores más caros, está en el enlace de nuestra bio: tecnocriticos.com/infografias\n\nFuentes: Sony Interactive Entertainment, Nintendo (información para inversionistas) y Microsoft.\n\n#Videojuegos #PlayStation #Nintendo #Xbox #Tecnocríticos"
+    },
+    {
+      "id": "2026-12-06-tipos-de-audifonos",
+      "infografia": "i/2026-12-06-tipos-de-audifonos.html",
+      "pie": "Fuentes: OMS y Wikipedia",
+      "laminas": [
+        {
+          "tipo": "portada",
+          "kicker": "Infografía · Sonido",
+          "titulo": "¿Qué audífonos *son para ti?*",
+          "sub": "Los 5 tipos, sin marcas, y cómo cuidar tu oído."
+        },
+        {
+          "tipo": "lista",
+          "kicker": "Según dónde van",
+          "titulo": "Los 5 tipos",
+          "filas": [
+            [
+              "Over-ear",
+              "",
+              "Rodean la oreja."
+            ],
+            [
+              "On-ear",
+              "",
+              "Se apoyan sobre la oreja."
+            ],
+            [
+              "In-ear",
+              "",
+              "Entran en el canal del oído."
+            ],
+            [
+              "De botón",
+              "",
+              "Se quedan a la entrada del oído."
+            ],
+            [
+              "Conducción ósea",
+              "",
+              "Vibran sobre los huesos del cráneo."
+            ]
+          ]
+        },
+        {
+          "tipo": "dato",
+          "cifra": "10-15 dB",
+          "frase": "aíslan los in-ear sin usar batería. Los cerrados, de 8 a 12.",
+          "nota": "Según Wikipedia. Los de botón casi no aíslan.",
+          "tam": "s"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "20 dB o más",
+          "frase": "puede quitar la cancelación activa de ruido, sobre todo con ruidos graves, como un motor.",
+          "tam": "s"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "40 horas",
+          "frase": "a la semana puedes escuchar a 80 decibeles sin riesgo. A 90, solo 4.",
+          "nota": "Organización Mundial de la Salud (OMS).",
+          "tam": "m"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "60 %",
+          "frase": "del volumen: lo máximo que recomienda la OMS. Mejor audífonos que ajusten bien o con cancelación de ruido."
+        },
+        {
+          "tipo": "mirada",
+          "texto": "El mejor audífono no es el más caro: es el que no te obliga a subir el volumen."
+        },
+        {
+          "tipo": "cta",
+          "titulo": "La infografía completa",
+          "texto": "Qué aísla cada tipo, cuándo conviene y cuánto tiempo puedes escuchar. También en video.",
+          "url": "tecnocriticos.com/infografias"
+        }
+      ],
+      "alt": [
+        "Portada: ¿Qué audífonos son para ti? Los 5 tipos, sin marcas.",
+        "Los 5 tipos: over-ear, on-ear, in-ear, de botón y de conducción ósea, según dónde van.",
+        "Los in-ear aíslan de 10 a 15 decibeles sin batería; los cerrados, de 8 a 12.",
+        "La cancelación activa de ruido puede quitar 20 decibeles o más.",
+        "Según la OMS, a 80 decibeles se puede escuchar 40 horas a la semana; a 90, solo 4.",
+        "La OMS recomienda no pasar del 60 % del volumen.",
+        "La mirada crítica: el mejor audífono no es el más caro, es el que no te obliga a subir el volumen.",
+        "La infografía interactiva completa está en tecnocriticos.com/infografias. Enlace en la bio."
+      ],
+      "texto": "¿Over-ear, in-ear o de conducción ósea? 🎧\n\nLos 5 tipos de audífonos, sin marcas: dónde va cada uno, cuánto aísla y cuánto tiempo puedes escuchar sin dañar tu oído, según la OMS.\n\n🔗 La infografía interactiva completa y el video están en el enlace de nuestra bio: tecnocriticos.com/infografias\n\nFuentes: Organización Mundial de la Salud (OMS) y Wikipedia.\n\n#Audífonos #Tecnología #SaludAuditiva #Tecnocríticos"
+    },
+    {
+      "id": "2026-12-07-celular-o-dac",
+      "infografia": "i/2026-12-07-celular-o-dac.html",
+      "pie": "Fuentes: Spotify, Apple y Wikipedia",
+      "laminas": [
+        {
+          "tipo": "portada",
+          "kicker": "Infografía · Sonido",
+          "titulo": "Bluetooth o DAC con cable: *los 2 mundos del sonido*",
+          "sub": "Qué pasa con tu música entre el celular y tu oído."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "1.411 kbps",
+          "frase": "tiene una canción en calidad CD.",
+          "nota": "Kilobits por segundo.",
+          "tam": "s"
+        },
+        {
+          "tipo": "lista",
+          "kicker": "Kilobits por segundo",
+          "titulo": "Lo que transmite el Bluetooth",
+          "filas": [
+            [
+              "SBC (el básico)",
+              "328"
+            ],
+            [
+              "aptX",
+              "352"
+            ],
+            [
+              "LDAC",
+              "hasta 990"
+            ]
+          ],
+          "nota": "Todos con pérdida, según Wikipedia. Spotify y Apple dicen que el Bluetooth no alcanza para el audio sin pérdida."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "0",
+          "frase": "es lo que mejora un DAC externo en unos audífonos inalámbricos: ahí el DAC ya va dentro del audífono."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "20.000 Hz",
+          "frase": "es el límite teórico del oído humano. La calidad CD ya llega hasta 22.050.",
+          "nota": "Según Wikipedia.",
+          "tam": "s"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "Pequeña",
+          "frase": "es la diferencia entre el audio Hi-Res y el de CD: se nota, pero cuesta detectarla.",
+          "nota": "Metaanálisis de 20 pruebas, Journal of the Audio Engineering Society, 2016.",
+          "tam": "s"
+        },
+        {
+          "tipo": "mirada",
+          "texto": "Un DAC no hace milagros. Primero cuentan tus audífonos y la calidad de la música; después, el cable."
+        },
+        {
+          "tipo": "cta",
+          "titulo": "La infografía completa",
+          "texto": "Sigue la canción hasta tu oído y calcula si tu celular mueve tus audífonos. También en video.",
+          "url": "tecnocriticos.com/infografias"
+        }
+      ],
+      "alt": [
+        "Portada: Bluetooth o DAC con cable, los 2 mundos del sonido.",
+        "Una canción en calidad CD tiene 1.411 kilobits por segundo.",
+        "El Bluetooth transmite 328 kbps con SBC, 352 con aptX y hasta 990 con LDAC, todos con pérdida.",
+        "Un DAC externo no mejora unos audífonos inalámbricos: el DAC ya va dentro del audífono.",
+        "El oído humano llega en teoría a 20.000 hercios; la calidad CD llega a 22.050.",
+        "La diferencia entre audio Hi-Res y CD existe, pero es pequeña y difícil de detectar.",
+        "La mirada crítica: un DAC no hace milagros; primero cuentan los audífonos y la calidad de la música.",
+        "La infografía interactiva completa está en tecnocriticos.com/infografias. Enlace en la bio."
+      ],
+      "texto": "¿Vale la pena un DAC? 🎧\n\nCon audífonos Bluetooth, la música siempre se comprime y el DAC va dentro del propio audífono. Con cable, un DAC externo puede ayudar a audífonos exigentes. Y el Hi-Res existe, pero la diferencia es pequeña.\n\n🔗 La infografía interactiva completa está en el enlace de nuestra bio: tecnocriticos.com/infografias\n\nFuentes: Spotify, Apple, Wikipedia y Journal of the Audio Engineering Society.\n\n#Audio #Música #Audífonos #Tecnocríticos"
+    },
+    {
+      "id": "2026-12-02-buffett-y-la-tecnologia",
+      "infografia": "i/2026-12-02-buffett-y-la-tecnologia.html",
+      "pie": "Fuentes: Berkshire Hathaway, Fortune y CNBC",
+      "laminas": [
+        {
+          "tipo": "portada",
+          "kicker": "Infografía · Economía",
+          "titulo": "Warren Buffett y la tecnología: *el escéptico que terminó apostando*",
+          "sub": "Murió el 1 de diciembre de 2026, a los 96 años."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "Décadas",
+          "frase": "evitó invertir en tecnología porque decía que no la entendía.",
+          "tam": "s"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "US$ 11.000 M",
+          "frase": "puso en IBM en 2011, su primera gran apuesta tecnológica. Él mismo dijo que fue un error.",
+          "nota": "Vendió casi todo entre 2017 y 2018.",
+          "tam": "s"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "x20",
+          "frase": "multiplicó su valor BYD: la compró en 2008 por unos 230 millones de dólares y la vendió por completo en 2025."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "Apple",
+          "frase": "se convirtió desde 2016 en la mayor inversión en bolsa de Berkshire.",
+          "tam": "m"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "Tarde",
+          "frase": "llegó a Amazon (2019) y Alphabet (2025), años después de admitir que se equivocó al no comprarlas.",
+          "tam": "m"
+        },
+        {
+          "tipo": "mirada",
+          "texto": "Buffett no le temía a la tecnología: desconfiaba de lo que no producía caja."
+        },
+        {
+          "tipo": "cta",
+          "titulo": "La infografía completa",
+          "texto": "Su línea de tiempo con la tecnología, momento a momento, y un juego para adivinar qué hizo con cada una.",
+          "url": "tecnocriticos.com/infografias"
+        }
+      ],
+      "alt": [
+        "Portada: Warren Buffett y la tecnología, el escéptico que terminó apostando.",
+        "Durante décadas evitó invertir en tecnología porque decía que no la entendía.",
+        "Puso cerca de 11.000 millones de dólares en IBM en 2011 y lo reconoció como un error.",
+        "BYD multiplicó su valor más de 20 veces: la compró en 2008 y la vendió en 2025.",
+        "Apple fue desde 2016 la mayor inversión en bolsa de Berkshire.",
+        "Llegó tarde a Amazon y Alphabet, después de admitir que se equivocó al no comprarlas.",
+        "La mirada crítica: Buffett no le temía a la tecnología, desconfiaba de lo que no producía caja.",
+        "La infografía interactiva completa está en tecnocriticos.com/infografias. Enlace en la bio."
+      ],
+      "texto": "Warren Buffett y la tecnología 📈\n\nSe burló de la burbuja de internet, perdió con IBM, ganó con BYD y Apple, y llegó tarde a Amazon y Alphabet. Así fue la relación del inversionista más famoso con la tecnología.\n\n🔗 La infografía interactiva completa está en el enlace de nuestra bio: tecnocriticos.com/infografias\n\nFuentes: Berkshire Hathaway, Fortune, CNBC y Bloomberg.\n\n#WarrenBuffett #Inversión #Tecnología #Tecnocríticos"
+    },
+    {
+      "id": "2026-11-26-los-10-drones-que-importan",
+      "infografia": "i/2026-11-26-los-10-drones-que-importan.html",
+      "pie": "Fuente: Aerocivil (RAC 100) y fabricantes",
+      "laminas": [
+        {
+          "tipo": "portada",
+          "kicker": "Infografía · Drones",
+          "titulo": "¿Vas a volar un dron *en Colombia?*",
+          "sub": "Lo que exige la Aerocivil y los 10 drones que importan."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "122 m",
+          "frase": "es la altura máxima para volar un dron recreativo sobre el terreno.",
+          "nota": "400 pies. Reglamento RAC 100 de la Aerocivil."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "750 m",
+          "frase": "es la distancia máxima, y el dron siempre a la vista."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "30 m",
+          "frase": "de separación, como mínimo, de las personas que no hacen parte del vuelo."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "200 g",
+          "frase": "o más: desde ese peso el dron debe registrarse en la Plataforma UAS de la Aerocivil. El trámite es gratis.",
+          "tam": "m"
+        },
+        {
+          "tipo": "lista",
+          "kicker": "Ojo también",
+          "titulo": "Antes de despegar",
+          "filas": [
+            [
+              "Con gafas",
+              "",
+              "Necesitas un observador."
+            ],
+            [
+              "Uso comercial",
+              "",
+              "Exige licencia y permiso de vuelo."
+            ],
+            [
+              "Autonomía",
+              "",
+              "La de la ficha es ideal: con viento y frío se vuela menos."
+            ]
+          ]
+        },
+        {
+          "tipo": "mirada",
+          "texto": "La ficha dice hasta dónde llega el dron; la ley, hasta dónde puedes llegar tú."
+        },
+        {
+          "tipo": "cta",
+          "titulo": "La infografía completa",
+          "texto": "10 drones de 6 marcas frente a frente, con su ficha y recorridos de vuelo simulados. También en video.",
+          "url": "tecnocriticos.com/infografias"
+        }
+      ],
+      "alt": [
+        "Portada: ¿Vas a volar un dron en Colombia? Lo que exige la Aerocivil.",
+        "La altura máxima para un dron recreativo es de 122 metros sobre el terreno.",
+        "La distancia máxima es de 750 metros, con el dron siempre a la vista.",
+        "Hay que mantener al menos 30 metros de separación de personas ajenas al vuelo.",
+        "Desde los 200 gramos, el dron se registra gratis en la Plataforma UAS de la Aerocivil.",
+        "Con gafas se necesita un observador; el uso comercial exige licencia y permiso; la autonomía real es menor que la de la ficha.",
+        "La mirada crítica: la ficha dice hasta dónde llega el dron; la ley, hasta dónde puedes llegar tú.",
+        "La infografía interactiva completa está en tecnocriticos.com/infografias. Enlace en la bio."
+      ],
+      "texto": "¿Te regalaron un dron? 🚁 Antes de volarlo en Colombia:\n\n122 metros de altura máxima, 750 metros de distancia con el dron a la vista, 30 metros lejos de la gente y registro gratis en la Aerocivil desde los 200 gramos.\n\n🔗 La infografía interactiva, con los 10 drones que importan frente a frente, está en el enlace de nuestra bio: tecnocriticos.com/infografias\n\nFuentes: Aerocivil (RAC 100) y fichas técnicas de los fabricantes.\n\n#Drones #Colombia #Aerocivil #Tecnocríticos"
+    },
+    {
+      "id": "2026-11-29-celulares-30-anos",
+      "infografia": "i/2026-11-29-celulares-30-anos.html",
+      "pie": "Fuentes: StatCounter, IDC y Sensor Tower",
+      "laminas": [
+        {
+          "tipo": "portada",
+          "kicker": "Infografía · Celulares",
+          "titulo": "30 años de celulares: *de muchos sistemas a dos*",
+          "sub": "De Palm y Symbian al duopolio de Android e iOS."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "74 %",
+          "frase": "del mercado de agendas electrónicas era de Palm en el año 2000.",
+          "nota": "Según IDC."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "67 %",
+          "frase": "de los smartphones vendidos en 2006 usaban Symbian, de Nokia.",
+          "nota": "Según Canalys."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "2012",
+          "frase": "es el año desde el que Android es el sistema más usado. Desde 2017, Android e iOS suman casi todo.",
+          "nota": "Cuota de uso de StatCounter."
+        },
+        {
+          "tipo": "lista",
+          "kicker": "Envíos, 3.er trimestre de 2026",
+          "titulo": "Samsung y Apple, casi empatados",
+          "filas": [
+            [
+              "Samsung",
+              "22,6 %"
+            ],
+            [
+              "Apple",
+              "22,4 %"
+            ]
+          ],
+          "nota": "Datos preliminares de IDC, en un mercado que cayó un 22 % por el alza de la memoria."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "76 % / 67 %",
+          "frase": "Google Play se lleva las descargas; la App Store, el gasto dentro de las apps.",
+          "nota": "Sensor Tower, cuarto trimestre de 2025.",
+          "tam": "s"
+        },
+        {
+          "tipo": "mirada",
+          "texto": "Quien controla el sistema controla la tienda, sus reglas y su cobro."
+        },
+        {
+          "tipo": "cta",
+          "titulo": "La infografía completa",
+          "texto": "La cuota de sistemas y marcas desde 1996, y App Store frente a Google Play.",
+          "url": "tecnocriticos.com/infografias"
+        }
+      ],
+      "alt": [
+        "Portada: 30 años de celulares, de muchos sistemas a dos.",
+        "Palm tenía el 74 % del mercado de agendas electrónicas en 2000.",
+        "Symbian estaba en el 67 % de los smartphones vendidos en 2006.",
+        "Desde 2012 Android es el sistema más usado; desde 2017 Android e iOS suman casi todo el uso.",
+        "En el tercer trimestre de 2026, Samsung tuvo el 22,6 % de los envíos y Apple el 22,4 %.",
+        "Google Play tuvo el 76 % de las descargas y la App Store el 67 % del gasto en apps.",
+        "La mirada crítica: quien controla el sistema controla la tienda, sus reglas y su cobro.",
+        "La infografía interactiva completa está en tecnocriticos.com/infografias. Enlace en la bio."
+      ],
+      "texto": "¿Te acuerdas de Symbian y BlackBerry? 📱\n\nEn 30 años el celular pasó de tener muchos sistemas a solo dos. Y quien controla el sistema controla la tienda de apps, sus reglas y su cobro.\n\n🔗 La infografía interactiva completa está en el enlace de nuestra bio: tecnocriticos.com/infografias\n\nFuentes: StatCounter, IDC, Canalys, Gartner y Sensor Tower.\n\n#Celulares #Android #iPhone #Tecnocríticos"
+    },
+    {
+      "id": "2026-11-27-carros-electricos-frente-a-frente",
+      "infografia": "i/2026-11-27-carros-electricos-frente-a-frente.html",
+      "pie": "Fuentes: El Carro Colombiano y El Colombiano",
+      "laminas": [
+        {
+          "tipo": "portada",
+          "kicker": "Infografía · Carros eléctricos",
+          "titulo": "5 eléctricos *frente a frente* en Colombia",
+          "sub": "Precio y autonomía de la versión de entrada de cada uno."
+        },
+        {
+          "tipo": "lista",
+          "kicker": "Millones de pesos · versión de entrada",
+          "titulo": "Lo que cuestan",
+          "filas": [
+            [
+              "Renault Kwid E-Tech",
+              "72,99"
+            ],
+            [
+              "BYD Sealion 7",
+              "116,99"
+            ],
+            [
+              "Tesla Model Y",
+              "119,99"
+            ],
+            [
+              "Kia EV3",
+              "119,99"
+            ],
+            [
+              "Volvo EX30",
+              "179,99"
+            ]
+          ],
+          "nota": "El del EX30 es el precio de lanzamiento."
+        },
+        {
+          "tipo": "lista",
+          "kicker": "Kilómetros por carga",
+          "titulo": "Lo que recorren",
+          "filas": [
+            [
+              "Tesla Model Y",
+              "466"
+            ],
+            [
+              "BYD Sealion 7",
+              "440"
+            ],
+            [
+              "Kia EV3",
+              "436"
+            ],
+            [
+              "Volvo EX30",
+              "351"
+            ],
+            [
+              "Renault Kwid E-Tech",
+              "298*"
+            ]
+          ],
+          "nota": "Ciclo WLTP. *El Kwid, en ciclo urbano, más favorable. En la vida real se recorre menos."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "$69.900",
+          "frase": "al mes cobra Tesla en Colombia por la Conectividad Premium, desde el 1 de octubre de 2026.",
+          "nota": "Es opcional; la estándar viene incluida por 8 años.",
+          "tam": "m"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "~45 M",
+          "frase": "de pesos bajó el Kia EV3 desde su llegada: hoy cuesta lo mismo que el Model Y.",
+          "tam": "m"
+        },
+        {
+          "tipo": "mirada",
+          "texto": "El carro se vende barato, pero lo que conecta al carro se cobra cada mes."
+        },
+        {
+          "tipo": "cta",
+          "titulo": "La infografía completa",
+          "texto": "La ficha de cada carro, sus conectores de carga y una calculadora de cada cuánto hay que cargar.",
+          "url": "tecnocriticos.com/infografias"
+        }
+      ],
+      "alt": [
+        "Portada: 5 carros eléctricos frente a frente en Colombia.",
+        "Precios de entrada: Kwid E-Tech 72,99 millones; Sealion 7 116,99; Model Y y EV3 119,99; EX30 179,99.",
+        "Autonomía: Model Y 466 km, Sealion 7 440, EV3 436, EX30 351 y Kwid 298 en ciclo urbano.",
+        "Tesla cobra 69.900 pesos al mes por la Conectividad Premium, que es opcional.",
+        "El Kia EV3 bajó unos 45 millones de pesos desde su llegada.",
+        "La mirada crítica: el carro se vende barato, pero lo que conecta al carro se cobra cada mes.",
+        "La infografía interactiva completa está en tecnocriticos.com/infografias. Enlace en la bio."
+      ],
+      "texto": "¿Cuál eléctrico conviene en Colombia? 🚗⚡\n\nModel Y, Sealion 7, EX30, EV3 y Kwid E-Tech frente a frente: precio, autonomía y lo que se cobra cada mes.\n\n🔗 La infografía interactiva, con la ficha de cada carro y una calculadora de carga, está en el enlace de nuestra bio: tecnocriticos.com/infografias\n\nFuentes: El Carro Colombiano, El Colombiano, Kia Colombia, Yahoo Finanzas y EV Database.\n\n#CarrosEléctricos #Colombia #Tesla #BYD #Tecnocríticos"
+    },
+    {
+      "id": "2026-11-26-iphone-duo-vs-galaxy-z-fold-8-interactiva",
+      "infografia": "i/2026-11-26-iphone-duo-vs-galaxy-z-fold-8-interactiva.html",
+      "pie": "Fuentes: RTÉ, Trusted Reviews y Enter.co",
+      "laminas": [
+        {
+          "tipo": "portada",
+          "kicker": "Comparación · Plegables",
+          "titulo": "iPhone Duo vs. *Galaxy Z Fold 8*",
+          "sub": "Cuál te conviene, según las pruebas."
+        },
+        {
+          "tipo": "lista",
+          "kicker": "Frente a frente",
+          "titulo": "iPhone Duo · Fold 8",
+          "filas": [
+            [
+              "Peso",
+              "254 g · 201 g"
+            ],
+            [
+              "Grosor cerrado",
+              "11,3 · 9,7 mm"
+            ],
+            [
+              "Agua y polvo",
+              "IP68 · IP48"
+            ],
+            [
+              "En EE. UU.",
+              "1.999 · 1.899 US$"
+            ]
+          ]
+        },
+        {
+          "tipo": "dato",
+          "cifra": "50 % vs. 40 %",
+          "frase": "de batería al final de un día de 15 horas: el Duo llegaba con más; el Fold 8, con menos.",
+          "nota": "Prueba de uso de un periodista de RTÉ.",
+          "tam": "s"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "$9.199.000",
+          "frase": "cuesta desde el iPhone Duo en Colombia. El Fold 8 no tiene precio oficial en el país.",
+          "nota": "Según Enter.co.",
+          "tam": "s"
+        },
+        {
+          "tipo": "lista",
+          "kicker": "En el día a día",
+          "titulo": "Lo que notaron",
+          "filas": [
+            [
+              "Pantalla",
+              "",
+              "La del Duo es mate, como papel; la del Fold 8 se ve más viva, pero refleja más."
+            ],
+            [
+              "En la mano",
+              "",
+              "El Duo pesa más; el Fold 8 es más liviano y delgado."
+            ],
+            [
+              "Apps",
+              "",
+              "En el Duo aún hay apps con franjas negras."
+            ]
+          ]
+        },
+        {
+          "tipo": "mirada",
+          "texto": "El mejor plegable no es el de más números, sino el que te hace olvidar que se dobla."
+        },
+        {
+          "tipo": "cta",
+          "titulo": "La comparación completa",
+          "texto": "Pruebas animadas y un test para elegir según lo que te importa. También en video.",
+          "url": "tecnocriticos.com/infografias"
+        }
+      ],
+      "alt": [
+        "Portada: iPhone Duo frente a Galaxy Z Fold 8.",
+        "El Duo pesa 254 g y el Fold 8 201 g; 11,3 frente a 9,7 mm de grosor; IP68 frente a IP48; 1.999 frente a 1.899 dólares.",
+        "Al final de un día de 15 horas, el Duo tenía más del 50 % de batería y el Fold 8 cerca del 40 %.",
+        "El iPhone Duo cuesta desde 9.199.000 pesos en Colombia; el Fold 8 no tiene precio oficial.",
+        "Pantalla mate en el Duo y brillante en el Fold 8; el Duo pesa más; en el Duo aún hay apps con franjas negras.",
+        "La mirada crítica: el mejor plegable es el que te hace olvidar que se dobla.",
+        "La comparación interactiva completa está en tecnocriticos.com/infografias. Enlace en la bio."
+      ],
+      "texto": "iPhone Duo o Galaxy Z Fold 8: ¿cuál te conviene? 📱📱\n\nEl Duo dura más y resiste mejor el polvo; el Fold 8 es más liviano y delgado. Las cifras, según las pruebas de RTÉ y Trusted Reviews.\n\n🔗 La comparación interactiva, con un test para elegir, está en el enlace de nuestra bio: tecnocriticos.com/infografias\n\nFuentes: RTÉ, Trusted Reviews, Absolute Geeks, MakeUseOf y Enter.co.\n\n#iPhone #Samsung #Plegables #Tecnocríticos"
+    },
+    {
+      "id": "2026-11-26-plataformas-de-streaming",
+      "infografia": "i/2026-11-26-plataformas-de-streaming.html",
+      "pie": "Fuente: JustWatch y las empresas",
+      "laminas": [
+        {
+          "tipo": "portada",
+          "kicker": "Infografía · Streaming",
+          "titulo": "¿Quién manda en el *streaming* en Colombia?",
+          "sub": "Netflix, Disney+, Prime Video, HBO Max, Apple TV y Paramount+."
+        },
+        {
+          "tipo": "lista",
+          "kicker": "Cuota en Colombia · 3.er trimestre de 2025",
+          "titulo": "Así se reparten",
+          "filas": [
+            [
+              "Netflix",
+              "20 %"
+            ],
+            [
+              "Disney+",
+              "20 %"
+            ],
+            [
+              "Prime Video",
+              "19 %"
+            ],
+            [
+              "HBO Max",
+              "12 %"
+            ],
+            [
+              "Apple TV",
+              "8 %"
+            ],
+            [
+              "Paramount+",
+              "7 %"
+            ]
+          ],
+          "nota": "JustWatch, con la actividad de sus usuarios. No hay cifras oficiales de suscriptores por país."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "12 %",
+          "frase": "alcanzó Apple TV en el primer semestre de 2026, empatada con HBO Max. Netflix siguió con 20 %.",
+          "nota": "Según JustWatch.",
+          "tam": "m"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "203 M",
+          "frase": "de suscriptores suman HBO, HBO Max y Paramount+ con la compra de Warner Bros. Discovery.",
+          "nota": "Paramount Skydance la completó el 6 de octubre de 2026. En 2027 se venderán en un paquete.",
+          "tam": "m"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "¿?",
+          "frase": "Apple nunca ha publicado cuántos suscriptores tiene Apple TV, y Disney dejó de reportarlos en 2025."
+        },
+        {
+          "tipo": "mirada",
+          "texto": "En Colombia ya no hay un rey: la próxima pelea será de paquetes, no de catálogos."
+        },
+        {
+          "tipo": "cta",
+          "titulo": "La infografía completa",
+          "texto": "Suscriptores, historia, colores y premios de cada plataforma. También en video.",
+          "url": "tecnocriticos.com/infografias"
+        }
+      ],
+      "alt": [
+        "Portada: ¿Quién manda en el streaming en Colombia?",
+        "Cuota en Colombia según JustWatch: Netflix 20 %, Disney+ 20 %, Prime Video 19 %, HBO Max 12 %, Apple TV 8 %, Paramount+ 7 %.",
+        "Apple TV subió a 12 % en el primer semestre de 2026, empatada con HBO Max.",
+        "HBO, HBO Max y Paramount+ suman 203 millones de suscriptores tras la compra de Warner Bros. Discovery.",
+        "Apple nunca ha publicado los suscriptores de Apple TV y Disney dejó de reportarlos en 2025.",
+        "La mirada crítica: en Colombia ya no hay un rey; la próxima pelea será de paquetes.",
+        "La infografía interactiva completa está en tecnocriticos.com/infografias. Enlace en la bio."
+      ],
+      "texto": "¿Netflix, Disney+ o Prime Video? 🍿\n\nEn Colombia ya no hay un rey: cuatro plataformas se reparten el 71 % y Apple TV viene subiendo. Y con la compra de Warner, HBO Max y Paramount+ se venderán juntas en 2027.\n\n🔗 La infografía interactiva completa está en el enlace de nuestra bio: tecnocriticos.com/infografias\n\nFuentes: JustWatch, Netflix, Disney, Variety, The Hollywood Reporter y TheWrap.\n\n#Streaming #Netflix #Series #Colombia #Tecnocríticos"
+    }
+  ]
+}
