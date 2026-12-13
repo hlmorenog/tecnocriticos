@@ -127,6 +127,7 @@ y después, en su tema: `automatizacion/noticias.md` (redacción), `herramientas
 - Registrar en `infografias/infografias.json` (id, fecha, seccion, titulo, entradilla, archivo, alt, ancho, alto, interactiva {html, css, js}, texto, fuentes y, si hay video, `relacionada` {titulo, url}). Mantener `indent=2`.
 - Escalas propias (puntos 0–4, etc.) se declaran como «escala orientativa de Tecnocríticos». Los cálculos propios se explican.
 - Si la dirección pide «sin marcas», no se nombra ninguna. Ilustraciones propias en SVG (nunca imágenes de terceros).
+- **Instagram** (regla del 12 de diciembre de 2026): las infografías se adaptan a **carruseles** de 1080 × 1350 con **frases cortas en cada lámina** (una cifra o idea por lámina, con su fuente), la mirada crítica y una lámina final verde que **siempre direcciona al sitio** (tecnocriticos.com/infografias, «Enlace en la bio»). Contenido en `herramientas/instagram/carruseles.json`, generador `herramientas/instagram/generar_instagram.py`, salida y guía de la cuenta en `redes/instagram/` (`LEEME.md`). Cuenta: **@tecnocriticos.co** (@tecnocriticos estaba ocupado). Solo cifras ya verificadas y publicadas.
 
 ## 10. Videos
 - Estilo: `herramientas/videos/README.md`. Audio: `herramientas/audio/README.md`. Plantillas: `herramientas/videos/cine/` (`ejemplo-plegables.html`, `audifonos.html`), render con `cuadros.js`.

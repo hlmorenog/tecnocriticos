@@ -1,0 +1,19 @@
+¿Vale la pena un DAC? 🎧
+
+Con audífonos Bluetooth, la música siempre se comprime y el DAC va dentro del propio audífono. Con cable, un DAC externo puede ayudar a audífonos exigentes. Y el Hi-Res existe, pero la diferencia es pequeña.
+
+🔗 La infografía interactiva completa está en el enlace de nuestra bio: tecnocriticos.com/infografias
+
+Fuentes: Spotify, Apple, Wikipedia y Journal of the Audio Engineering Society.
+
+#Audio #Música #Audífonos #Tecnocríticos
+
+Texto alternativo (para cada lámina, en «Configuración avanzada → Accesibilidad»):
+1. Portada: Bluetooth o DAC con cable, los 2 mundos del sonido.
+2. Una canción en calidad CD tiene 1.411 kilobits por segundo.
+3. El Bluetooth transmite 328 kbps con SBC, 352 con aptX y hasta 990 con LDAC, todos con pérdida.
+4. Un DAC externo no mejora unos audífonos inalámbricos: el DAC ya va dentro del audífono.
+5. El oído humano llega en teoría a 20.000 hercios; la calidad CD llega a 22.050.
+6. La diferencia entre audio Hi-Res y CD existe, pero es pequeña y difícil de detectar.
+7. La mirada crítica: un DAC no hace milagros; primero cuentan los audífonos y la calidad de la música.
+8. La infografía interactiva completa está en tecnocriticos.com/infografias. Enlace en la bio.

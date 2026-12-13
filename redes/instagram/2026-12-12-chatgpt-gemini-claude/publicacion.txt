@@ -1,0 +1,22 @@
+ChatGPT, Gemini o Claude: ¿cuál usar? 🤖
+
+Cuándo nacieron, cuánta gente las usa, qué modelos lanzaron y cuánto cuestan, según lo que publica cada empresa. Spoiler: sus planes estándar cuestan casi lo mismo, así que elige por lo que haces, no por la marca.
+
+🔗 La infografía interactiva completa, con duelo, viaje en el tiempo y calculadora de precios, está en el enlace de nuestra bio: tecnocriticos.com/infografias
+
+Fuentes: OpenAI, Alphabet, Anthropic, UBS (vía Reuters) y la ONU.
+
+Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, la empresa que hace Claude, en su trabajo editorial. Esta comparación no declara un ganador.
+
+#InteligenciaArtificial #ChatGPT #Gemini #Claude #Tecnocríticos
+
+Texto alternativo (para cada lámina, en «Configuración avanzada → Accesibilidad»):
+1. Portada: ChatGPT, Gemini y Claude, las 3 IA frente a frente.
+2. ChatGPT llegó el 30 de noviembre de 2022; Claude, el 14 de marzo de 2023; Gemini, como Bard, el 21 de marzo de 2023.
+3. ChatGPT tiene 1.200 millones de usuarios a la semana, según OpenAI.
+4. La app de Gemini pasó los 1.000 millones de usuarios, según Alphabet; Anthropic no publica los de Claude.
+5. ChatGPT llegó a 100 millones de usuarios en 2 meses, según un cálculo de UBS.
+6. Las 3 empresas lanzaron por lo menos 10 modelos entre septiembre y diciembre de 2026.
+7. El plan estándar cuesta unos 20 dólares al mes en las 3; las 3 tienen versión gratis.
+8. La mirada crítica: no hay una mejor para todo; elige por lo que haces, no por la marca.
+9. La infografía interactiva completa está en tecnocriticos.com/infografias. Enlace en la bio.
