@@ -5,9 +5,17 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Sat, 12 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>Anthropic preguntó a 490.000 usuarios qué quieren de la IA: en América Latina, acceso</title>
+   <link>https://tecnocriticos.com/n/2026-12-13-anthropic-pregunto-a-490-000-usuarios-que-quieren-de-la-ia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-13-anthropic-pregunto-a-490-000-usuarios-que-quieren-de-la-ia.html</guid>
+   <pubDate>Sun, 13 Dec 2026 11:55:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>En Norteamérica, Europa y Asia oriental lo más pedido fue una IA más segura. Las entrevistas las hizo Claude a usuarios de Claude. Por qué importa: muestra una brecha: mientras en los países ricos se pide frenar la IA, en la región se pide poder usarla y pagarla.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-13-anthropic-pregunto-a-490-000-usuarios-que-quieren-de-la-ia.jpg" length="43176" type="image/jpeg"/>
+  </item>
   <item>
    <title>Filtración en Apexx, que procesa pagos, expone datos de 500.000 pasajeros de Ryanair</title>
    <link>https://tecnocriticos.com/n/2026-12-12-filtracion-en-apexx-expone-datos-de-500-000-pasajeros-de-ryanair.html</link>
@@ -399,14 +407,6 @@
    <pubDate>Fri, 04 Dec 2026 09:10:31 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Según Bloomberg, la dueña de Facebook e Instagram negocia dos contratos que reforzarían a Google como rival de Nvidia en el mercado de chips para IA. Por qué importa: si Google gana clientes como Meta, Nvidia pierde parte de su dominio y el mercado de chips para IA se vuelve más competido.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-04-meta-esta-cerca-de-alquilar-chips-de-ia-de-google.jpg" length="72743" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>OpenAI lleva sus agentes Dots, que trabajan sin supervisión, al plan Plus de ChatGPT</title>
-   <link>https://tecnocriticos.com/n/2026-12-04-openai-lleva-sus-agentes-dots-al-plan-plus-de-chatgpt.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-04-openai-lleva-sus-agentes-dots-al-plan-plus-de-chatgpt.html</guid>
-   <pubDate>Fri, 04 Dec 2026 09:10:31 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Los asistentes proactivos de OpenAI, que hasta ahora eran de los planes más caros, llegan a la suscripción de 20 dólares al mes y también a Europa. Por qué importa: los agentes que actúan por su cuenta dejan de ser un lujo de los planes caros y llegan a la suscripción de 20 dólares al mes.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-04-openai-lleva-sus-agentes-dots-al-plan-plus-de-chatgpt.jpg" length="24683" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
