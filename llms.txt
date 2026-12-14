@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [OpenAI publica pruebas de la conjetura abc hechas por su IA, aún sin revisión de expertos](https://tecnocriticos.com/n/2026-12-13-openai-publica-pruebas-de-la-conjetura-abc-hechas-por-su-ia.html): Un matemático del MIT comprobó que buena parte del código de la prueba funciona, pero eso no basta para darla por buena.
 - [Injustice 3 ya está en preventa: en Steam y Xbox cuesta 208.999 pesos en Colombia](https://tecnocriticos.com/n/2026-12-13-injustice-3-ya-esta-en-preventa-precios-en-colombia.html): La edición Premium vale 312.999 pesos. En la PlayStation Store, el precio para Colombia está en dólares.
 - [Anthropic preguntó a 490.000 usuarios qué quieren de la IA: en América Latina, acceso](https://tecnocriticos.com/n/2026-12-13-anthropic-pregunto-a-490-000-usuarios-que-quieren-de-la-ia.html): En Norteamérica, Europa y Asia oriental lo más pedido fue una IA más segura. Las entrevistas las hizo Claude a usuarios de Claude.
 - [Filtración en Apexx, que procesa pagos, expone datos de 500.000 pasajeros de Ryanair](https://tecnocriticos.com/n/2026-12-12-filtracion-en-apexx-expone-datos-de-500-000-pasajeros-de-ryanair.html): Jet2 y Virgin Atlantic también tienen clientes afectados. En 23 casos de Jet2 se accedió a datos de pago.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [La SIC indaga la contratación del mantenimiento de los radares que guían El Dorado](https://tecnocriticos.com/n/2026-12-09-sic-indaga-contratos-de-mantenimiento-de-radares-de-el-dorado.html): Un radar está fuera de servicio y el otro funciona con capacidad reducida, según un informe técnico citado por la entidad.
 - [GTA VI ya se puede jugar sin consola en televisores Samsung por la nube de Xbox](https://tecnocriticos.com/n/2026-12-08-gta-vi-llega-a-televisores-samsung-sin-consola-por-la-nube-de-xbox.html): Microsoft lleva a la nube el que llama el juego más vendido en un lanzamiento en la historia de Xbox, en plena escasez de consolas.
 - [Reddit limitará en todo el mundo las cuentas que su modelo crea de adolescentes](https://tecnocriticos.com/n/2026-12-08-reddit-restringe-a-adolescentes-en-todo-el-mundo-con-prediccion-de-edad.html): La red social usará un modelo que estima la edad de cada cuenta y restringirá el chat, los perfiles públicos y el contenido para adultos a quienes crea menores de 18.
-- [El 15 % de los estadounidenses ya se informa con chatbots de IA, según Pew](https://tecnocriticos.com/n/2026-12-08-pew-15-de-los-estadounidenses-ya-se-informa-con-chatbots-de-ia.html): La cifra subió desde el 9 % en un año, pero más de la mitad de quienes lo hacen dice encontrar información que cree inexacta.
 
 ## Datos
 
