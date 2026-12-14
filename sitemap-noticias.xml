@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-13-openai-publica-pruebas-de-la-conjetura-abc-hechas-por-su-ia.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-13T19:55:00-05:00</news:publication_date><news:title>OpenAI publica pruebas de la conjetura abc hechas por su IA, aún sin revisión de expertos</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-13-injustice-3-ya-esta-en-preventa-precios-en-colombia.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-13T17:33:00-05:00</news:publication_date><news:title>Injustice 3 ya está en preventa: en Steam y Xbox cuesta 208.999 pesos en Colombia</news:title>

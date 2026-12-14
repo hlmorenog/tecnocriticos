@@ -2,6 +2,56 @@
   "fecha": "2026-12-13",
   "noticias": [
     {
+      "id": "2026-12-13-openai-publica-pruebas-de-la-conjetura-abc-hechas-por-su-ia",
+      "seccion": "IA y tecnología",
+      "titular": "OpenAI publica pruebas de la conjetura abc hechas por su IA, aún sin revisión de expertos",
+      "entradilla": "Un matemático del MIT comprobó que buena parte del código de la prueba funciona, pero eso no basta para darla por buena.",
+      "lead": "OpenAI publicó el 12 de diciembre en GitHub 12 manuscritos, escritos por un modelo interno que no ha lanzado, que dicen demostrar la conjetura abc, la de Schanuel y una versión ampliada de la hipótesis de Riemann. Ninguno ha tenido revisión por pares.",
+      "cuerpo": [
+        "La conjetura abc trata de la suma más simple, a + b = c, con números enteros sin factores comunes: plantea que c rara vez es mucho mayor que el producto de los primos distintos de los tres números, y de ella se desprenden muchos otros resultados. El matemático japonés Shinichi Mochizuki dice haberla probado desde 2012, pero la mayoría de sus colegas no acepta esa prueba, según Notebookcheck. OpenAI también publicó una prueba de una versión ampliada de la hipótesis de Riemann que, según la empresa, incluye la clásica como caso particular.",
+        "Las pruebas principales vienen escritas en Lean, un lenguaje en el que un programa revisa cada paso. Andrew Sutherland, matemático del MIT, reconstruyó por su cuenta los archivos de la conjetura abc: según su página de verificación, tres de los cuatro retos pasan todas las pruebas y el cuarto falla en una herramienta por una diferencia técnica en una prueba auxiliar. Sutherland advierte que sus revisiones no establecen si los enunciados en Lean dicen lo que afirman los artículos. La propia OpenAI describe los manuscritos como datos de investigación en bruto, admite que los resultados sin formalizar podrían tener fallas y en octubre retiró tres manuscritos de una tanda anterior, según Notebookcheck.",
+        "El anuncio llega en plena competencia con Anthropic: el 20 de noviembre, su matemático Levent Alpöge publicó una prueba de la hipótesis de Riemann hecha con Claude, y el 7 de diciembre anunció resultados sobre varios de estos mismos problemas, solo con los enunciados. OpenAI lo menciona y dice que deja a la comunidad matemática las cuestiones de crédito. Según su repositorio, el modelo recibió unos 4.000 problemas y cada resultado usó en promedio tres horas de cómputo. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, entre ellas Claude, en su trabajo editorial."
+      ],
+      "mirada": "Que una computadora acepte una prueba no la vuelve aceptada: falta que los matemáticos confirmen que el código dice lo que promete el artículo.",
+      "titular_corto": "OpenAI y la conjetura abc",
+      "por_que_importa": "si se confirma, una IA habría resuelto problemas que la matemática persigue desde hace décadas; por ahora es un anuncio de la empresa.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Las pruebas en Lean pasaron controles de un matemático del MIT, pero ningún artículo ha tenido revisión por pares."
+      },
+      "publicado": "2026-12-13T19:55:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-13-openai-publica-pruebas-de-la-conjetura-abc-hechas-por-su-ia.jpg",
+        "alt": "Tableros con fórmulas en un salón de clase de la Universidad Cornell (imagen ilustrativa)",
+        "autor": "LBM1948",
+        "licencia": "CC BY-SA 4.0",
+        "fuente": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Classroom_blackboard_at_Cornell_University,_Ithaca,_NY_25.jpg"
+      },
+      "fuentes": [
+        {
+          "nombre": "OpenAI: historial del repositorio de matemáticas (12 de diciembre)",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        },
+        {
+          "nombre": "OpenAI: README del repositorio",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        },
+        {
+          "nombre": "Andrew Sutherland (MIT): estado de la verificación",
+          "url": "https://math.mit.edu/~drew/abc/"
+        },
+        {
+          "nombre": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/OpenAI-claims-an-AI-proof-of-the-abc-conjecture-What-is-verified.1476883.0.html"
+        },
+        {
+          "nombre": "Business Insider",
+          "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12"
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-injustice-3-ya-esta-en-preventa-precios-en-colombia",
       "seccion": "Videojuegos y series",
       "titular": "Injustice 3 ya está en preventa: en Steam y Xbox cuesta 208.999 pesos en Colombia",
