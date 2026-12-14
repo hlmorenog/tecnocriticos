@@ -5,9 +5,17 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Sun, 13 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>Un panel científico de la ONU identifica 10 riesgos de la IA para los niños</title>
+   <link>https://tecnocriticos.com/n/2026-12-14-panel-de-la-onu-identifica-10-riesgos-de-la-ia-para-los-ninos.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-14-panel-de-la-onu-identifica-10-riesgos-de-la-ia-para-los-ninos.html</guid>
+   <pubDate>Mon, 14 Dec 2026 10:05:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>El informe advierte que la IA rara vez se diseña pensando en los niños y que la protección no puede quedar solo en manos de los padres. Por qué importa: es una guía científica para gobiernos como el colombiano, que hoy prepara su política de protección de niños en entornos digitales.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-14-panel-de-la-onu-identifica-10-riesgos-de-la-ia-para-los-ninos.jpg" length="36799" type="image/jpeg"/>
+  </item>
   <item>
    <title>OpenAI publica pruebas de la conjetura abc hechas por su IA, aún sin revisión de expertos</title>
    <link>https://tecnocriticos.com/n/2026-12-13-openai-publica-pruebas-de-la-conjetura-abc-hechas-por-su-ia.html</link>
@@ -399,14 +407,6 @@
    <pubDate>Fri, 04 Dec 2026 09:10:31 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Tras más de dos años de plazos incumplidos, los Tesla de China reciben el sistema, aunque no está claro si ya cuenta con la aprobación completa de los reguladores. Por qué importa: China es uno de los mayores mercados de Tesla, y allí compite con fabricantes locales que avanzan rápido en asistencia de conducción.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-04-tesla-empieza-a-enviar-en-china-su-asistencia-de-conduccion-basada-en-fsd.jpg" length="70932" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Cortes de fibra óptica por vandalismo dejaron sin internet a usuarios de Tigo y Movistar</title>
-   <link>https://tecnocriticos.com/n/2026-12-04-cortes-de-fibra-optica-dejaron-sin-internet-a-usuarios-de-tigo-y-movistar.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-04-cortes-de-fibra-optica-dejaron-sin-internet-a-usuarios-de-tigo-y-movistar.html</guid>
-   <pubDate>Fri, 04 Dec 2026 09:10:31 -0500</pubDate>
-   <category>Colombia</category>
-   <description>La falla golpeó a la vez a las dos marcas, que desde octubre operan juntas, y dejó fuera de servicio más de mil antenas de Movistar. Por qué importa: Tigo y Movistar ya operan juntas, así que una falla en su red de fibra afecta al mismo tiempo a los clientes de ambas marcas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-04-cortes-de-fibra-optica-dejaron-sin-internet-a-usuarios-de-tigo-y-movistar.jpg" length="45135" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
