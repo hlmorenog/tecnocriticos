@@ -74,7 +74,7 @@ y después, en su tema: `automatizacion/noticias.md` (redacción), `herramientas
 ## 6. Tareas programadas
 - **Gran edición de la mañana:** suspendida desde el 9 de diciembre de 2026 (la tarea quedó pausada, no borrada).
 - **Noticias:** se disparan unos 13 minutos antes de cada hora (8:47 a. m., 11:47 a. m., 3:47 p. m. y 7:47 p. m.).
-- **Boletín:** los lunes hacia las 6:30 a. m. Propuesta en local; la dirección lo envía desde MailerLite.
+- **Boletín:** suspendido desde el 14 de diciembre de 2026 porque aún no hay suscriptores (la tarea de los lunes quedó pausada, no borrada). Se reactiva solo con nueva orden de la dirección. Cuando vuelva: los lunes hacia las 6:30 a. m., propuesta en local, y la dirección lo envía desde MailerLite.
 - **Buzón de tareas** (regla del 7 de diciembre de 2026): todas las tareas entregan en **una sola sesión fija**, «⚡ Buzón de tareas · Tecnocríticos», creada con el repositorio conectado (acceso a GitHub). La dirección aprueba («apruebo», «publica») **en el buzón**. Así la sesión de trabajo (diseño, infografías, videos) no se llena con las noticias.
 - Cada tarea vuelve a leer este archivo desde `origin/main` antes de empezar.
 - **Aviso al celular** (regla del 7 de diciembre de 2026): **cada vez** que una propuesta queda esperando aprobación (edición, actualización, boletín o cualquier otra cosa), se envía una notificación push con `PushNotification` (cargarla con ToolSearch «select:PushNotification», status «proactive»): una línea de menos de 200 caracteres que empiece por «Para aprobar:» y diga qué es. Si no se envía, se dice en el chat. Si no hay nada que proponer, no se notifica.
