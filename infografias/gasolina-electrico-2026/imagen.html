@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Gasolina o eléctrico — versión en imagen</title>
+<!-- Plantilla para generar la imagen descargable con Playwright. No se publica como página. -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root { --tinta:#111; --tinta2:#3d3d3a; --suave:#6b6b66; --linea:#E4E4E0; --papel:#F4F4F1; --acento:#00875A; --menta:#7FD1B0; --rojo:#C0392B; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1080px; background: #fff; font-family: Inter, sans-serif; color: var(--tinta); }
+.lienzo { padding: 52px 56px 36px; }
+.top { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--tinta); padding-bottom: 16px; }
+.logo { font: 900 40px 'Inter Tight'; letter-spacing: -.02em; display: flex; align-items: baseline; gap: .308em; }
+.logo__simbolo { height: .686em; width: .554em; flex: none; display: block; overflow: visible; align-self: baseline; transform: translateY(.015em); }
+.tag { font: 700 15px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; color: var(--acento); }
+.kicker { font: 700 15px 'JetBrains Mono'; letter-spacing: .12em; text-transform: uppercase; color: var(--suave); margin: 26px 0 10px; }
+h1 { font: 900 58px/1.02 'Inter Tight'; letter-spacing: -.04em; } h1 em { font-style: normal; color: var(--acento); }
+.sub { font: 400 20px/1.45 Inter; color: var(--tinta2); margin-top: 12px; }
+.duelo { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 24px; }
+.lado { border-radius: 14px; padding: 20px 22px; display: grid; grid-template-columns: 70px 1fr; gap: 16px; align-items: start; }
+.lado.g { background: #FBF1EF; } .lado.e { background: #EAF6F0; }
+.k { font: 700 13px 'JetBrains Mono'; letter-spacing: .12em; text-transform: uppercase; color: var(--suave); }
+.lado h3 { font: 900 25px/1.1 'Inter Tight'; margin: 4px 0; }
+.lado p { font: 500 15px/1.4 Inter; color: var(--tinta2); }
+.lado b { display: block; font: 900 46px/1 'Inter Tight'; letter-spacing: -.03em; margin-top: 12px; }
+.lado.g b { color: var(--rojo); } .lado.e b { color: var(--acento); }
+.lado b small { font: 700 17px 'Inter Tight'; color: var(--suave); letter-spacing: 0; }
+h2 { font: 900 26px 'Inter Tight'; letter-spacing: -.02em; margin: 28px 0 12px; }
+.barra { display: grid; grid-template-columns: 330px 1fr 130px; gap: 14px; align-items: center; margin-bottom: 9px; }
+.barra span { font: 700 17px/1.2 'Inter Tight'; }
+.barra .p { height: 24px; background: #F1F1EE; border-radius: 0 8px 8px 0; position: relative; }
+.barra .p i { position: absolute; inset: 0 auto 0 0; border-radius: 0 8px 8px 0; }
+.barra b { font: 900 22px 'Inter Tight'; text-align: right; letter-spacing: -.02em; }
+.cifras { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 22px; }
+.cifras div { background: var(--papel); border-radius: 12px; padding: 16px 18px; }
+.cifras b { display: block; font: 900 34px/1 'Inter Tight'; color: var(--acento); letter-spacing: -.03em; }
+.cifras span { font: 500 15px/1.35 Inter; color: var(--tinta2); display: block; margin-top: 6px; }
+.ley { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.ley div { border: 1px solid var(--linea); border-radius: 12px; padding: 14px 16px; }
+.ley b { font: 900 24px 'Inter Tight'; color: var(--acento); }
+.ley p { font: 500 14.5px/1.4 Inter; color: var(--tinta2); margin-top: 4px; }
+.mirada { margin-top: 24px; background: var(--tinta); color: #fff; border-radius: 10px; padding: 20px 26px; display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: center; }
+.mirada .lab { font: 700 14px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; color: var(--menta); }
+.mirada p { font: 700 22px/1.35 'Inter Tight'; }
+.ver { margin-top: 16px; font: 700 17px 'Inter Tight'; color: var(--acento); }
+.pie { margin-top: 18px; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; padding-top: 14px; border-top: 1px solid var(--linea); }
+.pie .fuentes { font: 400 12.5px/1.5 Inter; color: var(--suave); max-width: 820px; }
+.pie .url { font: 700 16px 'JetBrains Mono'; white-space: nowrap; }
+</style>
+<script src="datos.js"></script>
+</head>
+<body>
+<div class="lienzo">
+  <div class="top"><div class="logo"><svg class="logo__simbolo" viewBox="14.25 5.75 71.5 88.5" aria-hidden="true" focusable="false"><rect x="16.75" y="8.25" width="66.50" height="83.50" rx="16.25" fill="none" stroke="#00875A" stroke-width="5"/><circle cx="33" cy="24.5" r="5.9" fill="#C8553D" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="24.5" r="5.9" fill="#E3B23C" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="24.5" r="5.9" fill="#8E1B2C" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="41.5" r="5.9" fill="#1E9E5A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="41.5" r="5.9" fill="#2F5DBA" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="41.5" r="5.9" fill="#E9EEF2" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="58.5" r="5.9" fill="#E07B2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="58.5" r="5.9" fill="#9A8878" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="58.5" r="5.9" fill="#8A4FB5" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="75.5" r="5.9" fill="#6FC3C9" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="75.5" r="5.9" fill="#2A2A2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="75.5" r="5.9" fill="#A0522D" stroke="#C9A227" stroke-width="1.7"/></svg><span>tecnocríticos</span></div><div class="tag">Infografía · Carros</div></div>
+  <div class="kicker">Comparativa · Colombia, diciembre de 2026</div>
+  <h1>Gasolina o eléctrico: <em>cuánto cuesta rodar</em> 1.000 km al mes</h1>
+  <p class="sub">El mismo carro con dos motores, el Renault Kwid a gasolina y el Kwid E-Tech eléctrico, con los precios de la gasolina y la energía de hoy.</p>
+  <div class="duelo" id="duelo"></div>
+  <h2>Depende de dónde cargues</h2>
+  <div id="barras"></div>
+  <div class="cifras" id="cifras"></div>
+  <h2>Lo que da la ley a los eléctricos</h2>
+  <div class="ley"><div><b>Máx. 1 %</b><p>de impuesto vehicular sobre el valor comercial.</p></div><div><b>−10 %</b><p>en la prima del SOAT.</p></div><div><b>Sin pico y placa</b><p>ni día sin carro, salvo restricciones por seguridad.</p></div></div>
+  <div class="mirada"><div class="lab">La mirada<br>crítica</div><p>El eléctrico ahorra en cada kilómetro solo si se carga en casa. Con la diferencia de precio, el ahorro en energía tarda años en pagar el carro.</p></div>
+  <p class="ver">La versión interactiva, con la calculadora para tu caso y el galón en 13 ciudades, está en tecnocriticos.com/infografias</p>
+  <div class="pie">
+    <div class="fuentes">Cálculos de Tecnocríticos con 1.000 km al mes, solo energía: no incluyen mantenimiento, seguro, impuestos ni instalación de cargador. Consumos: pruebas de El Carro Colombiano (63 km/galón y 14,2 kWh cada 100 km). Gasolina: promedio de 13 ciudades en diciembre (MinEnergía, citado por Infobae). Energía: Enel Bogotá y EPM, noviembre de 2026 (Portafolio, Aptologia). Precios: Renault Colombia. Ley 1964 de 2019.</div>
+    <div class="url">tecnocriticos.com</div>
+  </div>
+</div>
+<script>
+const G = window.GE, Cg = G.carros.gasolina, Ce = G.carros.electrico;
+const num = (n, d = 0) => Number(n).toFixed(d).replace(".", ",").replace(/\B(?=(\d{3})+(?!\d))/g, "."), pesos = (n) => "$" + num(Math.round(n));
+const g = 1000 / Cg.rinde * G.gasolina.promedio, op = G.carga.map((c) => ({ ...c, v: 10 * Ce.rinde * c.kwh })), casa = op[0].v, ah = g - casa;
+const surt = `<svg viewBox="0 0 80 100" width="70"><rect x="10" y="14" width="40" height="76" rx="6" fill="#C0392B"/><rect x="17" y="22" width="26" height="18" rx="3" fill="#fff" opacity=".9"/><rect x="6" y="86" width="48" height="8" rx="3" fill="#111"/><path d="M50 32 h10 a6 6 0 0 1 6 6 v34 a5 5 0 0 0 10 0 v-30 l-8 -10" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/><path d="M30 52 q-7 10 0 16 q7 -6 0 -16z" fill="#fff"/></svg>`;
+const ench = `<svg viewBox="0 0 80 100" width="70"><rect x="12" y="14" width="40" height="76" rx="6" fill="#00875A"/><rect x="19" y="22" width="26" height="18" rx="3" fill="#fff" opacity=".9"/><rect x="8" y="86" width="48" height="8" rx="3" fill="#111"/><path d="M52 40 q18 0 18 22 v14" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/><rect x="63" y="74" width="14" height="14" rx="3" fill="#111"/><path d="M33 48 l-8 14 h7 l-4 12 l12 -16 h-7 l4 -10z" fill="#fff"/></svg>`;
+document.getElementById("duelo").innerHTML = `<div class="lado g">${surt}<div><span class="k">Gasolina</span><h3>${Cg.nombre}</h3><p>${Cg.precioTxt} · ${Cg.rindeTxt} · galón a ${pesos(G.gasolina.promedio)}</p><b>${pesos(g)}<small> al mes</small></b></div></div>
+  <div class="lado e">${ench}<div><span class="k">Eléctrico</span><h3>${Ce.nombre}</h3><p>${Ce.precioTxt} · ${Ce.rindeTxt} · cargado en casa en Bogotá</p><b>${pesos(casa)}<small> al mes</small></b></div></div>`;
+const fila = (t, v, c) => `<div class="barra"><span>${t}</span><span class="p"><i style="width:${(v / g * 100).toFixed(1)}%;background:${c}"></i></span><b>${pesos(v)}</b></div>`;
+document.getElementById("barras").innerHTML = fila("Gasolina (promedio de 13 ciudades)", g, "#C0392B") + op.map((c) => fila(c.t.replace(" (Bogotá)", ", Bogotá").replace(" (Medellín)", ""), c.v, "#00875A")).join("");
+document.getElementById("cifras").innerHTML = `<div><b>${pesos(ah)}</b><span>ahorra al mes el eléctrico cargado en casa (${num((1 - casa / g) * 100)} % menos)</span></div><div><b>${pesos(ah * 12)}</b><span>ahorra en un año</span></div><div><b>${num((Ce.precio - Cg.precio) / (ah * 12))} años</b><span>para pagar los ${pesos(Ce.precio - Cg.precio)} de diferencia en el precio</span></div>`;
+</script>
+</body>
+</html>
