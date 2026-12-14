@@ -2,6 +2,117 @@
   "_nota": "Carruseles de Instagram (1080 × 1350). Cada cifra sale de la infografía publicada y de sus fuentes. Tipos de lámina: portada, dato, lista, mirada, cta. *texto* va en verde en los títulos.",
   "carruseles": [
     {
+      "id": "2026-12-14-gasolina-o-electrico",
+      "infografia": "i/2026-12-14-gasolina-o-electrico.html",
+      "pie": "Fuentes: Renault, El Carro Colombiano, MinEnergía, Enel y EPM",
+      "laminas": [
+        {
+          "tipo": "portada",
+          "kicker": "Infografía · Carros",
+          "titulo": "Gasolina o eléctrico: *cuánto cuesta rodar 1.000 km al mes*",
+          "sub": "El mismo carro con dos motores: el Renault Kwid a gasolina y el Kwid E-Tech eléctrico."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "$257.317",
+          "frase": "al mes cuesta rodar 1.000 km en el Kwid a gasolina.",
+          "nota": "63 km por galón (prueba de El Carro Colombiano) y el galón a $16.211, el promedio de 13 ciudades en diciembre.",
+          "tam": "m"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "$144.405",
+          "frase": "al mes cuesta el Kwid E-Tech cargado en casa en Bogotá: 44 % menos.",
+          "nota": "14,2 kWh cada 100 km (prueba de El Carro Colombiano) y el kWh de Enel a $1.016,94.",
+          "tam": "m"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "130 kWh",
+          "frase": "es lo único que cubre el subsidio en los estratos 1, 2 y 3. Lo que gasta el carro se paga a tarifa plena.",
+          "nota": "Consumo de subsistencia en Bogotá. Tarifas de Enel, noviembre de 2026.",
+          "tam": "m"
+        },
+        {
+          "tipo": "lista",
+          "kicker": "1.000 km al mes, según dónde cargues",
+          "titulo": "Depende del enchufe",
+          "filas": [
+            [
+              "Casa, estratos 1 a 4",
+              "$144.405"
+            ],
+            [
+              "Casa, estratos 5 y 6",
+              "$173.287"
+            ],
+            [
+              "Enel, carga rápida",
+              "$205.900"
+            ],
+            [
+              "EPM, carga rápida",
+              "$251.241"
+            ],
+            [
+              "Gasolina",
+              "$257.317"
+            ]
+          ],
+          "nota": "En un cargador rápido de EPM, la ventaja casi desaparece."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "17 años",
+          "frase": "tardaría el ahorro en energía en pagar los $23 millones que cuesta de más el eléctrico.",
+          "nota": "Ahorro de $112.912 al mes cargando en casa. Sin contar mantenimiento, seguro ni impuestos. Cálculo de Tecnocríticos.",
+          "tam": "m"
+        },
+        {
+          "tipo": "lista",
+          "kicker": "Ley 1964 de 2019",
+          "titulo": "Lo que da la ley",
+          "filas": [
+            [
+              "Impuesto vehicular",
+              "máx. 1 %"
+            ],
+            [
+              "SOAT",
+              "−10 %"
+            ],
+            [
+              "Pico y placa",
+              "exento"
+            ]
+          ],
+          "nota": "Beneficios para los carros eléctricos que no entran en la cuenta de energía."
+        },
+        {
+          "tipo": "mirada",
+          "texto": "El eléctrico ahorra en cada kilómetro solo si se carga en casa. Con la diferencia de precio, el ahorro tarda años en pagar el carro."
+        },
+        {
+          "tipo": "cta",
+          "titulo": "Haz tu propia cuenta",
+          "texto": "Calculadora con tus kilómetros, tu ciudad y dónde cargarías, y el galón en 13 ciudades.",
+          "url": "tecnocriticos.com/infografias"
+        }
+      ],
+      "alt": [
+        "Portada: gasolina o eléctrico, cuánto cuesta rodar 1.000 km al mes con el Renault Kwid a gasolina y el Kwid E-Tech.",
+        "Con gasolina, 1.000 km al mes cuestan 257.317 pesos.",
+        "El eléctrico cargado en casa en Bogotá cuesta 144.405 pesos al mes, 44 % menos.",
+        "En estratos 1, 2 y 3 el subsidio cubre solo 130 kWh; lo que gasta el carro se paga a tarifa plena.",
+        "Según dónde cargues: casa estratos 1 a 4, 144.405; estratos 5 y 6, 173.287; Enel rápida, 205.900; EPM rápida, 251.241; gasolina, 257.317.",
+        "El ahorro en energía tardaría 17 años en pagar los 23 millones de diferencia en el precio.",
+        "La Ley 1964 de 2019: impuesto vehicular máximo de 1 %, 10 % menos de SOAT y sin pico y placa.",
+        "La mirada crítica: el eléctrico ahorra solo si se carga en casa; la diferencia de precio tarda años en pagarse.",
+        "La infografía interactiva con calculadora está en tecnocriticos.com/infografias. Enlace en la bio."
+      ],
+      "texto": "¿Gasolina o eléctrico? ⛽⚡\n\nHicimos la cuenta con el mismo carro y dos motores, el Renault Kwid. Con 1.000 km al mes, la gasolina cuesta $257.317 y el eléctrico cargado en casa, $144.405. Pero en un cargador rápido la ventaja casi desaparece, y con el ahorro tardarías 17 años en pagar los $23 millones de diferencia.\n\n🔗 Haz tu propia cuenta con nuestra calculadora en tecnocriticos.com/infografias (enlace en la bio).\n\nFuentes: Renault Colombia, El Carro Colombiano, MinEnergía, Enel, EPM y Ley 1964 de 2019. Cálculos de Tecnocríticos.\n\n#CarrosEléctricos #Gasolina #Colombia #Movilidad #Tecnocríticos"
+    },
+    {
       "id": "2026-12-12-chatgpt-gemini-claude",
       "infografia": "i/2026-12-12-chatgpt-gemini-claude.html",
       "pie": "Fuentes: OpenAI, Alphabet y Anthropic",
