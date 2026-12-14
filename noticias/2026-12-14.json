@@ -2,6 +2,44 @@
   "fecha": "2026-12-14",
   "noticias": [
     {
+      "id": "2026-12-14-el-streaming-supera-a-la-tv-paga-segun-ampere",
+      "seccion": "Videojuegos y series",
+      "titular": "El streaming factura más que la TV paga por primera vez en el mundo, según Ampere",
+      "entradilla": "Los planes baratos con publicidad explican el 78 % del crecimiento de las suscripciones en los últimos dos años.",
+      "lead": "Los servicios de streaming recaudarán este año 175.000 millones de dólares en suscripciones en el mundo, más que los 164.000 millones de la TV paga, según un informe de la consultora Ampere Analysis publicado el 14 de diciembre.",
+      "cuerpo": [
+        "Con la publicidad, el streaming sumaría 198.000 millones de dólares, y las suscripciones en el mundo pasan de 2.000 millones. Según Ampere, los planes con anuncios explican el 78 % del crecimiento de las suscripciones en dos años: en octubre costaban en promedio 45 % menos que sus versiones sin publicidad y ya son cerca de una cuarta parte del total. En Estados Unidos, cerca del 40 % de quienes tomaron un plan con anuncios en Netflix, HBO Max, Prime Video, Disney+ y Paramount+ en 2026 eran clientes nuevos.",
+        "Unos 800 millones de hogares pagan al menos un servicio, 163 millones más que en 2023, pero el promedio sigue en 2,5 suscripciones por hogar: el crecimiento viene de hogares nuevos, no de que cada familia pague más plataformas. Asia y el Pacífico tendrán 834 millones de suscripciones, el 41 % del total. Netflix sigue a la cabeza, con 336 millones de suscripciones a mitad de año y 51.000 millones de dólares de ingresos previstos.",
+        "La analista de Ampere Meredith Wolstenholme explicó que los planes baratos abrieron el mercado a hogares que antes no podían pagar, pero que los suscriptores actuales no quieren sumar más servicios, así que la competencia será por el catálogo local y el contenido. Son proyecciones de la consultora para todo 2026, no cifras cerradas, y cuentan como streaming los servicios de TV en vivo por internet, como YouTube TV."
+      ],
+      "mirada": "El streaming le ganó a la TV paga pareciéndose a ella: crece con anuncios y precios bajos, no con más plataformas por hogar.",
+      "titular_corto": "Streaming supera a la TV paga",
+      "por_que_importa": "confirma que el negocio del streaming ahora depende de los anuncios: el plan barato es el que más crece.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "45 % más baratos que sus versiones sin anuncios eran en promedio los planes con publicidad en octubre, según Ampere."
+      },
+      "publicado": "2026-12-14T15:56:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-14-el-streaming-supera-a-la-tv-paga-segun-ampere.jpg",
+        "alt": "Control remoto de un aparato de streaming sobre una mesa de madera (imagen ilustrativa)",
+        "autor": "Smart Home Perfected",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/smarthomeperfected/51268990912/"
+      },
+      "fuentes": [
+        {
+          "nombre": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/global-streaming-subscription-revenue-overtakes-pay-tv-1236775827/"
+        },
+        {
+          "nombre": "Broadband TV News",
+          "url": "https://www.broadbandtvnews.com/2026/12/14/streaming-subscription-revenues-overtake-pay-tv-for-first-time/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-panel-de-la-onu-identifica-10-riesgos-de-la-ia-para-los-ninos",
       "seccion": "IA y tecnología",
       "titular": "Un panel científico de la ONU identifica 10 riesgos de la IA para los niños",
