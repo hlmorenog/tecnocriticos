@@ -1,0 +1,47 @@
+{
+  "fecha": "2026-12-14",
+  "noticias": [
+    {
+      "id": "2026-12-14-panel-de-la-onu-identifica-10-riesgos-de-la-ia-para-los-ninos",
+      "seccion": "IA y tecnología",
+      "titular": "Un panel científico de la ONU identifica 10 riesgos de la IA para los niños",
+      "entradilla": "El informe advierte que la IA rara vez se diseña pensando en los niños y que la protección no puede quedar solo en manos de los padres.",
+      "lead": "El Panel Científico Internacional Independiente sobre IA, creado por la Asamblea General de la ONU, publicó el 13 de diciembre un informe que identifica 10 riesgos de la inteligencia artificial para los niños, desde la explotación sexual hasta los daños ambientales.",
+      "cuerpo": [
+        "Los 10 riesgos son la explotación y el abuso sexual, el contenido dañino, la dependencia emocional de chatbots que imitan a personas, la recolección de datos y la pérdida de privacidad, el uso compulsivo, los daños al aprendizaje, la manipulación de su participación cívica, la discriminación, los productos no pensados para su edad y los daños ambientales de los centros de datos. Según el informe, el 64 % de los adolescentes de 13 a 17 años en Estados Unidos ha usado chatbots, y en Europa el 72 % de los niños de 9 a 16 años ha usado IA generativa, con proporciones parecidas en América Latina.",
+        "Entre las cifras que cita, el Centro Nacional para Niños Desaparecidos y Explotados de EE. UU. (NCMEC) recibió en 2025 más de 400.000 reportes de abuso con relación a la IA generativa, frente a 67.000 en 2024; el informe aclara que el salto refleja más abuso, pero también mejor detección. La Internet Watch Foundation halló 3.443 videos de abuso hechos con IA, frente a 13 en 2024. El texto también menciona que, según fiscales estatales, la venta propuesta de Character.AI incluye los historiales de chat de 21 millones de cuentas en EE. UU., 2,1 millones de ellas de menores.",
+        "El panel sostiene que restringir por edad no es sencillo, porque la verificación de edad aún está en desarrollo, y que muchos padres no tienen cómo manejar estos sistemas; por eso pide medidas en todo el ciclo de la IA, del diseño al retiro, con los Estados como responsables principales. Sus miembros actúan a título personal y el texto no es la posición oficial de la ONU. El informe llega mientras el MinTIC recibe comentarios, hasta el 26 de diciembre, para su política de entornos digitales seguros para niños. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, entre ellas Claude, en su trabajo editorial."
+      ],
+      "mirada": "El informe pone la carga en quien diseña y vende la IA, pero admite que casi no hay datos de niños fuera del norte global.",
+      "titular_corto": "Riesgos de la IA para niños",
+      "por_que_importa": "es una guía científica para gobiernos como el colombiano, que hoy prepara su política de protección de niños en entornos digitales.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "Más de 400.000 reportes de abuso infantil ligados a IA generativa recibió el NCMEC en 2025, frente a 67.000 en 2024."
+      },
+      "publicado": "2026-12-14T10:05:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-14-panel-de-la-onu-identifica-10-riesgos-de-la-ia-para-los-ninos.jpg",
+        "alt": "Un niño juega y ve dibujos animados en una tableta (imagen ilustrativa)",
+        "autor": "Shixart1985",
+        "licencia": "CC BY 2.0",
+        "fuente": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Young_boy_watching_cartoons_and_playing_games_on_a_tablet.jpg"
+      },
+      "fuentes": [
+        {
+          "nombre": "Panel Científico Internacional Independiente sobre IA: The Impact of AI on Children's Rights and Safety (13 de diciembre de 2026)",
+          "url": "https://www.un.org/independent-international-scientific-panel-ai/sites/default/files/2026-12/Thematic%20Brief_The%20Impact%20of%20AI%20on%20Children's%20Rights%20and%20Safety_Independent%20International%20Scientific%20Panel%20on%20AI_13%20Dec%202026.pdf"
+        },
+        {
+          "nombre": "Panel Científico Internacional Independiente sobre IA (sitio oficial)",
+          "url": "https://www.un.org/independent-international-scientific-panel-ai/en"
+        },
+        {
+          "nombre": "MinTIC: consulta pública sobre protección de niños en entornos digitales",
+          "url": "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/442763:MinTIC-abre-consulta-publica-para-construir-politica-integral-de-proteccion-de-ninos-y-jovenes-en-los-entornos-digitales"
+        }
+      ]
+    }
+  ]
+}
