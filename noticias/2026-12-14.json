@@ -2,6 +2,52 @@
   "fecha": "2026-12-14",
   "noticias": [
     {
+      "id": "2026-12-14-deepseek-lanza-un-modelo-abierto-entrenado-con-chips-de-nvidia-y-huawei",
+      "seccion": "IA y tecnología",
+      "titular": "DeepSeek lanza un modelo abierto entrenado con chips de Nvidia y de Huawei",
+      "entradilla": "El dato de los chips de Huawei está en el comunicado en chino; la versión en inglés no lo menciona.",
+      "lead": "DeepSeek publicó el 14 de diciembre DeepSeek-V4.1-Flash-1214, una versión de su modelo de inteligencia artificial de código abierto que, según su comunicado en chino, entrenó de forma conjunta con chips de Nvidia y con los Ascend 950DT de Huawei.",
+      "cuerpo": [
+        "El modelo tiene licencia MIT, que permite descargarlo, usarlo y modificarlo incluso con fines comerciales, y ya funciona en la web, la app y la API de DeepSeek. Según el boletín especializado Interconnects, tiene unos 550.000 millones de parámetros. La empresa asegura que rinde como modelos abiertos varias veces más grandes, pero admite que sigue por detrás de los mejores modelos cerrados: en su propia tabla, en la prueba Terminal-Bench 4.1 marca 61,1, frente a 61,5 de GPT-6.2 Sol, de OpenAI, y 66,4 de Claude Opus 5.5, de Anthropic. Su mayor cambio está en las tareas largas y en el uso del computador: con permisos, puede leer la pantalla y manejar el equipo.",
+        "DeepSeek no dijo qué chips de Nvidia usó ni cuánto del entrenamiento hizo con cada marca. Sí creó una prueba interna para medir qué tan bien escribe código para los Ascend 950DT de Huawei, y otra para tareas de su propio entrenamiento, que presenta como un paso hacia modelos que ayuden a mejorarse a sí mismos.",
+        "El 3 de diciembre, DeepSeek publicó una política según la cual podría dejar de liberar sus modelos más potentes por seguridad; este sale abierto porque, según la empresa, no está en la frontera. Interconnects también señala que en Estados Unidos avanza una prohibición de usar modelos de DeepSeek para los contratistas del Departamento de Defensa. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, entre ellas Claude, en su trabajo editorial."
+      ],
+      "mirada": "El dato clave, que entrenó con chips de Huawei, solo aparece en el comunicado en chino: DeepSeek no le cuenta lo mismo a cada público.",
+      "titular_corto": "DeepSeek entrena con Huawei",
+      "por_que_importa": "muestra que China ya entrena modelos de punta con chips propios, aunque todavía mezclados con los de Nvidia.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "La versión en inglés del comunicado de DeepSeek no dice que el modelo se entrenó con chips de Huawei."
+      },
+      "publicado": "2026-12-14T21:32:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-14-deepseek-lanza-un-modelo-abierto-entrenado-con-chips-de-nvidia-y-huawei.jpg",
+        "alt": "Página de inicio del sitio web de DeepSeek en una pantalla",
+        "autor": "Jolius Marko",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/202170686@N07/54303586594/"
+      },
+      "fuentes": [
+        {
+          "nombre": "DeepSeek: comunicado en chino (14 de diciembre)",
+          "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/"
+        },
+        {
+          "nombre": "DeepSeek: comunicado en inglés",
+          "url": "https://api-docs.deepseek.com/news/news261214/"
+        },
+        {
+          "nombre": "Hugging Face: DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "nombre": "Interconnects",
+          "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-el-streaming-supera-a-la-tv-paga-segun-ampere",
       "seccion": "Videojuegos y series",
       "titular": "El streaming factura más que la TV paga por primera vez en el mundo, según Ampere",
