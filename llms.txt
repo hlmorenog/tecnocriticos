@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [The New York Times licencia su periodismo a Google para entrenar y alimentar su IA](https://tecnocriticos.com/n/2026-12-15-the-new-york-times-licencia-su-periodismo-a-google-para-ia.html): El mismo diario que demanda a OpenAI, Microsoft, Perplexity y la empresa de Grok ahora le cobra a otra tecnológica por sus textos.
 - [Ontop reabre por etapas tras bloquear el acceso a fondos por alertas de seguridad](https://tecnocriticos.com/n/2026-12-15-ontop-reabre-por-etapas-tras-bloquear-el-acceso-a-fondos.html): Usuarios de la fintech de pagos a trabajadores remotos reportaron varios días sin poder disponer de su dinero.
 - [DeepSeek lanza un modelo abierto entrenado con chips de Nvidia y de Huawei](https://tecnocriticos.com/n/2026-12-14-deepseek-lanza-un-modelo-abierto-entrenado-con-chips-de-nvidia-y-huawei.html): El dato de los chips de Huawei está en el comunicado en chino; la versión en inglés no lo menciona.
 - [El streaming factura más que la TV paga por primera vez en el mundo, según Ampere](https://tecnocriticos.com/n/2026-12-14-el-streaming-supera-a-la-tv-paga-segun-ampere.html): Los planes baratos con publicidad explican el 78 % del crecimiento de las suscripciones en los últimos dos años.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [Time elige a Dario Amodei, el jefe de Anthropic, como Persona del Año 2026](https://tecnocriticos.com/n/2026-12-10-time-elige-a-dario-amodei-de-anthropic-persona-del-ano.html): La revista lo presenta como la figura que más marcó el año en la IA, y como alguien que encarna sus contradicciones.
 - [La SIC ordena una inspección a Tigo por las alzas en sus planes y las trabas para cancelar](https://tecnocriticos.com/n/2026-12-10-sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas.html): La entidad revisará también si el operador cumple las condiciones con las que aprobó su integración con Movistar.
 - [Nvidia admite en su informe trimestral que la SEC, Justicia y Comercio la investigan](https://tecnocriticos.com/n/2026-12-09-nvidia-revela-investigaciones-de-la-sec-justicia-y-comercio-en-su-informe-trimestral.html): El documento, entregado con retraso, también reconoce fallas graves en sus controles internos y dice que no puede estimar cuánto le costarían.
-- [Tencent invertirá 448 millones de euros más en Ubisoft para ayudarle a pagar su deuda](https://tecnocriticos.com/n/2026-12-09-tencent-invertira-448-millones-de-euros-en-ubisoft.html): La empresa china quedará con casi el 30 % de Vantage Studios, la filial de Ubisoft, según el comunicado de la compañía francesa.
 
 ## Datos
 

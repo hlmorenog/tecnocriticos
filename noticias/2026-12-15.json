@@ -2,6 +2,44 @@
   "fecha": "2026-12-15",
   "noticias": [
     {
+      "id": "2026-12-15-the-new-york-times-licencia-su-periodismo-a-google-para-ia",
+      "seccion": "IA y tecnología",
+      "titular": "The New York Times licencia su periodismo a Google para entrenar y alimentar su IA",
+      "entradilla": "El mismo diario que demanda a OpenAI, Microsoft, Perplexity y la empresa de Grok ahora le cobra a otra tecnológica por sus textos.",
+      "lead": "The New York Times Company anunció el 15 de diciembre un acuerdo para que los productos de inteligencia artificial de Google usen contenido del diario. Según TheWrap, Google podrá mostrar resúmenes y extractos y entrenar sus modelos con esos textos.",
+      "cuerpo": [
+        "El acuerdo amplía la alianza comercial que ya tenían las dos empresas. Según una persona que conoce los términos, citada por TheWrap, es de varios años y permite a Google mostrar en tiempo real resúmenes y fragmentos del Times en varios de sus productos de IA y usar sus textos para entrenar sus modelos base. No se revelaron las cifras. El diario dijo que el acuerdo encaja con su estrategia de cerrar estos negocios cuando reconocen el valor de su periodismo.",
+        "Google dijo a TheWrap que más de 400 publicaciones están en su programa de noticias con IA, en el que paga por el contenido; CNN se sumó en octubre. El Times firmó su primer acuerdo de este tipo con Amazon en mayo de 2025, que según reportes citados por TheWrap le paga entre 20 y 25 millones de dólares al año.",
+        "Al mismo tiempo, el diario demandó en diciembre de 2023 a OpenAI y Microsoft por usar millones de sus artículos sin permiso, algo que ellas niegan, y después a Perplexity y a la empresa detrás de Grok, el chatbot de Elon Musk. Según datos de Chartbeat citados por TheWrap, las visitas que Google Search manda a los medios cayeron 34 % en un año. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, entre ellas Claude, en su trabajo editorial."
+      ],
+      "mirada": "El Times no pelea contra la IA, pelea por el precio: a quien paga le licencia sus textos; a quien no, lo demanda.",
+      "titular_corto": "El NYT licencia a Google",
+      "por_que_importa": "muestra que el periodismo se volvió materia prima pagada de la IA y que los grandes medios negocian uno a uno.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "34 % cayeron en un año las visitas que Google Search manda a los medios, según Chartbeat, citado por TheWrap."
+      },
+      "publicado": "2026-12-15T12:09:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-15-the-new-york-times-licencia-su-periodismo-a-google-para-ia.jpg",
+        "alt": "Fachada del edificio de The New York Times en Manhattan, con el nombre del diario",
+        "autor": "Russell Bernice",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/russellbernice/2980739892/"
+      },
+      "fuentes": [
+        {
+          "nombre": "The New York Times Company: anuncio del acuerdo con Google",
+          "url": "https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/"
+        },
+        {
+          "nombre": "TheWrap",
+          "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-ontop-reabre-por-etapas-tras-bloquear-el-acceso-a-fondos",
       "seccion": "Colombia",
       "titular": "Ontop reabre por etapas tras bloquear el acceso a fondos por alertas de seguridad",
