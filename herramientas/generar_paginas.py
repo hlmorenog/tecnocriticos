@@ -500,8 +500,10 @@ def bloque_explicado(noticias):
     if ig.get("archivo") and (RAIZ / ig["archivo"]).is_file():
         piezas += (f'<figure class="mm__info"><a href="{url_inf}"><img src="{esc(ig["archivo"])}" alt="{esc(ig.get("alt") or "Infografía")}" loading="lazy">'
                    f'<span class="mm__vermas">{txt_inf}</span></a></figure>')
+    comparte = (f'<div class="compartir" data-compartir-url="{esc(c["url"])}" data-titulo="{esc(c["titulo"])}" data-video="{esc(v["archivo"])}"></div>'
+                if v.get("archivo") and (RAIZ / v["archivo"]).is_file() else "")
     return (f'<section class="mm mm--home" aria-label="Explicado en imágenes"><h2 class="videos__tit">Explicado en imágenes</h2>'
-            f'<h3 class="mm__tit"><a href="{c["url"]}">{esc(c["titulo"])}</a></h3><div class="mm__rej">{piezas}</div>'
+            f'<h3 class="mm__tit"><a href="{c["url"]}">{esc(c["titulo"])}</a></h3><div class="mm__rej">{piezas}</div>{comparte}'
             f'<p class="mm__mas"><a href="{c["url"]}">{c["mas"]} →</a>'
             + (f' <a href="{url_inf}">Infografía interactiva →</a>' if inter else "") + '</p></section>')
 
@@ -797,7 +799,7 @@ def pagina_episodio(p):
    <a class="mmz__btn mmz__btn--si" href="{esc(v['archivo'])}" download>↓ Descargar el video</a>{boton_enviar({"tipo": "video", "archivo": v["archivo"], "titulo": p["titulo"], "url": url}, "mmz__btn")}
    <a class="mmz__btn" href="{YOUTUBE}" target="_blank" rel="noopener">▶ YouTube · @tecnocriticos</a>
   </div>
-  <div class="compartir compartir--oscuro" data-compartir></div>
+  <div class="compartir compartir--oscuro" data-compartir data-video="{esc(v['archivo'])}"></div>
  </div></section>
  <div class="w hyv-cuerpo">
   {veredicto}
