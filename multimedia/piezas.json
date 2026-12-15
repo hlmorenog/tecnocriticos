@@ -1,6 +1,75 @@
 {
   "piezas": [
     {
+      "id": "2026-12-14-gasolina-o-electrico-cuanto-cuesta-rodar",
+      "fecha": "2026-12-14",
+      "seccion": "IA y tecnología",
+      "titulo": "Gasolina o eléctrico: cuánto cuesta rodar 1.000 km al mes",
+      "entradilla": "El mismo carro con dos motores, el Renault Kwid. Cargado en casa, el eléctrico cuesta 44 % menos al mes; en un cargador rápido, casi lo mismo que la gasolina. Y el ahorro tarda 17 años en pagar la diferencia de precio.",
+      "descripcion": "Video explicador que compara lo que cuesta rodar 1.000 km al mes en Colombia con el Renault Kwid a gasolina y el Kwid E-Tech eléctrico: 257.317 pesos con gasolina y 144.405 con el eléctrico cargado en casa en Bogotá. Explica que el subsidio de los estratos 1, 2 y 3 cubre solo 130 kWh, que en un cargador rápido de EPM el mes sale en 251.241 pesos, que con el ahorro los 23 millones de diferencia se pagan en unos 17 años y qué beneficios da la Ley 1964 de 2019.",
+      "texto": [
+        "## La cuenta",
+        "Tomamos el mismo carro con dos motores, el Renault Kwid a gasolina ($49.990.000) y el Kwid E-Tech eléctrico ($72.990.000), y les pusimos 1.000 kilómetros al mes. Con gasolina, a 63 km por galón y el galón a $16.211 (promedio de 13 ciudades en diciembre de 2026), cuesta $257.317 al mes. El eléctrico, a 14,2 kWh cada 100 km y cargado en casa en Bogotá a $1.016,94 el kWh, cuesta $144.405: 44 % menos.",
+        "## Ojo con el subsidio",
+        "En los estratos 1, 2 y 3 de Bogotá el subsidio cubre solo los primeros 130 kWh del mes: lo que gasta el carro se paga a tarifa plena.",
+        "## Depende del enchufe",
+        "En un cargador rápido la ventaja casi desaparece: en uno de EPM el mes sale en $251.241.",
+        "## La cuenta larga",
+        "Cargando en casa, el eléctrico ahorra $112.912 al mes, pero cuesta $23 millones más. Con ese ahorro, tardarías unos 17 años en pagar la diferencia, sin contar mantenimiento, seguro ni impuestos. Son cálculos de Tecnocríticos.",
+        "## Lo que da la ley",
+        "La Ley 1964 de 2019 fija para los eléctricos un impuesto vehicular de máximo el 1 % del valor comercial, un descuento del 10 % en el SOAT y la exención del pico y placa.",
+        "## La mirada crítica",
+        "El eléctrico ahorra en cada kilómetro solo si se carga en casa."
+      ],
+      "video": {
+        "archivo": "media/2026-12-14-gasolina-o-electrico-cuanto-cuesta-rodar.mp4",
+        "poster": "media/2026-12-14-gasolina-o-electrico-cuanto-cuesta-rodar-poster.jpg",
+        "duracion": "77 s"
+      },
+      "infografia": {
+        "archivo": "img/infografias/2026-12-14-gasolina-o-electrico.jpg",
+        "alt": "Infografía que compara lo que cuesta rodar 1.000 kilómetros al mes en Colombia con el Renault Kwid a gasolina y el Kwid E-Tech eléctrico. Con gasolina, a 16.211 pesos el galón (promedio de 13 ciudades) y 63 km por galón, son 257.317 pesos al mes. El eléctrico, a 14,2 kWh cada 100 km, cuesta 144.405 pesos cargado en casa en Bogotá en estratos 1 a 4; 173.287 en estratos 5 y 6; 193.716 en cargador lento de EPM; 205.900 en cargador rápido de Enel y 251.241 en cargador rápido de EPM. Cargado en casa ahorra 112.912 pesos al mes; con ese ahorro, los 23 millones de diferencia en el precio de compra se pagan en unos 17 años. Al final, los beneficios de la Ley 1964 de 2019, la mirada crítica y las fuentes."
+      },
+      "fuentes": [
+        {
+          "nombre": "Renault Colombia: Kwid",
+          "url": "https://www.renault.com.co/vehiculos/kwid.html"
+        },
+        {
+          "nombre": "Renault Colombia: Kwid E-Tech",
+          "url": "https://www.renault.com.co/electricos/kwid-etech.html"
+        },
+        {
+          "nombre": "El Carro Colombiano: prueba del Renault Kwid",
+          "url": "https://www.elcarrocolombiano.com/pruebas/renault-kwid-a-prueba-el-nuevo-carro-popular-de-colombia-al-desnudo-video/"
+        },
+        {
+          "nombre": "El Carro Colombiano: prueba del Kwid E-Tech",
+          "url": "https://www.elcarrocolombiano.com/pruebas/renault-kwid-e-tech-a-prueba-cumple-con-la-autonomia-prometida-video/"
+        },
+        {
+          "nombre": "Infobae: precios de la gasolina en diciembre de 2026",
+          "url": "https://www.infobae.com/colombia/2026/12/03/gasolina-en-colombia-villavicencio-cali-y-bogota-tienen-los-precios-mas-altos-en-diciembre-de-2026/"
+        },
+        {
+          "nombre": "Radio Hoy: la gasolina por ciudad en diciembre",
+          "url": "https://www.radiohoy.com/2026/12/01/gasolina-y-acpm-congelan-sus-precios-en-diciembre-asi-queda-el-galon-en-las-principales-ciudades-de-colombia/837663/"
+        },
+        {
+          "nombre": "Portafolio: cuánto cuesta cargar un eléctrico",
+          "url": "https://www.portafolio.co/negocios/vehiculo/tiene-carro-electrico-esto-es-lo-que-puede-costar-cargarlo-en-una-estacion-y-en-su-casa-en-colombia-506978"
+        },
+        {
+          "nombre": "Aptologia: el kWh en Bogotá por estrato (datos de Enel)",
+          "url": "https://www.aptologia.com/cuanto-cuesta-la-luz/bogota"
+        },
+        {
+          "nombre": "Ley 1964 de 2019 (Secretaría del Senado)",
+          "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1964_2019.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-chatgpt-gemini-y-claude-frente-a-frente",
       "fecha": "2026-12-12",
       "seccion": "IA y tecnología",

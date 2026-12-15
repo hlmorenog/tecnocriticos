@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Video · Gasolina o eléctrico: cuánto cuesta rodar</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Línea de diseño de los videos de Tecnocríticos (ver herramientas/videos/README.md). Voz: el director. */
+:root { --tinta:#111111; --acento:#00875A; --menta:#7FD1B0; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--tinta); font-family: Inter, sans-serif; }
+#lienzo { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+.fondo { position: absolute; inset: 0; }
+#f-osc { background: radial-gradient(1000px 800px at 50% 45%, #1b1f1d 0%, #111 60%, #0b0b0b 100%); }
+#f-cla { background: #fff; } #f-ver { background: radial-gradient(1100px 900px at 50% 40%, #0a9a67 0%, #00875A 55%, #006b47 100%); }
+svg#esc { position: absolute; inset: 0; }
+#grano { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .03; pointer-events: none; mix-blend-mode: overlay; }
+.marca { position: absolute; top: 72px; left: 84px; right: 84px; display: flex; justify-content: space-between; align-items: center; }
+.logo { font: 900 52px 'Inter Tight'; letter-spacing: -.02em; display: flex; align-items: baseline; gap: .308em; }
+.logo__simbolo { height: .686em; width: .554em; flex: none; display: block; overflow: visible; align-self: baseline; transform: translateY(.015em); }
+.tag { font: 700 22px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; }
+#cab { position: absolute; left: 84px; right: 84px; top: 230px; }
+.kick { font: 700 30px 'JetBrains Mono'; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 22px; }
+.tit { font: 900 84px/1.04 'Inter Tight'; letter-spacing: -.035em; }
+.tit.h1 { font-size: 104px; line-height: 1; }
+.tit span { display: inline-block; margin-right: .22em; }
+#sub { position: absolute; left: 84px; right: 84px; top: 1560px; text-align: center; font: 800 54px/1.2 'Inter Tight'; letter-spacing: -.02em; }
+#sub span { display: inline-block; margin: 0 .11em; }
+.barra-prog { position: absolute; left: 0; bottom: 0; height: 10px; background: var(--acento); }
+</style>
+</head>
+<body>
+<div id="lienzo">
+  <div class="fondo" id="f-osc"></div><div class="fondo" id="f-cla"></div><div class="fondo" id="f-ver"></div>
+  <svg id="esc" viewBox="0 0 1080 1920"></svg>
+  <svg id="grano" viewBox="0 0 1080 1920" preserveAspectRatio="none"><filter id="ruido"><feTurbulence id="turb" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/></filter><rect width="1080" height="1920" filter="url(#ruido)"/></svg>
+  <div class="marca"><div class="logo" id="logo"><svg class="logo__simbolo" id="chip" viewBox="14.25 5.75 71.5 88.5" aria-hidden="true" focusable="false"><rect x="16.75" y="8.25" width="66.50" height="83.50" rx="16.25" fill="none" id="chipborde" stroke="#00875A" stroke-width="5"/><circle cx="33" cy="24.5" r="5.9" fill="#C8553D" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="24.5" r="5.9" fill="#E3B23C" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="24.5" r="5.9" fill="#8E1B2C" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="41.5" r="5.9" fill="#1E9E5A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="41.5" r="5.9" fill="#2F5DBA" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="41.5" r="5.9" fill="#E9EEF2" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="58.5" r="5.9" fill="#E07B2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="58.5" r="5.9" fill="#9A8878" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="58.5" r="5.9" fill="#8A4FB5" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="75.5" r="5.9" fill="#6FC3C9" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="75.5" r="5.9" fill="#2A2A2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="75.5" r="5.9" fill="#A0522D" stroke="#C9A227" stroke-width="1.7"/></svg><span>tecnocríticos</span></div><div class="tag" id="tag"></div></div>
+  <div id="cab"><div class="kick" id="kick"></div><div class="tit" id="tit"></div></div>
+  <div id="sub"></div>
+  <div class="barra-prog" id="barra"></div>
+</div>
+<script>
+/* Protagonistas (los mismos de la infografía gasolina-electrico-2026): el Kwid a gasolina en rojo y el Kwid E-Tech en verde.
+   Ilustraciones propias de Tecnocríticos, sin logos. Cifras: cálculos de Tecnocríticos publicados en la infografía. */
+const V = "#00875A", M = "#7FD1B0", T = "#111111", R = "#C0392B", RL = "#FF7A6B", G = "#9a9a94";
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const out = (x) => 1 - Math.pow(1 - cl(x), 3);
+const rebote = (x) => { x = cl(x); const c = 1.70158 * 1.4; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const tramo = (t, a, b) => cl((t - a) / (b - a));
+const lerp = (a, b, k) => a + (b - a) * k;
+const fmt = (n) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+
+/* ===== Locución =====  Texto del guion (scratchpad: guion-gasolina-electrico.md); * = palabra clave. */
+const NB = " ";
+const BLOQUES = [
+  "¿Gasolina* o eléctrico*? Hicimos la cuenta con el mismo carro y dos motores*: el Renault Kwid*.",
+  "Con gasolina*, rodar 1.000* kilómetros al mes cuesta 257.317* pesos, con el galón a 16.211*, el promedio de 13* ciudades.",
+  "El eléctrico*, cargado en casa* en Bogotá, cuesta 144.405* pesos. Un 44 %* menos.",
+  "Ojo*: si estás en estrato 1, 2 o 3, el subsidio* no alcanza para el carro. Lo que pasa de 130* kilovatios hora al mes se paga a tarifa plena*.",
+  "Y en un cargador rápido* la ventaja casi desaparece: en uno de EPM*, el mes sale en 251.241* pesos.",
+  "Cargando en casa, el eléctrico ahorra 112.912* pesos al mes. Pero cuesta 23* millones* más. Con ese ahorro, tardarías 17* años* en pagar la diferencia.",
+  "La ley le da al eléctrico menos impuesto*, 10 %* menos de SOAT* y nada de pico y placa*.",
+  "Nuestra mirada: el eléctrico ahorra en cada kilómetro solo si se carga en casa*. Haz tu propia cuenta en tecnocriticos.com*."
+];
+/* Tiempos reales de cada palabra en la mezcla final (voz del director, 14 de diciembre de 2026, 18 % más rápida). */
+const TIEMPOS = [0.0, 0.9, 1.42, 2.18, 2.6, 2.78, 3.0, 3.24, 3.34, 3.54, 3.88, 4.22, 4.42, 5.42, 5.62, 6.04, 6.9, 7.16, 7.74, 8.46, 8.76, 9.28, 9.52, 9.7, 10.2, 13.06, 14.0, 14.28, 14.42, 14.86, 15.06, 16.86, 17.02, 17.48, 17.64, 17.9, 19.24, 19.38, 19.92, 20.52, 20.64, 20.88, 21.08, 21.56, 22.2, 24.5, 24.96, 25.58, 26.5, 27.74, 28.34, 28.44, 28.72, 28.88, 29.18, 29.86, 30.04, 30.32, 31.0, 31.2, 31.7, 31.9, 32.34, 32.54, 32.68, 33.26, 33.4, 33.56, 33.88, 34.08, 34.68, 35.36, 35.76, 35.92, 36.1, 36.42, 36.74, 36.96, 37.26, 38.2, 38.44, 38.54, 38.66, 38.94, 39.36, 39.94, 40.52, 41.02, 42.06, 42.2, 42.4, 42.58, 43.08, 43.5, 43.72, 44.06, 44.36, 46.78, 47.84, 48.36, 48.5, 48.8, 49.22, 49.78, 50.4, 52.22, 52.52, 52.82, 53.7, 54.06, 54.5, 55.12, 55.44, 56.3, 56.48, 56.68, 57.06, 57.7, 58.14, 58.72, 59.02, 59.26, 59.46, 60.76, 60.94, 61.24, 61.54, 61.76, 61.96, 62.4, 62.78, 63.76, 64.34, 64.8, 65.0, 65.38, 65.76, 65.98, 66.2, 66.38, 66.48, 67.48, 67.84, 68.62, 68.76, 69.32, 70.0, 70.24, 70.46, 71.04, 71.5, 71.8, 71.96, 72.2, 72.36, 73.32, 73.46, 73.6, 73.76, 74.1, 74.4];
+const DUR_AUDIO = 76.66;
+let PALABRAS = [], INI = [], n = 0;
+BLOQUES.forEach((b) => { const ws = b.split(" "); INI.push(n ? Math.max(0, TIEMPOS[n] - 0.35) : 0);
+  ws.forEach((w) => { PALABRAS.push([TIEMPOS[n], w.replace("*", ""), w.includes("*") ? 1 : 0]); n++; }); });
+const DUR = DUR_AUDIO; window.DURACION = DUR;
+const B = (i) => INI[i];
+const PAL = (txt, desde = 0) => { const p = PALABRAS.find((q) => q[0] >= desde - 0.01 && q[1].toLowerCase().replace(/^[¿]/, "").startsWith(txt.toLowerCase())); return p ? p[0] : desde; };
+
+const ESC = [
+  { b: 0, tema: "oscura", tag: "Explicado · Carros", kick: "La tecnología, sin fanatismo", tit: "¿Gasolina o eléctrico? | Hicimos la cuenta", h1: true, sinSub: true },
+  { b: 1, tema: "clara", tag: "Gasolina", kick: "1.000 km al mes", tit: "El Kwid a gasolina", m: "g" },
+  { b: 2, tema: "oscura", tag: "Eléctrico", kick: "Cargado en casa", tit: "El Kwid E-Tech", m: "e" },
+  { b: 3, tema: "clara", tag: "Estratos 1, 2 y 3", kick: "Ojo con el subsidio", tit: "No alcanza para el carro" },
+  { b: 4, tema: "oscura", tag: "Carga pública", kick: "Depende del enchufe", tit: "La ventaja casi desaparece" },
+  { b: 5, tema: "clara", tag: "La cuenta larga", kick: "Ahorro vs. precio", tit: "17 años para pagarlo" },
+  { b: 6, tema: "oscura", tag: "Ley 1964 de 2019", kick: "Lo que da la ley", tit: "Tres ventajas" },
+  { b: 7, tema: "verde", tag: "La mirada crítica", kick: "La mirada crítica", tit: "Ahorra solo si cargas en casa" },
+];
+const desde = (e) => B(e.b);
+const escenaDe = (t) => ESC.reduce((a, e, i) => (t >= desde(e) - 0.15 ? i : a), 0);
+
+const FRASES = []; { let f = []; PALABRAS.forEach((p, i) => { f.push(p); const resto = PALABRAS.slice(i + 1).findIndex((q) => /[.,:?;]$/.test(q[1])) + 1;
+  if (/[.,:?;]$/.test(p[1]) || (f.length >= 7 && resto > 2) || i === PALABRAS.length - 1) { FRASES.push(f); f = []; } }); }
+function subtitulos(t, tema) {
+  if (ESC[escenaDe(t)].sinSub) return "";
+  const idx = FRASES.findIndex((f, i) => t >= f[0][0] - 0.12 && (i === FRASES.length - 1 || t < FRASES[i + 1][0][0] - 0.12));
+  if (idx < 0) return "";
+  const k = tema === "clara" ? V : tema === "verde" ? T : M, base = tema === "clara" ? T : "#fff";
+  return FRASES[idx].map((p) => { const a = out(tramo(t, p[0] - 0.05, p[0] + 0.18));
+    return `<span style="color:${p[2] ? k : base};opacity:${0.16 + 0.84 * a};transform:translateY(${(1 - a) * 16}px)">${p[1]}</span>`; }).join("");
+}
+
+/* ===== Dibujo ===== */
+const defs = () => `<defs>
+  <radialGradient id="halo"><stop offset="0" stop-color="${M}" stop-opacity=".45"/><stop offset="1" stop-color="${M}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="haloR"><stop offset="0" stop-color="${RL}" stop-opacity=".45"/><stop offset="1" stop-color="${RL}" stop-opacity="0"/></radialGradient>
+  <filter id="sombra" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".18"/></filter></defs>`;
+const mono = (x, y, txt, color, op = 1, tam = 26, anchor = "middle") => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="JetBrains Mono" font-weight="700" font-size="${tam}" letter-spacing="3" fill="${color}" opacity="${op}">${txt}</text>`;
+const grande = (x, y, txt, color, op = 1, tam = 120, anchor = "middle") => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="Inter Tight" font-weight="900" font-size="${tam}" letter-spacing="-3" fill="${color}" opacity="${op}">${txt}</text>`;
+const texto = (x, y, txt, color, op = 1, tam = 40, anchor = "start", peso = 800) => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="Inter Tight" font-weight="${peso}" font-size="${tam}" letter-spacing="-1" fill="${color}" opacity="${op}">${txt}</text>`;
+const pastilla = (x, y, txt, fondo, op = 1, tam = 30, color = "#fff") => { const w = txt.length * tam * 0.62 + 56;
+  return `<g opacity="${op}"><rect x="${x - w / 2}" y="${y - tam * 0.95}" width="${w}" height="${tam * 1.9}" rx="${tam * 0.95}" fill="${fondo}"/>
+    <text x="${x}" y="${y + tam * 0.36}" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="${tam}" letter-spacing="3" fill="${color}">${txt}</text></g>`; };
+const trazo = (d, k, color, w = 6, op = 1) => `<path d="${d}" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="${1 - cl(k)}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" opacity="${op}"/>`;
+const flota = (t, f = 0, a = 10) => Math.sin(t * 1.1 + f) * a;
+const aparece = (k, x, y, cuerpo) => { const s = lerp(0.6, 1, rebote(k)); return `<g opacity="${cl(k * 2.5)}" transform="translate(${x} ${y}) scale(${s}) translate(${-x} ${-y})">${cuerpo}</g>`; };
+
+/* Kwid (ilustración propia, carro de ciudad): centrado en (x, y), ancho base 260. */
+function kwid(x, y, s, color, rot = 0, rayo = false) {
+  const r = [[70, 90], [176, 90]].map(([cx, cy]) => `<g transform="rotate(${rot} ${cx} ${cy})"><circle cx="${cx}" cy="${cy}" r="15" fill="#1b1b1b"/><circle cx="${cx}" cy="${cy}" r="7" fill="#9aa0a6"/><line x1="${cx - 7}" y1="${cy}" x2="${cx + 7}" y2="${cy}" stroke="#555" stroke-width="2"/></g>`).join("");
+  return `<g transform="translate(${x} ${y}) scale(${s}) translate(-130 -60)"><ellipse cx="124" cy="104" rx="104" ry="6" fill="#000" opacity=".12"/>
+    <path d="M30 80 Q30 62 48 58 L74 38 Q84 30 100 30 L156 30 Q172 30 180 42 L194 60 Q210 64 212 78 L212 88 L30 88 Z" fill="${color}"/>
+    <path d="M84 44 L102 36 L150 36 Q162 36 170 46 L180 58 L76 58 Z" fill="#cfe3f0" opacity=".9"/><line x1="126" y1="36" x2="124" y2="58" stroke="${color}" stroke-width="4"/>
+    <rect x="200" y="66" width="12" height="6" rx="3" fill="#ffe08a"/>${r}
+    ${rayo ? `<path d="M118 62 l-6 12 h7 l-4 10 l12 -15 h-7 l4 -7 z" fill="#fff" opacity=".9"/>` : ""}</g>`; }
+/* Surtidor y enchufe (propios). */
+const surtidor = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s}) translate(-40 -50)"><rect x="10" y="14" width="40" height="76" rx="6" fill="${c}"/><rect x="17" y="22" width="26" height="18" rx="3" fill="#fff" opacity=".9"/><rect x="6" y="86" width="48" height="8" rx="3" fill="#111"/><path d="M50 32 h10 a6 6 0 0 1 6 6 v34 a5 5 0 0 0 10 0 v-30 l-8 -10" fill="none" stroke="#444" stroke-width="4" stroke-linecap="round"/><path d="M30 52 q-7 10 0 16 q7 -6 0 -16z" fill="#fff"/></g>`;
+const enchufe = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s}) translate(-40 -50)"><rect x="12" y="14" width="40" height="76" rx="6" fill="${c}"/><rect x="19" y="22" width="26" height="18" rx="3" fill="#fff" opacity=".9"/><rect x="8" y="86" width="48" height="8" rx="3" fill="#111"/><path d="M52 40 q18 0 18 22 v14" fill="none" stroke="#444" stroke-width="4" stroke-linecap="round"/><rect x="63" y="74" width="14" height="14" rx="3" fill="#444"/><path d="M33 48 l-8 14 h7 l-4 12 l12 -16 h-7 l4 -10z" fill="#fff"/></g>`;
+const casa = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-90 10 L0 -70 L90 10" fill="none" stroke="${c}" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/><rect x="-68" y="0" width="136" height="100" rx="8" fill="none" stroke="${c}" stroke-width="10"/><rect x="-18" y="42" width="36" height="58" rx="4" fill="${c}"/></g>`;
+
+const bez = (p0, p1, p2, p3, n = 28) => Array.from({ length: n + 1 }, (_, i) => { const u = i / n, a = (1 - u) ** 3, b = 3 * u * (1 - u) ** 2, c = 3 * u * u * (1 - u), d = u ** 3;
+  return [a * p0[0] + b * p1[0] + c * p2[0] + d * p3[0], a * p0[1] + b * p1[1] + c * p2[1] + d * p3[1]]; });
+const dBez = (p0, p1, p2, p3) => `M${p0} C${p1} ${p2} ${p3}`;
+function enCamino(pts, u) { const seg = []; let L = 0; for (let i = 1; i < pts.length; i++) { const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); seg.push(d); L += d; }
+  let r = cl(u) * L, j = 0; while (j < seg.length - 1 && r > seg[j]) { r -= seg[j]; j++; } const k = seg[j] ? r / seg[j] : 0;
+  return [lerp(pts[j][0], pts[j + 1][0], k), lerp(pts[j][1], pts[j + 1][1], k)]; }
+function particulas(pts, t, color, n = 6, r = 10, op = 1, vel = 0.5, forma = "c") {
+  let s = ""; for (let i = 0; i < n; i++) { const u = (t * vel + i / n) % 1, [x, y] = enCamino(pts, u), a = op * Math.sin(u * Math.PI);
+    s += forma === "gota" ? `<path d="M${x} ${y - r * 1.4} Q${x + r} ${y} ${x} ${y + r} Q${x - r} ${y} ${x} ${y - r * 1.4}Z" fill="${color}" opacity="${a}"/>`
+      : forma === "rayo" ? `<path transform="translate(${x} ${y}) scale(${r / 10})" d="M2 -12 l-8 13 h6 l-3 11 l11 -14 h-6 l4 -10z" fill="${color}" opacity="${a}"/>`
+      : `<circle cx="${x}" cy="${y}" r="${r}" fill="${color}" opacity="${a}"/>`; }
+  return s; }
+const moneda = (x, y, r, op, c = "#E3B23C") => `<g opacity="${op}"><circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><circle cx="${x}" cy="${y}" r="${r * .7}" fill="none" stroke="#fff" stroke-width="${r * .12}" opacity=".6"/><text x="${x}" y="${y + r * .38}" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="${r * 1.05}" fill="#fff">$</text></g>`;
+const carretera = (y, k, op, t, color = "#3a3a3a", dash = "#cfcfc8") => { let s = trazo(`M60 ${y} L1020 ${y}`, k, color, 14, op);
+  if (k > .6) for (let j = 0; j < 9; j++) { const x = ((j * 130 - t * 260) % 1170 + 1170) % 1170 - 60; s += `<rect x="${x}" y="${y - 2}" width="60" height="4" rx="2" fill="${dash}" opacity="${op * out((k - .6) / .4)}"/>`; } return s; };
+
+function escena(t) {
+  let g = ""; const i = escenaDe(t), e = ESC[i], ini = desde(e), fin = i < ESC.length - 1 ? desde(ESC[i + 1]) : DUR;
+  const entra = out(tramo(t, ini - 0.1, ini + 0.7)), sale = 1 - ease(tramo(t, fin - 0.45, fin - 0.05));
+  const op = entra * sale, clara = e.tema === "clara";
+  let zoom = (1 + 0.025 * Math.sin(t * 0.35)) * lerp(1.07, 1, ease(tramo(t, ini, ini + 1.6)));
+  const k = (palabra, a = -0.2, b = 0.6, d = ini) => tramo(t, PAL(palabra, d) + a, PAL(palabra, d) + b);
+
+  if (i === 0) { // Portada: carretera que se dibuja; los dos Kwid llegan rodando; gotas al de gasolina y chispas al eléctrico.
+    const kg = k("¿Gasolina", -.2, .9), ke = k("eléctrico", -.3, .9), km = k("motores", -.4, .8), kk = k("Kwid", -.3, .7);
+    const y = 1200, xg = lerp(-300, 290, out(kg)), xe = lerp(1380, 790, out(ke));
+    g += carretera(y + 95, out(tramo(t, .1, 1.2)), sale, t);
+    g += `<circle cx="290" cy="${y}" r="270" fill="url(#haloR)" opacity="${.6 * out(kg) * sale}"/><circle cx="790" cy="${y}" r="270" fill="url(#halo)" opacity="${.6 * out(ke) * sale}"/>`;
+    // estelas de velocidad mientras llegan
+    [[xg, kg, -1, RL], [xe, ke, 1, M]].forEach(([x, kk2, dir, c]) => { const v = 1 - out(kk2); if (v > .02 && kk2 > 0) for (let j = 0; j < 4; j++) g += `<rect x="${x + dir * (190 + j * 40) - (dir < 0 ? 120 : 0)}" y="${y - 30 + j * 22}" width="${120 * v}" height="6" rx="3" fill="${c}" opacity="${.6 * v * sale}"/>`; });
+    g += `<g opacity="${sale}">${kwid(xg, y + flota(t, 0, 3), 1.35, RL, t * 600 * (1 - out(kg)))}${kwid(xe, y + flota(t, 2, 3), 1.35, M, -t * 600 * (1 - out(ke)), true)}</g>`;
+    if (kg > 0) { const sy = y - 300 + flota(t, 1, 6); g += `<g opacity="${out(kg) * sale}">${surtidor(290, sy, 1.5, RL)}</g>`;
+      const p = bez([320, sy - 10], [380, sy + 80], [340, y - 120], [300, y - 60]); g += trazo(dBez([320, sy - 10], [380, sy + 80], [340, y - 120], [300, y - 60]), out(tramo(kg, .4, 1)), "#5a5a5a", 4, out(kg) * sale) + particulas(p, t, RL, 5, 9, out(tramo(kg, .6, 1)) * sale, .7, "gota"); }
+    if (ke > 0) { const sy = y - 300 + flota(t, 3, 6); g += `<g opacity="${out(ke) * sale}">${enchufe(790, sy, 1.5, V)}</g>`;
+      const p = bez([840, sy + 20], [900, sy + 100], [830, y - 120], [800, y - 60]); g += trazo(dBez([840, sy + 20], [900, sy + 100], [830, y - 120], [800, y - 60]), out(tramo(ke, .4, 1)), "#5a5a5a", 4, out(ke) * sale) + particulas(p, t, M, 5, 11, out(tramo(ke, .6, 1)) * sale, .8, "rayo"); }
+    if (km > 0) g += mono(540, y + 200, "EL MISMO CARRO · DOS MOTORES", "#fff", out(km) * sale, 28);
+    if (kk > 0) { const s = lerp(1.4, 1, rebote(kk)); g += `<g transform="translate(540 ${y + 280}) scale(${s}) translate(-540 ${-(y + 280)})">${pastilla(540, y + 280, "RENAULT KWID", "#2a2a2a", out(kk) * sale, 28)}</g>`; }
+  } else if (i === 1) { // Gasolina: el surtidor llena galón por galón y la plata sale volando.
+    const kr = k("rodar", -.3, 1), kc = k("cuesta", -.3, 2.2), kgal = k("galón", -.3, .7), k13 = k("13", -.3, .6);
+    const sx = 230, sy = 820 + flota(t, 0, 5);
+    g += `<g filter="url(#sombra)">${aparece(op, sx, sy, surtidor(sx, sy, 3.2, R))}</g>`;
+    // contador del surtidor
+    g += `<rect x="${sx - 78}" y="${sy - 104}" width="96" height="40" rx="6" fill="#fff" opacity="${op}"/>` + mono(sx - 30, sy - 75, `${(15.9 * out(kc)).toFixed(1).replace(".", ",")}`, R, op, 24);
+    // manguera al carro con gotas
+    const cx = lerp(-200, 560, out(kr)), cy = 1230;
+    g += carretera(cy + 72, out(kr), op, t, "#e4e4e0", "#fff") + kwid(cx, cy, 1.4, R, t * 500 * (1 - out(kr)));
+    if (kr > .5) { const p = bez([sx + 90, sy - 60], [sx + 260, sy + 80], [cx - 60, cy - 220], [cx - 70, cy - 40]); g += trazo(dBez([sx + 90, sy - 60], [sx + 260, sy + 80], [cx - 60, cy - 220], [cx - 70, cy - 40]), out(tramo(kr, .5, 1)), "#444", 6, op) + particulas(p, t, R, 6, 11, op * out(kc * 2), .8, "gota"); }
+    // la cifra cuenta y las monedas salen
+    g += grande(990, 760, `$${fmt(257317 * out(kc))}`, T, op * out(kc * 3), 118, "end") + mono(990, 815, "AL MES · GASOLINA", R, op * out(kc * 2), 24, "end");
+    if (kc > 0) for (let j = 0; j < 7; j++) { const u = ((t - PAL("cuesta", ini)) * .6 + j / 7) % 1; if (u < 0) continue; g += moneda(lerp(820, 1000, (j * 37 % 7) / 7), 860 + 300 * u, 18, op * Math.sin(u * Math.PI) * out(kc)); }
+    if (kgal > 0) { const s = lerp(1.3, 1, rebote(kgal)); g += `<g transform="translate(760 1010) scale(${s}) translate(-760 -1010)">${pastilla(760, 1010, "GALÓN A $16.211", R, op * out(kgal), 26)}</g>`; }
+    if (k13 > 0) g += mono(760, 1080, "PROMEDIO DE 13 CIUDADES · DIC. 2026", "#737373", op * out(k13), 22);
+  } else if (i === 2) { // Eléctrico: la casa se dibuja, el cable lleva chispas al carro y la barra se encoge frente a la gasolina.
+    const kc = k("casa", -.3, .8), kb = k("cuesta", -.3, 1.8), k44 = k("44", -.3, .9);
+    const hx = 250, hy = 790 + flota(t, 0, 5), dib = out(tramo(t, ini, ini + 1.2));
+    g += `<circle cx="${hx}" cy="${hy}" r="240" fill="url(#halo)" opacity="${.6 * op}"/>` + trazo(`M${hx - 144} ${hy + 16} L${hx} ${hy - 112} L${hx + 144} ${hy + 16}`, dib, M, 14, op) + trazo(`M${hx - 109} ${hy} L${hx - 109} ${hy + 160} L${hx + 109} ${hy + 160} L${hx + 109} ${hy}`, dib, M, 14, op)
+      + `<rect x="${hx - 29}" y="${hy + 67}" width="58" height="93" rx="6" fill="${M}" opacity="${op * out(tramo(dib, .7, 1))}"/>`;
+    if (kc > 0) { const cx = lerp(hx + 500, hx + 60, out(kc)), cy = 1090; g += kwid(cx, cy, 1.15, M, -t * 500 * (1 - out(kc)), true);
+      const p = bez([hx + 109, hy + 120], [hx + 220, hy + 160], [cx + 40, cy - 160], [cx + 10, cy - 40]); g += trazo(dBez([hx + 109, hy + 120], [hx + 220, hy + 160], [cx + 40, cy - 160], [cx + 10, cy - 40]), out(tramo(kc, .5, 1)), "#5a5a5a", 5, op) + particulas(p, t, M, 6, 12, op * out(tramo(kc, .7, 1)), .9, "rayo"); }
+    g += grande(990, 760, `$${fmt(144405 * out(kb))}`, "#fff", op * out(kb * 3), 118, "end") + mono(990, 815, "AL MES · CARGADO EN CASA, BOGOTÁ", M, op * out(kb * 2), 22, "end");
+    const yb = 1250, Lb = 110, W = 860, ka = out(tramo(kb, .3, 1)), wE = lerp(W, W * 144405 / 257317, ease(k44));
+    if (kb > 0) { g += texto(Lb, yb - 18, "Gasolina", "#fff", op * ka, 34) + `<rect x="${Lb}" y="${yb}" width="${W * ka}" height="46" rx="23" fill="${RL}" opacity="${op}"/>`
+      + texto(Lb, yb + 112, "Eléctrico en casa", "#fff", op * ka, 34) + `<rect x="${Lb}" y="${yb + 130}" width="${wE * ka}" height="46" rx="23" fill="${M}" opacity="${op}"/>`;
+      if (k44 > 0) { g += `<rect x="${Lb + wE}" y="${yb + 130}" width="${W - wE}" height="46" rx="23" fill="none" stroke="${M}" stroke-width="3" stroke-dasharray="10 8" opacity="${op * out(k44) * .6}"/>`;
+        const s = lerp(1.5, 1, rebote(k44)); g += `<g transform="translate(${Lb + W * 144405 / 257317 + 160} ${yb + 153}) scale(${s}) translate(${-(Lb + W * 144405 / 257317 + 160)} ${-(yb + 153)})">${pastilla(Lb + W * 144405 / 257317 + 160, yb + 153, "−44 %", V, op * out(k44), 32)}</g>`; } }
+  } else if (i === 3) { // Estratos: el medidor se llena; el subsidio cubre hasta 130 kWh y lo del carro va a tarifa plena.
+    const ke = k("estrato", -.3, .9), ks = k("subsidio", -.3, 1), kn = k("carro", -.3, 1), k130 = k("130", -.4, .9), kp = k("plena", -.3, .7);
+    const y0 = 1000, x0 = 110, W = 860, s130 = 0.48, xm = x0 + W * s130;
+    if (ke > 0) [1, 2, 3].forEach((n, j) => { const kk = tramo(ke, j * .15, j * .15 + .5), s = lerp(1.4, 1, rebote(kk)); g += `<g transform="translate(${310 + j * 230} 700) scale(${s}) translate(${-(310 + j * 230)} -700)">${pastilla(310 + j * 230, 700, `ESTRATO ${n}`, T, op * out(kk), 24)}</g>`; });
+    g += `<rect x="${x0}" y="${y0}" width="${W}" height="120" rx="20" fill="#EEEEE9" opacity="${op}"/>`;
+    if (ks > 0) { g += `<rect x="${x0}" y="${y0}" width="${W * s130 * out(ks)}" height="120" rx="20" fill="${V}" opacity="${op}"/>` + mono(x0 + W * s130 / 2, y0 + 70, "SUBSIDIO", "#fff", op * out(tramo(ks, .5, 1)), 26);
+      // casa con chispas que llenan la parte subsidiada
+      const p = [[x0 + 30, y0 - 150], [x0 + W * s130 / 2, y0 - 40], [x0 + W * s130 / 2, y0 + 10]]; g += casa(x0 + 80, y0 - 160 + flota(t, 0, 4), .7, V) + particulas(p, t, V, 4, 9, op * out(ks), .7, "rayo"); }
+    if (kn > 0) { const wn = W * (1 - s130) * out(kn); g += `<rect x="${xm}" y="${y0}" width="${wn}" height="120" rx="20" fill="${R}" opacity="${op}"/>` + mono(x0 + W * (s130 + 1) / 2, y0 + 70, "EL CARRO", "#fff", op * out(tramo(kn, .5, 1)), 26);
+      const cx = x0 + W * (s130 + 1) / 2, cy = y0 - 120 + flota(t, 1, 4); g += kwid(cx, cy, .95, V, 0, true) + particulas([[cx, cy + 30], [cx, y0 + 10]], t, R, 3, 9, op * out(kn), 1, "rayo"); }
+    if (k130 > 0) { g += trazo(`M${xm} ${y0 - 30} L${xm} ${y0 + 170}`, out(k130), T, 6, op) + texto(xm, y0 + 250, "130 kWh", T, op * out(k130), 64, "middle", 900) + mono(xm, y0 + 295, "CONSUMO DE SUBSISTENCIA · BOGOTÁ", "#737373", op * out(k130), 20); }
+    if (kp > 0) { const s = lerp(1.25, 1, rebote(kp)); g += `<g transform="translate(540 1440) scale(${s}) rotate(${-4 * (1 - out(kp))}) translate(-540 -1440)">${grande(540, 1450, "$1.016,94", R, op * out(kp), 104)}${mono(540, 1496, "EL KWH A TARIFA PLENA · ENEL, NOV. 2026", R, op * out(kp), 22)}</g>`; }
+  } else if (i === 4) { // Carga pública: cada barra es una carrera; el carro avanza por su barra; EPM rápida casi alcanza a la gasolina.
+    const kr = k("rápido", -.3, .8), kepm = k("EPM", -.3, 1.1), kv = k("251.241", -.3, 1.4);
+    const F = [["Casa, estratos 1 a 4", 144405, M], ["Casa, estratos 5 y 6", 173287, M], ["EPM, carga lenta", 193716, M], ["Enel, carga rápida", 205900, M], ["EPM, carga rápida", 251241, M], ["Gasolina", 257317, RL]];
+    const x0 = 110, W = 860, max = 257317;
+    F.forEach(([et, v, c], j) => { const y = 600 + j * 140, kk = j < 4 ? tramo(t, ini + .3 + j * .3, ini + 1.2 + j * .3) : j === 4 ? kepm : tramo(t, ini + .3, ini + 1.2);
+      const hi = j === 4 && kv > 0, w = W * v / max * ease(kk);
+      g += texto(x0, y, et, j === 5 ? RL : "#fff", op * out(kk * 2), 34) + `<rect x="${x0}" y="${y + 18}" width="${W}" height="40" rx="20" fill="#2a2a2a" opacity="${op}"/>`
+        + `<rect x="${x0}" y="${y + 18}" width="${w}" height="40" rx="20" fill="${c}" opacity="${op * (hi || j === 5 ? 1 : .72)}"/>`
+        + (kk > 0 ? kwid(x0 + Math.max(w, 60) - 34, y + 26, .34, j === 5 ? RL : M, -t * 400 * (1 - out(kk)), j < 5) : "")
+        + mono(x0 + W, y, `$${fmt(v * ease(kk))}`, hi ? M : "#cfcfc8", op * out(kk * 2), 26, "end"); });
+    if (kv > 0) { const xg = x0 + W * 251241 / max, xx = x0 + W; g += `<rect x="${xg}" y="${600 + 4 * 140 + 10}" width="${xx - xg}" height="196" rx="8" fill="#fff" opacity="${.12 * op * (0.6 + .4 * Math.sin(t * 6))}"/>`;
+      const s = lerp(1.5, 1, rebote(kv)); g += `<g transform="translate(540 1470) scale(${s}) translate(-540 -1470)">${pastilla(540, 1470, "CASI IGUAL QUE LA GASOLINA", R, op * out(kv), 26)}</g>`; }
+    if (kr > 0) g += `<g opacity="${op * out(kr)}">${enchufe(960, 500 + flota(t, 0, 6), 1, V)}</g>`;
+  } else if (i === 5) { // Ahorro vs. precio: las monedas caen mes a mes en la barra de los 23 millones; el contador de años avanza.
+    const ka = k("ahorra", -.3, 1.6), kp = k("23", -.3, .9), k17 = k("17", -.4, 2.4);
+    g += grande(540, 690, `$${fmt(112912 * out(ka))}`, V, op * out(ka * 3), 120) + mono(540, 745, "AHORRO AL MES CARGANDO EN CASA", "#737373", op * out(ka * 2), 24);
+    if (ka > 0) for (let j = 0; j < 5; j++) { const u = ((t - PAL("ahorra", ini)) * .7 + j / 5) % 1; if (u >= 0) g += moneda(540 + 260 * Math.sin(j * 2.3), 780 + 160 * u, 20, op * Math.sin(u * Math.PI) * out(ka)); }
+    const x0 = 110, W = 860, y = 1010;
+    if (kp > 0) { const s = lerp(1.3, 1, rebote(kp)); g += texto(x0, y - 30, "Diferencia de precio", T, op * out(kp), 38) + `<g transform="translate(${x0 + W} ${y - 40}) scale(${s}) translate(${-(x0 + W)} ${-(y - 40)})">${mono(x0 + W, y - 30, "$23.000.000", R, op * out(kp), 30, "end")}</g>`
+      + `<rect x="${x0}" y="${y}" width="${W * out(kp)}" height="70" rx="35" fill="#EEEEE9" stroke="${R}" stroke-width="3" opacity="${op}"/>`; }
+    if (k17 > 0) { const ll = ease(k17), anos = 17 * ll, xf = x0 + Math.max(70, W * ll);
+      g += `<rect x="${x0}" y="${y}" width="${Math.max(70, W * ll)}" height="70" rx="35" fill="${V}" opacity="${op}"/>`;
+      if (ll < 1) for (let j = 0; j < 3; j++) { const u = (t * 1.4 + j / 3) % 1; g += moneda(xf - 30, y - 200 + 210 * u, 16, op * Math.sin(u * Math.PI)); }
+      for (let j = 0; j <= 17; j++) { const x = x0 + W * j / 17, on = j / 17 <= ll + .001; g += `<line x1="${x}" y1="${y + 86}" x2="${x}" y2="${y + (j % 5 ? 104 : 118)}" stroke="${on ? T : "#d6d6d0"}" stroke-width="3" opacity="${op}"/>`; if (j % 5 === 0 || j === 17) g += mono(x, y + 150, `${j}`, on ? T : "#c9c9c2", op, 20); }
+      g += grande(540, 1390, `${Math.floor(anos)} años`, T, op * out(k17 * 3), 150) + mono(540, 1445, "SOLO CON EL AHORRO EN ENERGÍA", "#737373", op * out(k17 * 2), 22); }
+  } else if (i === 6) { // La ley: tres tarjetas que se construyen, cada una con su ícono animado.
+    const ki = tramo(t, ini + .2, ini + 1.1), ks = k("SOAT", -.3, .9), kp = k("pico", -.3, 1);
+    const card = (y, kk, ico, t1, t2) => { if (kk <= 0) return ""; const yy = y + (1 - out(kk)) * 80;
+      return `<g opacity="${op * out(kk * 1.5)}"><rect x="110" y="${yy}" width="860" height="200" rx="28" fill="#1d1d1d" stroke="#333" stroke-width="3"/>${trazo(`M110 ${yy + 200} L970 ${yy + 200}`, out(kk), M, 6, 1)}${ico(290, yy + 100, kk)}${texto(470, yy + 92, t1, "#fff", 1, 44)}${texto(470, yy + 142, t2, "#9a9a94", 1, 28, "start", 600)}</g>`; };
+    const dial = (x, y, kk) => { const a = -Math.PI / 2 + 2 * Math.PI * .1 * out(kk); return `<circle cx="${x}" cy="${y}" r="62" fill="none" stroke="#333" stroke-width="12"/><path d="M${x} ${y - 62} A62 62 0 0 1 ${x + 62 * Math.cos(a)} ${y + 62 * Math.sin(a)}" fill="none" stroke="${M}" stroke-width="12" stroke-linecap="round"/>${grande(x, y + 16, "≤1%", M, 1, 44)}`; };
+    const escudo = (x, y, kk) => { const d = `M${x} ${y - 70} L${x + 60} ${y - 46} L${x + 60} ${y + 6} C${x + 60} ${y + 46} ${x + 30} ${y + 70} ${x} ${y + 82} C${x - 30} ${y + 70} ${x - 60} ${y + 46} ${x - 60} ${y + 6} L${x - 60} ${y - 46}Z`;
+      return `<path d="${d}" fill="${M}" opacity=".15"/>${trazo(d, out(kk), M, 7, 1)}${grande(x, y + 18, "−10%", M, out(tramo(kk, .5, 1)), 38)}`; };
+    const placa = (x, y, kk) => `<rect x="${x - 105}" y="${y - 46}" width="210" height="92" rx="12" fill="#F2C94C"/>${texto(x, y + 18, "ABC 123", T, 1, 46, "middle", 900)}${trazo(`M${x - 115} ${y + 50} L${x + 115} ${y - 60}`, out(tramo(kk, .4, 1)), RL, 10, 1)}`;
+    g += card(600, ki, dial, "Impuesto vehicular", "máximo 1 % del valor comercial") + card(850, ks, escudo, "SOAT", "10 % menos en la prima") + card(1100, kp, placa, "Sin pico y placa", "ni día sin carro");
+    if (ki > 0) for (let j = 0; j < 8; j++) { const a = j * Math.PI / 4 + t * .6, r = 330 + 20 * Math.sin(t * 2 + j); g += `<circle cx="${540 + Math.cos(a) * r}" cy="${960 + Math.sin(a) * r * 1.4}" r="4" fill="${M}" opacity="${.35 * op}"/>`; }
+  } else { // Cierre verde: la casa se dibuja, el carro se enchufa; luego la infografía en la web.
+    const kb = tramo(t, ini, ini + 1.2), kc = k("casa", -.3, .8, PAL("carga", ini)), ki = k("Haz", -.3, 1.1), ku = k("tecnocriticos", -.3, .6);
+    const fuera = ease(ki);
+    if (fuera < 1) { const a = 1 - fuera, hy = 840;
+      g += `<g opacity="${a}">${trazo(`M360 ${hy + 20} L540 ${hy - 140} L720 ${hy + 20}`, out(kb), "#fff", 16, 1)}${trazo(`M396 ${hy} L396 ${hy + 200} L684 ${hy + 200} L684 ${hy}`, out(kb), "#fff", 16, 1)}
+        <rect x="508" y="${hy + 84}" width="64" height="116" rx="6" fill="#fff" opacity="${out(tramo(kb, .7, 1))}"/></g>`;
+      const cx = lerp(1300, 760, out(tramo(t, ini + .4, ini + 1.6))); g += `<g opacity="${a}">${kwid(cx, hy + 330, 1.2, "#fff", -t * 500 * (1 - out(tramo(t, ini + .4, ini + 1.6))), false)}</g>`;
+      if (kc > 0) { const p = bez([684, hy + 160], [740, hy + 200], [cx - 60, hy + 210], [cx - 40, hy + 280]); g += trazo(dBez([684, hy + 160], [740, hy + 200], [cx - 60, hy + 210], [cx - 40, hy + 280]), out(kc), "#fff", 5, a) + particulas(p, t, "#fff", 5, 11, a * out(kc), .9, "rayo");
+        const s = lerp(1.4, 1, rebote(kc)); g += `<g transform="translate(540 1330) scale(${s}) translate(-540 -1330)">${pastilla(540, 1330, "SOLO SI CARGAS EN CASA", T, a * out(kc), 28)}</g>`; } }
+    if (ki > 0) { const w = 360, h = w * 1468 / 1080, x = 540 - w / 2, y = 520 + (1 - out(ki)) * 300 + flota(t, 1, 6);
+      g += `<g opacity="${out(ki * 1.5)}" transform="rotate(${lerp(8, -3, out(ki))} 540 960)" filter="url(#sombra)"><rect x="${x - 14}" y="${y - 14}" width="${w + 28}" height="${h * .7 + 28}" rx="22" fill="#fff"/>
+        <svg x="${x}" y="${y}" width="${w}" height="${h * .7}" viewBox="0 0 ${w} ${h * .7}"><image href="../../../img/infografias/2026-12-14-gasolina-o-electrico.jpg" x="0" y="${-((t * 30) % (h * .3))}" width="${w}" height="${h}"/></svg></g>`;
+      g += mono(540, 1290, "CALCULADORA CON TUS KILÓMETROS Y TU CIUDAD", "#fff", out(ki), 22); }
+    if (ku > 0) { const s = lerp(1.3, 1, rebote(ku)); g += `<g opacity="${out(ku * 2)}" transform="translate(540 1420) scale(${s})"><rect x="-300" y="-52" width="600" height="104" rx="52" fill="${T}"/>
+      <text x="0" y="18" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="54" letter-spacing="-1" fill="#fff">tecnocriticos.com</text></g>`; }
+    g += `<g opacity="${out(kb)}">${mono(540, 1820, "CÁLCULOS DE TECNOCRÍTICOS · 1.000 KM AL MES · SOLO ENERGÍA", "#d6f5e8", 1, 19)}</g>`;
+    zoom = 1 + 0.015 * Math.sin(t * 0.35);
+  }
+  return defs() + `<g transform="translate(540 960) scale(${zoom}) translate(-540 -960)">${g}</g>`;
+}
+
+window.render = (t) => {
+  const i = escenaDe(t), e = ESC[i];
+  const peso = (tema) => ESC.reduce((a, x, j) => { const ini = desde(x), fin = j < ESC.length - 1 ? desde(ESC[j + 1]) : DUR + 1;
+    return a + (x.tema === tema ? ease(tramo(t, ini - 0.35, ini + 0.05)) * (1 - ease(tramo(t, fin - 0.35, fin + 0.05))) : 0); }, 0);
+  document.getElementById("f-cla").style.opacity = cl(peso("clara")); document.getElementById("f-ver").style.opacity = cl(peso("verde"));
+  const clara = e.tema === "clara", verde = e.tema === "verde";
+  document.getElementById("esc").innerHTML = escena(t);
+  document.getElementById("logo").style.color = clara ? T : "#fff";
+  document.getElementById("chipborde").setAttribute("stroke", verde ? "#fff" : V);
+  const color = e.m === "g" ? (clara ? R : RL) : e.m === "e" ? (clara ? V : M) : clara ? V : verde ? "#fff" : M;
+  const tag = document.getElementById("tag"); tag.textContent = e.tag; tag.style.color = color;
+  const ini = desde(e), cab = document.getElementById("cab"), sig = ESC[i + 1];
+  cab.style.opacity = sig ? 1 - ease(tramo(t, desde(sig) - 0.45, desde(sig) - 0.1)) : 1;
+  const kick = document.getElementById("kick"); kick.textContent = e.kick; kick.style.color = verde ? "#d6f5e8" : color; kick.style.opacity = out(tramo(t, ini + .05, ini + .45));
+  const tit = document.getElementById("tit"); tit.className = "tit" + (e.h1 ? " h1" : ""); tit.style.color = clara ? T : "#fff";
+  let menta = false, j = 0;
+  tit.innerHTML = e.tit.split(" ").map((w) => { if (w === "|") { menta = true; return ""; } const a = out(tramo(t, ini + 0.15 + j * 0.08, ini + 0.45 + j * 0.08)); j++;
+    return `<span style="opacity:${a};transform:translateY(${(1 - a) * 30}px);${menta ? `color:${M}` : ""}">${w}</span>`; }).join("");
+  document.getElementById("sub").innerHTML = subtitulos(t, e.tema);
+  document.getElementById("turb").setAttribute("seed", String(Math.floor(t * 24) % 97));
+  document.getElementById("barra").style.width = (t / DUR * 100) + "%";
+  document.getElementById("barra").style.background = verde ? "#fff" : V;
+};
+window.render(0);
+</script>
+</body>
+</html>

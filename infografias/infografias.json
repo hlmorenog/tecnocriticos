@@ -73,7 +73,11 @@
           "nombre": "Ley 1964 de 2019 (Secretaría del Senado)",
           "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1964_2019.html"
         }
-      ]
+      ],
+      "relacionada": {
+        "titulo": "Mira el video: gasolina o eléctrico, cuánto cuesta rodar",
+        "url": "m/2026-12-14-gasolina-o-electrico-cuanto-cuesta-rodar.html"
+      }
     },
     {
       "id": "2026-12-12-chatgpt-gemini-claude",
