@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Nintendo endurecerá su tienda contra los juegos basura y copiados desde enero</title>
+   <link>https://tecnocriticos.com/n/2026-12-15-nintendo-endurece-su-tienda-contra-juegos-basura-y-copiados.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-15-nintendo-endurece-su-tienda-contra-juegos-basura-y-copiados.html</guid>
+   <pubDate>Tue, 15 Dec 2026 15:54:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>Las nuevas reglas aplican también a los juegos que ya están a la venta, y podrían cerrar la cuenta de quien las incumpla. Por qué importa: los compradores de Switch se quejan de copias y juegos de relleno que tapan a los buenos en la tienda.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-15-nintendo-endurece-su-tienda-contra-juegos-basura-y-copiados.jpg" length="136724" type="image/jpeg"/>
+  </item>
+  <item>
    <title>The New York Times licencia su periodismo a Google para entrenar y alimentar su IA</title>
    <link>https://tecnocriticos.com/n/2026-12-15-the-new-york-times-licencia-su-periodismo-a-google-para-ia.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-15-the-new-york-times-licencia-su-periodismo-a-google-para-ia.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Sat, 05 Dec 2026 15:49:54 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>El error, presente desde 2006 en el núcleo que mueve buena parte de los servidores del mundo, ya tiene parche, pero muchas distribuciones todavía no lo ofrecen. Por qué importa: Linux mueve servidores, nubes y equipos de red en todo el mundo, incluidas empresas y entidades colombianas, y quien no actualice puede quedar expuesto.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-05-una-falla-critica-de-21-anos-en-linux-permite-saltarse-cortafuegos-con-ipv6.jpg" length="132457" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Nvidia retrasa su informe trimestral y admite fallas graves en sus controles internos</title>
-   <link>https://tecnocriticos.com/n/2026-12-05-nvidia-retrasa-su-informe-trimestral-y-admite-fallas-en-sus-controles.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-05-nvidia-retrasa-su-informe-trimestral-y-admite-fallas-en-sus-controles.html</guid>
-   <pubDate>Sat, 05 Dec 2026 10:25:48 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>La investigación interna sobre Jensen Huang llega a las cuentas de Nvidia: la empresa reconoce que su alta dirección no declaró relaciones que debía reportar. Por qué importa: Nvidia fabrica buena parte de los chips que mueven la IA, y las dudas sobre sus cuentas afectan a inversionistas y fondos de todo el mundo.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-05-nvidia-retrasa-su-informe-trimestral-y-admite-fallas-en-sus-controles.jpg" length="191460" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

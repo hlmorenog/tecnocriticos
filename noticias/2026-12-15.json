@@ -2,6 +2,44 @@
   "fecha": "2026-12-15",
   "noticias": [
     {
+      "id": "2026-12-15-nintendo-endurece-su-tienda-contra-juegos-basura-y-copiados",
+      "seccion": "Videojuegos y series",
+      "titular": "Nintendo endurecerá su tienda contra los juegos basura y copiados desde enero",
+      "entradilla": "Las nuevas reglas aplican también a los juegos que ya están a la venta, y podrían cerrar la cuenta de quien las incumpla.",
+      "lead": "Nintendo publicó en su portal para desarrolladores nuevas reglas para la eShop de Switch y Switch 2, que entrarán en vigor el 6 de enero de 2027, contra juegos de baja calidad, copiados o con promoción engañosa, según Inven Global y Notebookcheck.",
+      "cuerpo": [
+        "Las reglas salieron a la luz por una captura del portal que publicó Simon Carless, de la consultora GameDiscoverCo. Según Inven Global, prohíben 8 tipos de contenido: juegos que repiten recursos sin control de calidad, que no ofrecen una experiencia de juego real, que reciclan recursos o mecánicas de otros juegos sin mejoras, que salen con errores graves, que usan sin permiso el nombre de franquicias famosas, que muestran imágenes distintas al juego, que manipulan las búsquedas o que se lanzan en serie casi idénticos.",
+        "Las sanciones van desde sacar el juego de las listas de novedades y ofertas o esconderlo en las búsquedas hasta retirarlo de la tienda. En casos graves, Nintendo puede cerrar la cuenta del desarrollador y retirar todos sus juegos, y tendrá en cuenta su historial. Las reglas aplican también a los juegos que ya están a la venta, aunque hayan pasado la revisión de Nintendo.",
+        "Las reglas no prohíben la IA generativa: se fijan en la calidad del juego y en cómo se vende, no en la herramienta con que se hizo. Aun así, la medida llega en medio de quejas por la avalancha de juegos hechos con IA que imitan títulos famosos, lo que en inglés llaman «slop», según Notebookcheck."
+      ],
+      "mirada": "Nintendo no prohíbe la IA: prohíbe engañar al comprador. Es el criterio correcto, si de verdad lo aplica a los juegos que ya vende.",
+      "titular_corto": "Nintendo limpia su tienda",
+      "por_que_importa": "los compradores de Switch se quejan de copias y juegos de relleno que tapan a los buenos en la tienda.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Las reglas no vienen de un anuncio público de Nintendo, sino de una captura de su portal para desarrolladores."
+      },
+      "publicado": "2026-12-15T15:54:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-15-nintendo-endurece-su-tienda-contra-juegos-basura-y-copiados.jpg",
+        "alt": "Vitrina de una tienda con consolas Nintendo Switch, controles y juegos (imagen ilustrativa)",
+        "autor": "Mike Mozart",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/jeepersmedia/49495060316/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29986/nintendo-to-clean-up-eshop-purging-low-quality-and-mass-produced-games"
+        },
+        {
+          "nombre": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Nintendo-threatens-to-ban-devs-as-AI-slop-Switch-2-games-dominate-eShop-store.1478914.0.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-the-new-york-times-licencia-su-periodismo-a-google-para-ia",
       "seccion": "IA y tecnología",
       "titular": "The New York Times licencia su periodismo a Google para entrenar y alimentar su IA",
