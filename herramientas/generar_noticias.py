@@ -186,6 +186,9 @@ def pagina_noticia(n, todas):
                + "".join(gp.item_estatico(x) for x in otras) + "</section>")
     extra = (f'\n  <meta property="article:published_time" content="{n["fecha"]}">'
              f'\n  <meta property="article:section" content="{esc(n["seccion"])}">')
+    # Si la noticia trae video propio, la barra de compartir incluye Instagram (envía el archivo del video).
+    vid = ((n.get("multimedia") or {}).get("video") or {}).get("archivo")
+    dvid = f' data-video="{esc(vid)}"' if vid and (gp.RAIZ / vid).is_file() else ""
     return (gp.cabeza(f"{titular} — Tecnocríticos", entradilla, "article", gp.url_noticia(n), titular,
                       imagen=imagen, jsonld=datos_noticia(n), base=True, extra=extra)
             + '<div class="barra-progreso" aria-hidden="true"></div>\n'
@@ -197,7 +200,7 @@ def pagina_noticia(n, todas):
   <h1>{titular}</h1>
   <p class="entradilla">{entradilla}</p>
   <div class="firma-linea"><time datetime="{n.get('publicado') or n['fecha']}">{fecha_larga(n['fecha'])}{f" · {hora_corta(n['publicado'])} (hora de Colombia)" if n.get('publicado') else ""}</time> · <a href="quienes-somos.html">Redacción Tecnocríticos</a> · {minutos(n)} min de lectura</div>
-  <div class="compartir compartir--arriba" data-compartir></div>
+  <div class="compartir compartir--arriba" data-compartir{dvid}></div>
   {html_foto(n)}
   {cifra}
   {importa}
@@ -206,7 +209,7 @@ def pagina_noticia(n, todas):
   {multimedia}
   {tri}
   {fuentes}
-  <div class="compartir" data-compartir></div>
+  <div class="compartir" data-compartir{dvid}></div>
  </article>
  {rel}</div>
  <aside class="rail">{gp.bloque_minuto()}{gp.bloque_mesa()}{gp.bloque_columna()}{gp.bloque_hype()}{gp.bloque_podcast()}{gp.bloque_explora()}</aside>
