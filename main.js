@@ -126,6 +126,20 @@
     $("form", caja).addEventListener("submit", (e) => { if (!window.ml_jQuery) { e.preventDefault(); cargar(); } });
   });
 
+  /* ---------- Enviar el archivo de video (WhatsApp, Instagram…) desde el celular ---------- */
+  const archivosVideo = new Map();
+  const traerVideo = (src) => {
+    if (!archivosVideo.has(src)) {
+      archivosVideo.set(src, fetch(src)
+        .then((r) => { if (!r.ok) throw new Error("descarga"); return r.blob(); })
+        .then((b) => new File([b], src.split("/").pop(), { type: /\.jpe?g$/i.test(src) ? "image/jpeg" : /\.png$/i.test(src) ? "image/png" : "video/mp4" }))
+        .catch((e) => { archivosVideo.set(src, null); throw e; }));
+    }
+    return archivosVideo.get(src) || (archivosVideo.clear(), traerVideo(src));
+  };
+  const puedeEnviar = !!(navigator.share && navigator.canShare) && (() => {
+    try { return navigator.canShare({ files: [new File([""], "v.mp4", { type: "video/mp4" })] }); } catch (e) { return false; }
+  })();
   /* ---------- Compartir en redes ----------
      Cada noticia se comparte con su página n/<id>.html, que tiene la vista previa
      (titular, entradilla y foto) para WhatsApp, Facebook, X, LinkedIn y Telegram. */
@@ -143,20 +157,25 @@
     "X": '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>',
     "LinkedIn": '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>',
     "Telegram": '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>',
+    "Instagram": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></svg>',
     "Correo": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     enlace: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     nativo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     listo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   };
-  const barraCompartir = (caja, url, titulo, desc) => {
+  const barraCompartir = (caja, url, titulo, desc, video) => {
     if (!caja) return;
+    video = video === undefined ? caja.dataset.video || "" : video;
     const enlaces = REDES.map(([red, f]) => {
       const destino = red === "Correo" ? "" : ' target="_blank" rel="noopener"';
       const texto = red === "Correo" ? "Enviar por correo" : "Compartir en " + red;
       return `<a class="red" href="${esc(f(url, titulo, desc))}"${destino} data-red="${red}" aria-label="${texto}" title="${texto}">${ICONOS[red]}</a>`;
     }).join("");
+    // Instagram no tiene enlace para compartir desde la web: en el celular se envía el archivo del video
+    // (Instagram aparece en el menú para Reel, historia o mensaje); en el computador se descarga.
+    const insta = video ? `<button type="button" class="red" data-red="Instagram" data-instagram aria-label="Compartir en Instagram" title="Compartir en Instagram">${ICONOS.Instagram}</button>` : "";
     caja.innerHTML = `<span class="compartir__lab">Compartir</span>
-      <button type="button" class="red red--nativo" data-nativo hidden aria-label="Compartir…" title="Compartir…">${ICONOS.nativo}</button>${enlaces}
+      <button type="button" class="red red--nativo" data-nativo hidden aria-label="Compartir…" title="Compartir…">${ICONOS.nativo}</button>${enlaces.replace(/(<a [^>]*data-red="WhatsApp"[\s\S]*?<\/a>)/, "$1" + insta)}
       <button type="button" class="red" data-copiar-url aria-label="Copiar enlace" title="Copiar enlace">${ICONOS.enlace}</button>
       <span class="compartir__aviso" role="status" aria-live="polite"></span>`;
     const nativo = caja.querySelector("[data-nativo]");
@@ -166,6 +185,21 @@
     }
     const copiar = caja.querySelector("[data-copiar-url]");
     const aviso = caja.querySelector(".compartir__aviso");
+    const ig = caja.querySelector("[data-instagram]");
+    if (ig) {
+      ig.addEventListener("pointerdown", () => { if (puedeEnviar) traerVideo(video).catch(() => {}); });
+      ig.addEventListener("click", async () => {
+        if (!puedeEnviar) {
+          const a = document.createElement("a"); a.href = video; a.download = video.split("/").pop(); document.body.appendChild(a); a.click(); a.remove();
+          aviso.textContent = "Video descargado: súbelo como Reel desde la app de Instagram"; setTimeout(() => { aviso.textContent = ""; }, 6000);
+          return;
+        }
+        ig.disabled = true; aviso.textContent = "Preparando el video…";
+        try { await navigator.share({ files: [await traerVideo(video)] }); aviso.textContent = ""; }
+        catch (e) { aviso.textContent = e && e.name === "NotAllowedError" ? "Listo: toca otra vez el ícono de Instagram" : ""; }
+        finally { ig.disabled = false; }
+      });
+    }
     copiar.addEventListener("click", () => {
       const ok = () => {
         copiar.innerHTML = ICONOS.listo; aviso.textContent = "Enlace copiado";
@@ -631,20 +665,6 @@
     $$(".mmx__card", rejMM).forEach((c) => { c.hidden = b.dataset.mmFiltro !== "todo" && c.dataset.tipo !== b.dataset.mmFiltro; });
   }));
 
-  /* ---------- Enviar el archivo de video (WhatsApp, Instagram…) desde el celular ---------- */
-  const archivosVideo = new Map();
-  const traerVideo = (src) => {
-    if (!archivosVideo.has(src)) {
-      archivosVideo.set(src, fetch(src)
-        .then((r) => { if (!r.ok) throw new Error("descarga"); return r.blob(); })
-        .then((b) => new File([b], src.split("/").pop(), { type: /\.jpe?g$/i.test(src) ? "image/jpeg" : /\.png$/i.test(src) ? "image/png" : "video/mp4" }))
-        .catch((e) => { archivosVideo.set(src, null); throw e; }));
-    }
-    return archivosVideo.get(src) || (archivosVideo.clear(), traerVideo(src));
-  };
-  const puedeEnviar = !!(navigator.share && navigator.canShare) && (() => {
-    try { return navigator.canShare({ files: [new File([""], "v.mp4", { type: "video/mp4" })] }); } catch (e) { return false; }
-  })();
   const activarEnviar = (btn) => {
     if (!puedeEnviar || btn.dataset.activo) return;
     btn.dataset.activo = "1";
@@ -695,7 +715,7 @@
       const enviar = $("[data-mmz-enviar]", modalMM);
       Object.assign(enviar.dataset, { src: d.tipo === "video" ? d.src : "", titulo: d.titulo, url: d.url });
       activarEnviar(enviar); enviar.hidden = !puedeEnviar || d.tipo !== "video";
-      barraCompartir($("[data-mmz-compartir]", modalMM), new URL(d.url, document.baseURI).href, d.titulo, d.desc);
+      barraCompartir($("[data-mmz-compartir]", modalMM), new URL(d.url, document.baseURI).href, d.titulo, d.desc, d.tipo === "video" ? d.src : "");
       modalMM.showModal();
     }));
     $("[data-mmz-cerrar]", modalMM).addEventListener("click", cerrarMM);

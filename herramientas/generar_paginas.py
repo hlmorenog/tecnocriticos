@@ -591,7 +591,7 @@ def pagina_multimedia():
     <h2><a href="{esc(dest["url"])}">{esc(dest["titulo"])}</a></h2>
     <p>{esc(dest.get("entradilla") or "")}</p>
     <div class="mmz__btns"><a class="mmz__btn mmz__btn--si" href="{esc(dest["url"])}">{"Ver la pieza y sus fuentes" if es_pieza else "Leer la nota"}</a><a class="mmz__btn" href="{esc(dest["archivo"])}" download>↓ Descargar</a>{boton_enviar(dest, "mmz__btn")}</div>
-    <div class="compartir compartir--oscuro" data-compartir-url="{esc(dest["url"])}" data-titulo="{esc(dest["titulo"])}" data-desc="{esc(dest.get("entradilla") or "")}"></div>
+    <div class="compartir compartir--oscuro" data-compartir-url="{esc(dest["url"])}" data-titulo="{esc(dest["titulo"])}" data-desc="{esc(dest.get("entradilla") or "")}"{f' data-video="{esc(dest["archivo"])}"' if dest["tipo"] == "video" else ""}></div>
    </div>
   </div>"""
     fila_v = "".join(tarjeta_mmz(p) for p in videos)
@@ -854,13 +854,13 @@ def pagina_pieza(p):
   <span class="lab">Explicado · {esc(p['seccion'])}</span>
   <h1>{esc(p['titulo'])}</h1>
   <p class="entradilla">{esc(p.get('entradilla', ''))}</p>
-  <div class="compartir compartir--arriba" data-compartir></div>
+  <div class="compartir compartir--arriba" data-compartir{f' data-video="{esc(v["archivo"])}"' if v.get("archivo") else ""}></div>
   <div class="mmx__solo">{html_video({**v, "titulo": p["titulo"]}) if v.get("archivo") else ""}</div>
   <div class="mmx__btns">{f'<a class="mmx__btn" href="{esc(v["archivo"])}" download>↓ Descargar video</a>' if v.get("archivo") else ""}{boton_enviar({"tipo": "video", "archivo": v["archivo"], "titulo": p["titulo"], "url": url_pieza(p)}, "mmx__btn mmx__btn--principal") if v.get("archivo") else ""}{f'<a class="mmx__btn" href="{esc(ig["archivo"])}" download>↓ Descargar infografía</a>' if ig.get("archivo") else ""}<a class="mmx__btn" href="multimedia.html">Más videos</a></div>
   {infografia}<div class="cuerpo">{cuerpo}</div>
   {relacionada}
   <div class="fuentes"><span class="lab" style="color:var(--gris)">Fuentes</span><ul>{fuentes}</ul></div>
-  <div class="compartir" data-compartir></div>
+  <div class="compartir" data-compartir{f' data-video="{esc(v["archivo"])}"' if v.get("archivo") else ""}></div>
  </article></div>
  <aside class="rail">{bloque_minuto()}{bloque_columna()}{bloque_explora()}</aside>
 </main>
