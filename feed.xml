@@ -5,9 +5,17 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Mon, 14 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>Ontop reabre por etapas tras bloquear el acceso a fondos por alertas de seguridad</title>
+   <link>https://tecnocriticos.com/n/2026-12-15-ontop-reabre-por-etapas-tras-bloquear-el-acceso-a-fondos.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-15-ontop-reabre-por-etapas-tras-bloquear-el-acceso-a-fondos.html</guid>
+   <pubDate>Tue, 15 Dec 2026 11:29:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>Usuarios de la fintech de pagos a trabajadores remotos reportaron varios días sin poder disponer de su dinero. Por qué importa: muchos trabajadores remotos reciben su sueldo por plataformas como esta, y un bloqueo los deja sin acceso a su dinero.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-15-ontop-reabre-por-etapas-tras-bloquear-el-acceso-a-fondos.jpg" length="38695" type="image/jpeg"/>
+  </item>
   <item>
    <title>DeepSeek lanza un modelo abierto entrenado con chips de Nvidia y de Huawei</title>
    <link>https://tecnocriticos.com/n/2026-12-14-deepseek-lanza-un-modelo-abierto-entrenado-con-chips-de-nvidia-y-huawei.html</link>
@@ -399,14 +407,6 @@
    <pubDate>Sat, 05 Dec 2026 10:25:48 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>La plataforma quiere que el dinero de YouTube Music y Premium llegue a artistas humanos, y lanza una herramienta para detectar voces de cantantes clonadas. Por qué importa: las canciones hechas con IA compiten por el mismo dinero de las suscripciones que reciben los músicos, incluidos los colombianos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-05-youtube-dejara-de-pagar-regalias-a-la-musica-hecha-por-completo-con-ia.jpg" length="70016" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Chrome dejará de confiar en certificados con claves P-256 desde marzo de 2027</title>
-   <link>https://tecnocriticos.com/n/2026-12-05-chrome-dejara-de-confiar-en-certificados-con-claves-p-256.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-05-chrome-dejara-de-confiar-en-certificados-con-claves-p-256.html</guid>
-   <pubDate>Sat, 05 Dec 2026 10:25:48 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Google acelera el paso a la criptografía poscuántica tras la alerta de EE. UU. sobre el cifrado, y los sitios afectados tendrán que cambiar sus certificados. Por qué importa: los sitios web de cualquier país, también de Colombia, que usen estos certificados deberán cambiarlos o sus visitantes verán una advertencia en Chrome.</description>
   </item>
  </channel>
 </rss>

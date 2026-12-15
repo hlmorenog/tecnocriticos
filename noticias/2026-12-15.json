@@ -1,0 +1,39 @@
+{
+  "fecha": "2026-12-15",
+  "noticias": [
+    {
+      "id": "2026-12-15-ontop-reabre-por-etapas-tras-bloquear-el-acceso-a-fondos",
+      "seccion": "Colombia",
+      "titular": "Ontop reabre por etapas tras bloquear el acceso a fondos por alertas de seguridad",
+      "entradilla": "Usuarios de la fintech de pagos a trabajadores remotos reportaron varios días sin poder disponer de su dinero.",
+      "lead": "La fintech Ontop, que facilita pagos a trabajadores remotos y contratistas internacionales, empezó a restablecer de forma gradual sus servicios tras suspender el acceso a su plataforma por alertas de seguridad y actividad inusual, informó Portafolio el 14 de diciembre.",
+      "cuerpo": [
+        "Según la empresa, detectó las alertas y comportamientos inusuales en sus sistemas durante un mantenimiento, y suspendió el acceso como medida preventiva. Ahora hace verificaciones de seguridad y una revisión completa de sus sistemas antes de volver a habilitar todas las funciones, por etapas, y mantendrá las restricciones hasta confirmar que lo detectado está contenido.",
+        "La interrupción preocupó a los usuarios: algunos reportaron que durante varios días no pudieron acceder a sus fondos. Ontop aseguró que el dinero permanece seguro en las cuentas y que, hasta ahora, no tiene evidencia de accesos no autorizados a la información de sus clientes.",
+        "La compañía no ha dicho cuántos usuarios se vieron afectados, qué originó las alertas ni cuándo estará restablecido todo el servicio. Para quien reciba su pago por esta vía, la recomendación general ante cualquier alerta es revisar los movimientos de la cuenta, cambiar la contraseña y activar la verificación en dos pasos."
+      ],
+      "mirada": "Cuando el sueldo vive en una app, una alerta deja a la gente días sin su plata, y Ontop no dice a cuántos afectó.",
+      "titular_corto": "Ontop reabre tras alertas",
+      "por_que_importa": "muchos trabajadores remotos reciben su sueldo por plataformas como esta, y un bloqueo los deja sin acceso a su dinero.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Ontop dice que el dinero está seguro y que no tiene evidencia de accesos no autorizados a los datos de sus clientes."
+      },
+      "publicado": "2026-12-15T11:29:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-15-ontop-reabre-por-etapas-tras-bloquear-el-acceso-a-fondos.jpg",
+        "alt": "Contraseña escrita en una pantalla de inicio de sesión (imagen ilustrativa)",
+        "autor": "Christiaan Colen",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/132889348@N07/20632467275"
+      },
+      "fuentes": [
+        {
+          "nombre": "Portafolio",
+          "url": "https://www.portafolio.co/tecnologia/ontop-pausa-el-acceso-a-fondos-y-usuarios-reportan-seis-dias-sin-poder-disponer-de-su-dinero-508267"
+        }
+      ]
+    }
+  ]
+}
