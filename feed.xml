@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>The New York Times licencia su periodismo a Google para entrenar y alimentar su IA</title>
+   <link>https://tecnocriticos.com/n/2026-12-15-the-new-york-times-licencia-su-periodismo-a-google-para-ia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-15-the-new-york-times-licencia-su-periodismo-a-google-para-ia.html</guid>
+   <pubDate>Tue, 15 Dec 2026 12:09:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>El mismo diario que demanda a OpenAI, Microsoft, Perplexity y la empresa de Grok ahora le cobra a otra tecnológica por sus textos. Por qué importa: muestra que el periodismo se volvió materia prima pagada de la IA y que los grandes medios negocian uno a uno.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-15-the-new-york-times-licencia-su-periodismo-a-google-para-ia.jpg" length="101081" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Ontop reabre por etapas tras bloquear el acceso a fondos por alertas de seguridad</title>
    <link>https://tecnocriticos.com/n/2026-12-15-ontop-reabre-por-etapas-tras-bloquear-el-acceso-a-fondos.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-15-ontop-reabre-por-etapas-tras-bloquear-el-acceso-a-fondos.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Sat, 05 Dec 2026 10:25:48 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>La investigación interna sobre Jensen Huang llega a las cuentas de Nvidia: la empresa reconoce que su alta dirección no declaró relaciones que debía reportar. Por qué importa: Nvidia fabrica buena parte de los chips que mueven la IA, y las dudas sobre sus cuentas afectan a inversionistas y fondos de todo el mundo.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-05-nvidia-retrasa-su-informe-trimestral-y-admite-fallas-en-sus-controles.jpg" length="191460" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>YouTube dejará de pagar regalías de suscripción a la música hecha por completo con IA</title>
-   <link>https://tecnocriticos.com/n/2026-12-05-youtube-dejara-de-pagar-regalias-a-la-musica-hecha-por-completo-con-ia.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-05-youtube-dejara-de-pagar-regalias-a-la-musica-hecha-por-completo-con-ia.html</guid>
-   <pubDate>Sat, 05 Dec 2026 10:25:48 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>La plataforma quiere que el dinero de YouTube Music y Premium llegue a artistas humanos, y lanza una herramienta para detectar voces de cantantes clonadas. Por qué importa: las canciones hechas con IA compiten por el mismo dinero de las suscripciones que reciben los músicos, incluidos los colombianos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-05-youtube-dejara-de-pagar-regalias-a-la-musica-hecha-por-completo-con-ia.jpg" length="70016" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
