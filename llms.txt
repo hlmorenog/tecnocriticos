@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [DeepSeek lanza un modelo abierto entrenado con chips de Nvidia y de Huawei](https://tecnocriticos.com/n/2026-12-14-deepseek-lanza-un-modelo-abierto-entrenado-con-chips-de-nvidia-y-huawei.html): El dato de los chips de Huawei está en el comunicado en chino; la versión en inglés no lo menciona.
 - [El streaming factura más que la TV paga por primera vez en el mundo, según Ampere](https://tecnocriticos.com/n/2026-12-14-el-streaming-supera-a-la-tv-paga-segun-ampere.html): Los planes baratos con publicidad explican el 78 % del crecimiento de las suscripciones en los últimos dos años.
 - [Un panel científico de la ONU identifica 10 riesgos de la IA para los niños](https://tecnocriticos.com/n/2026-12-14-panel-de-la-onu-identifica-10-riesgos-de-la-ia-para-los-ninos.html): El informe advierte que la IA rara vez se diseña pensando en los niños y que la protección no puede quedar solo en manos de los padres.
 - [OpenAI publica pruebas de la conjetura abc hechas por su IA, aún sin revisión de expertos](https://tecnocriticos.com/n/2026-12-13-openai-publica-pruebas-de-la-conjetura-abc-hechas-por-su-ia.html): Un matemático del MIT comprobó que buena parte del código de la prueba funciona, pero eso no basta para darla por buena.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [Nvidia admite en su informe trimestral que la SEC, Justicia y Comercio la investigan](https://tecnocriticos.com/n/2026-12-09-nvidia-revela-investigaciones-de-la-sec-justicia-y-comercio-en-su-informe-trimestral.html): El documento, entregado con retraso, también reconoce fallas graves en sus controles internos y dice que no puede estimar cuánto le costarían.
 - [Tencent invertirá 448 millones de euros más en Ubisoft para ayudarle a pagar su deuda](https://tecnocriticos.com/n/2026-12-09-tencent-invertira-448-millones-de-euros-en-ubisoft.html): La empresa china quedará con casi el 30 % de Vantage Studios, la filial de Ubisoft, según el comunicado de la compañía francesa.
 - [Google mete agentes de IA en Gmail y Docs, algunos con correo y cuenta propios](https://tecnocriticos.com/n/2026-12-09-google-lleva-agentes-de-gemini-con-correo-propio-a-workspace.html): Los llamados minis son compañeros de trabajo virtuales con su propio correo, calendario y Drive, que la empresa les asigna como a un empleado nuevo.
-- [La SIC indaga la contratación del mantenimiento de los radares que guían El Dorado](https://tecnocriticos.com/n/2026-12-09-sic-indaga-contratos-de-mantenimiento-de-radares-de-el-dorado.html): Un radar está fuera de servicio y el otro funciona con capacidad reducida, según un informe técnico citado por la entidad.
 
 ## Datos
 
