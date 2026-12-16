@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-16",
+  "noticias": [
+    {
+      "id": "2026-12-16-nueva-caida-de-tigo-y-movistar-la-crc-pide-explicaciones",
+      "seccion": "Colombia",
+      "titular": "Nueva caída de Tigo y Movistar en 12 días: la CRC pide explicaciones al operador",
+      "entradilla": "Es la segunda falla masiva del mes en la red que comparten las dos marcas, y la empresa aún no explica qué pasó.",
+      "lead": "Una falla en la red de Tigo, que opera junto con Movistar, afectó desde las 2:00 p. m. del 15 de diciembre el internet fijo y móvil en varias ciudades de Colombia, y la Comisión de Regulación de Comunicaciones pidió explicaciones.",
+      "cuerpo": [
+        "Según El Heraldo e Infobae, los reportes llegaron desde Bogotá, Medellín, Cali, Barranquilla, Cartagena, Bucaramanga e Ibagué, e incluyeron fallas en wifi, datos, llamadas y televisión. La Comisión de Regulación de Comunicaciones (CRC) informó en X que detectó la falla hacia las 2:00 p. m. y que le pidió al operador información sobre sus causas y su alcance para hacerle seguimiento.",
+        "En un comunicado, Tigo aseguró que los servicios quedaron restablecidos en su totalidad, pero no precisó el origen técnico de la caída ni cuántos usuarios resultaron afectados. Fuentes del operador consultadas por El Tiempo, citadas por El Heraldo, atribuyeron el problema a una falla crítica en una plataforma tecnológica, que se recuperó de forma gradual durante la tarde.",
+        "La interrupción llegó 12 días después de otra caída, la del 3 de diciembre, que Tigo atribuyó a cortes en su red nacional de fibra óptica por vandalismo. La CRC recomendó a quienes sigan con problemas reportarlo por los canales de atención del operador."
+      ],
+      "mirada": "Dos caídas masivas en 12 días y ninguna cifra de afectados: la red que comparten Tigo y Movistar le debe explicaciones claras a sus usuarios.",
+      "titular_corto": "Tigo y Movistar, otra caída",
+      "por_que_importa": "una sola red atiende ahora a los clientes de dos grandes operadores, así que una falla deja sin servicio a muchos hogares a la vez.",
+      "dato": {
+        "etiqueta": "Lo que no se dice",
+        "texto": "Tigo no ha dicho cuál fue la causa técnica ni cuántos usuarios se quedaron sin servicio."
+      },
+      "publicado": "2026-12-16T08:59:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-16-nueva-caida-de-tigo-y-movistar-la-crc-pide-explicaciones.jpg",
+        "alt": "Un módem y un router de internet en el piso de una casa, con sus cables (imagen ilustrativa)",
+        "autor": "Dennis Sylvester Hurd",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/dennissylvesterhurd/52102124404/"
+      },
+      "fuentes": [
+        {
+          "nombre": "El Heraldo",
+          "url": "https://www.elheraldo.co/colombia/2026/12/16/falla-en-redes-de-tigo-y-movistar-dejo-sin-internet-ni-senal-a-usuarios-en-varias-ciudades-del-pais-crc-pidio-explicaciones/"
+        },
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/16/reportan-una-caida-masiva-de-tigo-y-movistar-en-colombia-por-fallas-de-internet-y-senal-la-crc-investiga/"
+        }
+      ]
+    }
+  ]
+}
