@@ -2,6 +2,44 @@
   "fecha": "2026-12-16",
   "noticias": [
     {
+      "id": "2026-12-16-ea-se-une-a-savvy-games-bajo-el-fondo-saudi-y-nace-savvy-entertainment",
+      "seccion": "Videojuegos y series",
+      "titular": "El fondo saudí une a EA con Savvy Games y nace Savvy Entertainment, con Andrew Wilson",
+      "entradilla": "Battlefield, EA Sports FC, Pokémon Go y Monopoly Go quedan bajo un mismo techo, con la cúpula de EA al mando.",
+      "lead": "El Fondo de Inversión Pública de Arabia Saudita anunció el 16 de diciembre que unirá su participación en Electronic Arts con su grupo Savvy Games para crear Savvy Entertainment, que dirigirá Andrew Wilson, presidente ejecutivo de EA.",
+      "cuerpo": [
+        "Según GameSpot y CBR, que citan el anuncio del fondo publicado por Variety, EA conservará su nombre y operará bajo el paraguas de Savvy Entertainment. Stuart Canfield, director financiero de EA, ocupará el mismo cargo en la nueva compañía. El fondo aseguró que cada empresa mantendrá su identidad creativa y su autonomía operativa, y que la unión abrirá colaboraciones entre sus marcas y tecnologías.",
+        "Savvy Games reúne inversiones del fondo saudí como Scopely, la empresa detrás de Pokémon Go y Monopoly Go, y las plataformas de esports ESL y Faceit. Silver Lake y Affinity Partners, socios del fondo en la compra de EA por 55.000 millones de dólares, mantienen sus inversiones. La operación todavía necesita la aprobación de los reguladores.",
+        "La compra de EA, la mayor de su tipo financiada con deuda, se cerró este año. Según GameSpot, después vinieron despidos masivos, juegos cancelados y cierres de estudios, entre ellos BioWare."
+      ],
+      "mirada": "Más poder en una sola mano: el fondo saudí concentra marcas gigantes bajo directivos que, tras la compra de EA, recortaron empleos y estudios.",
+      "titular_corto": "EA y Savvy se unen",
+      "por_que_importa": "una sola empresa, controlada por un fondo estatal, tendrá algunos de los juegos más jugados del mundo en consola, PC y celular.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "La unión aún necesita la aprobación de los reguladores."
+      },
+      "publicado": "2026-12-16T16:25:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-16-ea-se-une-a-savvy-games-bajo-el-fondo-saudi-y-nace-savvy-entertainment.jpg",
+        "alt": "Fachada de ladrillo de una oficina de Electronic Arts en Canadá, con el letrero de la empresa",
+        "autor": "Tony Webster",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/diversey/50072386591/"
+      },
+      "fuentes": [
+        {
+          "nombre": "GameSpot",
+          "url": "https://www.gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment/"
+        },
+        {
+          "nombre": "CBR",
+          "url": "https://www.cbr.com/electronic-arts-merger-savvy-entertainment-saudi-pif-buyout/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-cuatro-estados-demandan-a-openai-anthropic-google-y-meta-por-ia-de-alto-riesgo",
       "seccion": "IA y tecnología",
       "titular": "Cuatro estados de EE. UU. demandan a OpenAI, Anthropic y Google por la IA de alto riesgo",
