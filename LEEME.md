@@ -40,7 +40,8 @@ Las cuatro páginas se generan con `herramientas/generar_paginas.py`, para que l
 - **Datos estructurados (schema.org)**: `NewsArticle` y migas de pan en cada noticia; `NewsMediaOrganization` y `WebSite` en la portada; `OpinionNewsArticle` en la columna; `AboutPage` en quiénes somos.
 - **Archivos para rastreadores**: `sitemap.xml` (todas las páginas, con sus fotos), `sitemap-noticias.xml` (formato Google News, últimos 2 días), `feed.xml` (RSS), `robots.txt` (permite todo, también a los buscadores con IA) y `llms.txt` (resumen del sitio para modelos de lenguaje).
 - **Confianza**: `quienes-somos.html` explica quién dirige el sitio, los principios, cómo se hacen y verifican las noticias, el uso de IA, la política de fotos y las correcciones. Se edita en `pagina_quienes()` de `herramientas/generar_noticias.py`.
-- **Pendiente (lo hace la dirección)**: dar de alta el dominio en Google Search Console y en Bing Webmaster Tools y enviar `https://tecnocriticos.com/sitemap.xml`. Para aparecer en Google Noticias, registrar el medio en Google Publisher Center.
+- **Google Search Console** (hecho el 16 de diciembre de 2026): `tecnocriticos.com` está dado de alta como **propiedad de dominio** (cubre http, https y www) en la cuenta de Google de la dirección. Se verificó con un **registro TXT `google-site-verification=…` en el DNS de GoDaddy**: **no se debe borrar**, porque si desaparece Google retira la verificación. Ya se enviaron `https://tecnocriticos.com/sitemap.xml` y `https://tecnocriticos.com/sitemap-noticias.xml`, y los dos quedaron en estado «Correcto». No hay que reenviarlos al publicar: el generador los actualiza y Google los vuelve a leer solo.
+- **Pendiente (lo hace la dirección)**: dar de alta el sitio en Bing Webmaster Tools (se puede importar desde Search Console). Para aparecer en Google Noticias, registrar el medio en Google Publisher Center.
 
 ## Compartir en redes sociales
 
