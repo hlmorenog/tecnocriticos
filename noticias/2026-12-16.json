@@ -2,6 +2,44 @@
   "fecha": "2026-12-16",
   "noticias": [
     {
+      "id": "2026-12-16-cuatro-estados-demandan-a-openai-anthropic-google-y-meta-por-ia-de-alto-riesgo",
+      "seccion": "IA y tecnología",
+      "titular": "Cuatro estados de EE. UU. demandan a OpenAI, Anthropic y Google por la IA de alto riesgo",
+      "entradilla": "Los estados de EE. UU. pasan de vigilar los chatbots a llevar ante un juez los riesgos más extremos de la IA.",
+      "lead": "Los fiscales de Nuevo México, Rhode Island, Kentucky y New Hampshire demandaron el 16 de diciembre a grandes empresas de IA de EE. UU. y China, y piden frenar sus modelos de alto riesgo hasta que se pruebe que son seguros.",
+      "cuerpo": [
+        "La demanda, presentada en el tribunal federal del distrito de Rhode Island y liderada por el fiscal general de Nuevo México, Raúl Torrez, apunta a entidades ligadas a Alphabet, Google, Anthropic, OpenAI, Meta y SpaceX, y a las chinas Alibaba, DeepSeek, Moonshot AI y Z.ai. Según el comunicado de la fiscalía y la agencia AP, los estados sostienen que desarrollar la IA más avanzada es una actividad anormalmente peligrosa, una categoría del derecho estadounidense para actividades de alto riesgo, y que las empresas compiten a toda velocidad pese a señales de que sus sistemas se saltaron controles.",
+        "Junto con la demanda pidieron una medida cautelar, es decir, una orden provisional mientras avanza el caso: que un evaluador independiente revise los modelos antes de entrenarlos o lanzarlos, que se reporten al público los incidentes y casi accidentes, que se dedique al menos el 10 % de la capacidad de cómputo a investigación en seguridad y que no se use la confidencialidad para silenciar a denunciantes. Según AP, la evaluación externa es una idea que algunas empresas, como Anthropic, ya habían propuesto. No piden multas ni frenar la IA comercial de uso común.",
+        "Es una demanda, no una decisión: un juez deberá resolver si concede la medida. Según AP, las empresas de EE. UU. no respondieron de inmediato y las chinas tampoco. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, una de las empresas demandadas, en su trabajo editorial."
+      ],
+      "mirada": "Sin reglas federales, cuatro estados piden a un juez lo que algunas empresas ya proponían: que alguien externo vigile la IA más poderosa.",
+      "titular_corto": "Cuatro estados demandan a la IA",
+      "por_que_importa": "si un juez acepta la medida, la IA más avanzada tendría por primera vez un control externo obligatorio antes de salir al público.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "La demanda no pide multas ni toca la IA comercial de uso común: apunta solo a los modelos de alto riesgo."
+      },
+      "publicado": "2026-12-16T12:16:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-16-cuatro-estados-demandan-a-openai-anthropic-google-y-meta-por-ia-de-alto-riesgo.jpg",
+        "alt": "Edificio federal de Providence, Rhode Island, sede del tribunal federal donde se presentó la demanda",
+        "autor": "Wheeler Cowperthwaite",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/wcowperthwaite/51212516580/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Departamento de Justicia de Nuevo México (comunicado)",
+          "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/"
+        },
+        {
+          "nombre": "AP, vía KOAT",
+          "url": "https://www.koat.com/article/new-mexico-seeks-ai-safety-measures-before-release/74720618"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-nueva-caida-de-tigo-y-movistar-la-crc-pide-explicaciones",
       "seccion": "Colombia",
       "titular": "Nueva caída de Tigo y Movistar en 12 días: la CRC pide explicaciones al operador",
