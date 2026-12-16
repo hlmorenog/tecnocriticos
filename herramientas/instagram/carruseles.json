@@ -2,6 +2,146 @@
   "_nota": "Carruseles de Instagram (1080 × 1350). Cada cifra sale de la infografía publicada y de sus fuentes. Tipos de lámina: portada, dato, lista, mirada, cta. *texto* va en verde en los títulos.",
   "carruseles": [
     {
+      "id": "2026-12-16-futuro-del-empleo",
+      "infografia": "i/2026-12-16-futuro-del-empleo.html",
+      "pie": "Fuente: Foro Económico Mundial, Future of Jobs Report 2027",
+      "laminas": [
+        {
+          "tipo": "portada",
+          "kicker": "Infografía · Trabajo e IA",
+          "titulo": "El empleo que viene: *quién gana y quién pierde hasta 2032*",
+          "sub": "Lo que esperan más de 1.500 grandes empresas del mundo, según el Foro Económico Mundial."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "+217 M",
+          "frase": "empleos nuevos esperan crear las empresas entre 2027 y 2032.",
+          "nota": "Y 128 millones desaparecerían. Saldo: 89 millones más, 6 % del empleo de hoy.",
+          "tam": "m"
+        },
+        {
+          "tipo": "lista",
+          "kicker": "Crecimiento neto a 2032",
+          "titulo": "Los que más rápido crecen",
+          "filas": [
+            [
+              "Gestión de seguridad",
+              "+44 %"
+            ],
+            [
+              "Automatización de procesos",
+              "+43 %"
+            ],
+            [
+              "IA y aprendizaje automático",
+              "+38 %"
+            ],
+            [
+              "Internet de las cosas",
+              "+35 %"
+            ],
+            [
+              "Enfermería",
+              "+33 %"
+            ]
+          ],
+          "nota": "Diez de los 15 oficios que más rápido crecen son digitales o de datos."
+        },
+        {
+          "tipo": "lista",
+          "kicker": "Crecimiento neto a 2032",
+          "titulo": "Los que más rápido caen",
+          "filas": [
+            [
+              "Correo",
+              "−30 %"
+            ],
+            [
+              "Digitadores",
+              "−26 %"
+            ],
+            [
+              "Bodega e inventario",
+              "−25 %"
+            ],
+            [
+              "Desarrolladores web",
+              "−22 %"
+            ],
+            [
+              "Probadores de software",
+              "−16 %"
+            ]
+          ],
+          "nota": "La IA generativa y agéntica es la principal causa que señalan las empresas."
+        },
+        {
+          "tipo": "dato",
+          "cifra": "40 %",
+          "frase": "de las habilidades centrales de los trabajadores cambiará en cinco años.",
+          "nota": "Las más pedidas: alfabetización en IA (53 %) y uso de IA y datos (52 %). Pero 7 de las 10 primeras son humanas.",
+          "tam": "g"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "64 de 100",
+          "frase": "trabajadores necesitarán formarse hacia 2032. Y 14 probablemente se quedarán sin formación.",
+          "nota": "En 2025 eran 59 y 11. Las empresas esperan formar a 50.",
+          "tam": "m"
+        },
+        {
+          "tipo": "dato",
+          "cifra": "79 %",
+          "frase": "de los cargos tendrá alguna forma de IA en 2032.",
+          "nota": "4 de cada 10 la usarán como ayuda bajo control humano; el 38 %, de forma más autónoma.",
+          "tam": "g"
+        },
+        {
+          "tipo": "lista",
+          "kicker": "Colombia frente al mundo",
+          "titulo": "En Colombia, más cambio",
+          "filas": [
+            [
+              "Habilidades que cambiarán",
+              "45 % vs. 40 %"
+            ],
+            [
+              "Ven la IA como la mayor fuerza",
+              "61 %"
+            ],
+            [
+              "Servicio al cliente",
+              "−24 % vs. −16 %"
+            ]
+          ],
+          "nota": "Perfil de Colombia del informe."
+        },
+        {
+          "tipo": "mirada",
+          "texto": "Es lo que esperan 1.500 grandes empresas, no un pronóstico: cubre la mitad del empleo del mundo, el formal. La informalidad queda por fuera."
+        },
+        {
+          "tipo": "cta",
+          "titulo": "Busca tu oficio",
+          "texto": "Infografía interactiva con el buscador de oficios, las habilidades, la IA y el perfil de Colombia.",
+          "url": "tecnocriticos.com/infografias"
+        }
+      ],
+      "alt": [
+        "Portada: el empleo que viene, quién gana y quién pierde hasta 2032, según el Foro Económico Mundial.",
+        "Las empresas esperan crear 217 millones de empleos y eliminar 128 millones entre 2027 y 2032: 89 millones más.",
+        "Crecen más rápido: gestión de seguridad 44 %, automatización 43 %, IA 38 %, internet de las cosas 35 %, enfermería 33 %.",
+        "Caen más rápido: correo −30 %, digitadores −26 %, bodega e inventario −25 %, desarrolladores web −22 %, probadores de software −16 %.",
+        "El 40 % de las habilidades centrales cambiará en cinco años; las más pedidas son de IA, pero 7 de las 10 primeras son humanas.",
+        "De cada 100 trabajadores, 64 necesitarán formarse y 14 probablemente se quedarán sin formación.",
+        "El 79 % de los cargos tendrá alguna forma de IA en 2032.",
+        "Colombia: cambiará el 45 % de las habilidades (40 % en el mundo), el 61 % ve la IA como la mayor fuerza y el servicio al cliente caería 24 %.",
+        "La mirada crítica: es lo que esperan 1.500 grandes empresas, no un pronóstico; la informalidad queda por fuera.",
+        "La infografía interactiva con el buscador de oficios está en tecnocriticos.com/infografias. Enlace en la bio."
+      ],
+      "texto": "¿Tu trabajo existirá en 2032? 💼🤖\n\nEl Foro Económico Mundial preguntó a más de 1.500 grandes empresas. Esperan crear 217 millones de empleos y eliminar 128 millones: 89 millones más. Crecen la ciberseguridad, la automatización y la IA; caen los digitadores, los cajeros y hasta los desarrolladores web (−22 %). Y en Colombia cambiará el 45 % de las habilidades.\n\n🔗 Busca tu oficio en nuestra infografía interactiva: tecnocriticos.com/infografias (enlace en la bio).\n\nFuente: Foro Económico Mundial, Future of Jobs Report 2027 (diciembre de 2026).\n\n#FuturoDelTrabajo #InteligenciaArtificial #Empleo #Colombia #Tecnocríticos"
+    },
+    {
       "id": "2026-12-14-gasolina-o-electrico",
       "infografia": "i/2026-12-14-gasolina-o-electrico.html",
       "pie": "Fuentes: Renault, El Carro Colombiano, MinEnergía, Enel y EPM",

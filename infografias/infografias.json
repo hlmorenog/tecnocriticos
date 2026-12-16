@@ -1,6 +1,53 @@
 {
   "infografias": [
     {
+      "id": "2026-12-16-futuro-del-empleo",
+      "fecha": "2026-12-16",
+      "seccion": "IA y tecnología",
+      "titulo": "El empleo que viene: quién gana y quién pierde hasta 2032",
+      "entradilla": "Lo que esperan más de 1.500 grandes empresas para 2027-2032 según el Future of Jobs Report 2027 del Foro Económico Mundial: 217 millones de empleos nuevos y 128 millones que desaparecen, los oficios que crecen y caen, las habilidades que piden, el papel de la IA y el perfil de Colombia.",
+      "archivo": "img/infografias/2026-12-16-futuro-del-empleo.jpg",
+      "alt": "Infografía sobre el Future of Jobs Report 2027 del Foro Económico Mundial. Entre 2027 y 2032 las empresas esperan crear 217 millones de empleos y eliminar 128 millones, un saldo de 89 millones (6 % más). Crecen más rápido los especialistas en gestión de seguridad (44 %), automatización de procesos (43 %) e IA (38 %); caen los trabajadores de correo (−30 %), los digitadores (−26 %) y los desarrolladores web (−22 %). En 2032, el 21 % de los cargos tendrá poco o ningún uso de IA, el 40 % la usará como ayuda y el 38 % en formas más autónomas. De cada 100 trabajadores, 36 no necesitarán formación, 31 se formarán en su puesto, 19 se formarán y cambiarán de cargo y 14 probablemente no recibirán formación. En Colombia cambiará el 45 % de las habilidades centrales (40 % en el mundo). Al final, la mirada crítica y las fuentes.",
+      "ancho": 1080,
+      "alto": 2039,
+      "interactiva": {
+        "html": "infografias/empleo-2032/app.html",
+        "css": [
+          "infografias/drones-2026/app.css",
+          "infografias/electricos-2026/app.css",
+          "infografias/empleo-2032/app.css"
+        ],
+        "js": [
+          "infografias/empleo-2032/datos.js",
+          "infografias/empleo-2032/app.js"
+        ]
+      },
+      "texto": [
+        "## Cómo leer esta infografía",
+        "El Future of Jobs Report 2027 del Foro Económico Mundial, publicado el 3 de diciembre de 2026, recoge lo que esperan más de 1.500 grandes empresas de 28 industrias y 55 economías, que suman más de 24 millones de trabajadores. Son expectativas de las empresas, no un pronóstico.",
+        "## El balance",
+        "Hacia 2032 las empresas esperan crear 217 millones de empleos (15 % del empleo actual) y eliminar 128 millones (9 %): un saldo de 89 millones, 6 % más. Los cálculos cubren 1.480 millones de trabajadores, el 48 % del empleo del mundo según la OIT. La transformación tecnológica es la que más mueve: 75 millones de empleos creados y 52 millones eliminados.",
+        "## Los oficios",
+        "Crecen más rápido los especialistas en gestión de seguridad (44 %), en automatización de procesos (43 %) y en IA y aprendizaje automático (38 %). Caen más rápido los trabajadores de correo (−30 %), los digitadores (−26 %) y los auxiliares de bodega e inventario (−25 %); también los desarrolladores web (−22 %) y los probadores de software (−16 %). En números absolutos, los que más suman son los trabajadores agrícolas (12 millones), los de la construcción (10 millones) y los enfermeros (8 millones); los cajeros pierden 11 millones.",
+        "## Habilidades e IA",
+        "Las empresas esperan que cambie el 40 % de las habilidades centrales. La alfabetización en IA (53 %) y el uso de IA, automatización y datos (52 %) encabezan la lista, pero 7 de las 10 habilidades más pedidas son humanas. En 2032, el 79 % de los cargos tendrá alguna forma de IA. De cada 100 trabajadores, 64 necesitarán formación y 14 probablemente no la recibirán.",
+        "## Colombia",
+        "En Colombia, las empresas esperan que cambie el 45 % de las habilidades centrales (40 % en el mundo); el 61 % ve la IA generativa y agéntica como la tendencia que más transformará su negocio, y el empleo en servicio al cliente caería 24 % (16 % en el mundo).",
+        "## La mirada crítica",
+        "Es lo que esperan 1.500 grandes empresas, no un pronóstico: cubre la mitad del empleo del mundo, el formal. La informalidad queda por fuera."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Foro Económico Mundial: Future of Jobs Report 2027",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027/"
+        },
+        {
+          "nombre": "Foro Económico Mundial: comunicado del 3 de diciembre de 2026",
+          "url": "https://www.weforum.org/media/future-of-jobs-report-2027-89-million-net-new-jobs-2032"
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-gasolina-o-electrico",
       "fecha": "2026-12-14",
       "seccion": "IA y tecnología",
