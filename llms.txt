@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Nueva caída de Tigo y Movistar en 12 días: la CRC pide explicaciones al operador](https://tecnocriticos.com/n/2026-12-16-nueva-caida-de-tigo-y-movistar-la-crc-pide-explicaciones.html): Es la segunda falla masiva del mes en la red que comparten las dos marcas, y la empresa aún no explica qué pasó.
 - [Anthropic, OpenAI y Meta destapan una red rusa que usó su IA para reclutar soldados](https://tecnocriticos.com/n/2026-12-15-red-rusa-uso-ia-para-reclutar-soldados-con-falsas-ofertas.html): Ofrecía trabajos civiles a hombres pobres de 20 países, entre ellos Ecuador, y su plan era mandarlos al frente en Ucrania.
 - [Nintendo endurecerá su tienda contra los juegos basura y copiados desde enero](https://tecnocriticos.com/n/2026-12-15-nintendo-endurece-su-tienda-contra-juegos-basura-y-copiados.html): Las nuevas reglas aplican también a los juegos que ya están a la venta, y podrían cerrar la cuenta de quien las incumpla.
 - [The New York Times licencia su periodismo a Google para entrenar y alimentar su IA](https://tecnocriticos.com/n/2026-12-15-the-new-york-times-licencia-su-periodismo-a-google-para-ia.html): El mismo diario que demanda a OpenAI, Microsoft, Perplexity y la empresa de Grok ahora le cobra a otra tecnológica por sus textos.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [NetherRealm anuncia Injustice 3, que saldrá el 27 de abril de 2027](https://tecnocriticos.com/n/2026-12-11-netherrealm-anuncia-injustice-3-para-el-27-de-abril-de-2027.html): Llega casi diez años después de Injustice 2, que según su creador vendió más de 9 millones de copias.
 - [La CRC propone quitar la permanencia mínima y pedir biometría para reponer la SIM](https://tecnocriticos.com/n/2026-12-11-crc-propone-quitar-la-permanencia-minima-y-proteger-la-sim.html): Es un proyecto en consulta pública hasta el 29 de diciembre. También obligaría a dar acceso directo a un asesor humano.
 - [GTA VI gana el Juego del Año en The Game Awards y se lleva 8 premios](https://tecnocriticos.com/n/2026-12-11-gta-vi-gana-el-juego-del-ano-en-the-game-awards-2026.html): El juego de Rockstar ganó 8 de sus 9 nominaciones. Solo perdió dirección de arte, frente al remake de Zelda: Ocarina of Time.
-- [Time elige a Dario Amodei, el jefe de Anthropic, como Persona del Año 2026](https://tecnocriticos.com/n/2026-12-10-time-elige-a-dario-amodei-de-anthropic-persona-del-ano.html): La revista lo presenta como la figura que más marcó el año en la IA, y como alguien que encarna sus contradicciones.
 
 ## Datos
 
