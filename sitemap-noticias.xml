@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-15-red-rusa-uso-ia-para-reclutar-soldados-con-falsas-ofertas.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-15T20:05:00-05:00</news:publication_date><news:title>Anthropic, OpenAI y Meta destapan una red rusa que usó su IA para reclutar soldados</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-15-nintendo-endurece-su-tienda-contra-juegos-basura-y-copiados.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-15T15:54:00-05:00</news:publication_date><news:title>Nintendo endurecerá su tienda contra los juegos basura y copiados desde enero</news:title>
@@ -23,17 +27,5 @@
   <url><loc>https://tecnocriticos.com/n/2026-12-14-panel-de-la-onu-identifica-10-riesgos-de-la-ia-para-los-ninos.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-14T10:05:00-05:00</news:publication_date><news:title>Un panel científico de la ONU identifica 10 riesgos de la IA para los niños</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-13-openai-publica-pruebas-de-la-conjetura-abc-hechas-por-su-ia.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-13T19:55:00-05:00</news:publication_date><news:title>OpenAI publica pruebas de la conjetura abc hechas por su IA, aún sin revisión de expertos</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-13-injustice-3-ya-esta-en-preventa-precios-en-colombia.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-13T17:33:00-05:00</news:publication_date><news:title>Injustice 3 ya está en preventa: en Steam y Xbox cuesta 208.999 pesos en Colombia</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-13-anthropic-pregunto-a-490-000-usuarios-que-quieren-de-la-ia.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-13T11:55:00-05:00</news:publication_date><news:title>Anthropic preguntó a 490.000 usuarios qué quieren de la IA: en América Latina, acceso</news:title>
   </news:news></url>
 </urlset>

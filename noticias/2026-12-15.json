@@ -2,6 +2,44 @@
   "fecha": "2026-12-15",
   "noticias": [
     {
+      "id": "2026-12-15-red-rusa-uso-ia-para-reclutar-soldados-con-falsas-ofertas",
+      "seccion": "IA y tecnología",
+      "titular": "Anthropic, OpenAI y Meta destapan una red rusa que usó su IA para reclutar soldados",
+      "entradilla": "Ofrecía trabajos civiles a hombres pobres de 20 países, entre ellos Ecuador, y su plan era mandarlos al frente en Ucrania.",
+      "lead": "Anthropic, OpenAI y Meta revelaron el 15 de diciembre que una empresa de software de Moscú usó sus herramientas de IA y redes para atraer con falsas ofertas de trabajo a hombres de 20 países y reclutarlos para la guerra de Rusia en Ucrania.",
+      "cuerpo": [
+        "Según el informe de Anthropic, que atribuye la operación con alta confianza a Skala Technologies, los reclutadores ofrecían trabajos sin combate, como conductores, plomeros o técnicos, con un pago único de unos 15.000 dólares y 2.500 al mes; según los registros, nunca pensaban pagar el bono completo y los reclutas iban a ser enviados al combate. Apuntaron a personas pobres de países como Zimbabue, Congo y Ecuador, y Meta detectó intentos en América Latina, Asia, Europa del Este y Medio Oriente. Los guiones de reclutamiento estaban en inglés, francés y español.",
+        "Claude funcionó como la oficina de la operación: con él construyeron el sistema para seguir a cada recluta, redactaron guiones, planearon rutas de viaje para esconder el destino y crearon una app que rastreaba la ubicación de los reclutas y accedía a sus llamadas y mensajes. Claude se negó a falsificar un extracto bancario y cartas de garantía. Según los registros, unas 190 personas entraron al proceso en septiembre, 61 tramitaron visa, 15 llegaron a Rusia y una se alistó. OpenAI calcula unos 70 reclutas desde 2025 y dice que la operación usó más de 60 plataformas, según Reuters, citado por LB.ua.",
+        "Las tres empresas cerraron las cuentas. Skala negó las acusaciones, dijo que cumple la ley rusa y que las ve en el contexto de la situación geopolítica. Amnistía Internacional ha dicho que este tipo de reclutamiento equivale a trata de personas, según el informe de Anthropic. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, entre ellas Claude, en su trabajo editorial."
+      ],
+      "mirada": "La IA no inventó la trata, pero la abarató: el mismo software que agiliza a una empresa organizó el engaño de principio a fin.",
+      "titular_corto": "IA para reclutar soldados",
+      "por_que_importa": "muestra que la IA ya sirve para montar engaños a escala contra gente pobre, también en América Latina.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "190 personas entraron al proceso en septiembre de 2026 y 15 llegaron a Rusia, según los registros revisados por Anthropic."
+      },
+      "publicado": "2026-12-15T20:05:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-15-red-rusa-uso-ia-para-reclutar-soldados-con-falsas-ofertas.jpg",
+        "alt": "Rascacielos del centro de negocios Moscow City, en Moscú (imagen ilustrativa)",
+        "autor": "Kirill Vinokurov",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/kvinokurov/14658257525/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Anthropic: Disrupting a deceptive recruitment operation (con la sección de Meta)",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+        },
+        {
+          "nombre": "LB.ua, con información de Reuters",
+          "url": "https://en.lb.ua/news/2026/12/15/54694_report_russian_firm_used_ai_lure.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-nintendo-endurece-su-tienda-contra-juegos-basura-y-copiados",
       "seccion": "Videojuegos y series",
       "titular": "Nintendo endurecerá su tienda contra los juegos basura y copiados desde enero",
