@@ -5,9 +5,17 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Wed, 16 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>La Superfinanciera detecta un incidente cibernético en su plataforma de quejas y la apaga</title>
+   <link>https://tecnocriticos.com/n/2026-12-17-superfinanciera-detecta-incidente-cibernetico-en-su-plataforma-de-quejas.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-17-superfinanciera-detecta-incidente-cibernetico-en-su-plataforma-de-quejas.html</guid>
+   <pubDate>Thu, 17 Dec 2026 10:22:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>SmartSupervision, el canal para reclamar contra bancos, aseguradoras y otras entidades, queda fuera de servicio sin fecha de regreso. Por qué importa: por esa plataforma pasan las quejas de los colombianos contra sus bancos y aseguradoras, con datos personales y financieros.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-17-superfinanciera-detecta-incidente-cibernetico-en-su-plataforma-de-quejas.jpg" length="58081" type="image/jpeg"/>
+  </item>
   <item>
    <title>Un juez aprueba la venta de Character.AI por US$24,7 millones; los chats de niños, en duda</title>
    <link>https://tecnocriticos.com/n/2026-12-16-juez-aprueba-la-venta-de-character-ai-por-24-7-millones-de-dolares.html</link>
@@ -399,14 +407,6 @@
    <pubDate>Sun, 06 Dec 2026 12:06:00 -0500</pubDate>
    <category>Colombia</category>
    <description>Las comisiones económicas del Congreso aprobaron en primer debate quitarles la exclusión de IVA a los equipos de menor precio, mientras el internet de estratos 1 y 2 sigue sin impuesto. Por qué importa: el cambio golpea justo a los equipos más baratos, en un país donde, según el DANE, solo el 36,1 % de las personas usaba computador o tableta en 2025.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-06-celulares-y-computadores-baratos-pagarian-iva-con-la-ley-de-rescate.jpg" length="121112" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Meta dice que borró 1,5 millones de cuentas de menores de 16 años en Australia</title>
-   <link>https://tecnocriticos.com/n/2026-12-06-meta-dice-que-borro-1-5-millones-de-cuentas-de-menores-en-australia.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-06-meta-dice-que-borro-1-5-millones-de-cuentas-de-menores-en-australia.html</guid>
-   <pubDate>Sun, 06 Dec 2026 12:06:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>A días del primer aniversario de la prohibición australiana, el Gobierno celebra la cifra pero advierte que todavía hay demasiados niños en las redes. Por qué importa: Australia es el primer país que prohíbe las redes a menores de 16 años, y otros, como el Reino Unido, preparan reglas parecidas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-06-meta-dice-que-borro-1-5-millones-de-cuentas-de-menores-en-australia.jpg" length="67670" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
