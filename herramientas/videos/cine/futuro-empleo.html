@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Video · El empleo que viene: quién gana y quién pierde hasta 2032</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Línea de diseño de los videos de Tecnocríticos (ver herramientas/videos/README.md). Voz: grabación del 16 de diciembre de 2026. */
+:root { --tinta:#111111; --acento:#00875A; --menta:#7FD1B0; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--tinta); font-family: Inter, sans-serif; }
+#lienzo { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+.fondo { position: absolute; inset: 0; }
+#f-osc { background: radial-gradient(1000px 800px at 50% 45%, #1b1f1d 0%, #111 60%, #0b0b0b 100%); }
+#f-cla { background: #fff; } #f-ver { background: radial-gradient(1100px 900px at 50% 40%, #0a9a67 0%, #00875A 55%, #006b47 100%); }
+svg#esc { position: absolute; inset: 0; }
+#grano { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .03; pointer-events: none; mix-blend-mode: overlay; }
+.marca { position: absolute; top: 72px; left: 84px; right: 84px; display: flex; justify-content: space-between; align-items: center; }
+.logo { font: 900 52px 'Inter Tight'; letter-spacing: -.02em; display: flex; align-items: baseline; gap: .308em; }
+.logo__simbolo { height: .686em; width: .554em; flex: none; display: block; overflow: visible; align-self: baseline; transform: translateY(.015em); }
+.tag { font: 700 22px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; }
+#cab { position: absolute; left: 84px; right: 84px; top: 230px; }
+.kick { font: 700 30px 'JetBrains Mono'; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 22px; }
+.tit { font: 900 84px/1.04 'Inter Tight'; letter-spacing: -.035em; }
+.tit.h1 { font-size: 104px; line-height: 1; }
+.tit span { display: inline-block; margin-right: .22em; }
+#sub { position: absolute; left: 84px; right: 84px; top: 1560px; text-align: center; font: 800 54px/1.2 'Inter Tight'; letter-spacing: -.02em; }
+#sub span { display: inline-block; margin: 0 .11em; }
+.barra-prog { position: absolute; left: 0; bottom: 0; height: 10px; background: var(--acento); }
+</style>
+</head>
+<body>
+<div id="lienzo">
+  <div class="fondo" id="f-osc"></div><div class="fondo" id="f-cla"></div><div class="fondo" id="f-ver"></div>
+  <svg id="esc" viewBox="0 0 1080 1920"></svg>
+  <svg id="grano" viewBox="0 0 1080 1920" preserveAspectRatio="none"><filter id="ruido"><feTurbulence id="turb" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/></filter><rect width="1080" height="1920" filter="url(#ruido)"/></svg>
+  <div class="marca"><div class="logo" id="logo"><svg class="logo__simbolo" id="chip" viewBox="14.25 5.75 71.5 88.5" aria-hidden="true" focusable="false"><rect x="16.75" y="8.25" width="66.50" height="83.50" rx="16.25" fill="none" id="chipborde" stroke="#00875A" stroke-width="5"/><circle cx="33" cy="24.5" r="5.9" fill="#C8553D" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="24.5" r="5.9" fill="#E3B23C" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="24.5" r="5.9" fill="#8E1B2C" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="41.5" r="5.9" fill="#1E9E5A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="41.5" r="5.9" fill="#2F5DBA" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="41.5" r="5.9" fill="#E9EEF2" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="58.5" r="5.9" fill="#E07B2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="58.5" r="5.9" fill="#9A8878" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="58.5" r="5.9" fill="#8A4FB5" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="75.5" r="5.9" fill="#6FC3C9" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="75.5" r="5.9" fill="#2A2A2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="75.5" r="5.9" fill="#A0522D" stroke="#C9A227" stroke-width="1.7"/></svg><span>tecnocríticos</span></div><div class="tag" id="tag"></div></div>
+  <div id="cab"><div class="kick" id="kick"></div><div class="tit" id="tit"></div></div>
+  <div id="sub"></div>
+  <div class="barra-prog" id="barra"></div>
+</div>
+<script>
+/* Protagonistas: los trabajadores del mundo y sus oficios, con las cifras del Future of Jobs Report 2027 del Foro Económico Mundial
+   (las mismas de la infografía empleo-2032). Ilustraciones propias de Tecnocríticos, sin logos. */
+const V = "#00875A", M = "#7FD1B0", T = "#111111", R = "#C0392B", RL = "#FF7A6B", G = "#9a9a94", AZ = "#9DB8E8";
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const out = (x) => 1 - Math.pow(1 - cl(x), 3);
+const rebote = (x) => { x = cl(x); const c = 1.70158 * 1.4; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const tramo = (t, a, b) => cl((t - a) / (b - a));
+const lerp = (a, b, k) => a + (b - a) * k;
+const fmt = (n) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+
+/* ===== Locución =====  Texto del guion (scratchpad: guion-empleo-2032.md); * = palabra clave. */
+const NB = " ";
+const BLOQUES = [
+  "¿Tu trabajo* va a existir en 2032*? El Foro Económico Mundial le preguntó a más de 1.500* grandes empresas*.",
+  "Esperan crear 217* millones* de empleos y eliminar 128* millones*. El saldo: 89* millones de empleos más*.",
+  "Los que más rápido crecen*: especialistas en seguridad*, en automatización* y en inteligencia artificial*.",
+  "Los que más caen*: correo*, digitadores*, cajeros*… y hasta los desarrolladores web*, con 22 %* menos.",
+  "La inteligencia artificial es la fuerza que más mueve*: crea* muchos empleos y elimina* casi los mismos.",
+  "El 40 %* de las habilidades de hoy va a cambiar*. Piden saber usar IA*, pero también creatividad*, resiliencia* y pensamiento analítico*.",
+  "Si el mundo tuviera 100* trabajadores, 64* tendrían que formarse*. Y 14* se quedarían sin esa formación*.",
+  "En Colombia* el cambio es mayor*: 45 %* de las habilidades.",
+  "Ojo*: es lo que esperan las grandes empresas, no un pronóstico*. La informalidad* queda por fuera*.",
+  "Busca tu oficio* en la infografía completa, en tecnocriticos.com*."
+];
+/* Tiempos reales de cada palabra en la mezcla final (grabación del 16 de diciembre de 2026, 18 % más rápida). */
+const TIEMPOS = [0.0, 0.42, 0.84, 1.16, 1.26, 1.66, 1.94, 3.34, 3.54, 3.74, 4.12, 4.52, 4.76, 5.2, 5.32, 5.46, 5.58, 5.94, 6.42, 7.64, 8.08, 8.38, 9.5, 9.8, 10.04, 10.5, 10.72, 11.3, 11.92, 13.02, 13.2, 13.62, 14.32, 15.02, 15.28, 15.7, 16.54, 16.72, 16.88, 17.02, 17.26, 18.08, 18.64, 18.8, 19.6, 19.7, 20.46, 20.86, 20.96, 21.44, 22.52, 22.88, 23.02, 23.22, 23.8, 24.46, 25.34, 25.84, 26.02, 26.28, 26.44, 27.12, 27.4, 27.66, 28.24, 28.64, 29.44, 29.9, 30.4, 30.74, 30.86, 31.2, 31.4, 31.56, 32.04, 32.42, 32.86, 33.44, 33.58, 33.94, 34.24, 34.42, 35.32, 35.52, 36.06, 36.32, 36.44, 36.94, 37.16, 37.32, 37.58, 37.74, 38.68, 38.94, 39.28, 39.76, 40.52, 40.52, 40.94, 42.14, 42.8, 43.0, 43.46, 44.78, 44.9, 45.0, 45.16, 45.54, 45.88, 46.94, 47.6, 48.54, 48.72, 49.2, 49.76, 50.12, 50.52, 51.06, 51.3, 51.48, 52.56, 52.82, 53.3, 53.8, 54.12, 54.26, 54.82, 55.86, 56.1, 56.22, 56.78, 58.1, 58.18, 58.28, 58.4, 58.82, 58.96, 59.22, 60.14, 60.26, 60.44, 61.5, 61.58, 62.3, 62.8, 63.04, 63.98, 64.3, 64.42, 64.74, 65.04, 65.12, 65.74, 66.14, 66.46];
+const DUR_AUDIO = 68.53;
+let PALABRAS = [], INI = [], n = 0;
+BLOQUES.forEach((b) => { const ws = b.split(" "); INI.push(n ? Math.max(0, TIEMPOS[n] - 0.35) : 0);
+  ws.forEach((w) => { PALABRAS.push([TIEMPOS[n], w.replace("*", ""), w.includes("*") ? 1 : 0]); n++; }); });
+const DUR = DUR_AUDIO; window.DURACION = DUR;
+const B = (i) => INI[i];
+const PAL = (txt, desde = 0) => { const p = PALABRAS.find((q) => q[0] >= desde - 0.01 && q[1].toLowerCase().replace(/^[¿]/, "").startsWith(txt.toLowerCase())); return p ? p[0] : desde; };
+
+const ESC = [
+  { b: 0, tema: "oscura", tag: "Explicado · Trabajo e IA", kick: "Foro Económico Mundial · 2027", tit: "¿Tu trabajo existirá | en 2032?", h1: true, sinSub: true },
+  { b: 1, tema: "clara", tag: "El balance", kick: "2027 a 2032", tit: "Más empleos de los que se pierden" },
+  { b: 2, tema: "oscura", tag: "Crecen", kick: "Los más rápidos", tit: "Seguridad, automatización e IA", m: "e" },
+  { b: 3, tema: "clara", tag: "Caen", kick: "Los que más caen", tit: "Ni la tecnología se salva", m: "g" },
+  { b: 4, tema: "oscura", tag: "La IA", kick: "La fuerza que más mueve", tit: "Crea casi lo que elimina" },
+  { b: 5, tema: "clara", tag: "Habilidades", kick: "En cinco años", tit: "4 de cada 10 cambiarán" },
+  { b: 6, tema: "oscura", tag: "Si fueran 100", kick: "Formación a 2032", tit: "64 tendrán que formarse" },
+  { b: 7, tema: "clara", tag: "Colombia", kick: "Colombia frente al mundo", tit: "Aquí el cambio es mayor" },
+  { b: 8, tema: "verde", tag: "La mirada crítica", kick: "La mirada crítica", tit: "Expectativas, no un pronóstico" },
+  { b: 9, tema: "verde", tag: "Busca tu oficio", kick: "Infografía interactiva", tit: "Busca tu oficio" },
+];
+
+const desde = (e) => B(e.b);
+const escenaDe = (t) => ESC.reduce((a, e, i) => (t >= desde(e) - 0.15 ? i : a), 0);
+
+const FRASES = []; { let f = []; PALABRAS.forEach((p, i) => { f.push(p); const resto = PALABRAS.slice(i + 1).findIndex((q) => /[.,:?;]$/.test(q[1])) + 1;
+  if (/[.,:?;]$/.test(p[1]) || (f.length >= 7 && resto > 2) || i === PALABRAS.length - 1) { FRASES.push(f); f = []; } }); }
+function subtitulos(t, tema) {
+  if (ESC[escenaDe(t)].sinSub) return "";
+  const idx = FRASES.findIndex((f, i) => t >= f[0][0] - 0.12 && (i === FRASES.length - 1 || t < FRASES[i + 1][0][0] - 0.12));
+  if (idx < 0) return "";
+  const k = tema === "clara" ? V : tema === "verde" ? T : M, base = tema === "clara" ? T : "#fff";
+  return FRASES[idx].map((p) => { const a = out(tramo(t, p[0] - 0.05, p[0] + 0.18));
+    return `<span style="color:${p[2] ? k : base};opacity:${0.16 + 0.84 * a};transform:translateY(${(1 - a) * 16}px)">${p[1]}</span>`; }).join("");
+}
+
+/* ===== Dibujo ===== */
+const defs = () => `<defs>
+  <radialGradient id="halo"><stop offset="0" stop-color="${M}" stop-opacity=".45"/><stop offset="1" stop-color="${M}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="haloR"><stop offset="0" stop-color="${RL}" stop-opacity=".45"/><stop offset="1" stop-color="${RL}" stop-opacity="0"/></radialGradient>
+  <filter id="sombra" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".18"/></filter></defs>`;
+const mono = (x, y, txt, color, op = 1, tam = 26, anchor = "middle") => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="JetBrains Mono" font-weight="700" font-size="${tam}" letter-spacing="3" fill="${color}" opacity="${op}">${txt}</text>`;
+const grande = (x, y, txt, color, op = 1, tam = 120, anchor = "middle") => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="Inter Tight" font-weight="900" font-size="${tam}" letter-spacing="-3" fill="${color}" opacity="${op}">${txt}</text>`;
+const texto = (x, y, txt, color, op = 1, tam = 40, anchor = "start", peso = 800) => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="Inter Tight" font-weight="${peso}" font-size="${tam}" letter-spacing="-1" fill="${color}" opacity="${op}">${txt}</text>`;
+const pastilla = (x, y, txt, fondo, op = 1, tam = 30, color = "#fff") => { const w = txt.length * tam * 0.72 + 56;
+  return `<g opacity="${op}"><rect x="${x - w / 2}" y="${y - tam * 0.95}" width="${w}" height="${tam * 1.9}" rx="${tam * 0.95}" fill="${fondo}"/>
+    <text x="${x}" y="${y + tam * 0.36}" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="${tam}" letter-spacing="3" fill="${color}">${txt}</text></g>`; };
+const trazo = (d, k, color, w = 6, op = 1) => `<path d="${d}" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="${1 - cl(k)}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" opacity="${op}"/>`;
+const flota = (t, f = 0, a = 10) => Math.sin(t * 1.1 + f) * a;
+const aparece = (k, x, y, cuerpo) => { const s = lerp(0.6, 1, rebote(k)); return `<g opacity="${cl(k * 2.5)}" transform="translate(${x} ${y}) scale(${s}) translate(${-x} ${-y})">${cuerpo}</g>`; };
+
+const bez = (p0, p1, p2, p3, n = 28) => Array.from({ length: n + 1 }, (_, i) => { const u = i / n, a = (1 - u) ** 3, b = 3 * u * (1 - u) ** 2, c = 3 * u * u * (1 - u), d = u ** 3;
+  return [a * p0[0] + b * p1[0] + c * p2[0] + d * p3[0], a * p0[1] + b * p1[1] + c * p2[1] + d * p3[1]]; });
+const dBez = (p0, p1, p2, p3) => `M${p0} C${p1} ${p2} ${p3}`;
+function enCamino(pts, u) { const seg = []; let L = 0; for (let i = 1; i < pts.length; i++) { const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); seg.push(d); L += d; }
+  let r = cl(u) * L, j = 0; while (j < seg.length - 1 && r > seg[j]) { r -= seg[j]; j++; } const k = seg[j] ? r / seg[j] : 0;
+  return [lerp(pts[j][0], pts[j + 1][0], k), lerp(pts[j][1], pts[j + 1][1], k)]; }
+function particulas(pts, t, color, n = 6, r = 10, op = 1, vel = 0.5, forma = "c") {
+  let s = ""; for (let i = 0; i < n; i++) { const u = (t * vel + i / n) % 1, [x, y] = enCamino(pts, u), a = op * Math.sin(u * Math.PI);
+    s += forma === "gota" ? `<path d="M${x} ${y - r * 1.4} Q${x + r} ${y} ${x} ${y + r} Q${x - r} ${y} ${x} ${y - r * 1.4}Z" fill="${color}" opacity="${a}"/>`
+      : forma === "rayo" ? `<path transform="translate(${x} ${y}) scale(${r / 10})" d="M2 -12 l-8 13 h6 l-3 11 l11 -14 h-6 l4 -10z" fill="${color}" opacity="${a}"/>`
+      : `<circle cx="${x}" cy="${y}" r="${r}" fill="${color}" opacity="${a}"/>`; }
+  return s; }
+const moneda = (x, y, r, op, c = "#E3B23C") => `<g opacity="${op}"><circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><circle cx="${x}" cy="${y}" r="${r * .7}" fill="none" stroke="#fff" stroke-width="${r * .12}" opacity=".6"/><text x="${x}" y="${y + r * .38}" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="${r * 1.05}" fill="#fff">$</text></g>`;
+/* ===== Ilustraciones propias ===== */
+/* Persona (trabajador): cabeza y cuerpo, centrada en (x, y), alto base 100. */
+const persona = (x, y, s, c, op = 1) => `<g opacity="${op}" transform="translate(${x} ${y}) scale(${s})"><circle cx="0" cy="-30" r="17" fill="${c}"/><path d="M-28 48 v-22 a28 28 0 0 1 56 0 v22z" fill="${c}"/></g>`;
+/* Edificio de empresa que crece desde el suelo. */
+const edificio = (x, y, w, h, k, c, op = 1) => { const hh = h * out(k); let s = `<rect x="${x - w / 2}" y="${y - hh}" width="${w}" height="${hh}" rx="6" fill="${c}" opacity="${op}"/>`;
+  for (let r = 0; r < Math.floor(hh / 34); r++) for (let q = 0; q < 2; q++) s += `<rect x="${x - w / 2 + 12 + q * (w / 2 - 6)}" y="${y - hh + 14 + r * 34}" width="${w / 2 - 24}" height="16" rx="3" fill="#fff" opacity="${op * .35}"/>`; return s; };
+const escudo = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -60 L52 -40 L52 4 C52 40 26 60 0 70 C-26 60 -52 40 -52 4 L-52 -40Z" fill="${c}"/><path d="M-20 4 l14 14 l28 -30" fill="none" stroke="#111" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+const engranaje = (x, y, s, c, rot) => { let d = ""; for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; d += `<rect x="-11" y="-66" width="22" height="26" rx="4" fill="${c}" transform="rotate(${i * 45})"/>`; }
+  return `<g transform="translate(${x} ${y}) scale(${s}) rotate(${rot})">${d}<circle r="46" fill="${c}"/><circle r="18" fill="#111"/></g>`; };
+const chip = (x, y, s, c, t) => { let p = ""; for (let i = 0; i < 4; i++) { const o = -36 + i * 24; p += `<rect x="${o - 4}" y="-74" width="8" height="18" rx="3" fill="${c}"/><rect x="${o - 4}" y="56" width="8" height="18" rx="3" fill="${c}"/><rect x="-74" y="${o - 4}" width="18" height="8" rx="3" fill="${c}"/><rect x="56" y="${o - 4}" width="18" height="8" rx="3" fill="${c}"/>`; }
+  return `<g transform="translate(${x} ${y}) scale(${s})">${p}<rect x="-56" y="-56" width="112" height="112" rx="18" fill="${c}"/><text x="0" y="16" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="46" fill="#111" opacity="${.75 + .25 * Math.sin(t * 5)}">IA</text></g>`; };
+const sobre = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-60" y="-40" width="120" height="80" rx="10" fill="${c}"/><path d="M-60 -36 L0 8 L60 -36" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></g>`;
+const teclado = (x, y, s, c) => { let k = ""; for (let r = 0; r < 3; r++) for (let q = 0; q < 6; q++) k += `<rect x="${-54 + q * 18}" y="${-22 + r * 16}" width="12" height="10" rx="2" fill="#fff" opacity=".85"/>`;
+  return `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-66" y="-34" width="132" height="68" rx="10" fill="${c}"/>${k}</g>`; };
+const caja = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-56" y="-10" width="112" height="56" rx="8" fill="${c}"/><rect x="-40" y="-52" width="80" height="36" rx="6" fill="${c}"/><rect x="-30" y="-44" width="60" height="20" rx="3" fill="#fff" opacity=".85"/><rect x="-44" y="6" width="88" height="10" rx="3" fill="#fff" opacity=".6"/></g>`;
+const codigo = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-66" y="-46" width="132" height="92" rx="12" fill="${c}"/><text x="0" y="16" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="44" fill="#fff">&lt;/&gt;</text></g>`;
+const bandera = (x, y, w, op = 1) => `<g opacity="${op}"><rect x="${x}" y="${y}" width="${w}" height="${w * .33}" fill="#FCD116"/><rect x="${x}" y="${y + w * .33}" width="${w}" height="${w * .17}" fill="#003893"/><rect x="${x}" y="${y + w * .5}" width="${w}" height="${w * .17}" fill="#CE1126"/></g>`;
+
+function escena(t) {
+  let g = ""; const i = escenaDe(t), e = ESC[i], ini = desde(e), fin = i < ESC.length - 1 ? desde(ESC[i + 1]) : DUR;
+  const entra = out(tramo(t, ini - 0.1, ini + 0.7)), sale = 1 - ease(tramo(t, fin - 0.45, fin - 0.05));
+  const op = entra * sale;
+  let zoom = (1 + 0.025 * Math.sin(t * 0.35)) * lerp(1.07, 1, ease(tramo(t, ini, ini + 1.6)));
+  const k = (palabra, a = -0.2, b = 0.6, d = ini) => tramo(t, PAL(palabra, d) + a, PAL(palabra, d) + b);
+
+  if (i === 0) { // Portada: una multitud de trabajadores aparece; el año corre de 2027 a 2032; luego crecen los edificios de 1.500 empresas.
+    const kt = tramo(t, .1, 2.2), ka = k("2032", -.4, 1), kf = k("Foro", -.2, .8), k15 = k("1.500", -.3, 1.1);
+    const cols = 9, filas = 4, y0 = 1010;
+    for (let f = 0; f < filas; f++) for (let c = 0; c < cols; c++) { const j = f * cols + c, kk = tramo(kt, j / 40, j / 40 + .25);
+      if (kk <= 0) continue; const x = 140 + c * 100 + (f % 2) * 50, y = y0 + f * 120 + flota(t, j, 4) * (1 - ease(kf));
+      const col = [M, "#fff", AZ, M, "#fff"][j % 5]; g += aparece(kk, x, y, persona(x, y, .9, col, sale * lerp(1, .25, ease(kf)))); }
+    if (ka > 0) { const ano = Math.round(lerp(2027, 2032, ease(ka))), s = lerp(1.3, 1, rebote(ka));
+      g += `<g transform="translate(540 860) scale(${s}) translate(-540 -860)">${grande(540, 900, String(ano), M, op * out(ka * 2), 190)}</g>`;
+      g += `<circle cx="540" cy="830" r="300" fill="url(#halo)" opacity="${.5 * out(ka) * sale}"/>`; }
+    if (kf > 0) { const yb = 1500; g += trazo(`M90 ${yb} L990 ${yb}`, out(kf), "#3a3a3a", 6, sale);
+      const H = [220, 300, 180, 260, 340, 200, 280, 240]; H.forEach((h, j) => { g += edificio(150 + j * 112, yb, 84, h, tramo(t, PAL("Foro", ini) + j * .12, PAL("Foro", ini) + .8 + j * .12), j % 2 ? "#2b3a33" : "#1f4d3c", sale); });
+      if (k15 > 0) { const s = lerp(1.5, 1, rebote(k15)); g += `<g transform="translate(540 1110) scale(${s}) translate(-540 -1110)">${pastilla(540, 1110, `${fmt(1500 * out(k15))} GRANDES EMPRESAS`, V, sale * out(k15), 30)}</g>`; } }
+  } else if (i === 1) { // El balance: cuadrícula de empleos (1 cuadro = 10 millones); los rojos se caen, los verdes llegan; contadores.
+    const kc = k("crear", -.3, 1.4), kel = k("eliminar", -.3, 1.4), ks = k("saldo", -.3, 1.2), k89 = k("89", -.3, 1);
+    const cols = 20, base = 148, quitar = 13, nuevos = 22, x0 = 130, y0 = 640, p = 41;
+    const qset = new Set(Array.from({ length: quitar }, (_, j) => Math.floor((j + .5) * base / quitar)));
+    const kin = tramo(t, ini, ini + 1.4);
+    for (let j = 0; j < base + nuevos; j++) { const c = j % cols, f = Math.floor(j / cols), x = x0 + c * p, y = y0 + f * p;
+      if (j < base) { const kk = tramo(kin, j / base * .8, j / base * .8 + .2); if (kk <= 0) continue;
+        if (qset.has(j)) { const kq = tramo(kel, [...qset].indexOf(j) / quitar * .6, [...qset].indexOf(j) / quitar * .6 + .4);
+          g += `<rect x="${x}" y="${y + 160 * ease(kq)}" width="${p - 7}" height="${p - 7}" rx="5" fill="${kq > 0 ? R : AZ}" opacity="${op * out(kk) * (1 - ease(kq))}" transform="rotate(${40 * ease(kq)} ${x + 17} ${y + 17 + 160 * ease(kq)})"/>`; }
+        else g += `<rect x="${x}" y="${y}" width="${p - 7}" height="${p - 7}" rx="5" fill="${AZ}" opacity="${op * out(kk)}"/>`; }
+      else { const kk = tramo(kc, (j - base) / nuevos * .7, (j - base) / nuevos * .7 + .3); if (kk <= 0) continue; const s = lerp(.2, 1, rebote(kk));
+        g += `<rect x="${x + 17 - 17 * s}" y="${y + 17 - 17 * s}" width="${(p - 7) * s}" height="${(p - 7) * s}" rx="5" fill="${V}" opacity="${op}"/>`; } }
+    const yc = 1150; const cifra = (x, kk, v, pre, c, lab) => kk > 0 ? grande(x, yc, `${pre}${fmt(v * out(kk))} M`, c, op * out(kk * 3), 84) + mono(x, yc + 46, lab, "#737373", op * out(kk * 2), 20) : "";
+    g += cifra(250, kc, 217, "+", V, "EMPLEOS NUEVOS") + cifra(540, kel, 128, "−", R, "DESAPARECEN");
+    if (ks > 0) { const s = lerp(1.4, 1, rebote(k89)); g += `<g transform="translate(830 ${yc - 30}) scale(${s}) translate(-830 ${-(yc - 30)})">${grande(830, yc, `+${fmt(89 * out(k89))} M`, T, op * out(ks * 3), 92)}</g>` + mono(830, yc + 46, "SALDO NETO · +6 %", V, op * out(ks * 2), 20);
+      g += trazo(`M120 ${yc + 90} L960 ${yc + 90}`, out(ks), V, 6, op); }
+    g += mono(540, 1300, "CADA CUADRO = 10 MILLONES DE EMPLEOS", "#9a9a94", op * out(kin), 20);
+  } else if (i === 2) { // Crecen: tres íconos con barras que suben y flechas que vuelan hacia arriba.
+    const ks = k("seguridad", -.3, 1), ka = k("automatización", -.3, 1), ki = k("inteligencia", -.3, 1);
+    const F = [[ks, "Seguridad", 44, (x, y) => escudo(x, y, 1, M)], [ka, "Automatización", 43, (x, y) => engranaje(x, y, .9, M, t * 60)], [ki, "IA y aprendizaje automático", 38, (x, y) => chip(x, y, .85, M, t)]];
+    F.forEach(([kk, et, v, ico], j) => { if (kk <= 0) return; const x = 220 + j * 320, yb = 1380, h = 560 * v / 44 * ease(kk);
+      g += `<circle cx="${x}" cy="${yb - h - 110}" r="150" fill="url(#halo)" opacity="${.5 * op * out(kk)}"/>`;
+      g += `<rect x="${x - 70}" y="${yb - h}" width="140" height="${h}" rx="18" fill="${V}" opacity="${op}"/>` + `<g opacity="${op * out(kk * 2)}">${ico(x, yb - h - 110 + flota(t, j, 6))}</g>`;
+      g += grande(x, yb - h + 80, `+${Math.round(v * out(kk))}%`, "#fff", op * out(tramo(kk, .3, 1)), 58) + mono(x, yb + 50, et.toUpperCase(), M, op * out(kk), et.length > 16 ? 15 : 19);
+      for (let a = 0; a < 3; a++) { const u = (t * .7 + a / 3 + j * .2) % 1; g += `<path d="M${x - 40 + a * 40} ${yb - 40 - 260 * u} l-14 18 h28z" fill="${M}" opacity="${op * out(kk) * Math.sin(u * Math.PI) * .8}"/>`; } });
+    g += trazo(`M80 1380 L1000 1380`, out(tramo(t, ini, ini + 1)), "#3a3a3a", 6, op);
+  } else if (i === 3) { // Caen: los oficios se encogen hacia abajo; los íconos se agrietan; desarrolladores web −22 % al final.
+    const kc = k("correo", -.3, 1), kd = k("digitadores", -.3, 1), kj = k("cajeros", -.3, 1), kw = k("web", -.4, 1.2), k22 = k("22", -.3, .8);
+    const F = [[kc, "Correo", 30, (x, y) => sobre(x, y, 1, R)], [kd, "Digitadores", 26, (x, y) => teclado(x, y, .95, R)], [kj, "Cajeros", 16, (x, y) => caja(x, y, 1, R)], [kw, "Desarrolladores web", 22, (x, y) => codigo(x, y, .95, R)]];
+    const y0 = 760;
+    F.forEach(([kk, et, v, ico], j) => { if (kk <= 0) return; const x = 175 + j * 243, h = 520 * v / 30 * ease(kk), cae = 40 * ease(kk);
+      g += `<g opacity="${op * lerp(1, .55, ease(kk))}" transform="rotate(${(j % 2 ? 1 : -1) * 8 * ease(kk)} ${x} ${y0 - 190})">${ico(x, y0 - 190 + cae)}</g>`;
+      g += `<rect x="${x - 60}" y="${y0}" width="120" height="${h}" rx="16" fill="${R}" opacity="${op}"/>` + grande(x, y0 + h + 70, `−${Math.round(v * out(kk))}%`, R, op * out(tramo(kk, .3, 1)), 52)
+        + mono(x, y0 - 34, et === "Desarrolladores web" ? "DESARR. WEB" : et.toUpperCase(), T, op * out(kk), 19);
+      for (let a = 0; a < 3; a++) { const u = (t * .6 + a / 3 + j * .25) % 1; g += `<path d="M${x - 30 + a * 30} ${y0 + 20 + 200 * u} l-12 -16 h24z" fill="${R}" opacity="${op * out(kk) * Math.sin(u * Math.PI) * .7}"/>`; } });
+    g += trazo(`M80 ${y0} L1000 ${y0}`, out(tramo(t, ini, ini + 1)), T, 6, op);
+    if (k22 > 0) { const s = lerp(1.5, 1, rebote(k22)); g += `<g transform="translate(540 1470) scale(${s}) translate(-540 -1470)">${pastilla(540, 1470, "TAMBIÉN OFICIOS TECNOLÓGICOS", T, op * out(k22), 26)}</g>`; }
+  } else if (i === 4) { // La IA: el chip en el centro reparte empleos nuevos (verdes) y se lleva otros (rojos); la balanza queda casi pareja.
+    const kf = k("fuerza", -.3, 1), kc = k("crea", -.3, 1), ke = k("elimina", -.3, 1), km = k("mismos", -.3, 1.2);
+    const cx = 540, cy = 860; g += `<circle cx="${cx}" cy="${cy}" r="260" fill="url(#halo)" opacity="${.55 * op * out(kf)}"/>` + `<g opacity="${op * out(kf * 1.5)}">${chip(cx, cy + flota(t, 0, 5), 1.5, M, t)}</g>`;
+    for (let a = 0; a < 3; a++) { const r = 190 + a * 60 + 30 * ((t * .8 + a / 3) % 1); g += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${M}" stroke-width="2" opacity="${op * out(kf) * (1 - ((t * .8 + a / 3) % 1)) * .5}"/>`; }
+    if (kc > 0) { const p = bez([cx - 90, cy], [cx - 260, cy - 40], [220, cy + 120], [200, cy + 300]); g += particulas(p, t, M, 8, 14, op * out(kc), .9);
+      for (let j = 0; j < 6; j++) { const x = 120 + (j % 3) * 85, y = cy + 330 + Math.floor(j / 3) * 110, kk = tramo(kc, j / 8, j / 8 + .4); g += aparece(kk, x, y, persona(x, y, .75, M, op)); } }
+    if (ke > 0) { const p = bez([900, cy + 300], [880, cy + 120], [cx + 260, cy - 40], [cx + 90, cy]); g += particulas(p, t, RL, 8, 14, op * out(ke), .9);
+      for (let j = 0; j < 6; j++) { const x = 790 + (j % 3) * 85, y = cy + 330 + Math.floor(j / 3) * 110, kk = tramo(ke, j / 8, j / 8 + .4); g += persona(x, y + 40 * ease(kk), .75, RL, op * (1 - .75 * ease(kk))); } }
+    g += mono(205, cy + 560, "CREA", M, op * out(kc), 24) + mono(875, cy + 560, "ELIMINA", RL, op * out(ke), 24);
+    if (km > 0) { const s = lerp(1.5, 1, rebote(km)); g += `<g transform="translate(540 1500) scale(${s}) translate(-540 -1500)">${pastilla(540, 1500, "SALDO DE LA IA: +0,4 MILLONES", V, op * out(km), 26)}</g>`; }
+  } else if (i === 5) { // Habilidades: el anillo se llena hasta el 40 %; luego salen las habilidades que piden.
+    const k40 = k("40", -.3, 1.4), kia = k("IA", -.3, .7), kc = k("creatividad", -.3, .7), kr = k("resiliencia", -.3, .7), kp = k("pensamiento", -.3, .7);
+    const cx = 540, cy = 860, r = 210, a = 2 * Math.PI * .4 * ease(k40);
+    g += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#EEEEE9" stroke-width="60" opacity="${op}"/>`;
+    if (k40 > 0) g += `<path d="M${cx} ${cy - r} A${r} ${r} 0 ${a > Math.PI ? 1 : 0} 1 ${cx + r * Math.sin(a)} ${cy - r * Math.cos(a)}" fill="none" stroke="${V}" stroke-width="60" stroke-linecap="round" opacity="${op}"/>`;
+    g += grande(cx, cy + 40, `${Math.round(40 * out(k40))}%`, T, op * out(k40 * 2), 150) + mono(cx, cy + 100, "DE LAS HABILIDADES", "#737373", op * out(k40), 22);
+    const H = [[kia, "SABER USAR IA", 250, 1260, "#8A3FB5"], [kc, "CREATIVIDAD", 790, 1260, "#1F3D7A"], [kr, "RESILIENCIA", 290, 1400, "#1F3D7A"], [kp, "PENSAMIENTO ANALÍTICO", 740, 1400, "#1F3D7A"]];
+    H.forEach(([kk, txt, x, y, c], j) => { if (kk <= 0) return; const s = lerp(1.5, 1, rebote(kk)); g += `<g transform="translate(${x} ${y + flota(t, j, 4)}) scale(${s}) translate(${-x} ${-y})">${pastilla(x, y, txt, c, op * out(kk), 26)}</g>`; });
+  } else if (i === 6) { // 100 trabajadores: 64 se pintan de verde (formarse) y 14 de rojo (sin formación).
+    const kin = tramo(t, ini, ini + 1.3), k64 = k("64", -.3, 1.5), k14 = k("14", -.3, 1.2);
+    const x0 = 175, y0 = 570, dx = 81, dy = 82;
+    for (let j = 0; j < 100; j++) { const c = j % 10, f = Math.floor(j / 10), x = x0 + c * dx, y = y0 + f * dy, kk = tramo(kin, j / 130, j / 130 + .25);
+      if (kk <= 0) continue; let col = "#4a4a4a";
+      if (j >= 36 && tramo(k64, (j - 36) / 80, (j - 36) / 80 + .2) > .5) col = M;
+      if (j >= 86 && tramo(k14, (j - 86) / 20, (j - 86) / 20 + .3) > .5) col = RL;
+      g += aparece(kk, x, y, persona(x, y, .56, col, op)); }
+    if (k64 > 0) g += grande(300, 1560 - 120, `${Math.round(64 * out(k64))}`, M, op * out(k64 * 2), 120) + mono(300, 1488, "TENDRÁN QUE FORMARSE", M, op * out(k64), 20);
+    if (k14 > 0) g += grande(780, 1560 - 120, `${Math.round(14 * out(k14))}`, RL, op * out(k14 * 2), 120) + mono(780, 1488, "SIN ESA FORMACIÓN", RL, op * out(k14), 20);
+  } else if (i === 7) { // Colombia: bandera que ondea; barras Colombia 45 % y mundo 40 %.
+    const kco = k("Colombia", -.3, 1), k45 = k("45", -.3, 1.3);
+    const ond = (x, y, w) => { let s = ""; for (let q = 0; q < 24; q++) { const xx = x + q * w / 24, dy = 10 * Math.sin(t * 4 + q * .5) * out(kco);
+      s += `<rect x="${xx}" y="${y + dy}" width="${w / 24 + 1}" height="${w * .33}" fill="#FCD116"/><rect x="${xx}" y="${y + dy + w * .33}" width="${w / 24 + 1}" height="${w * .17}" fill="#003893"/><rect x="${xx}" y="${y + dy + w * .5}" width="${w / 24 + 1}" height="${w * .17}" fill="#CE1126"/>`; } return s; };
+    if (kco > 0) g += `<g opacity="${op * out(kco)}" transform="translate(0 ${(1 - out(kco)) * 60})">${ond(330, 600, 420)}</g>`;
+    const x0 = 130, W = 820, y = 1020;
+    if (k45 > 0) { const w1 = W * .45 / .5 * ease(k45), w2 = W * .40 / .5 * ease(tramo(k45, .2, 1));
+      g += texto(x0, y - 20, "Colombia", T, op * out(k45 * 2), 40) + `<rect x="${x0}" y="${y}" width="${w1}" height="70" rx="35" fill="${V}" opacity="${op}"/>` + grande(x0 + w1 - 20, y + 54, `${Math.round(45 * out(k45))}%`, "#fff", op * out(k45 * 2), 48, "end");
+      g += texto(x0, y + 150, "Mundo", T, op * out(k45 * 2), 40) + `<rect x="${x0}" y="${y + 170}" width="${w2}" height="70" rx="35" fill="${AZ}" opacity="${op}"/>` + grande(x0 + Math.max(w2, 120) - 20, y + 224, `${Math.round(40 * out(tramo(k45, .2, 1)))}%`, T, op * out(k45 * 2), 48, "end");
+      g += mono(540, y + 330, "HABILIDADES QUE CAMBIARÁN A 2032", "#737373", op * out(k45), 22); }
+  } else if (i === 8) { // Mirada: lupa sobre las grandes empresas; la informalidad queda fuera del marco.
+    const kp = k("pronóstico", -.3, 1), ki = k("informalidad", -.3, 1.2), kf = k("fuera", -.3, .8);
+    const yb = 1050, H = [200, 260, 170, 230];
+    g += trazo(`M90 ${yb} L990 ${yb}`, out(tramo(t, ini, ini + .9)), "#fff", 6, op);
+    H.forEach((h, j) => { g += edificio(300 + j * 95, yb, 76, h, tramo(t, ini + .1 + j * .1, ini + .9 + j * .1), "#fff", op * .9); });
+    const marco = out(tramo(t, ini + .5, ini + 1.3)); g += trazo(`M210 ${yb + 30} L210 ${yb - 330} L680 ${yb - 330} L680 ${yb + 30} Z`, marco, T, 8, op);
+    g += mono(445, yb - 350, "LO QUE MIDE EL INFORME", T, op * marco, 20);
+    const lx = 520 + 120 * Math.sin(t * .9), ly = yb - 170 + 40 * Math.cos(t * 1.2);
+    g += `<g opacity="${op * marco}"><circle cx="${lx}" cy="${ly}" r="70" fill="#fff" fill-opacity=".15" stroke="${T}" stroke-width="12"/><line x1="${lx + 50}" y1="${ly + 50}" x2="${lx + 110}" y2="${ly + 110}" stroke="${T}" stroke-width="18" stroke-linecap="round"/></g>`;
+    if (ki > 0) for (let j = 0; j < 5; j++) { const x = 770 + (j % 3) * 85, y = yb - 140 + Math.floor(j / 3) * 110, kk = tramo(ki, j / 7, j / 7 + .4); g += aparece(kk, x, y - 60, persona(x, y - 60, .8, "#d6f5e8", op * .8)); }
+    if (ki > 0) g += mono(855, yb + 140, "INFORMALIDAD", "#d6f5e8", op * out(ki), 22);
+    if (kf > 0) { const s = lerp(1.5, 1, rebote(kf)); g += `<g transform="translate(855 ${yb + 210}) scale(${s}) translate(-855 ${-(yb + 210)})">${pastilla(855, yb + 210, "POR FUERA", T, op * out(kf), 24)}</g>`; }
+    if (kp > 0) { const s = lerp(1.3, 1, rebote(kp)); g += `<g transform="translate(540 1400) scale(${s}) translate(-540 -1400)">${pastilla(540, 1400, "EXPECTATIVAS DE 1.500 EMPRESAS", "#fff", op * out(kp), 26, T)}</g>`; }
+    zoom = 1 + 0.015 * Math.sin(t * 0.35);
+  } else { // Cierre: la infografía en la web, el medidor de «busca tu oficio» y la dirección.
+    const ki = tramo(t, ini, ini + 1.1), ku = k("tecnocriticos", -.3, .6);
+    const w = 330, h = w * 2039 / 1080, x = 210 - w / 2 + 60, y = 560 + (1 - out(ki)) * 300 + flota(t, 1, 6);
+    g += `<g opacity="${out(ki * 1.5)}" transform="rotate(${lerp(8, -3, out(ki))} ${x + w / 2} 900)" filter="url(#sombra)"><rect x="${x - 14}" y="${y - 14}" width="${w + 28}" height="${h * .36 + 28}" rx="22" fill="#fff"/>
+      <svg x="${x}" y="${y}" width="${w}" height="${h * .36}" viewBox="0 0 ${w} ${h * .36}"><image href="../../../img/infografias/2026-12-16-futuro-del-empleo.jpg" x="0" y="${-((t * 26) % (h * .64))}" width="${w}" height="${h}"/></svg></g>`;
+    const gx = 770, gy = 1010, km = tramo(t, ini + .4, ini + 1.6), ang = -90 + 180 * ((Math.sin(t * 1.4) * .5 + .5) * .9 + .05) * out(km);
+    g += `<g opacity="${out(km)}"><path d="M${gx - 190} ${gy} A190 190 0 0 1 ${gx + 190} ${gy}" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="34" stroke-linecap="round"/>`
+      + `<path d="M${gx - 190} ${gy} A190 190 0 0 1 ${gx} ${gy - 190}" fill="none" stroke="${RL}" stroke-width="34" stroke-linecap="round"/><path d="M${gx} ${gy - 190} A190 190 0 0 1 ${gx + 190} ${gy}" fill="none" stroke="#fff" stroke-width="34" stroke-linecap="round"/>`
+      + `<g transform="rotate(${ang} ${gx} ${gy})"><line x1="${gx}" y1="${gy}" x2="${gx}" y2="${gy - 160}" stroke="${T}" stroke-width="10" stroke-linecap="round"/></g><circle cx="${gx}" cy="${gy}" r="20" fill="${T}"/></g>`;
+    g += mono(gx, gy + 70, "BUSCA TU OFICIO", "#fff", out(km), 24);
+    if (ku > 0) { const s = lerp(1.3, 1, rebote(ku)); g += `<g opacity="${out(ku * 2)}" transform="translate(540 1420) scale(${s})"><rect x="-300" y="-52" width="600" height="104" rx="52" fill="${T}"/>
+      <text x="0" y="18" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="54" letter-spacing="-1" fill="#fff">tecnocriticos.com</text></g>`; }
+    g += `<g opacity="${out(ki)}">${mono(540, 1820, "FUENTE: FORO ECONÓMICO MUNDIAL · FUTURE OF JOBS REPORT 2027", "#d6f5e8", 1, 19)}</g>`;
+    zoom = 1 + 0.015 * Math.sin(t * 0.35);
+  }
+  if (i === 8) g += `<g opacity="${out(tramo(t, ini, ini + 1))}">${mono(540, 1820, "FUENTE: FORO ECONÓMICO MUNDIAL · FUTURE OF JOBS REPORT 2027", "#d6f5e8", 1, 19)}</g>`;
+  return defs() + `<g transform="translate(540 960) scale(${zoom}) translate(-540 -960)">${g}</g>`;
+}
+
+window.render = (t) => {
+  const i = escenaDe(t), e = ESC[i];
+  const peso = (tema) => ESC.reduce((a, x, j) => { const ini = desde(x), fin = j < ESC.length - 1 ? desde(ESC[j + 1]) : DUR + 1;
+    return a + (x.tema === tema ? ease(tramo(t, ini - 0.35, ini + 0.05)) * (1 - ease(tramo(t, fin - 0.35, fin + 0.05))) : 0); }, 0);
+  document.getElementById("f-cla").style.opacity = cl(peso("clara")); document.getElementById("f-ver").style.opacity = cl(peso("verde"));
+  const clara = e.tema === "clara", verde = e.tema === "verde";
+  document.getElementById("esc").innerHTML = escena(t);
+  document.getElementById("logo").style.color = clara ? T : "#fff";
+  document.getElementById("chipborde").setAttribute("stroke", verde ? "#fff" : V);
+  const color = e.m === "g" ? (clara ? R : RL) : e.m === "e" ? (clara ? V : M) : clara ? V : verde ? "#fff" : M;
+  const tag = document.getElementById("tag"); tag.textContent = e.tag; tag.style.color = color;
+  const ini = desde(e), cab = document.getElementById("cab"), sig = ESC[i + 1];
+  cab.style.opacity = sig ? 1 - ease(tramo(t, desde(sig) - 0.45, desde(sig) - 0.1)) : 1;
+  const kick = document.getElementById("kick"); kick.textContent = e.kick; kick.style.color = verde ? "#d6f5e8" : color; kick.style.opacity = out(tramo(t, ini + .05, ini + .45));
+  const tit = document.getElementById("tit"); tit.className = "tit" + (e.h1 ? " h1" : ""); tit.style.color = clara ? T : "#fff";
+  let menta = false, j = 0;
+  tit.innerHTML = e.tit.split(" ").map((w) => { if (w === "|") { menta = true; return ""; } const a = out(tramo(t, ini + 0.15 + j * 0.08, ini + 0.45 + j * 0.08)); j++;
+    return `<span style="opacity:${a};transform:translateY(${(1 - a) * 30}px);${menta ? `color:${M}` : ""}">${w}</span>`; }).join("");
+  document.getElementById("sub").innerHTML = subtitulos(t, e.tema);
+  document.getElementById("turb").setAttribute("seed", String(Math.floor(t * 24) % 97));
+  document.getElementById("barra").style.width = (t / DUR * 100) + "%";
+  document.getElementById("barra").style.background = verde ? "#fff" : V;
+};
+window.render(0);
+</script>
+</body>
+</html>
