@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-17",
+  "noticias": [
+    {
+      "id": "2026-12-17-superfinanciera-detecta-incidente-cibernetico-en-su-plataforma-de-quejas",
+      "seccion": "Colombia",
+      "titular": "La Superfinanciera detecta un incidente cibernético en su plataforma de quejas y la apaga",
+      "entradilla": "SmartSupervision, el canal para reclamar contra bancos, aseguradoras y otras entidades, queda fuera de servicio sin fecha de regreso.",
+      "lead": "La Superintendencia Financiera de Colombia informó el 16 de diciembre que identificó un incidente cibernético en SmartSupervision, su plataforma para recibir quejas contra entidades financieras, y la dejó fuera de servicio mientras determina su alcance.",
+      "cuerpo": [
+        "Según el comunicado de la entidad, el incidente apareció durante una ventana de mantenimiento preventivo. La Superfinanciera activó su protocolo de respuesta y trabaja con un equipo de expertos para establecer el alcance y adoptar medidas. La plataforma seguirá apagada hasta que pueda funcionar en condiciones óptimas.",
+        "Mientras tanto, las quejas, reclamaciones y demandas se pueden presentar por el correo super@superfinanciera.gov.co o en el Punto Ciudadano de la entidad, en la calle 7 # 4-49 de Bogotá. La Superfinanciera también tiene la línea gratuita nacional 018000 120 100.",
+        "Como aclaró ENTER.CO, el comunicado se refiere solo a ese canal de quejas, no a una falla de los bancos, y no confirma que se hayan filtrado datos ni dice cuándo volverá la plataforma. La entidad prometió informar los avances por sus canales oficiales. Antes de enviar documentos por correo, conviene verificar que la dirección termine en superfinanciera.gov.co."
+      ],
+      "mirada": "El supervisor que exige seguridad a los bancos sufre un incidente en su propio canal de quejas y aún no dice si hubo datos expuestos.",
+      "titular_corto": "Superfinanciera apaga su plataforma",
+      "por_que_importa": "por esa plataforma pasan las quejas de los colombianos contra sus bancos y aseguradoras, con datos personales y financieros.",
+      "dato": {
+        "etiqueta": "Lo que no se dice",
+        "texto": "La Superfinanciera no ha dicho si hubo datos expuestos ni cuándo volverá SmartSupervision."
+      },
+      "publicado": "2026-12-17T10:22:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-17-superfinanciera-detecta-incidente-cibernetico-en-su-plataforma-de-quejas.jpg",
+        "alt": "Servidores con cables en un rack de un centro de datos (imagen ilustrativa)",
+        "autor": "Lindsay Holmwood",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/auxesis/4380518581/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Superintendencia Financiera de Colombia (comunicado)",
+          "url": "https://www.superfinanciera.gov.co/publicaciones/10116361/comunicado-a-la-opinion-publica/"
+        },
+        {
+          "nombre": "ENTER.CO",
+          "url": "https://www.enter.co/colombia/quejas-ante-la-superfinanciera-smartsupervision/"
+        }
+      ]
+    }
+  ]
+}
