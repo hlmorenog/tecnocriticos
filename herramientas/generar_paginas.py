@@ -30,20 +30,23 @@ RAIZ = Path(__file__).resolve().parent.parent
 # La Mesa: la pregunta de la semana sobre un tema (admite más de una), con votos Sí / No / Tal vez y contador público.
 # El contador vive en Cloudflare (herramientas/mesa-worker); cada semana se agrega el debate allí y se despliega.
 MESA = {
-    "id": "2026-s50",
-    "tema": "YouTube o televisión",
-    "intro": "En los cinco grandes mercados de Europa, YouTube ya llega a más gente que la televisión abierta, según Ampere Analysis. ¿Y en tu casa?",
-    "noticia": "n/2026-12-07-youtube-supera-a-la-tv-abierta-en-los-cinco-grandes-mercados-de-europa.html",
-    "cierra": "2026-12-14T04:59:59Z",   # domingo 13 de diciembre, 11:59 p. m. (Colombia)
-    "cierre": "dom. 13 dic.",
+    "id": "2026-s51",
+    "tema": "Cuando se cae el internet",
+    "intro": "Tigo y Movistar, que comparten red, tuvieron dos caídas masivas en 12 días este mes, y la CRC pidió explicaciones. ¿Y tú qué harías?",
+    "noticia": "n/2026-12-16-nueva-caida-de-tigo-y-movistar-la-crc-pide-explicaciones.html",
+    "cierra": "2026-12-21T04:59:59Z",   # domingo 20 de diciembre, 11:59 p. m. (Colombia)
+    "cierre": "dom. 20 dic.",
     "preguntas": [
-        "¿Ves hoy más YouTube que televisión?",
+        "¿Cambiarías de operador si tu internet se cae dos veces en un mes?",
     ],
 }
 MESA_API = "https://tecnocriticos-mesa.tecnocriticos.workers.dev/mesa/"
 # Mesas anteriores: resultado final congelado (votos [sí, no, tal vez] por pregunta, leídos del contador al cerrar).
 # La más reciente primero; se muestran las últimas 5 (regla del 7 de diciembre de 2026).
 MESAS_ANTERIORES = [
+    {"id": "2026-s50", "tema": "YouTube o televisión", "cierre": "13 dic.",
+     "noticia": "n/2026-12-07-youtube-supera-a-la-tv-abierta-en-los-cinco-grandes-mercados-de-europa.html",
+     "preguntas": [("¿Ves hoy más YouTube que televisión?", [9, 1, 0])]},
     {"id": "2026-s49", "tema": "Ofimática con IA", "cierre": "6 dic.",
      "noticia": "n/2026-11-30-amazon-lanza-quick-docs-sheets-y-slides.html",
      "preguntas": [("¿Usarías la ofimática de una empresa de IA, como la nueva de Amazon, en lugar de Microsoft 365?", [6, 0, 4])]},
