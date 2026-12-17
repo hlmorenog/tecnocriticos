@@ -1195,7 +1195,7 @@ def pagina_columna(col=None):
   <section class="conversa" id="conversa"><h2>Conversación</h2><p>Los comentarios abren muy pronto. Mientras tanto, vota en <a href="index.html#mesa" style="text-decoration:underline">La Mesa</a> de esta semana.</p></section>
  </article></div>
  <aside class="rail">
-  <section class="caja" data-quitar="1"><h3>Archivo de columnas</h3><ul class="archivo-col">{archivo}</ul><p>Cada lunes, una nueva.</p></section>
+  <section class="caja" data-quitar="1"><h3>Archivo de columnas</h3><ul class="archivo-col">{archivo}</ul><p>Cada miércoles, una nueva.</p></section>
   {bloque_mesa()}{bloque_hype()}{bloque_podcast()}{bloque_explora()}
  </aside>
 </main>
