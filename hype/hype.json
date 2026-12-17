@@ -154,6 +154,31 @@
         {"nombre": "Xbox Wire: cambios en Cloud Gaming", "url": "https://news.xbox.com/en-us/2026/09/03/xbox-cloud-gaming-changes/"},
         {"nombre": "CRC: Data Flash 2026-007, calidad del internet fijo", "url": "https://www.postdata.gov.co/sites/default/files/2026-07/Data-Flash_2026-007_QoE_Fijo-4T2025_0.pdf"}
       ]
+    },
+    {
+      "id": "5g-en-colombia",
+      "tema": "El 5G en Colombia",
+      "veredicto": "Rápido donde hay antenas; ausente donde más falta.",
+      "promesa": {"texto": "Llegar al 54 % de la población en 3 años, con descargas hasta 40 veces más rápidas.", "quien": "MinTIC, al subastar el 5G", "fecha": "29 de noviembre y 20 de diciembre de 2023"},
+      "realidad": "Los sitios con 5G pasaron de 1.433 a 3.709 entre diciembre de 2024 y junio de 2026, y ya hay 10,7 millones de conexiones. Donde hay señal es rápido, pero según la CRC cubre apenas el 30,6 % del área urbana (el 4G, el 98,9 %), y de los 4 ganadores de la subasta solo 2 tienen red.",
+      "puntos": {
+        "disponible": [6, "Existe y crece, pero cubre menos de un tercio del área de los cascos urbanos (30,6 %, según la CRC)."],
+        "funciona": [6.5, "Donde hay señal es rápido (entre 169 y 290 Mbps, según Ookla), aunque las «40 veces» prometidas están por comprobar."],
+        "plazos": [5, "La meta del 54 % de la población vence en febrero de 2027: aún no se puede juzgar."],
+        "uso": [7, "10,7 millones de conexiones en junio de 2026, el 21,6 % del internet móvil, y subiendo."],
+        "colombia": [5, "Sirve en ciudades grandes, en algunas zonas y con un celular 5G; fuera de ahí, no."]
+      },
+      "noticias": ["2026-12-07-el-5g-llega-a-10-7-millones-de-accesos-en-colombia", "2026-11-24-cobertura-5g-colombia-crc"],
+      "enlaces": [],
+      "video": "2026-12-17-hype-ometro-02-5g-en-colombia",
+      "fuentes": [
+        {"nombre": "MinTIC: el 5G beneficiará al 54 % de la población", "url": "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/326937:5G-beneficiara-al-54-de-la-poblacion-y-paulatinamente-aumentara-su-despliegue-hasta-llegar-a-un-90-Ministro-Lizcano"},
+        {"nombre": "MinTIC: 5G es una realidad para el país", "url": "https://mintic.gov.co/portal/715/w3-article-333419.html"},
+        {"nombre": "CRC: el 5G crece, pero su cobertura todavía es limitada", "url": "https://www.crcom.gov.co/es/noticias/comunicado-prensa/5g-crece-colombia-cobertura-es-limitada"},
+        {"nombre": "CRC: Data Flash 2026-016, servicios móviles", "url": "https://www.postdata.gov.co/dataflash/data-flash-2026-016-servicios-moviles"},
+        {"nombre": "Portafolio: velocidades 5G de Ookla", "url": "https://www.portafolio.co/tecnologia/tigo-le-gana-el-pulso-a-claro-en-velocidad-5g-en-colombia-esto-revelo-la-medicion-de-ookla-507169"},
+        {"nombre": "El Colombiano: multa a Telecall", "url": "https://www.elcolombiano.com/negocios/telecall-multa-mintic-incumplimientos-espectro-5g-colombia-2026-CK37866859"}
+      ]
     }
   ]
 }
