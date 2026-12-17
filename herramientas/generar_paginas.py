@@ -977,7 +977,8 @@ def pagina_infografia(i):
     datos = {"@type": "ImageObject", "name": i["titulo"], "description": i.get("entradilla", ""), "datePublished": i["fecha"],
              "contentUrl": f"{SITIO}/{i['archivo']}", "url": url_infografia(i, True), "width": ancho, "height": alto, "inLanguage": "es-CO",
              "creditText": "Tecnocríticos", "copyrightNotice": "Tecnocríticos",
-             "creator": {k: x for k, x in ORGANIZACION.items() if k in ("@type", "@id", "name", "url")},
+             "license": f"{SITIO}/quienes-somos.html", "acquireLicensePage": f"{SITIO}/quienes-somos.html",
+             "creator": {"@type": "Organization", "@id": ORGANIZACION["@id"], "name": ORGANIZACION["name"], "url": ORGANIZACION["url"]},
              "publisher": {k: x for k, x in ORGANIZACION.items() if k in ("@type", "@id", "name", "url", "logo")}}
     inter = i.get("interactiva") or {}
     app = ""
