@@ -45,7 +45,11 @@
           "nombre": "Foro Económico Mundial: comunicado del 3 de diciembre de 2026",
           "url": "https://www.weforum.org/media/future-of-jobs-report-2027-89-million-net-new-jobs-2032"
         }
-      ]
+      ],
+      "relacionada": {
+        "titulo": "Mira el video: el empleo que viene, quién gana y quién pierde",
+        "url": "m/2026-12-17-el-empleo-que-viene-quien-gana-y-quien-pierde.html"
+      }
     },
     {
       "id": "2026-12-14-gasolina-o-electrico",

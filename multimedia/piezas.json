@@ -1,6 +1,47 @@
 {
   "piezas": [
     {
+      "id": "2026-12-17-el-empleo-que-viene-quien-gana-y-quien-pierde",
+      "fecha": "2026-12-17",
+      "seccion": "IA y tecnología",
+      "titulo": "El empleo que viene: quién gana y quién pierde hasta 2032",
+      "entradilla": "Lo que esperan más de 1.500 grandes empresas según el Foro Económico Mundial: 217 millones de empleos nuevos, 128 millones que desaparecen, los oficios que crecen y caen, las habilidades que piden y lo que pasa en Colombia.",
+      "descripcion": "Video explicador con las cifras del Future of Jobs Report 2027 del Foro Económico Mundial. Las empresas esperan crear 217 millones de empleos y eliminar 128 millones hasta 2032, un saldo de 89 millones. Crecen más rápido los especialistas en seguridad, automatización e inteligencia artificial; caen el correo, los digitadores, los cajeros y los desarrolladores web (−22 %). La IA crea casi tantos empleos como elimina. Cambiará el 40 % de las habilidades; de cada 100 trabajadores, 64 tendrán que formarse y 14 se quedarían sin formación. En Colombia cambiará el 45 % de las habilidades.",
+      "texto": [
+        "## El balance",
+        "Según el Future of Jobs Report 2027 del Foro Económico Mundial, más de 1.500 grandes empresas esperan crear 217 millones de empleos y eliminar 128 millones entre 2027 y 2032: un saldo de 89 millones, 6 % más que hoy.",
+        "## Los oficios",
+        "Crecen más rápido los especialistas en gestión de seguridad (44 %), en automatización de procesos (43 %) y en IA y aprendizaje automático (38 %). Caen los trabajadores de correo (−30 %), los digitadores (−26 %), los cajeros (−16 %) y los desarrolladores web (−22 %).",
+        "## La IA",
+        "Es la fuerza que más mueve el empleo: crea muchos puestos y elimina casi los mismos. Su saldo, por sí sola, es de +0,4 millones.",
+        "## Habilidades y formación",
+        "Cambiará el 40 % de las habilidades centrales. Las empresas piden saber usar IA, pero también creatividad, resiliencia y pensamiento analítico. De cada 100 trabajadores, 64 tendrán que formarse y 14 probablemente se quedarán sin esa formación.",
+        "## Colombia",
+        "En Colombia cambiará el 45 % de las habilidades centrales, frente al 40 % en el mundo.",
+        "## La mirada crítica",
+        "Es lo que esperan las grandes empresas, no un pronóstico. La informalidad queda por fuera."
+      ],
+      "video": {
+        "archivo": "media/2026-12-17-el-empleo-que-viene-quien-gana-y-quien-pierde.mp4",
+        "poster": "media/2026-12-17-el-empleo-que-viene-quien-gana-y-quien-pierde-poster.jpg",
+        "duracion": "69 s"
+      },
+      "infografia": {
+        "archivo": "img/infografias/2026-12-16-futuro-del-empleo.jpg",
+        "alt": "Infografía sobre el Future of Jobs Report 2027 del Foro Económico Mundial. Entre 2027 y 2032 las empresas esperan crear 217 millones de empleos y eliminar 128 millones, un saldo de 89 millones (6 % más). Crecen más rápido los especialistas en gestión de seguridad (44 %), automatización de procesos (43 %) e IA (38 %); caen los trabajadores de correo (−30 %), los digitadores (−26 %) y los desarrolladores web (−22 %). En 2032, el 21 % de los cargos tendrá poco o ningún uso de IA, el 40 % la usará como ayuda y el 38 % en formas más autónomas. De cada 100 trabajadores, 36 no necesitarán formación, 31 se formarán en su puesto, 19 se formarán y cambiarán de cargo y 14 probablemente no recibirán formación. En Colombia cambiará el 45 % de las habilidades centrales (40 % en el mundo). Al final, la mirada crítica y las fuentes."
+      },
+      "fuentes": [
+        {
+          "nombre": "Foro Económico Mundial: Future of Jobs Report 2027",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027/"
+        },
+        {
+          "nombre": "Foro Económico Mundial: comunicado del 3 de diciembre de 2026",
+          "url": "https://www.weforum.org/media/future-of-jobs-report-2027-89-million-net-new-jobs-2032"
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-gasolina-o-electrico-cuanto-cuesta-rodar",
       "fecha": "2026-12-14",
       "seccion": "IA y tecnología",
