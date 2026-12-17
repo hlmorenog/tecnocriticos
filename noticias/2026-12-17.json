@@ -2,6 +2,44 @@
   "fecha": "2026-12-17",
   "noticias": [
     {
+      "id": "2026-12-17-gta-vi-y-zelda-llevan-el-gasto-en-videojuegos-de-ee-uu-a-un-record",
+      "seccion": "Videojuegos y series",
+      "titular": "GTA VI y Zelda llevan el gasto en videojuegos de EE. UU. a un récord de noviembre",
+      "entradilla": "El mes más flojo en tres décadas, el de 2025, dio paso un año después a la mejor cifra de noviembre de la historia en ese mercado.",
+      "lead": "El gasto en videojuegos en Estados Unidos subió 31 % en noviembre frente a 2025 y llegó a 7.140 millones de dólares, un récord para ese mes, impulsado por GTA VI y la nueva versión de Zelda: Ocarina of Time, según Circana.",
+      "cuerpo": [
+        "Según los datos de la consultora, citados por VGChartz, la cifra supera el anterior récord de noviembre, los 6.970 millones de dólares de 2020. GTA VI fue el lanzamiento más grande en la historia del mercado estadounidense y ya es el juego más vendido de todos los tiempos en PS5 y Xbox Series en dólares; Zelda: Ocarina of Time, para Switch 2, quedó segundo en el mes. Tom's Hardware recuerda que noviembre de 2025 había sido el peor noviembre en ventas desde 1995.",
+        "El gasto en consolas creció 56 %, hasta unos 1.100 millones de dólares, y la Switch 2 fue la más vendida del mes. En dólares, las ventas de Xbox Series subieron 207 % y las de PS5, 26 %. Circana advirtió que la falta de unidades probablemente limitó esas ventas. El periodo medido va del 1 al 28 de noviembre.",
+        "Pese al salto del mes, el gasto total del año en Estados Unidos sigue casi igual que el de 2025: cerró noviembre con 52.420 millones de dólares, menos del 1 % por debajo."
+      ],
+      "mirada": "Dos lanzamientos salvaron el mes, no el año: pese al récord, el gasto anual en Estados Unidos sigue igual que en 2025.",
+      "titular_corto": "Récord de ventas en noviembre",
+      "por_que_importa": "el récord muestra cuánto pesa un solo lanzamiento como GTA VI en un mercado que en el resto del año no creció.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "Gasto en videojuegos en EE. UU. en noviembre: 7.140 millones de dólares, 31 % más que en 2025."
+      },
+      "publicado": "2026-12-17T16:00:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-17-gta-vi-y-zelda-llevan-el-gasto-en-videojuegos-de-ee-uu-a-un-record.jpg",
+        "alt": "Vitrina de una tienda con consolas Nintendo Switch, controles y juegos (imagen ilustrativa)",
+        "autor": "Mike Mozart",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/jeepersmedia/49495060316/"
+      },
+      "fuentes": [
+        {
+          "nombre": "VGChartz (datos de Circana)",
+          "url": "https://www.vgchartz.com/article/469989/us-monthly-november-2026/"
+        },
+        {
+          "nombre": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-la-ue-multa-a-tiktok-con-1-910-millones-de-euros-por-su-diseno-adictivo",
       "seccion": "IA y tecnología",
       "titular": "La UE multa a TikTok con 1.910 millones de euros y le exige quitar el scroll infinito",
