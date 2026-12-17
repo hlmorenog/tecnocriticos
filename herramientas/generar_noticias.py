@@ -78,6 +78,43 @@ def foto_de(n):
     return ruta, ancho, alto, i.get("alt") or n["titular"]
 
 
+LICENCIAS = {  # nombre corto de la licencia → página oficial (para los metadatos de imagen de Google)
+    "cc0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "dominio público": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sin restricciones de derechos conocidas": "https://creativecommons.org/publicdomain/mark/1.0/",
+}
+TERMINOS = f"{SITIO}/quienes-somos.html"   # fotos propias de Tecnocríticos: condiciones de uso del medio
+
+
+def url_licencia(nombre):
+    n = (nombre or "").strip().lower()
+    if n.startswith("cc0"):
+        return LICENCIAS["cc0"]
+    if n in LICENCIAS:
+        return LICENCIAS[n]
+    m = re.match(r"cc (by(?:-sa)?) (\d\.\d)$", n)
+    return f"https://creativecommons.org/licenses/{m.group(1)}/{m.group(2)}/" if m else None
+
+
+def metadatos_foto(i):
+    """Metadatos de licencia de la foto de una noticia (Google: license, acquireLicensePage, creator, creditText, copyrightNotice)."""
+    autor = (i.get("autor") or "").strip()
+    propia = (i.get("fuente") or "").startswith("Tecnocríticos")
+    d = {}
+    if autor:
+        tipo = "Organization" if autor in ("Tecnocríticos", "Anthropic") else "Person"
+        d["creator"] = {"@type": tipo, "name": autor}
+        d["creditText"] = f'{autor} · {i.get("fuente", "")} · {i.get("licencia", "")}'.strip(" ·")
+        d["copyrightNotice"] = autor
+    lic = url_licencia(i.get("licencia")) or (TERMINOS if propia else None)
+    if lic:
+        d["license"] = lic
+    d["acquireLicensePage"] = i.get("url") or (TERMINOS if propia else lic)
+    if not d["acquireLicensePage"]:
+        del d["acquireLicensePage"]
+    return d
+
+
 def html_foto(n):
     f = foto_de(n)
     if f:
@@ -119,11 +156,7 @@ def datos_noticia(n):
         foto = {"@type": "ImageObject", "url": f"{SITIO}/{f[0]}", "caption": f[3]}
         if f[1]:
             foto.update(width=f[1], height=f[2])
-        i = n.get("imagen") or {}
-        if i.get("autor"):
-            foto["creditText"] = f'{i["autor"]} · {i.get("fuente", "")} · {i.get("licencia", "")}'.strip(" ·")
-        if i.get("url"):
-            foto["acquireLicensePage"] = i["url"]
+        foto.update(metadatos_foto(n.get("imagen") or {}))
         articulo["image"] = [foto]
     else:
         articulo["image"] = [f"{SITIO}/img/compartir.png"]
