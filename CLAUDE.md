@@ -74,6 +74,12 @@ y después, en su tema: `automatizacion/noticias.md` (redacción), `herramientas
 ## 6. Tareas programadas
 - **Gran edición de la mañana:** suspendida desde el 9 de diciembre de 2026 (la tarea quedó pausada, no borrada).
 - **Noticias:** se disparan unos 13 minutos antes de cada hora (8:47 a. m., 11:47 a. m., 3:47 p. m. y 7:47 p. m.).
+- **Calendario de las piezas fijas** (regla del 17 de diciembre de 2026), para que no choquen con las noticias:
+  - **Lunes, 7:00 a. m.: La Mesa.** Debate nuevo, abierto de lunes a domingo a las 11:59 p. m. Ese lunes se congela el resultado de la anterior en `MESAS_ANTERIORES`.
+  - **Miércoles, 6:00 p. m.: La Columna.**
+  - **Viernes, 6:00 p. m.: el Hype-ómetro en video.**
+  - Una tarea avisa dos días antes de cada pieza (sábado para La Mesa, lunes para La Columna, miércoles para el Hype-ómetro) para que haya tiempo de escribir o grabar. Todo se prepara en local y sale solo con «publica».
+  - Si una pieza no está lista, esa semana no sale; no se rellena con otra cosa.
 - **Boletín:** suspendido desde el 14 de diciembre de 2026 porque aún no hay suscriptores (la tarea de los lunes quedó pausada, no borrada). Se reactiva solo con nueva orden de la dirección. Cuando vuelva: los lunes hacia las 6:30 a. m., propuesta en local, y la dirección lo envía desde MailerLite.
 - **Buzón de tareas** (regla del 7 de diciembre de 2026): todas las tareas entregan en **una sola sesión fija**, «⚡ Buzón de tareas · Tecnocríticos», creada con el repositorio conectado (acceso a GitHub). La dirección aprueba («apruebo», «publica») **en el buzón**. Así la sesión de trabajo (diseño, infografías, videos) no se llena con las noticias.
 - Cada tarea vuelve a leer este archivo desde `origin/main` antes de empezar.
