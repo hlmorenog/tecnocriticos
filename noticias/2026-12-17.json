@@ -2,6 +2,44 @@
   "fecha": "2026-12-17",
   "noticias": [
     {
+      "id": "2026-12-17-la-ue-multa-a-tiktok-con-1-910-millones-de-euros-por-su-diseno-adictivo",
+      "seccion": "IA y tecnología",
+      "titular": "La UE multa a TikTok con 1.910 millones de euros y le exige quitar el scroll infinito",
+      "entradilla": "Es la mayor sanción hasta ahora bajo la Ley de Servicios Digitales europea, y apunta al corazón del diseño de la app.",
+      "lead": "La Comisión Europea multó el 17 de diciembre a TikTok con 1.910 millones de euros por no evaluar ni reducir los riesgos de su diseño adictivo para la salud física y mental de sus usuarios, en especial los menores.",
+      "cuerpo": [
+        "Según la Comisión, el scroll infinito, la reproducción automática, los videos cortos y el contenido muy personalizado empujan a un uso excesivo y compulsivo. Cita datos públicos según los cuales un usuario puede ver más de 500 videos al día y el 15 % de los menores pasa más de cuatro horas diarias en la app, y estudios que indican que el 29 % de los jóvenes de 13 a 17 años la usa mucho más de lo que quisiera, a menudo de noche. La vicepresidenta Henna Virkkunen comparó la aplicación con una máquina tragamonedas abierta las 24 horas, incluso para menores.",
+        "La decisión le ordena cambiar el diseño: desactivar funciones como el scroll infinito, poner pausas de tiempo de pantalla que funcionen e impedir que los menores la usen de noche. TikTok, que tiene 189 millones de usuarios en la Unión Europea, debe presentar un plan de acción antes de que termine mayo de 2027; si no cumple, podrá recibir multas periódicas. Según EFE, es la mayor multa de la Ley de Servicios Digitales y más que triplica la de AliExpress, de 550 millones.",
+        "TikTok anunció que recurrirá ante los tribunales de la Unión Europea, según EFE, porque considera que la decisión responde a razones políticas y no a pruebas objetivas. Es una sanción administrativa de la Comisión: los jueces europeos tendrán la última palabra si la empresa la impugna."
+      ],
+      "mirada": "Europa sanciona el diseño mismo de la app: el scroll infinito deja de ser un detalle y pasa a ser un riesgo regulado.",
+      "titular_corto": "Multa récord a TikTok",
+      "por_que_importa": "la decisión obliga a TikTok a cambiar las funciones que, según la Comisión, empujan a un uso compulsivo, sobre todo entre menores.",
+      "dato": {
+        "etiqueta": "En cifras",
+        "texto": "Según la Comisión, el 15 % de los menores pasa más de cuatro horas al día en TikTok."
+      },
+      "publicado": "2026-12-17T15:14:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-17-la-ue-multa-a-tiktok-con-1-910-millones-de-euros-por-su-diseno-adictivo.jpg",
+        "alt": "Ícono de la app de TikTok en la pantalla de un celular (imagen ilustrativa)",
+        "autor": "Ivan Radic",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/26344495@N05/51204244035/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Comisión Europea (comunicado)",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+        },
+        {
+          "nombre": "EFE, vía Proceso Digital",
+          "url": "https://proceso.hn/bruselas-impone-a-tiktok-multa-record-de-1-910-millones-de-euros-por-su-diseno-adictivo/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-superfinanciera-detecta-incidente-cibernetico-en-su-plataforma-de-quejas",
       "seccion": "Colombia",
       "titular": "La Superfinanciera detecta un incidente cibernético en su plataforma de quejas y la apaga",
