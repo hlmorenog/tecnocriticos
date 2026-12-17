@@ -131,6 +131,7 @@ y después, en su tema: `automatizacion/noticias.md` (redacción), `herramientas
 
 ## 10. Videos
 - Estilo: `herramientas/videos/README.md`. Audio: `herramientas/audio/README.md`. Plantillas: `herramientas/videos/cine/` (`ejemplo-plegables.html`, `audifonos.html`), render con `cuadros.js`.
+- **Hype-ómetro:** cada episodio usa un **set distinto** del estudio 3D; el tablero lleva siempre el logo oficial (`logo.svg`) y en el set nada flota. Lista de sets, registro de uso y cómo renderizarlos: «Sets del estudio» en `herramientas/videos/README.md`.
 - Formato vertical 1080×1920, 30 cps, **idealmente 1 minuto, máximo 1:30**. Excepción (9 de diciembre de 2026): el **Hype-ómetro en video** es **16:9, unos 2:30 y un solo tema**, con el director a cámara sobre el estudio 3D (detalle en `herramientas/videos/README.md`). Escenas oscuras, claras y cierre verde con la mirada; subtítulos palabra por palabra; **logo nuevo**; barra de progreso verde.
 - **Voces:** la dirección y su esposa. Guion en bloques numerados con las cifras en números; se entrega **con la configuración del Hollyland**:
   - Hollyland Lark A1, **Mic 2**, a un palmo debajo de la barbilla; app: cancelación de ruido y reverberación **apagadas**, **mono**, ecualización neutra (primera opción), volumen **4 de 6**.

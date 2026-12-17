@@ -1,6 +1,153 @@
 {
   "piezas": [
     {
+      "id": "2026-12-17-hype-ometro-02-5g-en-colombia",
+      "fecha": "2026-12-17",
+      "publicado": "2026-12-17T10:11:00-05:00",
+      "seccion": "Colombia",
+      "formato": "programa",
+      "serie": "hype-ometro",
+      "episodio": 2,
+      "hype": "5g-en-colombia",
+      "titulo": "El 5G en Colombia: ¿llegó o no?",
+      "entradilla": "Hace 3 años, el Gobierno subastó el 5G y prometió llegar al 54 % de la población. Lo medimos con el Hype-ómetro: es rápido donde hay antenas, pero cubre apenas el 30,6 % del área urbana. Nota de realidad: 5,9 de 10.",
+      "descripcion": "Segundo episodio del Hype-ómetro en video: Helmuhd Moreno, director de Tecnocríticos, mide la promesa del 5G en Colombia 3 años después de la subasta. Cuántas antenas y conexiones hay, qué tan rápido va, dónde no llega y qué pasó con los 4 ganadores, según el MinTIC, la CRC y Ookla. Nota de realidad: 5,9 de 10.",
+      "mirada": "El 5G llegó, pero llegó a la ciudad: es rápido donde hay antenas y no existe donde más falta la conexión.",
+      "texto": [
+        "## La promesa",
+        "En diciembre de 2023, el Gobierno subastó el 5G por 1,37 billones de pesos. El MinTIC prometió que llegaría al 54 % de la población en 3 años, con descargas hasta 40 veces más rápidas. Las primeras antenas se encendieron en febrero de 2024.",
+        "## Lo que hay",
+        "Según la CRC, los sitios con 5G pasaron de 1.433 a 3.709 entre diciembre de 2024 y junio de 2026. En junio había 10,7 millones de conexiones 5G, el 21,6 % del internet móvil. Donde hay señal, es rápido: entre 168,95 y 289,58 Mbps de descarga en el primer semestre, según mediciones de Ookla divulgadas por Tigo.",
+        "## Lo que falta",
+        "Según la CRC, el 5G cubre apenas el 30,6 % del área de los cascos urbanos y los centros poblados; el 4G, el 98,9 %. En Bogotá llega al 69,3 % y en Cundinamarca, al 21,4 %. El campo no entra en esa medición.",
+        "## Los que no llegaron",
+        "De los 4 ganadores de la subasta, solo 2 tienen red 5G: Claro y la alianza de Tigo y Movistar. WOM no reporta sitios, y el MinTIC multó a Telecall en 2026 por no pagar a tiempo ni presentar las garantías.",
+        "## La calificación",
+        "¿Ya existe? 6. ¿Funciona como prometieron? 6,5. ¿Cumplió las fechas? 5. ¿La gente lo usa? 7. ¿Te sirve hoy en Colombia? 5. Nota de realidad: 5,9 de 10 (promedio de los cinco criterios; escala orientativa de Tecnocríticos)."
+      ],
+      "capitulos": [
+        {
+          "t": 0,
+          "titulo": "Apertura"
+        },
+        {
+          "t": 15.4,
+          "titulo": "La promesa"
+        },
+        {
+          "t": 36.6,
+          "titulo": "Lo que hay"
+        },
+        {
+          "t": 62.2,
+          "titulo": "Lo que falta"
+        },
+        {
+          "t": 83.1,
+          "titulo": "Los que no llegaron"
+        },
+        {
+          "t": 102.3,
+          "titulo": "La calificación"
+        },
+        {
+          "t": 163.0,
+          "titulo": "La mirada crítica"
+        }
+      ],
+      "momentos": {
+        "disponible": 117.2,
+        "funciona": 126.8,
+        "plazos": 135.3,
+        "uso": 143.9,
+        "colombia": 157.0,
+        "nota": 160.9
+      },
+      "transcripcion": [
+        {
+          "t": 0,
+          "titulo": "Apertura",
+          "texto": "Seguramente su celular dice 5G. Hace 3 años nos prometieron que esa red lo iba a cambiar todo. Esto es el Hype-ómetro de Tecnocríticos. Nosotros medimos la distancia entre lo que promete la tecnología y lo que de verdad pasa."
+        },
+        {
+          "t": 15.4,
+          "titulo": "La promesa",
+          "texto": "En diciembre de 2023 el gobierno subastó el 5G por unos 1,37 billones de pesos. MinTIC prometió que cubriría el 54 % de la población en 3 años, con descargas hasta 40 veces más rápidas de lo que ya teníamos. Las primeras antenas de esta tecnología se encendieron en febrero de 2024."
+        },
+        {
+          "t": 36.6,
+          "titulo": "Lo que hay",
+          "texto": "Según la CRC, los sitios con 5G pasaron de 1.433 a 3.709 más o menos en año y medio. En junio había casi 11 millones de conexiones 5G en Colombia, 10,7 exactamente. Y uno de cada cinco era de internet móvil. Y donde hay señal es muy rápido, entre 169 y 290 megas según mediciones de Ookla."
+        },
+        {
+          "t": 62.2,
+          "titulo": "Lo que falta",
+          "texto": "Pero aquí está el problema. Según la CRC, el 5G cubre apenas el 30,6 % del área de los cascos urbanos y de los centros poblados. El 4G casi el 99. En Bogotá llega casi al 70 y en Cundinamarca al 21. Pero pues al campo... Esta medición no entra."
+        },
+        {
+          "t": 83.1,
+          "titulo": "Los que no llegaron",
+          "texto": "Además, de los cuatro ganadores de la subasta, solo dos tienen red 5G, que son Claro y la ahora alianza de Tigo y Movistar. WOM no reporta ni siquiera a un sitio. Y a Telecall, el MinTIC la multó este año por no pagar a tiempo ni presentar garantías."
+        },
+        {
+          "t": 102.3,
+          "titulo": "La calificación",
+          "texto": "Ahora va nuestra calificación en Tecnocríticos. Recuerde que son cinco preguntas y la calificación va de 0 a 10. Lo primero que evaluamos. ¿Ya existe? Sí. Pero en menos de un tercio del área urbana, así que le vamos a dar un 6. ¿Funciona como prometieron? Pues donde hay señal es muy rápido, aunque las 40 veces están por comprobarse, así que le daremos un 6,5. ¿Cumple las fechas? Pues la meta, 54 %, se vence en febrero de 2027. Entonces vamos a darle un 5. ¿La gente lo usa? Casi 11 millones de personas, 11 millones de conexiones. Y van subiendo, así que le daremos una nota de 7. ¿Sirve en Colombia? Pues en una ciudad grande y por zonas dentro de la ciudad y con un celular 5G, sí. Si no, si no hay celular 5G, pues no va a funcionar. Entonces tenemos una nota de 5. La nota de realidad en Tecnocríticos para esta tecnología es de 5,9 sobre 10."
+        },
+        {
+          "t": 163.0,
+          "titulo": "La mirada crítica",
+          "texto": "¿Qué pasa? El 5G sí llegó, pero llegó a la ciudad. Es rápido. Donde hay antenas, es maravilloso. Pero no existe donde más falta la conexión. En febrero vence la meta del 54 % y ahí lo volveremos a medir. El Hype-ómetro completo está en tecnocriticos.com."
+        }
+      ],
+      "video": {
+        "archivo": "media/2026-12-17-hype-ometro-02-5g-en-colombia.mp4",
+        "poster": "media/2026-12-17-hype-ometro-02-5g-en-colombia-poster.jpg",
+        "duracion": "3:07",
+        "segundos": 187,
+        "ancho": 1920,
+        "alto": 1080
+      },
+      "fuentes": [
+        {
+          "nombre": "MinTIC: el 5G beneficiará al 54 % de la población (29 de noviembre de 2023)",
+          "url": "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/326937:5G-beneficiara-al-54-de-la-poblacion-y-paulatinamente-aumentara-su-despliegue-hasta-llegar-a-un-90-Ministro-Lizcano"
+        },
+        {
+          "nombre": "MinTIC: inició oficialmente la subasta 5G (20 de diciembre de 2023)",
+          "url": "https://mintic.gov.co/portal/715/w3-article-333414.html"
+        },
+        {
+          "nombre": "MinTIC: 5G es una realidad para el país (20 de diciembre de 2023)",
+          "url": "https://mintic.gov.co/portal/715/w3-article-333419.html"
+        },
+        {
+          "nombre": "CRC: el 5G crece en Colombia, pero su cobertura todavía es limitada (17 de noviembre de 2026)",
+          "url": "https://www.crcom.gov.co/es/noticias/comunicado-prensa/5g-crece-colombia-cobertura-es-limitada"
+        },
+        {
+          "nombre": "Mobile Time: cobertura 5G por departamento, según la CRC (20 de noviembre de 2026)",
+          "url": "https://mobiletime.la/noticias/20/11/2026/colombia-aumenta-sitios-5g/"
+        },
+        {
+          "nombre": "CRC: Data Flash 2026-016, servicios móviles del segundo trimestre de 2026",
+          "url": "https://www.postdata.gov.co/dataflash/data-flash-2026-016-servicios-moviles"
+        },
+        {
+          "nombre": "CRC: el consumo de datos móviles crece y el 5G gana terreno (2 de diciembre de 2026)",
+          "url": "https://www.crcom.gov.co/es/noticias/comunicado-prensa/consumo-datos-moviles-colombia-mantiene-crecimiento-5g-gana-terreno"
+        },
+        {
+          "nombre": "Portafolio: velocidades 5G de Ookla, divulgadas por Tigo (26 de noviembre de 2026)",
+          "url": "https://www.portafolio.co/tecnologia/tigo-le-gana-el-pulso-a-claro-en-velocidad-5g-en-colombia-esto-revelo-la-medicion-de-ookla-507169"
+        },
+        {
+          "nombre": "El Colombiano: el MinTIC multa a Telecall (18 de junio de 2026)",
+          "url": "https://www.elcolombiano.com/negocios/telecall-multa-mintic-incumplimientos-espectro-5g-colombia-2026-CK37866859"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-el-empleo-que-viene-quien-gana-y-quien-pierde",
       "fecha": "2026-12-17",
       "seccion": "IA y tecnología",
