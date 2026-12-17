@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-16-juez-aprueba-la-venta-de-character-ai-por-24-7-millones-de-dolares.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-16T19:55:00-05:00</news:publication_date><news:title>Un juez aprueba la venta de Character.AI por US$24,7 millones; los chats de niños, en duda</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-16-ea-se-une-a-savvy-games-bajo-el-fondo-saudi-y-nace-savvy-entertainment.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-16T16:25:00-05:00</news:publication_date><news:title>El fondo saudí une a EA con Savvy Games y nace Savvy Entertainment, con Andrew Wilson</news:title>
@@ -27,17 +31,5 @@
   <url><loc>https://tecnocriticos.com/n/2026-12-15-ontop-reabre-por-etapas-tras-bloquear-el-acceso-a-fondos.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-15T11:29:00-05:00</news:publication_date><news:title>Ontop reabre por etapas tras bloquear el acceso a fondos por alertas de seguridad</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-14-deepseek-lanza-un-modelo-abierto-entrenado-con-chips-de-nvidia-y-huawei.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-14T21:32:00-05:00</news:publication_date><news:title>DeepSeek lanza un modelo abierto entrenado con chips de Nvidia y de Huawei</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-14-el-streaming-supera-a-la-tv-paga-segun-ampere.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-14T15:56:00-05:00</news:publication_date><news:title>El streaming factura más que la TV paga por primera vez en el mundo, según Ampere</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-14-panel-de-la-onu-identifica-10-riesgos-de-la-ia-para-los-ninos.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-14T10:05:00-05:00</news:publication_date><news:title>Un panel científico de la ONU identifica 10 riesgos de la IA para los niños</news:title>
   </news:news></url>
 </urlset>

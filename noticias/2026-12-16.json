@@ -2,6 +2,40 @@
   "fecha": "2026-12-16",
   "noticias": [
     {
+      "id": "2026-12-16-juez-aprueba-la-venta-de-character-ai-por-24-7-millones-de-dolares",
+      "seccion": "IA y tecnología",
+      "titular": "Un juez aprueba la venta de Character.AI por US$24,7 millones; los chats de niños, en duda",
+      "entradilla": "La app de chatbots, en quiebra desde octubre, cambia de dueño mientras sigue abierta la pregunta de qué pasará con los chats de los menores.",
+      "lead": "Un juez de quiebras de Estados Unidos autorizó el 16 de diciembre la venta de la app y el negocio de chatbots de Character.AI por 24,7 millones de dólares a Smirks and Pangs, una empresa nueva respaldada por el fondo Octave.",
+      "cuerpo": [
+        "Según Reuters, el juez Brendan Shannon, en una audiencia en Wilmington, Delaware, rechazó la objeción de Blackrand, respaldada por el empresario Justin Sun, que había ofrecido 40 millones de dólares pero quedó fuera de la subasta. El juez consideró razonable excluirla porque una ley de Estados Unidos prohíbe vender datos personales de estadounidenses a empresas chinas, lo que podía demorar o frenar la operación.",
+        "Character.AI se declaró en quiebra en octubre, en medio de demandas, presión de los reguladores y altos costos. Perdía más de 8 millones de dólares al mes, y el juez dijo que no podía esperar más para vender. Los estados han alertado sobre el traspaso de los datos de los usuarios, y un supervisor de privacidad nombrado por el tribunal señaló que falta trabajo para que las cuentas y los chats de los niños no se incluyan en la venta; la empresa y el comprador pueden resolverlo antes de cerrarla.",
+        "El juez aún no decide sobre el acuerdo para licenciar la tecnología de chatbots de Character.AI a Disney por 20 millones de dólares, al que se oponen fiscales estatales; dijo que lo hará esta semana. Disney contrató a la mayoría de los empleados de Character.AI y nombró a su exjefe, Karandeep Anand, como director de tecnología."
+      ],
+      "mirada": "La venta avanza más rápido que la protección: los chats de menores aún no están blindados y el comprador es una empresa recién creada.",
+      "titular_corto": "Character.AI ya tiene comprador",
+      "por_que_importa": "en la venta están en juego los datos y las conversaciones de sus usuarios, entre ellos menores de edad.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "La venta no está cerrada: falta asegurar que las cuentas y los chats de los niños queden por fuera."
+      },
+      "publicado": "2026-12-16T19:55:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-16-juez-aprueba-la-venta-de-character-ai-por-24-7-millones-de-dolares.jpg",
+        "alt": "Niño usando un celular (imagen ilustrativa)",
+        "autor": "Shixart1985",
+        "licencia": "CC BY 2.0",
+        "fuente": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Child_uses_smartphone_to_play_games_at_home_closeup.jpg"
+      },
+      "fuentes": [
+        {
+          "nombre": "Reuters (vía KFGO)",
+          "url": "https://kfgo.com/2026/12/16/character-ai-gets-court-approval-to-sell-its-business-for-25-million/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-ea-se-une-a-savvy-games-bajo-el-fondo-saudi-y-nace-savvy-entertainment",
       "seccion": "Videojuegos y series",
       "titular": "El fondo saudí une a EA con Savvy Games y nace Savvy Entertainment, con Andrew Wilson",
