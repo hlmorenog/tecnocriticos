@@ -2,6 +2,40 @@
   "fecha": "2026-12-17",
   "noticias": [
     {
+      "id": "2026-12-17-lutnick-anuncia-que-los-chips-de-ia-deberan-verificar-su-ubicacion",
+      "seccion": "IA y tecnología",
+      "titular": "Lutnick anuncia que los chips de IA deberán verificar su ubicación contra el contrabando",
+      "entradilla": "El secretario de Comercio de EE. UU. compareció ante el Senado por los chips de Nvidia que llegaron a China y culpó a otros miembros del Gobierno.",
+      "lead": "El secretario de Comercio de Estados Unidos, Howard Lutnick, dijo el 17 de diciembre ante el Comité Bancario del Senado que en pocas semanas saldrá una norma que obligará a los fabricantes a poner en sus chips un software de verificación de ubicación.",
+      "cuerpo": [
+        "Según Fortune, Lutnick compareció bajo juramento por el escándalo de los chips de Nvidia que, según sospechan funcionarios estadounidenses, llegaron a China a través de Megaspeed, un cliente de Nvidia con sede en Singapur. Lutnick responsabilizó del retraso en sancionar a esa empresa al secretario del Tesoro, Scott Bessent, y al representante comercial, Jamieson Greer, y dijo que él es solo un ejecutor de la política comercial hacia China. El senador demócrata Andy Kim pidió su renuncia.",
+        "Lutnick también dijo que espera que Alice Huang, exdirectiva de Megaspeed, y su socio Kang Wei sean acusados formalmente pronto. Es una expectativa suya, no una acusación: ante las preguntas de los senadores, insistió en que es lo que él espera y dijo que deja el caso en manos del Departamento de Justicia. Agregó que la oficina encargada de los controles de exportación tiene 290 agentes y 235 millones de dólares para hacerlos cumplir, y que debería ser diez veces más grande.",
+        "El presidente del comité, el republicano Tim Scott, anunció que presentará un proyecto de ley para reforzar las reglas sobre empresas filiales y la verificación de clientes, y pidió a Lutnick sus documentos sobre Nvidia, incluidos los de sus teléfonos."
+      ],
+      "mirada": "Un chip que avisa dónde está no responde la pregunta de la audiencia: quién debía vigilar las ventas a China y no lo hizo.",
+      "titular_corto": "Chips con verificación de ubicación",
+      "por_que_importa": "si la norma sale, los fabricantes de chips de IA tendrían que incluir un sistema para comprobar dónde terminan sus productos.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Alice Huang no ha sido acusada: Lutnick solo dijo que espera que lo sea."
+      },
+      "publicado": "2026-12-17T20:23:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-17-lutnick-anuncia-que-los-chips-de-ia-deberan-verificar-su-ubicacion.jpg",
+        "alt": "Edificio Dirksen del Senado de EE. UU., en Washington, donde sesiona el Comité Bancario (imagen ilustrativa)",
+        "autor": "Ajay Suresh",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/ajay_suresh/53831703501/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Fortune",
+          "url": "https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-gta-vi-y-zelda-llevan-el-gasto-en-videojuegos-de-ee-uu-a-un-record",
       "seccion": "Videojuegos y series",
       "titular": "GTA VI y Zelda llevan el gasto en videojuegos de EE. UU. a un récord de noviembre",
