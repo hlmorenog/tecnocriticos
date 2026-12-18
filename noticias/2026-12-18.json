@@ -2,6 +2,46 @@
   "fecha": "2026-12-18",
   "noticias": [
     {
+      "id": "2026-12-18-tp-link-systems-cambia-su-nombre-a-arqorem",
+      "seccion": "IA y tecnología",
+      "titular": "TP-Link Systems cambia su nombre a Arqorem para separarse de la TP-Link china",
+      "entradilla": "Los routers seguirán con la marca TP-Link; lo que cambia es la empresa estadounidense que los vende, en medio de la presión de EE. UU. sobre los equipos chinos.",
+      "lead": "TP-Link Systems, la empresa con sede en California que vende los routers TP-Link, anunció el 18 de diciembre que cambió su nombre corporativo a Arqorem, para que no la confundan con la china TP-LINK Technologies.",
+      "cuerpo": [
+        "Según el comunicado de la empresa, las dos compañías operan de forma independiente desde que se separaron en 2024, pero la similitud de sus nombres seguía confundiendo a clientes y socios. Las marcas no cambian: TP-Link seguirá en los routers Archer y los sistemas wifi Deco, y Tapo, Omada y Aginet también mantienen su nombre. La empresa dijo que el cambio no afecta los productos, el soporte ni los acuerdos con socios, y reiteró su promesa de invertir 1.000 millones de dólares en investigación y fabricación en Estados Unidos.",
+        "El contexto que el comunicado no menciona, según The Next Web: desde marzo, la Comisión Federal de Comunicaciones de EE. UU. no permite lanzar nuevos modelos de routers fabricados en el exterior, y la empresa, que hace en Vietnam lo que vende en ese país, pidió aprobación para dos routers wifi 8. Además, cinco estados la demandan: la acusan de engañar a los compradores sobre la seguridad de sus equipos y de ocultar vínculos con China, algo que la empresa califica de infundado.",
+        "Arqorem dice vender sus productos en más de 170 países. Las demandas son procesos en curso y ningún tribunal ha decidido sobre ellas."
+      ],
+      "mirada": "Cambiar el nombre de la empresa es más rápido que despejar las dudas de los reguladores: la marca del router sigue siendo la misma.",
+      "titular_corto": "TP-Link Systems ahora es Arqorem",
+      "por_que_importa": "los routers TP-Link están en muchos hogares, también en Colombia, y la empresa que los vende busca alejarse de China mientras EE. UU. endurece las reglas.",
+      "dato": {
+        "etiqueta": "Ojo",
+        "texto": "Los routers siguen con la marca TP-Link; el cambio es solo del nombre de la empresa."
+      },
+      "publicado": "2026-12-18T12:17:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-18-tp-link-systems-cambia-su-nombre-a-arqorem.jpg",
+        "alt": "Router de internet con antenas en una casa (imagen ilustrativa)",
+        "autor": "Helmuhd Moreno",
+        "fuente": "Tecnocríticos"
+      },
+      "fuentes": [
+        {
+          "nombre": "Arqorem (comunicado en Business Wire, vía Yahoo Finance)",
+          "url": "https://finance.yahoo.com/technology/articles/tp-systems-changes-name-arqorem-080100851.html"
+        },
+        {
+          "nombre": "The Next Web",
+          "url": "https://thenextweb.com/news/tp-link-systems-arqorem-name-change-fcc-routers"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-avengers-doomsday-arranca-con-101-millones-en-su-primer-dia",
       "seccion": "Videojuegos y series",
       "titular": "Avengers: Doomsday arranca con 101 millones de dólares y bate récords, también en Colombia",

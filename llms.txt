@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [TP-Link Systems cambia su nombre a Arqorem para separarse de la TP-Link china](https://tecnocriticos.com/n/2026-12-18-tp-link-systems-cambia-su-nombre-a-arqorem.html): Los routers seguirán con la marca TP-Link; lo que cambia es la empresa estadounidense que los vende, en medio de la presión de EE. UU. sobre los equipos chinos.
 - [Avengers: Doomsday arranca con 101 millones de dólares y bate récords, también en Colombia](https://tecnocriticos.com/n/2026-12-18-avengers-doomsday-arranca-con-101-millones-en-su-primer-dia.html): La nueva película de los Vengadores llega hoy a Estados Unidos con proyecciones de más de 900 millones de dólares en su primer fin de semana.
 - [Lutnick anuncia que los chips de IA deberán verificar su ubicación contra el contrabando](https://tecnocriticos.com/n/2026-12-17-lutnick-anuncia-que-los-chips-de-ia-deberan-verificar-su-ubicacion.html): El secretario de Comercio de EE. UU. compareció ante el Senado por los chips de Nvidia que llegaron a China y culpó a otros miembros del Gobierno.
 - [GTA VI y Zelda llevan el gasto en videojuegos de EE. UU. a un récord de noviembre](https://tecnocriticos.com/n/2026-12-17-gta-vi-y-zelda-llevan-el-gasto-en-videojuegos-de-ee-uu-a-un-record.html): El mes más flojo en tres décadas, el de 2025, dio paso un año después a la mejor cifra de noviembre de la historia en ese mercado.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [OpenAI publica pruebas de la conjetura abc hechas por su IA, aún sin revisión de expertos](https://tecnocriticos.com/n/2026-12-13-openai-publica-pruebas-de-la-conjetura-abc-hechas-por-su-ia.html): Un matemático del MIT comprobó que buena parte del código de la prueba funciona, pero eso no basta para darla por buena.
 - [Injustice 3 ya está en preventa: en Steam y Xbox cuesta 208.999 pesos en Colombia](https://tecnocriticos.com/n/2026-12-13-injustice-3-ya-esta-en-preventa-precios-en-colombia.html): La edición Premium vale 312.999 pesos. En la PlayStation Store, el precio para Colombia está en dólares.
 - [Anthropic preguntó a 490.000 usuarios qué quieren de la IA: en América Latina, acceso](https://tecnocriticos.com/n/2026-12-13-anthropic-pregunto-a-490-000-usuarios-que-quieren-de-la-ia.html): En Norteamérica, Europa y Asia oriental lo más pedido fue una IA más segura. Las entrevistas las hizo Claude a usuarios de Claude.
-- [Filtración en Apexx, que procesa pagos, expone datos de 500.000 pasajeros de Ryanair](https://tecnocriticos.com/n/2026-12-12-filtracion-en-apexx-expone-datos-de-500-000-pasajeros-de-ryanair.html): Jet2 y Virgin Atlantic también tienen clientes afectados. En 23 casos de Jet2 se accedió a datos de pago.
 
 ## Datos
 
