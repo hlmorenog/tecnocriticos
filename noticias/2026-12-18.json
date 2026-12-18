@@ -2,6 +2,48 @@
   "fecha": "2026-12-18",
   "noticias": [
     {
+      "id": "2026-12-18-paradox-obliga-a-su-personal-a-usar-ia-generativa",
+      "seccion": "Videojuegos y series",
+      "titular": "Paradox, la creadora de Crusader Kings, obliga a su personal a usar IA generativa",
+      "entradilla": "Una presentación interna dijo que no usarla tendrá consecuencias. La empresa admitió que el tono fue agresivo, pero mantiene que quiere que sus equipos la usen.",
+      "lead": "Paradox Interactive, el estudio sueco de Crusader Kings y Europa Universalis, les dijo a sus empleados que usar IA generativa ya es una dirección de la empresa y no una decisión personal, según reveló el medio Vertical Slice.",
+      "cuerpo": [
+        "Según Vertical Slice, citado por GamesIndustry.biz, PC Gamer y Eurogamer, una presentación interna dijo que el uso de la IA es obligatorio, que negarse tiene consecuencias y que cada empleado debe poder mostrar dónde la usa en su trabajo y explicar dónde no. El vicepresidente de datos e IA de Paradox, Serge de Gosson de Varennes, reconoció en el chat interno que el tono cayó mal, pero sostuvo que esas expectativas tienen consecuencias. Algunos empleados aseguraron al medio que el uso de la IA ya cuenta en sus evaluaciones de desempeño.",
+        "En un comunicado, Paradox dijo que el lenguaje de la presentación fue innecesariamente agresivo y no fue apropiado, y que sus equipos tienen libertad para decidir cómo probar estas herramientas. Pero confirmó que quiere que las usen y que tengan un plan para hacerlo.",
+        "La noticia llega después de que el director de Crusader Kings 3 admitió que usó IA para escribir parte de Silk and Silver, una expansión del juego, algo que el estudio no avisó antes del lanzamiento. Según PC Gamer, la expansión recibió más de 1.000 reseñas negativas en Steam en diciembre. Uno de los empleados citados contó que algunos colegas le piden a Claude tareas inútiles solo para que conste que usan la herramienta. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, la empresa que creó Claude, en su trabajo editorial."
+      ],
+      "mirada": "Cuando usar la IA se mide por obligación y no por resultados, el incentivo es aparentar: gastar la herramienta, no mejorar el juego.",
+      "titular_corto": "Paradox obliga a usar IA",
+      "por_que_importa": "es una de las primeras empresas de videojuegos en convertir el uso de la IA en una exigencia laboral, justo cuando sus jugadores rechazan los contenidos hechos con ella.",
+      "dato": {
+        "etiqueta": "Contexto",
+        "texto": "Más de 1.000 reseñas negativas en Steam recibió en diciembre la expansión Silk and Silver, según PC Gamer."
+      },
+      "publicado": "2026-12-18T17:12:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-18-paradox-obliga-a-su-personal-a-usar-ia-generativa.jpg",
+        "alt": "Desarrolladores trabajan con portátiles en una mesa durante una game jam en Berlín (imagen ilustrativa)",
+        "autor": "I G (qubodup)",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/qubodup/19047936940/"
+      },
+      "fuentes": [
+        {
+          "nombre": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use"
+        },
+        {
+          "nombre": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/"
+        },
+        {
+          "nombre": "Eurogamer",
+          "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-tp-link-systems-cambia-su-nombre-a-arqorem",
       "seccion": "IA y tecnología",
       "titular": "TP-Link Systems cambia su nombre a Arqorem para separarse de la TP-Link china",
