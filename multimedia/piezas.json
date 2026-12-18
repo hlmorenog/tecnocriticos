@@ -1,6 +1,43 @@
 {
   "piezas": [
     {
+      "id": "2026-12-18-entra-avengers-doomsday-al-top-10-de-la-taquilla",
+      "fecha": "2026-12-18",
+      "seccion": "Videojuegos y series",
+      "titulo": "¿Entra Avengers: Doomsday al top 10 de la taquilla mundial?",
+      "entradilla": "Las 10 películas más taquilleras de la historia y una proyección de Tecnocríticos: con el ritmo de sus antecesoras, Doomsday terminaría entre el puesto 4 y el 7.",
+      "descripcion": "Video sin locución. Avengers: Doomsday recaudó 101,3 millones de dólares en su primer día en 28 mercados fuera de Estados Unidos y marcó el primer día más taquillero de la historia en Colombia. Repasa las 10 películas más taquilleras según Box Office Mojo, cuyo corte está en los 1.870 millones de Zootopia 2, y proyecta el total de Doomsday: con un estreno de 900 millones (proyección de Variety) y los multiplicadores de Avengers: Endgame (2,45) y Spider-Man: Brand New Day (2,73), terminaría entre 2.207 y 2.453 millones, entre el puesto 4 y el 7.",
+      "texto": [
+        "## El estreno",
+        "Avengers: Doomsday recaudó 101,3 millones de dólares en su primer día en 28 mercados fuera de Estados Unidos, según Variety y Deadline. En Colombia marcó el primer día más taquillero de la historia.",
+        "## El top 10",
+        "Según Box Office Mojo, las 10 películas más taquilleras son Avengers: Endgame, Avatar, Spider-Man: Brand New Day, Avatar: El camino del agua, Ne Zha 2, Titanic, Star Wars: El despertar de la Fuerza, Avengers: Infinity War, Spider-Man: Sin camino a casa y Zootopia 2, con 1.870 millones de dólares.",
+        "## La proyección",
+        "Es un cálculo de Tecnocríticos. Avengers: Endgame recaudó 2,45 veces lo que hizo en su estreno mundial y Spider-Man: Brand New Day, 2,73 veces. Con un estreno de 900 millones, como proyecta Variety, Doomsday terminaría entre 2.207 y 2.453 millones: entre el puesto 4 y el 7.",
+        "## La mirada crítica",
+        "Es una proyección, no un récord: el segundo fin de semana dirá si la película aguanta."
+      ],
+      "video": {
+        "archivo": "media/2026-12-18-entra-avengers-doomsday-al-top-10-de-la-taquilla.mp4",
+        "poster": "media/2026-12-18-entra-avengers-doomsday-al-top-10-de-la-taquilla-poster.jpg",
+        "duracion": "54 s"
+      },
+      "fuentes": [
+        {
+          "nombre": "Box Office Mojo: taquilla mundial de todos los tiempos",
+          "url": "https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/?area=XWW"
+        },
+        {
+          "nombre": "Variety",
+          "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/"
+        },
+        {
+          "nombre": "Deadline",
+          "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-hype-ometro-02-5g-en-colombia",
       "fecha": "2026-12-17",
       "publicado": "2026-12-17T10:11:00-05:00",

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Video · ¿Entra Avengers: Doomsday al top 10 de la taquilla?</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Línea de diseño de los videos de Tecnocríticos (ver herramientas/videos/README.md). Sin locución: solo música de Tecnocríticos. */
+:root { --tinta:#111111; --acento:#00875A; --menta:#7FD1B0; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--tinta); font-family: Inter, sans-serif; }
+#lienzo { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+.fondo { position: absolute; inset: 0; }
+#f-osc { background: radial-gradient(1000px 800px at 50% 45%, #1b1f1d 0%, #111 60%, #0b0b0b 100%); }
+#f-cla { background: #fff; } #f-ver { background: radial-gradient(1100px 900px at 50% 40%, #0a9a67 0%, #00875A 55%, #006b47 100%); }
+svg#esc { position: absolute; inset: 0; }
+#grano { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .03; pointer-events: none; mix-blend-mode: overlay; }
+.marca { position: absolute; top: 72px; left: 84px; right: 84px; display: flex; justify-content: space-between; align-items: center; }
+.logo { font: 900 52px 'Inter Tight'; letter-spacing: -.02em; display: flex; align-items: baseline; gap: .308em; }
+.logo__simbolo { height: .686em; width: .554em; flex: none; display: block; overflow: visible; align-self: baseline; transform: translateY(.015em); }
+.tag { font: 700 22px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; }
+#cab { position: absolute; left: 84px; right: 84px; top: 230px; }
+.kick { font: 700 30px 'JetBrains Mono'; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 22px; }
+.tit { font: 900 84px/1.04 'Inter Tight'; letter-spacing: -.035em; }
+.tit.h1 { font-size: 104px; line-height: 1; }
+.tit span { display: inline-block; margin-right: .22em; }
+#sub { position: absolute; left: 84px; right: 84px; top: 1560px; text-align: center; font: 800 54px/1.2 'Inter Tight'; letter-spacing: -.02em; }
+#sub span { display: inline-block; margin: 0 .11em; }
+.barra-prog { position: absolute; left: 0; bottom: 0; height: 10px; background: var(--acento); }
+</style>
+</head>
+<body>
+<div id="lienzo">
+  <div class="fondo" id="f-osc"></div><div class="fondo" id="f-cla"></div><div class="fondo" id="f-ver"></div>
+  <svg id="esc" viewBox="0 0 1080 1920"></svg>
+  <svg id="grano" viewBox="0 0 1080 1920" preserveAspectRatio="none"><filter id="ruido"><feTurbulence id="turb" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/></filter><rect width="1080" height="1920" filter="url(#ruido)"/></svg>
+  <div class="marca"><div class="logo" id="logo"><svg class="logo__simbolo" id="chip" viewBox="14.25 5.75 71.5 88.5" aria-hidden="true" focusable="false"><rect x="16.75" y="8.25" width="66.50" height="83.50" rx="16.25" fill="none" id="chipborde" stroke="#00875A" stroke-width="5"/><circle cx="33" cy="24.5" r="5.9" fill="#C8553D" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="24.5" r="5.9" fill="#E3B23C" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="24.5" r="5.9" fill="#8E1B2C" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="41.5" r="5.9" fill="#1E9E5A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="41.5" r="5.9" fill="#2F5DBA" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="41.5" r="5.9" fill="#E9EEF2" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="58.5" r="5.9" fill="#E07B2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="58.5" r="5.9" fill="#9A8878" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="58.5" r="5.9" fill="#8A4FB5" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="75.5" r="5.9" fill="#6FC3C9" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="75.5" r="5.9" fill="#2A2A2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="75.5" r="5.9" fill="#A0522D" stroke="#C9A227" stroke-width="1.7"/></svg><span>tecnocríticos</span></div><div class="tag" id="tag"></div></div>
+  <div id="cab"><div class="kick" id="kick"></div><div class="tit" id="tit"></div></div>
+  <div id="sub"></div>
+  <div class="barra-prog" id="barra"></div>
+</div>
+<script>
+const V = "#00875A", M = "#7FD1B0", T = "#111111", R = "#C0392B", RL = "#FF7A6B", G = "#9a9a94", AZ = "#9DB8E8";
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const out = (x) => 1 - Math.pow(1 - cl(x), 3);
+const rebote = (x) => { x = cl(x); const c = 1.70158 * 1.4; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const tramo = (t, a, b) => cl((t - a) / (b - a));
+const lerp = (a, b, k) => a + (b - a) * k;
+const fmt = (n) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+/* Video sin locución, con música de Tecnocríticos. Cifras: Box Office Mojo (top 10 mundial, 18 de diciembre de 2026) y Variety/Deadline
+   (estreno de Avengers: Doomsday). La proyección es un cálculo de Tecnocríticos. Ilustraciones propias, sin imágenes de la película. */
+const DUR = 54; window.DURACION = DUR;
+/* Escenas: inicio en segundos, y el texto en pantalla que se revela palabra por palabra (los * marcan palabras clave). */
+const ESC = [
+  { ini: 0, tema: "oscura", tag: "Explicado · Cine", kick: "Taquilla · diciembre de 2026", tit: "¿Entra Doomsday al | top 10 de la historia?", h1: true, sinSub: true },
+  { ini: 5.5, tema: "oscura", tag: "El estreno", kick: "Primer día fuera de EE. UU.", tit: "Arranque de récord", cap: "101,3* millones de dólares en 28* mercados. En Colombia*, el mejor primer día de la historia*." },
+  { ini: 14, tema: "clara", tag: "El top 10", kick: "Taquilla mundial · en dólares", tit: "Las 10 más taquilleras", cap: "Para entrar al top 10 hay que superar los 1.870* millones de Zootopia 2*." },
+  { ini: 27, tema: "oscura", tag: "El método", kick: "Cálculo de Tecnocríticos", tit: "Cuánto rinde un estreno", cap: "Endgame* recaudó 2,45* veces su estreno. Spider-Man: Brand New Day*, 2,73* veces." },
+  { ini: 36, tema: "clara", tag: "La proyección", kick: "Si sigue el ritmo de sus antecesoras", tit: "La franja de Doomsday", cap: "Con un estreno de 900* millones, entraría al top 10 entre el puesto 4* y el 7*." },
+  { ini: 46.5, tema: "verde", tag: "La mirada crítica", kick: "La mirada crítica", tit: "Es una proyección, no un récord", cap: "El segundo fin de semana* dirá si la película aguanta*. Más en tecnocriticos.com*." },
+];
+const desde = (e) => e.ini;
+const escenaDe = (t) => ESC.reduce((a, e, i) => (t >= desde(e) - 0.15 ? i : a), 0);
+function subtitulos(t, tema) {
+  const i = escenaDe(t), e = ESC[i]; if (e.sinSub || !e.cap) return "";
+  const fin = i < ESC.length - 1 ? ESC[i + 1].ini : DUR, ws = e.cap.split(" "), a0 = e.ini + 1.2, paso = Math.min(0.32, (fin - a0 - 1.5) / ws.length);
+  const k = tema === "clara" ? V : tema === "verde" ? T : M, base = tema === "clara" ? T : "#fff";
+  return ws.map((w, j) => { const a = out(tramo(t, a0 + j * paso - 0.05, a0 + j * paso + 0.18));
+    return `<span style="color:${w.includes("*") ? k : base};opacity:${0.12 + 0.88 * a};transform:translateY(${(1 - a) * 16}px)">${w.replace("*", "")}</span>`; }).join("");
+}
+
+/* ===== Dibujo ===== */
+const defs = () => `<defs>
+  <radialGradient id="halo"><stop offset="0" stop-color="${M}" stop-opacity=".45"/><stop offset="1" stop-color="${M}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="haloR"><stop offset="0" stop-color="${RL}" stop-opacity=".45"/><stop offset="1" stop-color="${RL}" stop-opacity="0"/></radialGradient>
+  <filter id="sombra" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".18"/></filter></defs>`;
+const mono = (x, y, txt, color, op = 1, tam = 26, anchor = "middle") => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="JetBrains Mono" font-weight="700" font-size="${tam}" letter-spacing="3" fill="${color}" opacity="${op}">${txt}</text>`;
+const grande = (x, y, txt, color, op = 1, tam = 120, anchor = "middle") => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="Inter Tight" font-weight="900" font-size="${tam}" letter-spacing="-3" fill="${color}" opacity="${op}">${txt}</text>`;
+const texto = (x, y, txt, color, op = 1, tam = 40, anchor = "start", peso = 800) => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="Inter Tight" font-weight="${peso}" font-size="${tam}" letter-spacing="-1" fill="${color}" opacity="${op}">${txt}</text>`;
+const pastilla = (x, y, txt, fondo, op = 1, tam = 30, color = "#fff") => { const w = txt.length * tam * 0.72 + 56;
+  return `<g opacity="${op}"><rect x="${x - w / 2}" y="${y - tam * 0.95}" width="${w}" height="${tam * 1.9}" rx="${tam * 0.95}" fill="${fondo}"/>
+    <text x="${x}" y="${y + tam * 0.36}" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="${tam}" letter-spacing="3" fill="${color}">${txt}</text></g>`; };
+const trazo = (d, k, color, w = 6, op = 1) => `<path d="${d}" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="${1 - cl(k)}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" opacity="${op}"/>`;
+const flota = (t, f = 0, a = 10) => Math.sin(t * 1.1 + f) * a;
+const aparece = (k, x, y, cuerpo) => { const s = lerp(0.6, 1, rebote(k)); return `<g opacity="${cl(k * 2.5)}" transform="translate(${x} ${y}) scale(${s}) translate(${-x} ${-y})">${cuerpo}</g>`; };
+
+const bez = (p0, p1, p2, p3, n = 28) => Array.from({ length: n + 1 }, (_, i) => { const u = i / n, a = (1 - u) ** 3, b = 3 * u * (1 - u) ** 2, c = 3 * u * u * (1 - u), d = u ** 3;
+  return [a * p0[0] + b * p1[0] + c * p2[0] + d * p3[0], a * p0[1] + b * p1[1] + c * p2[1] + d * p3[1]]; });
+const dBez = (p0, p1, p2, p3) => `M${p0} C${p1} ${p2} ${p3}`;
+function enCamino(pts, u) { const seg = []; let L = 0; for (let i = 1; i < pts.length; i++) { const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); seg.push(d); L += d; }
+  let r = cl(u) * L, j = 0; while (j < seg.length - 1 && r > seg[j]) { r -= seg[j]; j++; } const k = seg[j] ? r / seg[j] : 0;
+  return [lerp(pts[j][0], pts[j + 1][0], k), lerp(pts[j][1], pts[j + 1][1], k)]; }
+function particulas(pts, t, color, n = 6, r = 10, op = 1, vel = 0.5, forma = "c") {
+  let s = ""; for (let i = 0; i < n; i++) { const u = (t * vel + i / n) % 1, [x, y] = enCamino(pts, u), a = op * Math.sin(u * Math.PI);
+    s += forma === "gota" ? `<path d="M${x} ${y - r * 1.4} Q${x + r} ${y} ${x} ${y + r} Q${x - r} ${y} ${x} ${y - r * 1.4}Z" fill="${color}" opacity="${a}"/>`
+      : forma === "rayo" ? `<path transform="translate(${x} ${y}) scale(${r / 10})" d="M2 -12 l-8 13 h6 l-3 11 l11 -14 h-6 l4 -10z" fill="${color}" opacity="${a}"/>`
+      : `<circle cx="${x}" cy="${y}" r="${r}" fill="${color}" opacity="${a}"/>`; }
+  return s; }
+const moneda = (x, y, r, op, c = "#E3B23C") => `<g opacity="${op}"><circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><circle cx="${x}" cy="${y}" r="${r * .7}" fill="none" stroke="#fff" stroke-width="${r * .12}" opacity=".6"/><text x="${x}" y="${y + r * .38}" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="${r * 1.05}" fill="#fff">$</text></g>`;
+/* ===== Datos ===== */
+const TOP = [ // Box Office Mojo, taquilla mundial acumulada (millones de dólares), consultado el 18 de diciembre de 2026
+  ["Avengers: Endgame", 2943, 2019], ["Avatar", 2924, 2009], ["Spider-Man: Brand New Day", 2541, 2026], ["Avatar: El camino del agua", 2334, 2022],
+  ["Ne Zha 2", 2271, 2025], ["Titanic", 2265, 1997], ["Star Wars: El despertar de la Fuerza", 2071, 2015], ["Avengers: Infinity War", 2052, 2018],
+  ["Spider-Man: Sin camino a casa", 1921, 2021], ["Zootopia 2", 1870, 2025]];
+const DD_MIN = 2207, DD_MAX = 2453; // 900 millones de estreno × 2,45 (Endgame) y × 2,73 (Brand New Day)
+const mil = (v) => (v / 1000).toFixed(2).replace(".", ",");
+
+/* ===== Ilustraciones propias ===== */
+const boleta = (x, y, s, c, rot = 0) => `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><path d="M-90 -44 h180 v26 a18 18 0 0 0 0 36 v26 h-180 v-26 a18 18 0 0 0 0 -36z" fill="${c}"/><line x1="40" y1="-38" x2="40" y2="38" stroke="#111" stroke-width="4" stroke-dasharray="6 6" opacity=".5"/><text x="-25" y="12" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" fill="#111">ENTRADA</text></g>`;
+const proyector = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s})"><circle cx="-40" cy="-62" r="34" fill="none" stroke="${c}" stroke-width="10"/><circle cx="40" cy="-62" r="34" fill="none" stroke="${c}" stroke-width="10"/><circle cx="-40" cy="-62" r="8" fill="${c}"/><circle cx="40" cy="-62" r="8" fill="${c}"/><rect x="-80" y="-24" width="150" height="80" rx="12" fill="${c}"/><path d="M70 0 l60 -26 v84 l-60 -26z" fill="${c}"/></g>`;
+const rollo = (x, y, r, c, rot) => { let h = ""; for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3 + rot; h += `<circle cx="${x + Math.cos(a) * r * .55}" cy="${y + Math.sin(a) * r * .55}" r="${r * .2}" fill="#111"/>`; }
+  return `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>${h}<circle cx="${x}" cy="${y}" r="${r * .12}" fill="#111"/>`; };
+
+function escena(t) {
+  let g = ""; const i = escenaDe(t), e = ESC[i], ini = desde(e), fin = i < ESC.length - 1 ? desde(ESC[i + 1]) : DUR;
+  const entra = out(tramo(t, ini - 0.1, ini + 0.7)), sale = i < ESC.length - 1 ? 1 - ease(tramo(t, fin - 0.45, fin - 0.05)) : 1;
+  const op = entra * sale, r = t - ini;
+  let zoom = (1 + 0.025 * Math.sin(t * 0.35)) * lerp(1.07, 1, ease(tramo(t, ini, ini + 1.6)));
+
+  if (i === 0) { // Portada: el proyector se enciende, el haz de luz se abre y las boletas caen en espiral.
+    const kp = tramo(r, .2, 1.2), kh = tramo(r, .9, 2.2);
+    g += `<g opacity="${out(kp) * sale}">${proyector(540, 1300 + flota(t, 0, 4), 1.3, "#2a2a2a")}</g>`;
+    g += `<g transform="translate(${540 + 1.3 * 140} ${1300})"><path d="M0 -10 L${560 * ease(kh)} ${-420 * ease(kh)} L${560 * ease(kh)} ${120 * ease(kh)} Z" fill="url(#halo)" opacity="${.9 * sale}"/></g>`;
+    g += `<g opacity="${sale}">${rollo(468, 1219, 44, M, t * 2)}${rollo(572, 1219, 44, M, t * 2 + 1)}</g>`;
+    for (let j = 0; j < 9; j++) { const u = (r * .22 + j / 9) % 1, x = 160 + (j * 97) % 760 + 40 * Math.sin(t + j), y = 560 + 900 * u;
+      g += `<g opacity="${sale * out(tramo(r, .6, 1.6)) * Math.sin(u * Math.PI) * .85}">${boleta(x, y, .6, j % 3 ? M : "#E3B23C", (t * 40 + j * 40) % 360)}</g>`; }
+    if (r > 2.6) { const k = tramo(r, 2.6, 3.4), s = lerp(1.4, 1, rebote(k)); g += `<g transform="translate(540 1560) scale(${s}) translate(-540 -1560)">${pastilla(540, 1560, "TAQUILLA MUNDIAL · CÁLCULO DE TECNOCRÍTICOS", V, out(k) * sale, 24)}</g>`; }
+  } else if (i === 1) { // El estreno: el contador sube a 101,3 M; las barras de cada país crecen; Colombia se ilumina.
+    const kc = tramo(r, .3, 2.6);
+    g += `<circle cx="540" cy="700" r="320" fill="url(#halo)" opacity="${.5 * op}"/>`;
+    g += grande(540, 760, `$${(101.3 * out(kc)).toFixed(1).replace(".", ",")} M`, M, op * out(kc * 3), 170) + mono(540, 830, "PRIMER DÍA · 28 MERCADOS · 16 DE DICIEMBRE", "#cfcfc8", op * out(kc * 2), 22);
+    const P = [["China", 39.1], ["Reino Unido", 15.4], ["Alemania", 5.6], ["Corea del Sur", 5.4]], x0 = 150, W = 760;
+    P.forEach(([n, v], j) => { const kk = tramo(r, 1.4 + j * .35, 2.6 + j * .35), y = 920 + j * 110, w = W * v / 39.1 * ease(kk);
+      g += texto(x0, y, n, "#fff", op * out(kk * 2), 34) + mono(x0 + W, y, `$${v.toFixed(1).replace(".", ",")} M`, M, op * out(kk * 2), 26, "end")
+        + `<rect x="${x0}" y="${y + 16}" width="${W}" height="30" rx="15" fill="#2a2a2a" opacity="${op}"/><rect x="${x0}" y="${y + 16}" width="${w}" height="30" rx="15" fill="${j ? M : V}" opacity="${op}"/>`; });
+    const kco = tramo(r, 4.6, 5.6); if (kco > 0) { const s = lerp(1.5, 1, rebote(kco)); g += `<g transform="translate(540 1400) scale(${s}) translate(-540 -1400)"><rect x="300" y="1352" width="480" height="96" rx="48" fill="#FCD116" opacity="${op * out(kco)}"/><text x="540" y="1414" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" letter-spacing="3" fill="#111" opacity="${op * out(kco)}">RÉCORD EN COLOMBIA</text></g>`; }
+  } else if (i === 2) { // El top 10: las barras crecen del 10 al 1; la línea de corte marca los 1.870 M.
+    const x0 = 100, W = 700, y0 = 560, paso = 86, max = 3000;
+    TOP.slice().reverse().forEach(([n, v, a], jj) => { const j = 9 - jj, kk = tramo(r, .4 + jj * .55, 1.4 + jj * .55); if (kk <= 0) return; const y = y0 + j * paso, w = W * v / max * ease(kk);
+      g += `<g opacity="${op * out(kk * 2)}">${mono(x0, y + 8, String(j + 1).padStart(2, "0"), V, 1, 26, "start")}${texto(x0 + 56, y + 10, n, T, 1, n.length > 26 ? 24 : 28, "start", 800)}${mono(x0 + 56 + W + 120, y + 10, mil(v * ease(kk)), T, 1, 24, "end")}</g>`
+        + `<rect x="${x0 + 56}" y="${y + 24}" width="${w}" height="22" rx="11" fill="${j < 1 ? V : "#9DB8E8"}" opacity="${op}"/>`; });
+    const kl = tramo(r, 7.5, 8.6); if (kl > 0) { const xl = x0 + 56 + W * 1870 / max; g += trazo(`M${xl} ${y0 - 30} L${xl} ${y0 + 10 * paso}`, out(kl), R, 5, op) + mono(xl + 10, y0 - 40, "CORTE: 1,87 MIL M", R, op * out(kl), 20, "start"); }
+    g += mono(540, y0 + 10 * paso + 30, "MILES DE MILLONES DE DÓLARES · BOX OFFICE MOJO", "#737373", op * out(tramo(r, .3, 1)), 19);
+  } else if (i === 3) { // El método: dos tarjetas; la barra del estreno se multiplica hasta el total.
+    const card = (y, kk, nom, est, tot, x) => { if (kk <= 0) return ""; const yy = y + (1 - out(kk)) * 60, W = 760, ke = tramo(kk, .2, .6), kt = tramo(kk, .5, 1);
+      return `<g opacity="${op * out(kk * 1.5)}"><rect x="100" y="${yy}" width="880" height="330" rx="28" fill="#1d1d1d" stroke="#333" stroke-width="3"/>${texto(150, yy + 70, nom, "#fff", 1, nom.length > 26 ? 32 : 40)}
+        ${mono(150, yy + 130, "ESTRENO MUNDIAL", "#9a9a94", 1, 20, "start")}<rect x="150" y="${yy + 148}" width="${W * est / 3000 * ease(ke)}" height="34" rx="17" fill="${M}"/>${mono(150 + W * est / 3000 + 16, yy + 174, `$${fmt(est)} M`, M, out(ke), 22, "start")}
+        ${mono(150, yy + 230, "TOTAL", "#9a9a94", 1, 20, "start")}<rect x="150" y="${yy + 248}" width="${W * tot / 3000 * ease(kt)}" height="34" rx="17" fill="${V}"/>${mono(150 + W * tot / 3000 * ease(kt) - 16, yy + 274, `$${fmt(tot * ease(kt))} M`, "#fff", out(kt), 22, "end")}
+        ${grande(930, yy + 80, `×${x}`, M, out(kt), 60, "end")}</g>`; };
+    g += card(560, tramo(r, .3, 2.6), "Avengers: Endgame (2019)", 1200, 2943, "2,45") + card(960, tramo(r, 2.4, 4.7), "Spider-Man: Brand New Day (2026)", 932, 2541, "2,73");
+  } else if (i === 4) { // La proyección: Doomsday entra a la lista; su franja de 2.207 a 2.453 M cae entre el puesto 4 y el 7.
+    const x0 = 100, W = 700, y0 = 560, paso = 82, max = 3000, kin = tramo(r, 0, .8), kd = tramo(r, 1.2, 3.4);
+    TOP.forEach(([n, v], j) => { const y = y0 + j * paso, w = W * v / max, dentro = v > DD_MIN && v < DD_MAX + 200 && j >= 3 && j <= 6;
+      g += `<g opacity="${op * out(kin) * (dentro ? 1 : .55)}">${mono(x0, y + 8, String(j + 1).padStart(2, "0"), V, 1, 24, "start")}${texto(x0 + 56, y + 8, n, T, 1, n.length > 26 ? 22 : 26, "start", 700)}</g><rect x="${x0 + 56}" y="${y + 20}" width="${w}" height="18" rx="9" fill="#9DB8E8" opacity="${op * out(kin) * (dentro ? 1 : .55)}"/>`; });
+    // franja de la proyección
+    const xa = x0 + 56 + W * DD_MIN / max, xb = x0 + 56 + W * DD_MAX / max * ease(kd) + (1 - ease(kd)) * (x0 + 56 + W * DD_MIN / max);
+    if (kd > 0) { g += `<rect x="${xa}" y="${y0 - 40}" width="${Math.max(4, xb - xa)}" height="${10 * paso + 40}" fill="${V}" opacity="${.18 * op}"/>` + trazo(`M${xa} ${y0 - 40} L${xa} ${y0 + 10 * paso}`, out(kd), V, 5, op) + trazo(`M${xb} ${y0 - 40} L${xb} ${y0 + 10 * paso}`, out(kd), V, 5, op);
+      const s = lerp(1.4, 1, rebote(tramo(r, 3.2, 4))); g += `<g transform="translate(${(xa + xb) / 2} ${y0 - 70}) scale(${s}) translate(${-(xa + xb) / 2} ${-(y0 - 70)})">${pastilla((xa + xb) / 2, y0 - 70, "DOOMSDAY: 2,21–2,45", V, op * out(tramo(r, 3.2, 4)), 22)}</g>`; }
+    const kc = tramo(r, 4.5, 5.5); if (kc > 0) { const s = lerp(1.5, 1, rebote(kc)); g += `<g transform="translate(540 1460) scale(${s}) translate(-540 -1460)">${pastilla(540, 1460, "ENTRE EL PUESTO 4 Y EL 7", T, op * out(kc), 30)}</g>`; }
+  } else { // Cierre verde: el boleto se rasga y aparece la dirección.
+    const kb = tramo(r, .2, 1.2), kr = tramo(r, 2.4, 3.2), ku = tramo(r, 4.5, 5.2);
+    g += `<g opacity="${out(kb) * (1 - ease(tramo(r, 4.2, 4.8)))}"><g transform="translate(${-60 * ease(kr)} ${30 * ease(kr)}) rotate(${-8 * ease(kr)} 540 960)">${boleta(540, 960, 2.6 * lerp(.7, 1, rebote(kb)), "#fff")}</g></g>`;
+    for (let j = 0; j < 7; j++) { const u = (r * .3 + j / 7) % 1; g += `<circle cx="${180 + j * 120}" cy="${1300 - 500 * u}" r="${6 + (j % 3) * 3}" fill="#fff" opacity="${.5 * Math.sin(u * Math.PI)}"/>`; }
+    if (ku > 0) { const s = lerp(1.3, 1, rebote(ku)); g += `<g opacity="${out(ku * 2)}" transform="translate(540 1000) scale(${s})"><rect x="-300" y="-52" width="600" height="104" rx="52" fill="${T}"/>
+      <text x="0" y="18" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="54" letter-spacing="-1" fill="#fff">tecnocriticos.com</text></g>`; }
+    g += `<g opacity="${out(kb)}">${mono(540, 1820, "FUENTES: BOX OFFICE MOJO, VARIETY Y DEADLINE · CÁLCULO DE TECNOCRÍTICOS", "#d6f5e8", 1, 17)}</g>`;
+    zoom = 1 + 0.015 * Math.sin(t * 0.35);
+  }
+  return defs() + `<g transform="translate(540 960) scale(${zoom}) translate(-540 -960)">${g}</g>`;
+}
+
+window.render = (t) => {
+  const i = escenaDe(t), e = ESC[i];
+  const peso = (tema) => ESC.reduce((a, x, j) => { const ini = desde(x), fin = j < ESC.length - 1 ? desde(ESC[j + 1]) : DUR + 1;
+    return a + (x.tema === tema ? ease(tramo(t, ini - 0.35, ini + 0.05)) * (1 - ease(tramo(t, fin - 0.35, fin + 0.05))) : 0); }, 0);
+  document.getElementById("f-cla").style.opacity = cl(peso("clara")); document.getElementById("f-ver").style.opacity = cl(peso("verde"));
+  const clara = e.tema === "clara", verde = e.tema === "verde";
+  document.getElementById("esc").innerHTML = escena(t);
+  document.getElementById("logo").style.color = clara ? T : "#fff";
+  document.getElementById("chipborde").setAttribute("stroke", verde ? "#fff" : V);
+  const color = e.m === "g" ? (clara ? R : RL) : e.m === "e" ? (clara ? V : M) : clara ? V : verde ? "#fff" : M;
+  const tag = document.getElementById("tag"); tag.textContent = e.tag; tag.style.color = color;
+  const ini = desde(e), cab = document.getElementById("cab"), sig = ESC[i + 1];
+  cab.style.opacity = sig ? 1 - ease(tramo(t, desde(sig) - 0.45, desde(sig) - 0.1)) : 1;
+  const kick = document.getElementById("kick"); kick.textContent = e.kick; kick.style.color = verde ? "#d6f5e8" : color; kick.style.opacity = out(tramo(t, ini + .05, ini + .45));
+  const tit = document.getElementById("tit"); tit.className = "tit" + (e.h1 ? " h1" : ""); tit.style.color = clara ? T : "#fff";
+  let menta = false, j = 0;
+  tit.innerHTML = e.tit.split(" ").map((w) => { if (w === "|") { menta = true; return ""; } const a = out(tramo(t, ini + 0.15 + j * 0.08, ini + 0.45 + j * 0.08)); j++;
+    return `<span style="opacity:${a};transform:translateY(${(1 - a) * 30}px);${menta ? `color:${M}` : ""}">${w}</span>`; }).join("");
+  document.getElementById("sub").innerHTML = subtitulos(t, e.tema);
+  document.getElementById("turb").setAttribute("seed", String(Math.floor(t * 24) % 97));
+  document.getElementById("barra").style.width = (t / DUR * 100) + "%";
+  document.getElementById("barra").style.background = verde ? "#fff" : V;
+};
+window.render(0);
+</script>
+</body>
+</html>
