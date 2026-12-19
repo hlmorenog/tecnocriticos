@@ -1,0 +1,35 @@
+{
+  "fecha": "2026-12-19",
+  "noticias": [
+    {
+      "id": "2026-12-19-crc-bloqueo-llamadas-del-exterior-que-suplantan-numeros-colombianos",
+      "seccion": "Colombia",
+      "titular": "La CRC fija cómo bloquear las llamadas del exterior que se hacen pasar por colombianas",
+      "entradilla": "Los operadores móviles tendrán tres meses para cortar las llamadas internacionales que usan números colombianos para estafar, sin afectar a quienes viajan con roaming.",
+      "lead": "La Comisión de Regulación de Comunicaciones adoptó el mecanismo para que los operadores móviles bloqueen las llamadas que llegan del exterior con números colombianos, una modalidad usada para estafar, según su comunicado.",
+      "cuerpo": [
+        "Con la Resolución 8445 de 2026, la CRC acogió la recomendación del comité técnico contra el fraude en redes móviles. Los operadores intercambiarán, cada 20 minutos y bajo reglas de seguridad y confidencialidad, la lista de números colombianos que están usando legítimamente el roaming internacional. Si una llamada llega del exterior con un número colombiano que no está en esa lista, podrá ser bloqueada.",
+        "La CRC aseguró que quienes viajen y usen su línea en otro país podrán seguir llamando a Colombia, siempre que su llamada quede bien identificada. Los datos que compartan los operadores solo podrán usarse para este fin. La medida hace parte de las reglas contra el fraude que la entidad adoptó en julio de 2026.",
+        "Los operadores tendrán tres meses para aplicarla, contados desde que la resolución se publique en el Diario Oficial, según la CRC y DPL News. Es decir, el bloqueo no funciona todavía: hasta entonces, conviene desconfiar de cualquier llamada que pida datos o dinero, aunque muestre un número nacional."
+      ],
+      "mirada": "Cierra una puerta conocida del fraude, pero el bloqueo tardará meses y su eficacia depende de que los operadores compartan bien esos datos.",
+      "titular_corto": "Bloqueo a llamadas que suplantan números",
+      "por_que_importa": "muchas estafas telefónicas llegan desde el exterior con números que parecen nacionales, y hoy el usuario no tiene cómo distinguirlas.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "Cada 20 minutos se actualizará la lista de números colombianos que usan roaming en el exterior."
+      },
+      "publicado": "2026-12-19T10:56:00-05:00",
+      "fuentes": [
+        {
+          "nombre": "Comisión de Regulación de Comunicaciones (CRC)",
+          "url": "https://www.crcom.gov.co/es/noticias/proyectos-regulatorios/se-cae-mascara-llamadas-exterior-se-hacen-pasar-por-colombianas"
+        },
+        {
+          "nombre": "DPL News",
+          "url": "https://dplnews.com/colombia-bloqueara-llamadas-que-suplanten/"
+        }
+      ]
+    }
+  ]
+}

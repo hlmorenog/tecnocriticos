@@ -5,9 +5,17 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Fri, 18 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>La CRC fija cómo bloquear las llamadas del exterior que se hacen pasar por colombianas</title>
+   <link>https://tecnocriticos.com/n/2026-12-19-crc-bloqueo-llamadas-del-exterior-que-suplantan-numeros-colombianos.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-19-crc-bloqueo-llamadas-del-exterior-que-suplantan-numeros-colombianos.html</guid>
+   <pubDate>Sat, 19 Dec 2026 10:56:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>Los operadores móviles tendrán tres meses para cortar las llamadas internacionales que usan números colombianos para estafar, sin afectar a quienes viajan con roaming. Por qué importa: muchas estafas telefónicas llegan desde el exterior con números que parecen nacionales, y hoy el usuario no tiene cómo distinguirlas.</description>
+  </item>
   <item>
    <title>Bogotá empezará el 15 de enero a retirar en masa los cables abandonados de sus postes</title>
    <link>https://tecnocriticos.com/n/2026-12-18-bogota-empieza-a-retirar-los-cables-abandonados-de-sus-postes.html</link>
@@ -399,14 +407,6 @@
    <pubDate>Mon, 07 Dec 2026 12:04:00 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>Es la mayor compra del diario desde The Athletic, y lleva a la empresa de noticias al terreno de las películas y las reseñas de los usuarios. Por qué importa: una de las comunidades de cine más activas del mundo pasa a manos de un gran grupo de medios que quiere crecer en publicidad y suscripciones.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-07-el-new-york-times-compra-letterboxd.jpg" length="101081" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Tesla y SpaceX ponen fin a sus conversaciones de fusión por no acordar el precio</title>
-   <link>https://tecnocriticos.com/n/2026-12-07-tesla-y-spacex-terminan-sus-conversaciones-de-fusion.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-07-tesla-y-spacex-terminan-sus-conversaciones-de-fusion.html</guid>
-   <pubDate>Mon, 07 Dec 2026 10:36:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Las dos empresas que dirige Elon Musk informaron al regulador bursátil de EE. UU. que disolvieron los comités que negociaban una posible unión. Por qué importa: una fusión habría unido en una sola empresa los autos de Tesla con los cohetes, los satélites Starlink y la IA de xAI.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-07-tesla-y-spacex-terminan-sus-conversaciones-de-fusion.jpg" length="48867" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
