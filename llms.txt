@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [La CRC fija cómo bloquear las llamadas del exterior que se hacen pasar por colombianas](https://tecnocriticos.com/n/2026-12-19-crc-bloqueo-llamadas-del-exterior-que-suplantan-numeros-colombianos.html): Los operadores móviles tendrán tres meses para cortar las llamadas internacionales que usan números colombianos para estafar, sin afectar a quienes viajan con roaming.
 - [Bogotá empezará el 15 de enero a retirar en masa los cables abandonados de sus postes](https://tecnocriticos.com/n/2026-12-18-bogota-empieza-a-retirar-los-cables-abandonados-de-sus-postes.html): Enel y los operadores de telecomunicaciones trabajarán por zonas durante todo 2027. Hasta 7 de cada 10 cables revisados este año no tenían dueño identificable.
 - [Paradox, la creadora de Crusader Kings, obliga a su personal a usar IA generativa](https://tecnocriticos.com/n/2026-12-18-paradox-obliga-a-su-personal-a-usar-ia-generativa.html): Una presentación interna dijo que no usarla tendrá consecuencias. La empresa admitió que el tono fue agresivo, pero mantiene que quiere que sus equipos la usen.
 - [TP-Link Systems cambia su nombre a Arqorem para separarse de la TP-Link china](https://tecnocriticos.com/n/2026-12-18-tp-link-systems-cambia-su-nombre-a-arqorem.html): Los routers seguirán con la marca TP-Link; lo que cambia es la empresa estadounidense que los vende, en medio de la presión de EE. UU. sobre los equipos chinos.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [DeepSeek lanza un modelo abierto entrenado con chips de Nvidia y de Huawei](https://tecnocriticos.com/n/2026-12-14-deepseek-lanza-un-modelo-abierto-entrenado-con-chips-de-nvidia-y-huawei.html): El dato de los chips de Huawei está en el comunicado en chino; la versión en inglés no lo menciona.
 - [El streaming factura más que la TV paga por primera vez en el mundo, según Ampere](https://tecnocriticos.com/n/2026-12-14-el-streaming-supera-a-la-tv-paga-segun-ampere.html): Los planes baratos con publicidad explican el 78 % del crecimiento de las suscripciones en los últimos dos años.
 - [Un panel científico de la ONU identifica 10 riesgos de la IA para los niños](https://tecnocriticos.com/n/2026-12-14-panel-de-la-onu-identifica-10-riesgos-de-la-ia-para-los-ninos.html): El informe advierte que la IA rara vez se diseña pensando en los niños y que la protección no puede quedar solo en manos de los padres.
-- [OpenAI publica pruebas de la conjetura abc hechas por su IA, aún sin revisión de expertos](https://tecnocriticos.com/n/2026-12-13-openai-publica-pruebas-de-la-conjetura-abc-hechas-por-su-ia.html): Un matemático del MIT comprobó que buena parte del código de la prueba funciona, pero eso no basta para darla por buena.
 
 ## Datos
 
