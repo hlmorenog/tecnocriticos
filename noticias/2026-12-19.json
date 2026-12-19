@@ -2,6 +2,44 @@
   "fecha": "2026-12-19",
   "noticias": [
     {
+      "id": "2026-12-19-xbox-y-skydance-haran-una-pelicula-de-halo-y-una-serie-de-warcraft",
+      "seccion": "Videojuegos y series",
+      "titular": "Xbox y Skydance harán la primera película de Halo y una serie de Warcraft",
+      "entradilla": "La serie de Warcraft la producirán los creadores de la de Fallout. Ninguno de los dos proyectos tiene fecha de estreno.",
+      "lead": "Xbox anunció que hará con el estudio Skydance la primera película de Halo y una serie de Warcraft, que producirán Jonathan Nolan y Lisa Joy, los mismos de la serie de Fallout.",
+      "cuerpo": [
+        "El anuncio salió el 18 de diciembre en el blog oficial de Xbox, firmado por Kayleen Walters, que dirige Xbox XP, la división de cine y televisión que la compañía creó en octubre, según GamesIndustry.biz y Eurogamer. La serie de Warcraft tendrá como productores ejecutivos a Nolan, Joy y Athena Wickham, de Kilter Films. De la película de Halo todavía no se conocen guionista, director ni protagonista, y ninguno de los dos proyectos tiene fecha.",
+        "Las dos sagas ya pasaron por la pantalla sin mucha suerte. La película de Warcraft de 2016 recibió malas críticas, y la serie de Halo de Paramount+ se canceló en 2024, después de dos temporadas. Según GamesIndustry.biz, Skydance, que se fusionó con Paramount, ya trabajó con Xbox en las películas de Minecraft y prepara la primera de Call of Duty, que según Eurogamer llegará el 30 de junio de 2028.",
+        "Según GamesIndustry.biz, el interés de los estudios de cine por los videojuegos ha crecido por éxitos como las películas de Minecraft, Mario y Sonic, y por la propia serie de Fallout."
+      ],
+      "mirada": "El historial de Halo y Warcraft en pantalla no ayuda. El acierto de Fallout muestra que el equipo creativo pesa más que la marca.",
+      "titular_corto": "Halo y Warcraft, a la pantalla",
+      "por_que_importa": "las sagas más conocidas de Xbox pasan al cine y la televisión, un negocio que ya le dio éxitos con Minecraft y Fallout.",
+      "dato": {
+        "etiqueta": "Sin fecha",
+        "texto": "Ninguno de los dos proyectos tiene fecha de estreno ni, en el caso de Halo, director o protagonista."
+      },
+      "publicado": "2026-12-19T16:10:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-19-xbox-y-skydance-haran-una-pelicula-de-halo-y-una-serie-de-warcraft.jpg",
+        "alt": "Un cosplayer disfrazado de Master Chief, de Halo, junto a otro vestido de Altaïr, de Assassin's Creed, en una convención",
+        "autor": "Andrew Evans",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/agius/3565475482/"
+      },
+      "fuentes": [
+        {
+          "nombre": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series"
+        },
+        {
+          "nombre": "Eurogamer",
+          "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-anthropic-bloqueara-en-claude-la-investigacion-para-entrenar-modelos-de-lenguaje",
       "seccion": "IA y tecnología",
       "titular": "Anthropic bloqueará en Claude la investigación para entrenar modelos de lenguaje",
