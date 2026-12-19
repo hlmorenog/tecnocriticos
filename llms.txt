@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Anthropic bloqueará en Claude la investigación para entrenar modelos de lenguaje](https://tecnocriticos.com/n/2026-12-19-anthropic-bloqueara-en-claude-la-investigacion-para-entrenar-modelos-de-lenguaje.html): Desde su próximo modelo Opus, Claude no ayudará con el preentrenamiento de modelos como él. Los modelos internos de la empresa no tendrán ese límite.
 - [La CRC fija cómo bloquear las llamadas del exterior que se hacen pasar por colombianas](https://tecnocriticos.com/n/2026-12-19-crc-bloqueo-llamadas-del-exterior-que-suplantan-numeros-colombianos.html): Los operadores móviles tendrán tres meses para cortar las llamadas internacionales que usan números colombianos para estafar, sin afectar a quienes viajan con roaming.
 - [Bogotá empezará el 15 de enero a retirar en masa los cables abandonados de sus postes](https://tecnocriticos.com/n/2026-12-18-bogota-empieza-a-retirar-los-cables-abandonados-de-sus-postes.html): Enel y los operadores de telecomunicaciones trabajarán por zonas durante todo 2027. Hasta 7 de cada 10 cables revisados este año no tenían dueño identificable.
 - [Paradox, la creadora de Crusader Kings, obliga a su personal a usar IA generativa](https://tecnocriticos.com/n/2026-12-18-paradox-obliga-a-su-personal-a-usar-ia-generativa.html): Una presentación interna dijo que no usarla tendrá consecuencias. La empresa admitió que el tono fue agresivo, pero mantiene que quiere que sus equipos la usen.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [Ontop reabre por etapas tras bloquear el acceso a fondos por alertas de seguridad](https://tecnocriticos.com/n/2026-12-15-ontop-reabre-por-etapas-tras-bloquear-el-acceso-a-fondos.html): Usuarios de la fintech de pagos a trabajadores remotos reportaron varios días sin poder disponer de su dinero.
 - [DeepSeek lanza un modelo abierto entrenado con chips de Nvidia y de Huawei](https://tecnocriticos.com/n/2026-12-14-deepseek-lanza-un-modelo-abierto-entrenado-con-chips-de-nvidia-y-huawei.html): El dato de los chips de Huawei está en el comunicado en chino; la versión en inglés no lo menciona.
 - [El streaming factura más que la TV paga por primera vez en el mundo, según Ampere](https://tecnocriticos.com/n/2026-12-14-el-streaming-supera-a-la-tv-paga-segun-ampere.html): Los planes baratos con publicidad explican el 78 % del crecimiento de las suscripciones en los últimos dos años.
-- [Un panel científico de la ONU identifica 10 riesgos de la IA para los niños](https://tecnocriticos.com/n/2026-12-14-panel-de-la-onu-identifica-10-riesgos-de-la-ia-para-los-ninos.html): El informe advierte que la IA rara vez se diseña pensando en los niños y que la protección no puede quedar solo en manos de los padres.
 
 ## Datos
 
