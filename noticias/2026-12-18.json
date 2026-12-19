@@ -2,6 +2,44 @@
   "fecha": "2026-12-18",
   "noticias": [
     {
+      "id": "2026-12-18-bogota-empieza-a-retirar-los-cables-abandonados-de-sus-postes",
+      "seccion": "Colombia",
+      "titular": "Bogotá empezará el 15 de enero a retirar en masa los cables abandonados de sus postes",
+      "entradilla": "Enel y los operadores de telecomunicaciones trabajarán por zonas durante todo 2027. Hasta 7 de cada 10 cables revisados este año no tenían dueño identificable.",
+      "lead": "Desde el 15 de enero de 2027, Enel y los operadores dueños de las redes empezarán a retirar el cableado en desuso de 150 zonas de Bogotá, con Suba, Kennedy, Usme y Ciudad Bolívar entre las primeras.",
+      "cuerpo": [
+        "El plan, anunciado por el concejal Juan David Quintero según Caracol Radio e Infobae, va hasta el 15 de diciembre de 2027 e incluye revisar más de 1.300 kilómetros de redes con unas 22 cuadrillas, drones y equipos motorizados. Una prueba piloto ya arrancó este mes en el barrio Chicó Navarra. Según Infobae, en la subcomisión del Concejo donde se presentó el plan participaron Enel, ETB, Claro, Tigo, Andesco y Onnet.",
+        "Las cifras muestran el tamaño del enredo. Según los datos presentados en el Concejo, este año se desmontaron 341 kilómetros de cables, se hicieron 1.750 intervenciones y se enviaron más de 8.000 requerimientos a los operadores. Entre el 68 % y el 70 % de los cables encontrados en las zonas intervenidas no tenía marquilla ni dueño identificable.",
+        "El propio concejal advirtió que no basta: los 1.300 kilómetros que se revisarán son menos del 5 % de los 28.000 kilómetros de redes de la ciudad. Para retirar los cables sin dueño, el Distrito necesita una norma que la UAESP y la Secretaría del Hábitat deben publicar como proyecto a más tardar el 28 de febrero; la meta es expedirla en marzo. Aparte, Enel anunció unos 50.000 millones de pesos en 2027 para 72,3 kilómetros de redes subterráneas y obras relacionadas."
+      ],
+      "mirada": "Si 7 de cada 10 cables no tienen dueño, el problema no es solo retirarlos: nadie respondía por lo que colgaba de los postes.",
+      "titular_corto": "Bogotá retira los cables abandonados",
+      "por_que_importa": "los cables sin uso se acumulan en el espacio público de toda la ciudad, y la mayoría no tiene un responsable que responda por ellos.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "Entre el 68 % y el 70 % de los cables hallados en las zonas intervenidas no tenía dueño identificable."
+      },
+      "publicado": "2026-12-18T19:55:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-18-bogota-empieza-a-retirar-los-cables-abandonados-de-sus-postes.jpg",
+        "alt": "Poste con una maraña de cables en Bogotá, con el cerro de Monserrate al fondo",
+        "autor": "audio-collage",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/musicabinaria/2686717767/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Caracol Radio",
+          "url": "https://caracol.com.co/2026/12/18/en-enero-inicia-el-retiro-masivo-de-cables-en-los-postes-de-bogota/"
+        },
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/18/bogota-retirara-todo-el-cableado-abandonado-en-la-ciudad-a-partir-de-enero-de-2027/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-paradox-obliga-a-su-personal-a-usar-ia-generativa",
       "seccion": "Videojuegos y series",
       "titular": "Paradox, la creadora de Crusader Kings, obliga a su personal a usar IA generativa",
