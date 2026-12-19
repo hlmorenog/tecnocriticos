@@ -2,6 +2,44 @@
   "fecha": "2026-12-19",
   "noticias": [
     {
+      "id": "2026-12-19-anthropic-bloqueara-en-claude-la-investigacion-para-entrenar-modelos-de-lenguaje",
+      "seccion": "IA y tecnología",
+      "titular": "Anthropic bloqueará en Claude la investigación para entrenar modelos de lenguaje",
+      "entradilla": "Desde su próximo modelo Opus, Claude no ayudará con el preentrenamiento de modelos como él. Los modelos internos de la empresa no tendrán ese límite.",
+      "lead": "Anthropic anunció el 18 de diciembre que, desde su próximo modelo Opus, Claude bloqueará los pedidos de investigación sobre preentrenamiento, la primera etapa para construir modelos de lenguaje, para frenar el avance acelerado de la IA.",
+      "cuerpo": [
+        "Según el texto de Sam McCandlish, cofundador de la empresa y responsable de su política de escalamiento, el bloqueo cubrirá el trabajo con datos de preentrenamiento, tokenizadores, arquitecturas, optimizadores y escalamiento, para modelos de cualquier tamaño, y se aplicará a todos los usuarios. La programación general y el aprendizaje automático que no es de modelos de lenguaje, como los modelos financieros o de detección de fraude, no se tocan. Además, desde Claude Fable 5.2 la empresa entrena sus modelos públicos para que mejoren más despacio en esta tarea.",
+        "Anthropic argumenta que la IA ya encuentra mejoras de algoritmos que permiten entrenar modelos potentes con menos chips, que esas ideas se difunden rápido y que podrían ayudar a otros, incluida China, a construir modelos sin controles. Reconoce que el bloqueo será impopular, que se equivocará con trabajo legítimo y que, cuando actúe, el usuario lo verá y pasará a un modelo anterior. También admitió que en junio aplicó una restricción que empeoraba respuestas sin avisar, y dijo que fue un error.",
+        "Sus propios modelos de investigación no tendrán el límite. La empresa dice que así puede vigilar lo que descubre, y que apoyaría una ley con reglas iguales para todos los desarrolladores. The Decoder destacó esa excepción en su titular. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, la empresa que creó Claude, en su trabajo editorial."
+      ],
+      "mirada": "Frenar a los demás mientras sus modelos internos siguen sin límite pide mucha confianza: sin una ley común, decide la propia empresa.",
+      "titular_corto": "Claude bloqueará investigación de IA",
+      "por_que_importa": "quienes usan Claude para investigar o programar con IA podrán toparse con bloqueos, y es una empresa privada la que decide qué investigación se puede hacer con su herramienta.",
+      "dato": {
+        "etiqueta": "Lo que cubre",
+        "texto": "Datos de preentrenamiento, tokenizadores, arquitecturas, optimizadores y escalamiento, en modelos de cualquier tamaño."
+      },
+      "publicado": "2026-12-19T12:39:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-19-anthropic-bloqueara-en-claude-la-investigacion-para-entrenar-modelos-de-lenguaje.jpg",
+        "alt": "Logo de Claude junto a un celular con la aplicación abierta",
+        "autor": "Anthropic",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/203061726@N08/54585378861/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "nombre": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-crc-bloqueo-llamadas-del-exterior-que-suplantan-numeros-colombianos",
       "seccion": "Colombia",
       "titular": "La CRC fija cómo bloquear las llamadas del exterior que se hacen pasar por colombianas",
