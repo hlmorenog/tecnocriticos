@@ -2,6 +2,44 @@
   "fecha": "2026-12-20",
   "noticias": [
     {
+      "id": "2026-12-20-avengers-doomsday-abre-con-975-millones-el-segundo-mayor-estreno-de-la-historia",
+      "seccion": "Videojuegos y series",
+      "titular": "Avengers: Doomsday abre con US$975 millones, el segundo mayor estreno de la historia",
+      "entradilla": "Solo Endgame arrancó mejor en el mundo. Pero tiene de las peores críticas de Marvel, y el segundo fin de semana dirá si el impulso dura.",
+      "lead": "Avengers: Doomsday recaudó 975 millones de dólares en el mundo en su primer fin de semana, según cifras de Disney citadas por Variety y Deadline: el segundo mayor estreno global de la historia, detrás de Avengers: Endgame.",
+      "cuerpo": [
+        "De ese total, 365 millones salieron de Norteamérica y 610 millones del resto del mundo, según Variety. Endgame abrió en 2019 con unos 1.200 millones, y Spider-Man: Brand New Day, de este año, con 932 millones. China fue el mayor mercado fuera de Estados Unidos, con 120,9 millones, seguido de Reino Unido, India y México.",
+        "En Norteamérica quedó por debajo de los 400 a 425 millones que proyectaba Variety antes del estreno. Disney anunció un récord en esa región, pero Deadline advierte que la cifra final, que se conoce el lunes, podría quedar por debajo de los 360 millones de Brand New Day. Junto con Dune: Parte Tres, que sumó 78 millones, fue el fin de semana más taquillero de la historia en esa región, con 462,2 millones, según la firma Rentrak citada por Deadline.",
+        "El contraste está en las críticas: Doomsday tiene 41 % en Rotten Tomatoes, de los puntajes más bajos de Marvel, y una calificación B del público en CinemaScore. Según Variety, costó 400 millones de dólares, más al menos 150 millones en mercadeo. En Colombia había tenido el primer día más taquillero de la historia, según Deadline."
+      ],
+      "mirada": "Abrir con casi mil millones con malas críticas muestra el poder de la marca. El segundo fin de semana dirá si el público la recomienda.",
+      "titular_corto": "Doomsday abre con 975 millones",
+      "por_que_importa": "es la prueba de si Marvel todavía llena salas con una película mal recibida por la crítica, a un año de Avengers: Secret Wars.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "975 millones de dólares en el mundo en el primer fin de semana; solo Endgame abrió con más."
+      },
+      "publicado": "2026-12-20T16:04:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-20-avengers-doomsday-abre-con-975-millones-el-segundo-mayor-estreno-de-la-historia.jpg",
+        "alt": "Sala de cine con el telón iluminado y las sillas vacías (imagen ilustrativa)",
+        "autor": "Rob Chandler",
+        "licencia": "CC BY 2.0",
+        "fuente": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Piccadilly_Cinema_screen,_Perth.jpg"
+      },
+      "fuentes": [
+        {
+          "nombre": "Variety",
+          "url": "https://variety.com/2026/film/box-office/avengers-doomsday-global-box-office-opening-second-biggest-1236980539/"
+        },
+        {
+          "nombre": "Deadline",
+          "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-nueva-york-veta-la-ley-contra-los-precios-segun-tus-datos-personales",
       "seccion": "IA y tecnología",
       "titular": "Nueva York veta la ley que prohibía cobrar precios distintos según tus datos personales",
