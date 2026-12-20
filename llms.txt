@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Nueva York veta la ley que prohibía cobrar precios distintos según tus datos personales](https://tecnocriticos.com/n/2026-12-20-nueva-york-veta-la-ley-contra-los-precios-segun-tus-datos-personales.html): La gobernadora Kathy Hochul dijo que la ley iba demasiado lejos y defendió los descuentos personalizados. La ciudad de Nueva York tiene su propia prohibición.
 - [MinTIC suma 9.456 millones de pesos en sanciones a operadores móviles desde agosto](https://tecnocriticos.com/n/2026-12-19-mintic-suma-9-456-millones-en-sanciones-a-operadores-moviles.html): El Ministerio no dijo cuánto le tocó a cada empresa. La CRC, por su parte, ha pedido explicaciones por las caídas cinco veces a Tigo y dos a Claro.
 - [Xbox y Skydance harán la primera película de Halo y una serie de Warcraft](https://tecnocriticos.com/n/2026-12-19-xbox-y-skydance-haran-una-pelicula-de-halo-y-una-serie-de-warcraft.html): La serie de Warcraft la producirán los creadores de la de Fallout. Ninguno de los dos proyectos tiene fecha de estreno.
 - [Anthropic bloqueará en Claude la investigación para entrenar modelos de lenguaje](https://tecnocriticos.com/n/2026-12-19-anthropic-bloqueara-en-claude-la-investigacion-para-entrenar-modelos-de-lenguaje.html): Desde su próximo modelo Opus, Claude no ayudará con el preentrenamiento de modelos como él. Los modelos internos de la empresa no tendrán ese límite.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [Anthropic, OpenAI y Meta destapan una red rusa que usó su IA para reclutar soldados](https://tecnocriticos.com/n/2026-12-15-red-rusa-uso-ia-para-reclutar-soldados-con-falsas-ofertas.html): Ofrecía trabajos civiles a hombres pobres de 20 países, entre ellos Ecuador, y su plan era mandarlos al frente en Ucrania.
 - [Nintendo endurecerá su tienda contra los juegos basura y copiados desde enero](https://tecnocriticos.com/n/2026-12-15-nintendo-endurece-su-tienda-contra-juegos-basura-y-copiados.html): Las nuevas reglas aplican también a los juegos que ya están a la venta, y podrían cerrar la cuenta de quien las incumpla.
 - [The New York Times licencia su periodismo a Google para entrenar y alimentar su IA](https://tecnocriticos.com/n/2026-12-15-the-new-york-times-licencia-su-periodismo-a-google-para-ia.html): El mismo diario que demanda a OpenAI, Microsoft, Perplexity y la empresa de Grok ahora le cobra a otra tecnológica por sus textos.
-- [Ontop reabre por etapas tras bloquear el acceso a fondos por alertas de seguridad](https://tecnocriticos.com/n/2026-12-15-ontop-reabre-por-etapas-tras-bloquear-el-acceso-a-fondos.html): Usuarios de la fintech de pagos a trabajadores remotos reportaron varios días sin poder disponer de su dinero.
 
 ## Datos
 

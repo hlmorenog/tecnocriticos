@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-20",
+  "noticias": [
+    {
+      "id": "2026-12-20-nueva-york-veta-la-ley-contra-los-precios-segun-tus-datos-personales",
+      "seccion": "IA y tecnología",
+      "titular": "Nueva York veta la ley que prohibía cobrar precios distintos según tus datos personales",
+      "entradilla": "La gobernadora Kathy Hochul dijo que la ley iba demasiado lejos y defendió los descuentos personalizados. La ciudad de Nueva York tiene su propia prohibición.",
+      "lead": "La gobernadora de Nueva York, Kathy Hochul, vetó el 19 de diciembre la ley que prohibía a las empresas usar datos personales de los clientes, como su historial de compras o su puntaje de crédito, para ajustarles los precios.",
+      "cuerpo": [
+        "Esa práctica, conocida en inglés como «surveillance pricing» (precios por vigilancia), permite cobrarle a cada persona un precio distinto según lo que la empresa sabe de ella. Según Gothamist, la ley había sido aprobada por la Legislatura estatal y la apoyaba la fiscal general, Letitia James, cuya oficina habría vigilado su cumplimiento.",
+        "En su mensaje de veto, citado por Gothamist, Hochul dijo que la ley cambiaba la transparencia por prohibiciones y que intentó negociar una versión que vetara el uso de datos para subir precios, pero que permitiera los descuentos personalizados. Según TechCrunch, sus cambios habrían limitado la prohibición a los productos, dejando por fuera servicios como el transporte por aplicación. Las negociaciones fracasaron.",
+        "TechCrunch señala que el veto deja en pie la prohibición que la ciudad de Nueva York aprobó el 12 de diciembre, que la ley estatal habría reemplazado. Esa norma entraría en vigor en diciembre de 2027."
+      ],
+      "mirada": "Un descuento personalizado es la otra cara de un precio personalizado: si la empresa decide cuánto te rebaja según tus datos, también decide cuánto pagas.",
+      "titular_corto": "Nueva York veta ley de precios",
+      "por_que_importa": "las tiendas en línea y las apps saben cada vez más de sus clientes, y la discusión es si pueden usar esos datos para cobrarle distinto a cada uno.",
+      "dato": {
+        "etiqueta": "Lo que prohibía",
+        "texto": "Usar datos como el historial de compras, el puntaje de crédito o datos demográficos para fijar el precio a cada cliente."
+      },
+      "publicado": "2026-12-20T12:28:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-20-nueva-york-veta-la-ley-contra-los-precios-segun-tus-datos-personales.jpg",
+        "alt": "Un carrito de compras en miniatura sobre un celular con una tienda en línea abierta (imagen ilustrativa)",
+        "autor": "Robbert Noordzij",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/robbertjnoordzij/22257890101/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Gothamist",
+          "url": "https://gothamist.com/news/ny-gov-hochul-vetoes-balcony-solar-and-surveillance-pricing-bills"
+        },
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+        }
+      ]
+    }
+  ]
+}
