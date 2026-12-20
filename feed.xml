@@ -5,9 +5,17 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Sat, 19 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>Nueva York veta la ley que prohibía cobrar precios distintos según tus datos personales</title>
+   <link>https://tecnocriticos.com/n/2026-12-20-nueva-york-veta-la-ley-contra-los-precios-segun-tus-datos-personales.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-20-nueva-york-veta-la-ley-contra-los-precios-segun-tus-datos-personales.html</guid>
+   <pubDate>Sun, 20 Dec 2026 12:28:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>La gobernadora Kathy Hochul dijo que la ley iba demasiado lejos y defendió los descuentos personalizados. La ciudad de Nueva York tiene su propia prohibición. Por qué importa: las tiendas en línea y las apps saben cada vez más de sus clientes, y la discusión es si pueden usar esos datos para cobrarle distinto a cada uno.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-20-nueva-york-veta-la-ley-contra-los-precios-segun-tus-datos-personales.jpg" length="50144" type="image/jpeg"/>
+  </item>
   <item>
    <title>MinTIC suma 9.456 millones de pesos en sanciones a operadores móviles desde agosto</title>
    <link>https://tecnocriticos.com/n/2026-12-19-mintic-suma-9-456-millones-en-sanciones-a-operadores-moviles.html</link>
@@ -399,14 +407,6 @@
    <pubDate>Tue, 08 Dec 2026 12:21:00 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>La barranquillera aparece con el look de &#x27;Whenever, Wherever&#x27; y una versión inspirada en &#x27;Loba&#x27;. Por qué importa: la música latina gana espacio en Fortnite, que se ha vuelto también una vitrina para artistas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-08-shakira-llega-a-fortnite-infinite.jpg" length="39651" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>California propone poner evaluadores del Estado dentro de las grandes empresas de IA</title>
-   <link>https://tecnocriticos.com/n/2026-12-07-california-propone-auditores-dentro-de-las-empresas-de-ia.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-07-california-propone-auditores-dentro-de-las-empresas-de-ia.html</guid>
-   <pubDate>Mon, 07 Dec 2026 21:43:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>El proyecto AB 1 también daría al Estado un interruptor de emergencia para suspender el entrenamiento, el uso o el lanzamiento de un modelo. Por qué importa: una ley así cambiaría cómo las grandes desarrolladoras de IA en California prueban, vigilan y lanzan sus modelos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-07-california-propone-auditores-dentro-de-las-empresas-de-ia.jpg" length="92298" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
