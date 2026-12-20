@@ -2,6 +2,44 @@
   "fecha": "2026-12-19",
   "noticias": [
     {
+      "id": "2026-12-19-mintic-suma-9-456-millones-en-sanciones-a-operadores-moviles",
+      "seccion": "Colombia",
+      "titular": "MinTIC suma 9.456 millones de pesos en sanciones a operadores móviles desde agosto",
+      "entradilla": "El Ministerio no dijo cuánto le tocó a cada empresa. La CRC, por su parte, ha pedido explicaciones por las caídas cinco veces a Tigo y dos a Claro.",
+      "lead": "El Ministerio TIC informó el 19 de diciembre que, desde el 7 de agosto, ha impuesto a los operadores de telefonía móvil sanciones por 9.456 millones de pesos, en parte por la calidad del servicio.",
+      "cuerpo": [
+        "Según el comunicado del Ministerio, las sanciones salen de investigaciones apoyadas, entre otras fuentes, en el Centro de Monitoreo e Inspección de los Servicios de Comunicaciones, que detecta fallas en las redes móviles. Además, el Ministerio adelanta indagaciones preliminares por las caídas parciales o totales del servicio, el paso previo para abrir investigaciones con cargos. El texto no dice a qué operadores se impusieron las multas ni cuánto le correspondió a cada uno.",
+        "El comunicado agrega que la Comisión de Regulación de Comunicaciones ha hecho siete requerimientos para que los operadores expliquen las causas, el tamaño y la duración de las interrupciones: cinco a Tigo y dos a Claro. También recuerda que, desde el 1 de octubre, los operadores deben tener un canal digital exclusivo para que los usuarios cancelen el servicio.",
+        "La ministra TIC, Alexandra Falla Zerrate, ordenó además estudiar otras opciones de conectividad, tecnología y financiación para mejorar la telefonía móvil, sin dar detalles, según el Ministerio y Vanguardia."
+      ],
+      "mirada": "Una cifra global sin nombres ni montos por empresa sirve poco al usuario que quiere saber quién falla más y si le conviene cambiarse.",
+      "titular_corto": "Sanciones a operadores móviles",
+      "por_que_importa": "las caídas de la telefonía móvil se repiten este año, y el Gobierno empieza a mostrar sanciones, aunque sin decir a quién.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "9.456 millones de pesos en sanciones a operadores móviles desde el 7 de agosto de 2026, según MinTIC."
+      },
+      "publicado": "2026-12-19T20:31:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-19-mintic-suma-9-456-millones-en-sanciones-a-operadores-moviles.jpg",
+        "alt": "Antenas de telefonía móvil en una torre (imagen ilustrativa)",
+        "autor": "Yumikember",
+        "licencia": "CC BY-SA 4.0",
+        "fuente": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Antennes_5G_o2_Munich.jpg"
+      },
+      "fuentes": [
+        {
+          "nombre": "Ministerio TIC",
+          "url": "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/442833:Gobierno-nacional-impone-sanciones-millonarias-a-operadores-moviles"
+        },
+        {
+          "nombre": "Vanguardia",
+          "url": "https://www.vanguardia.com/economia/2026/12/19/si-se-le-cae-la-senal-del-celular-los-operadores-tienen-que-responder/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-xbox-y-skydance-haran-una-pelicula-de-halo-y-una-serie-de-warcraft",
       "seccion": "Videojuegos y series",
       "titular": "Xbox y Skydance harán la primera película de Halo y una serie de Warcraft",

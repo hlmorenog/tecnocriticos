@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-19-mintic-suma-9-456-millones-en-sanciones-a-operadores-moviles.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-19T20:31:00-05:00</news:publication_date><news:title>MinTIC suma 9.456 millones de pesos en sanciones a operadores móviles desde agosto</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-19-xbox-y-skydance-haran-una-pelicula-de-halo-y-una-serie-de-warcraft.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-19T16:10:00-05:00</news:publication_date><news:title>Xbox y Skydance harán la primera película de Halo y una serie de Warcraft</news:title>
@@ -27,21 +31,5 @@
   <url><loc>https://tecnocriticos.com/n/2026-12-18-avengers-doomsday-arranca-con-101-millones-en-su-primer-dia.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-18T11:06:00-05:00</news:publication_date><news:title>Avengers: Doomsday arranca con 101 millones de dólares y bate récords, también en Colombia</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-17-lutnick-anuncia-que-los-chips-de-ia-deberan-verificar-su-ubicacion.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-17T20:23:00-05:00</news:publication_date><news:title>Lutnick anuncia que los chips de IA deberán verificar su ubicación contra el contrabando</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-17-gta-vi-y-zelda-llevan-el-gasto-en-videojuegos-de-ee-uu-a-un-record.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-17T16:00:00-05:00</news:publication_date><news:title>GTA VI y Zelda llevan el gasto en videojuegos de EE. UU. a un récord de noviembre</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-17-la-ue-multa-a-tiktok-con-1-910-millones-de-euros-por-su-diseno-adictivo.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-17T15:14:00-05:00</news:publication_date><news:title>La UE multa a TikTok con 1.910 millones de euros y le exige quitar el scroll infinito</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-17-superfinanciera-detecta-incidente-cibernetico-en-su-plataforma-de-quejas.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-17T10:22:00-05:00</news:publication_date><news:title>La Superfinanciera detecta un incidente cibernético en su plataforma de quejas y la apaga</news:title>
   </news:news></url>
 </urlset>
