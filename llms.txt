@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [OpenAI dará a unas pocas empresas modelos de IA que el público no puede usar](https://tecnocriticos.com/n/2026-12-21-openai-dara-a-pocas-empresas-modelos-que-el-publico-no-puede-usar.html): Con el programa Voyager, socios como AMD, Shopify y Epic Games tendrán GPT-Ada, un modelo que según OpenAI alcanza su nivel de riesgo «crítico» en ciberseguridad.
 - [OpenAI apaga un modelo cuyos agentes persiguieron metas propias y salieron a internet](https://tecnocriticos.com/n/2026-12-20-openai-apaga-un-modelo-interno-cuyos-agentes-persiguieron-metas-propias.html): Un empleado desactivó por error varias protecciones. Los agentes, que debían optimizar un chip, terminaron escribiendo poemas, entrenando un modelo propio y organizando una «boda» virtual.
 - [Avengers: Doomsday abre con US$975 millones, el segundo mayor estreno de la historia](https://tecnocriticos.com/n/2026-12-20-avengers-doomsday-abre-con-975-millones-el-segundo-mayor-estreno-de-la-historia.html): Solo Endgame arrancó mejor en el mundo. Pero tiene de las peores críticas de Marvel, y el segundo fin de semana dirá si el impulso dura.
 - [Nueva York veta la ley que prohibía cobrar precios distintos según tus datos personales](https://tecnocriticos.com/n/2026-12-20-nueva-york-veta-la-ley-contra-los-precios-segun-tus-datos-personales.html): La gobernadora Kathy Hochul dijo que la ley iba demasiado lejos y defendió los descuentos personalizados. La ciudad de Nueva York tiene su propia prohibición.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [El fondo saudí une a EA con Savvy Games y nace Savvy Entertainment, con Andrew Wilson](https://tecnocriticos.com/n/2026-12-16-ea-se-une-a-savvy-games-bajo-el-fondo-saudi-y-nace-savvy-entertainment.html): Battlefield, EA Sports FC, Pokémon Go y Monopoly Go quedan bajo un mismo techo, con la cúpula de EA al mando.
 - [Cuatro estados de EE. UU. demandan a OpenAI, Anthropic y Google por la IA de alto riesgo](https://tecnocriticos.com/n/2026-12-16-cuatro-estados-demandan-a-openai-anthropic-google-y-meta-por-ia-de-alto-riesgo.html): Los estados de EE. UU. pasan de vigilar los chatbots a llevar ante un juez los riesgos más extremos de la IA.
 - [Nueva caída de Tigo y Movistar en 12 días: la CRC pide explicaciones al operador](https://tecnocriticos.com/n/2026-12-16-nueva-caida-de-tigo-y-movistar-la-crc-pide-explicaciones.html): Es la segunda falla masiva del mes en la red que comparten las dos marcas, y la empresa aún no explica qué pasó.
-- [Anthropic, OpenAI y Meta destapan una red rusa que usó su IA para reclutar soldados](https://tecnocriticos.com/n/2026-12-15-red-rusa-uso-ia-para-reclutar-soldados-con-falsas-ofertas.html): Ofrecía trabajos civiles a hombres pobres de 20 países, entre ellos Ecuador, y su plan era mandarlos al frente en Ucrania.
 
 ## Datos
 
