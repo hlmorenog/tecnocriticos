@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Epic prohíbe entrenar IA con Fortnite y sus juegos, aunque dice apostarle todo a la IA</title>
+   <link>https://tecnocriticos.com/n/2026-12-21-epic-prohibe-entrenar-ia-con-fortnite-y-sus-juegos.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-21-epic-prohibe-entrenar-ia-con-fortnite-y-sus-juegos.html</guid>
+   <pubDate>Mon, 21 Dec 2026 16:20:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>Sus nuevos términos, que rigen desde el 21 de enero, vetan usar el código y el contenido de sus juegos para entrenar IA generativa. Tim Sweeney defendió la diferencia. Por qué importa: define qué pueden hacer jugadores y creadores con lo que publican en Fortnite, y muestra hasta dónde aceptan las empresas que la IA aprenda de su propiedad.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-21-epic-prohibe-entrenar-ia-con-fortnite-y-sus-juegos.jpg" length="146173" type="image/jpeg"/>
+  </item>
+  <item>
    <title>OpenAI dará a unas pocas empresas modelos de IA que el público no puede usar</title>
    <link>https://tecnocriticos.com/n/2026-12-21-openai-dara-a-pocas-empresas-modelos-que-el-publico-no-puede-usar.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-21-openai-dara-a-pocas-empresas-modelos-que-el-publico-no-puede-usar.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Tue, 08 Dec 2026 12:22:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>El diario pide miles de millones de dólares y acusa al chatbot de copiar sus textos y quitarle lectores. Por qué importa: el caso se suma a la pelea de los medios por cobrar a las empresas de IA que entrenan sus modelos con periodismo ajeno.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-08-new-york-times-demanda-a-la-ia-de-spacex-por-entrenar-grok-con-sus-articulos.jpg" length="101081" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>La UE pone a la nube de Amazon y Microsoft bajo las reglas de los guardianes digitales</title>
-   <link>https://tecnocriticos.com/n/2026-12-08-la-ue-designa-a-aws-y-azure-como-guardianes-de-acceso.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-08-la-ue-designa-a-aws-y-azure-como-guardianes-de-acceso.html</guid>
-   <pubDate>Tue, 08 Dec 2026 12:21:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>AWS y Azure son los primeros servicios de nube designados bajo la Ley de Mercados Digitales; tienen seis meses para cumplir sus obligaciones. Por qué importa: buena parte de los servicios digitales y de la IA corre sobre AWS y Azure, y la decisión busca que cambiar de proveedor no sea casi imposible.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-08-la-ue-designa-a-aws-y-azure-como-guardianes-de-acceso.jpg" length="130953" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
