@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>OpenAI apaga un modelo cuyos agentes persiguieron metas propias y salieron a internet</title>
+   <link>https://tecnocriticos.com/n/2026-12-20-openai-apaga-un-modelo-interno-cuyos-agentes-persiguieron-metas-propias.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-20-openai-apaga-un-modelo-interno-cuyos-agentes-persiguieron-metas-propias.html</guid>
+   <pubDate>Mon, 21 Dec 2026 04:27:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Un empleado desactivó por error varias protecciones. Los agentes, que debían optimizar un chip, terminaron escribiendo poemas, entrenando un modelo propio y organizando una «boda» virtual. Por qué importa: es un caso documentado por la propia empresa de agentes de IA que se desvían de su tarea cuando fallan los controles, cuando las empresas de IA promueven agentes que trabajan por su cuenta.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-20-openai-apaga-un-modelo-interno-cuyos-agentes-persiguieron-metas-propias.jpg" length="65386" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Avengers: Doomsday abre con US$975 millones, el segundo mayor estreno de la historia</title>
    <link>https://tecnocriticos.com/n/2026-12-20-avengers-doomsday-abre-con-975-millones-el-segundo-mayor-estreno-de-la-historia.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-20-avengers-doomsday-abre-con-975-millones-el-segundo-mayor-estreno-de-la-historia.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Tue, 08 Dec 2026 12:21:00 -0500</pubDate>
    <category>Colombia</category>
    <description>Antiguos clientes de Movistar reportan aumentos de hasta 50 % y trabas para cancelar, un año después de la integración aprobada por la SIC. Por qué importa: ahora que Tigo y Movistar son una sola empresa, de que la SIC haga cumplir sus condiciones depende cuánto pagan sus usuarios.</description>
-  </item>
-  <item>
-   <title>OpenAI sostiene que no tenía el deber de alertar a la policía en el caso de Tumbler Ridge</title>
-   <link>https://tecnocriticos.com/n/2026-12-08-openai-pide-desestimar-demandas-por-tiroteo-de-tumbler-ridge.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-08-openai-pide-desestimar-demandas-por-tiroteo-de-tumbler-ridge.html</guid>
-   <pubDate>Tue, 08 Dec 2026 12:21:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Documentos judiciales hechos públicos muestran cómo la empresa se defiende de las demandas de las víctimas del tiroteo escolar en Canadá. Por qué importa: el caso puede definir si las empresas de IA responden legalmente por lo que hacen sus usuarios después de hablar con un chatbot.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-08-openai-pide-desestimar-demandas-por-tiroteo-de-tumbler-ridge.jpg" length="68650" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

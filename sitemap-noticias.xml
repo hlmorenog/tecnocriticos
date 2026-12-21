@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-20-openai-apaga-un-modelo-interno-cuyos-agentes-persiguieron-metas-propias.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-21T04:27:00-05:00</news:publication_date><news:title>OpenAI apaga un modelo cuyos agentes persiguieron metas propias y salieron a internet</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-20-avengers-doomsday-abre-con-975-millones-el-segundo-mayor-estreno-de-la-historia.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-20T16:04:00-05:00</news:publication_date><news:title>Avengers: Doomsday abre con US$975 millones, el segundo mayor estreno de la historia</news:title>
@@ -23,21 +27,5 @@
   <url><loc>https://tecnocriticos.com/n/2026-12-19-crc-bloqueo-llamadas-del-exterior-que-suplantan-numeros-colombianos.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-19T10:56:00-05:00</news:publication_date><news:title>La CRC fija cómo bloquear las llamadas del exterior que se hacen pasar por colombianas</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-18-bogota-empieza-a-retirar-los-cables-abandonados-de-sus-postes.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-18T19:55:00-05:00</news:publication_date><news:title>Bogotá empezará el 15 de enero a retirar en masa los cables abandonados de sus postes</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-18-paradox-obliga-a-su-personal-a-usar-ia-generativa.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-18T17:12:00-05:00</news:publication_date><news:title>Paradox, la creadora de Crusader Kings, obliga a su personal a usar IA generativa</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-18-tp-link-systems-cambia-su-nombre-a-arqorem.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-18T12:17:00-05:00</news:publication_date><news:title>TP-Link Systems cambia su nombre a Arqorem para separarse de la TP-Link china</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-18-avengers-doomsday-arranca-con-101-millones-en-su-primer-dia.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-18T11:06:00-05:00</news:publication_date><news:title>Avengers: Doomsday arranca con 101 millones de dólares y bate récords, también en Colombia</news:title>
   </news:news></url>
 </urlset>
