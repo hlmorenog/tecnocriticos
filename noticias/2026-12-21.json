@@ -2,6 +2,44 @@
   "fecha": "2026-12-21",
   "noticias": [
     {
+      "id": "2026-12-21-epic-prohibe-entrenar-ia-con-fortnite-y-sus-juegos",
+      "seccion": "Videojuegos y series",
+      "titular": "Epic prohíbe entrenar IA con Fortnite y sus juegos, aunque dice apostarle todo a la IA",
+      "entradilla": "Sus nuevos términos, que rigen desde el 21 de enero, vetan usar el código y el contenido de sus juegos para entrenar IA generativa. Tim Sweeney defendió la diferencia.",
+      "lead": "Epic Games cambió los términos de servicio de Fortnite, Rocket League, Fall Guys y sus otros juegos para prohibir que su código y su contenido se usen para entrenar programas de IA generativa, desde el 21 de enero de 2027.",
+      "cuerpo": [
+        "Según PCMag, la prohibición incluye usar ese contenido como instrucción en sistemas de IA que se entrenan con lo que reciben, y Epic ya empezó a avisar por correo a sus usuarios. Los nuevos términos también hacen responsables a padres y tutores de todo lo que hagan los menores con sus cuentas, incluidas las compras.",
+        "El cambio llamó la atención porque Epic se declara a favor de la IA: su director, Tim Sweeney, dijo este mes que la empresa le apuesta todo. Según Beebom, Sweeney explicó que no se opone a entrenar IA con material propio y público, como el código de su motor, pero que Fortnite mezcla su propiedad con trajes, bailes y canciones de terceros y de creadores, y no hay cómo dar permisos uno a uno.",
+        "La discusión llega el mismo día en que OpenAI presentó a Epic Games como socio de su programa Voyager: según Quartz, su director de operaciones, Daniel Vogel, dijo que generaron decenas de miles de recursos para juegos con GPT-Ada. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, competidora de OpenAI, en su trabajo editorial."
+      ],
+      "mirada": "Epic quiere usar la IA en todo, pero no que aprenda de sus juegos: la misma tensión que hoy divide a toda la industria creativa.",
+      "titular_corto": "Epic veta entrenar IA con Fortnite",
+      "por_que_importa": "define qué pueden hacer jugadores y creadores con lo que publican en Fortnite, y muestra hasta dónde aceptan las empresas que la IA aprenda de su propiedad.",
+      "dato": {
+        "etiqueta": "Desde cuándo",
+        "texto": "21 de enero de 2027: entran en vigor los nuevos términos de Epic."
+      },
+      "publicado": "2026-12-21T16:20:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-21-epic-prohibe-entrenar-ia-con-fortnite-y-sus-juegos.jpg",
+        "alt": "Escenario de Fortnite con su logo luminoso y concursantes en la feria E3 2019 en Los Ángeles",
+        "autor": "Sergiy Galyonkin",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/sergesegal/48044922687/"
+      },
+      "fuentes": [
+        {
+          "nombre": "PCMag",
+          "url": "https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data"
+        },
+        {
+          "nombre": "Beebom",
+          "url": "https://beebom.com/epic-games-wont-let-users-train-ai-on-fortnite/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-openai-dara-a-pocas-empresas-modelos-que-el-publico-no-puede-usar",
       "seccion": "IA y tecnología",
       "titular": "OpenAI dará a unas pocas empresas modelos de IA que el público no puede usar",
