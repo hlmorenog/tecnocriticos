@@ -30,20 +30,23 @@ RAIZ = Path(__file__).resolve().parent.parent
 # La Mesa: la pregunta de la semana sobre un tema (admite más de una), con votos Sí / No / Tal vez y contador público.
 # El contador vive en Cloudflare (herramientas/mesa-worker); cada semana se agrega el debate allí y se despliega.
 MESA = {
-    "id": "2026-s51",
-    "tema": "Cuando se cae el internet",
-    "intro": "Tigo y Movistar, que comparten red, tuvieron dos caídas masivas en 12 días este mes, y la CRC pidió explicaciones. ¿Y tú qué harías?",
-    "noticia": "n/2026-12-16-nueva-caida-de-tigo-y-movistar-la-crc-pide-explicaciones.html",
-    "cierra": "2026-12-21T04:59:59Z",   # domingo 20 de diciembre, 11:59 p. m. (Colombia)
-    "cierre": "dom. 20 dic.",
+    "id": "2026-s52",
+    "tema": "El scroll infinito",
+    "intro": "La UE multó a TikTok con 1.910 millones de euros por su diseño adictivo y le exige quitar el scroll infinito. ¿Debería ir más lejos?",
+    "noticia": "n/2026-12-17-la-ue-multa-a-tiktok-con-1-910-millones-de-euros-por-su-diseno-adictivo.html",
+    "cierra": "2026-12-28T04:59:59Z",   # domingo 27 de diciembre, 11:59 p. m. (Colombia)
+    "cierre": "dom. 27 dic.",
     "preguntas": [
-        "¿Cambiarías de operador si tu internet se cae dos veces en un mes?",
+        "¿Deberían prohibir el scroll infinito en las redes sociales?",
     ],
 }
 MESA_API = "https://tecnocriticos-mesa.tecnocriticos.workers.dev/mesa/"
 # Mesas anteriores: resultado final congelado (votos [sí, no, tal vez] por pregunta, leídos del contador al cerrar).
 # La más reciente primero; se muestran las últimas 5 (regla del 7 de diciembre de 2026).
 MESAS_ANTERIORES = [
+    {"id": "2026-s51", "tema": "Cuando se cae el internet", "cierre": "20 dic.",
+     "noticia": "n/2026-12-16-nueva-caida-de-tigo-y-movistar-la-crc-pide-explicaciones.html",
+     "preguntas": [("¿Cambiarías de operador si tu internet se cae dos veces en un mes?", [1, 1, 0])]},
     {"id": "2026-s50", "tema": "YouTube o televisión", "cierre": "13 dic.",
      "noticia": "n/2026-12-07-youtube-supera-a-la-tv-abierta-en-los-cinco-grandes-mercados-de-europa.html",
      "preguntas": [("¿Ves hoy más YouTube que televisión?", [9, 1, 0])]},
