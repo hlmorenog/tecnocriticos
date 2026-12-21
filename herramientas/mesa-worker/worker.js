@@ -11,6 +11,7 @@ const DEBATES = {
   "2026-s49": { preguntas: 1, cierra: "2026-12-07T04:59:59Z" }, // domingo 6 de diciembre, 11:59 p. m. (Colombia)
   "2026-s50": { preguntas: 1, cierra: "2026-12-14T04:59:59Z" }, // domingo 13 de diciembre, 11:59 p. m. (Colombia)
   "2026-s51": { preguntas: 1, cierra: "2026-12-21T04:59:59Z" }, // domingo 20 de diciembre, 11:59 p. m. (Colombia)
+  "2026-s52": { preguntas: 1, cierra: "2026-12-28T04:59:59Z" }, // domingo 27 de diciembre, 11:59 p. m. (Colombia)
 };
 const ORIGENES = ["https://tecnocriticos.com", "https://www.tecnocriticos.com", "https://hlmorenog.github.io"];
 const OPCIONES = 3;            // sí, no, tal vez
