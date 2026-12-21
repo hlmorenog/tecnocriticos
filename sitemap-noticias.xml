@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-21-openai-dara-a-pocas-empresas-modelos-que-el-publico-no-puede-usar.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-21T12:20:00-05:00</news:publication_date><news:title>OpenAI dará a unas pocas empresas modelos de IA que el público no puede usar</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-20-openai-apaga-un-modelo-interno-cuyos-agentes-persiguieron-metas-propias.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-21T04:27:00-05:00</news:publication_date><news:title>OpenAI apaga un modelo cuyos agentes persiguieron metas propias y salieron a internet</news:title>

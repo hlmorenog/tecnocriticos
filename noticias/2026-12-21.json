@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-21",
+  "noticias": [
+    {
+      "id": "2026-12-21-openai-dara-a-pocas-empresas-modelos-que-el-publico-no-puede-usar",
+      "seccion": "IA y tecnología",
+      "titular": "OpenAI dará a unas pocas empresas modelos de IA que el público no puede usar",
+      "entradilla": "Con el programa Voyager, socios como AMD, Shopify y Epic Games tendrán GPT-Ada, un modelo que según OpenAI alcanza su nivel de riesgo «crítico» en ciberseguridad.",
+      "lead": "OpenAI lanzó el 21 de diciembre Voyager, un programa que da a un grupo escogido de empresas e institutos de investigación acceso a modelos que no ha publicado, empezando por GPT-Ada, que no está disponible para el público.",
+      "cuerpo": [
+        "Según el anuncio de OpenAI y Quartz, entre los primeros socios están AMD, Shopify, Higgsfield, Epic Games y Diode Computers. OpenAI dice que elige a quién da acceso según el problema que cada socio quiere resolver, y que lo aprendido llegará después a sus modelos públicos. Bloomberg, citado por Quartz, reporta que el programa será pagado y podría incluir participación en ingresos; Axios, también citado por Quartz, dice que algunas negociaciones llegan a cifras de nueve dígitos en dólares y que ciertas empresas sienten estas ofertas como una presión.",
+        "OpenAI presenta a GPT-Ada como un salto en diseño de chips: en una prueba propia, el 90 % de los núcleos de procesador que diseñó desde cero cumplió todos los criterios. Según Quartz, la empresa dice que el modelo pasó pruebas de seguridad, también externas, y que en su propia escala de riesgos alcanza el nivel «crítico» en ciberseguridad y «alto» en capacidades biológicas, químicas y de automejora de la IA.",
+        "Según Axios, citado por Quartz, Anthropic también ofrece a algunos socios acceso a modelos que no ha publicado. El programa llega mientras, dentro de ambas empresas, se discute si sus modelos más potentes son seguros para el público. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, competidora de OpenAI, en su trabajo editorial."
+      ],
+      "mirada": "Un modelo con riesgo «crítico» en ciberseguridad no sale al público, pero sí a socios que pagan: falta saber con qué controles.",
+      "titular_corto": "OpenAI abre modelos a pocos",
+      "por_que_importa": "las capacidades más avanzadas de la IA empiezan a quedar primero en manos de grandes empresas que pagan por ellas, no del público.",
+      "dato": {
+        "etiqueta": "El riesgo",
+        "texto": "GPT-Ada alcanza el nivel «crítico» en ciberseguridad de la escala de OpenAI, según la empresa."
+      },
+      "publicado": "2026-12-21T12:20:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-21-openai-dara-a-pocas-empresas-modelos-que-el-publico-no-puede-usar.jpg",
+        "alt": "Logo de OpenAI en una pantalla (imagen ilustrativa)",
+        "autor": "ishmael daro",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/93280928@N02/53155491091/"
+      },
+      "fuentes": [
+        {
+          "nombre": "OpenAI: Voyager",
+          "url": "https://openai.com/index/voyager/"
+        },
+        {
+          "nombre": "Quartz",
+          "url": "https://qz.com/openai-voyager-gpt-ada-select-partners-access-122126"
+        }
+      ]
+    }
+  ]
+}
