@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Emcali atribuye a ataques informáticos las fallas de internet de 10.000 usuarios en Cali](https://tecnocriticos.com/n/2026-12-22-emcali-atribuye-a-ataques-informaticos-las-fallas-de-internet-en-cali.html): La empresa dice que los ataques saturaron la red a través de los equipos que llevan la fibra a los hogares, que ya la estabilizó y que compensará a los afectados.
 - [Para jugar en línea, los operadores regionales le ganan a los grandes en 6 de 15 ciudades](https://tecnocriticos.com/n/2026-12-21-crc-mide-que-operador-da-mejor-internet-para-jugar-en-linea.html): La CRC midió la calidad del internet fijo para videojuegos. Claro lidera en seis ciudades y Movistar en tres; en las otras seis gana un operador local.
 - [Epic prohíbe entrenar IA con Fortnite y sus juegos, aunque dice apostarle todo a la IA](https://tecnocriticos.com/n/2026-12-21-epic-prohibe-entrenar-ia-con-fortnite-y-sus-juegos.html): Sus nuevos términos, que rigen desde el 21 de enero, vetan usar el código y el contenido de sus juegos para entrenar IA generativa. Tim Sweeney defendió la diferencia.
 - [OpenAI dará a unas pocas empresas modelos de IA que el público no puede usar](https://tecnocriticos.com/n/2026-12-21-openai-dara-a-pocas-empresas-modelos-que-el-publico-no-puede-usar.html): Con el programa Voyager, socios como AMD, Shopify y Epic Games tendrán GPT-Ada, un modelo que según OpenAI alcanza su nivel de riesgo «crítico» en ciberseguridad.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [La UE multa a TikTok con 1.910 millones de euros y le exige quitar el scroll infinito](https://tecnocriticos.com/n/2026-12-17-la-ue-multa-a-tiktok-con-1-910-millones-de-euros-por-su-diseno-adictivo.html): Es la mayor sanción hasta ahora bajo la Ley de Servicios Digitales europea, y apunta al corazón del diseño de la app.
 - [La Superfinanciera detecta un incidente cibernético en su plataforma de quejas y la apaga](https://tecnocriticos.com/n/2026-12-17-superfinanciera-detecta-incidente-cibernetico-en-su-plataforma-de-quejas.html): SmartSupervision, el canal para reclamar contra bancos, aseguradoras y otras entidades, queda fuera de servicio sin fecha de regreso.
 - [Un juez aprueba la venta de Character.AI por US$24,7 millones; los chats de niños, en duda](https://tecnocriticos.com/n/2026-12-16-juez-aprueba-la-venta-de-character-ai-por-24-7-millones-de-dolares.html): La app de chatbots, en quiebra desde octubre, cambia de dueño mientras sigue abierta la pregunta de qué pasará con los chats de los menores.
-- [El fondo saudí une a EA con Savvy Games y nace Savvy Entertainment, con Andrew Wilson](https://tecnocriticos.com/n/2026-12-16-ea-se-une-a-savvy-games-bajo-el-fondo-saudi-y-nace-savvy-entertainment.html): Battlefield, EA Sports FC, Pokémon Go y Monopoly Go quedan bajo un mismo techo, con la cúpula de EA al mando.
 
 ## Datos
 
