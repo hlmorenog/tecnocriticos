@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Video · 10 regalos tecnológicos y dónde conseguirlos</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Línea de diseño de los videos de Tecnocríticos (ver herramientas/videos/README.md). Voz: grabación del 21 de diciembre de 2026. */
+:root { --tinta:#111111; --acento:#00875A; --menta:#7FD1B0; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--tinta); font-family: Inter, sans-serif; }
+#lienzo { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+.fondo { position: absolute; inset: 0; }
+#f-osc { background: radial-gradient(1000px 800px at 50% 45%, #1b1f1d 0%, #111 60%, #0b0b0b 100%); }
+#f-cla { background: #fff; } #f-ver { background: radial-gradient(1100px 900px at 50% 40%, #0a9a67 0%, #00875A 55%, #006b47 100%); }
+svg#esc { position: absolute; inset: 0; }
+#grano { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .03; pointer-events: none; mix-blend-mode: overlay; }
+.marca { position: absolute; top: 72px; left: 84px; right: 84px; display: flex; justify-content: space-between; align-items: center; }
+.logo { font: 900 52px 'Inter Tight'; letter-spacing: -.02em; display: flex; align-items: baseline; gap: .308em; }
+.logo__simbolo { height: .686em; width: .554em; flex: none; display: block; overflow: visible; align-self: baseline; transform: translateY(.015em); }
+.tag { font: 700 22px 'JetBrains Mono'; letter-spacing: .14em; text-transform: uppercase; }
+#cab { position: absolute; left: 84px; right: 84px; top: 230px; }
+.kick { font: 700 30px 'JetBrains Mono'; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 22px; }
+.tit { font: 900 84px/1.04 'Inter Tight'; letter-spacing: -.035em; }
+.tit.h1 { font-size: 104px; line-height: 1; }
+.tit span { display: inline-block; margin-right: .22em; }
+#sub { position: absolute; left: 84px; right: 84px; top: 1560px; text-align: center; font: 800 54px/1.2 'Inter Tight'; letter-spacing: -.02em; }
+#sub span { display: inline-block; margin: 0 .11em; }
+.barra-prog { position: absolute; left: 0; bottom: 0; height: 10px; background: var(--acento); }
+</style>
+</head>
+<body>
+<div id="lienzo">
+  <div class="fondo" id="f-osc"></div><div class="fondo" id="f-cla"></div><div class="fondo" id="f-ver"></div>
+  <svg id="esc" viewBox="0 0 1080 1920"></svg>
+  <svg id="grano" viewBox="0 0 1080 1920" preserveAspectRatio="none"><filter id="ruido"><feTurbulence id="turb" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/></filter><rect width="1080" height="1920" filter="url(#ruido)"/></svg>
+  <div class="marca"><div class="logo" id="logo"><svg class="logo__simbolo" id="chip" viewBox="14.25 5.75 71.5 88.5" aria-hidden="true" focusable="false"><rect x="16.75" y="8.25" width="66.50" height="83.50" rx="16.25" fill="none" id="chipborde" stroke="#00875A" stroke-width="5"/><circle cx="33" cy="24.5" r="5.9" fill="#C8553D" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="24.5" r="5.9" fill="#E3B23C" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="24.5" r="5.9" fill="#8E1B2C" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="41.5" r="5.9" fill="#1E9E5A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="41.5" r="5.9" fill="#2F5DBA" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="41.5" r="5.9" fill="#E9EEF2" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="58.5" r="5.9" fill="#E07B2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="58.5" r="5.9" fill="#9A8878" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="58.5" r="5.9" fill="#8A4FB5" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="75.5" r="5.9" fill="#6FC3C9" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="75.5" r="5.9" fill="#2A2A2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="75.5" r="5.9" fill="#A0522D" stroke="#C9A227" stroke-width="1.7"/></svg><span>tecnocríticos</span></div><div class="tag" id="tag"></div></div>
+  <div id="cab"><div class="kick" id="kick"></div><div class="tit" id="tit"></div></div>
+  <div id="sub"></div>
+  <div class="barra-prog" id="barra"></div>
+</div>
+<script>
+/* 10 regalos escogidos por la dirección, con los precios de las tiendas al 21 de diciembre de 2026. Ilustraciones propias, sin logos.
+   ?v=corta usa la locución de menos de 1:30 (los precios anteriores salen tachados y no se dicen); ?v=completa, la grabación entera. */
+document.write(`<script src="regalos-10-${new URLSearchParams(location.search).get("v") || "corta"}.js"><\/script>`);
+</script>
+<script>
+const V = "#00875A", M = "#7FD1B0", T = "#111111", R = "#C0392B", RL = "#FF7A6B", G = "#9a9a94";
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const out = (x) => 1 - Math.pow(1 - cl(x), 3);
+const rebote = (x) => { x = cl(x); const c = 1.70158 * 1.4; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const tramo = (t, a, b) => cl((t - a) / (b - a));
+const lerp = (a, b, k) => a + (b - a) * k;
+const fmt = (n) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+
+
+const LOC = window.LOC, DUR = LOC.dur; window.DURACION = DUR;
+const PALABRAS = LOC.bloques.flatMap((b, i) => b.map(([w, s]) => ({ b: i, w: w.replace("*", "").replace(";", ","), k: w.includes("*"), s })));
+const INI = LOC.bloques.map((b, i) => i ? b[0][1] - 0.3 : 0);
+const pal = (b, txt, si) => { const p = PALABRAS.find((q) => q.b === b && q.w.toLowerCase().startsWith(txt.toLowerCase())); return p ? p.s : si; };
+
+/* p = precio exacto en la tienda; a = precio anterior que muestra la tienda; dicho = como empieza el precio en la locución. */
+const REG = [
+  { n: "AirTag 2", tit: "AirTag, segunda generación", p: 99000, a: 149000, dicho: "99.000", t: "iShop", nota: "Solo para iPhone y Apple", cuando: "ojo" },
+  { n: "Control", tit: "Control Bluetooth para celular", p: 134900, dicho: "134", t: "Falabella", ext: true },
+  { n: "Roku", tit: "Roku Express", p: 211990, dicho: "211", t: "Falabella", ext: true },
+  { n: "Watch", tit: "Huawei Watch Fit 4", p: 499900, a: 899900, dicho: "499", t: "Falabella" , ext: true, sinVoz: true },
+  { n: "Sony", tit: "Sony WH-1000XM6", p: 1299900, a: 2499900, dicho: "1.299", t: "Alkosto" },
+  { n: "TV", tit: "Apple TV 4K", p: 1419000, dicho: "1.419", t: "Mac Center", nota: "Agotado en iShop", cuando: "ishop" },
+  { n: "Tab", tit: "Lenovo Idea Tab Plus", p: 1599070, dicho: "1.599", t: "Alkosto" },
+  { n: "Bose", tit: "Bose SoundLink Max", p: 1859000, dicho: "1.859", t: "Mac Center" },
+  { n: "Neo", tit: "DJI Neo 2, en combo", p: 2049900, dicho: "2.050", t: "Falabella", ext: true },
+  { n: "Pocket", tit: "DJI Pocket 3, combo creadores", p: 2079900, a: 2449900, dicho: "2.079", t: "Alkosto" }
+];
+const temaDe = (i) => i === 0 ? "oscura" : i === 11 ? "verde" : i % 2 ? "clara" : "oscura";
+const escenaDe = (t) => INI.reduce((a, s, i) => (t >= s ? i : a), 0);
+
+/* ===== Subtítulos ===== */
+const FRASES = []; { let f = []; PALABRAS.forEach((p, i) => { f.push(p); const sig = PALABRAS[i + 1];
+  const corte = /[.,:?;]$/.test(p.w), resto = PALABRAS.slice(i + 1).findIndex((q) => /[.,:?;]$/.test(q.w)) + 1;
+  if (!sig || sig.b !== p.b || (corte && f.length > 1 && (/[.]$/.test(p.w) || resto !== 1)) || (f.length >= 7 && resto > 2)) { FRASES.push(f); f = []; } }); }
+function subtitulos(t, tema) {
+  if (escenaDe(t) === 0 && t < pal(0, "y", 5)-.1) return "";
+  const i = FRASES.findIndex((f, j) => t >= f[0].s - .12 && (j === FRASES.length - 1 || t < FRASES[j + 1][0].s - .12)); if (i < 0) return "";
+  const k = tema === "clara" ? V : tema === "verde" ? T : M, base = tema === "clara" ? T : "#fff";
+  return FRASES[i].map((p) => { const a = out(tramo(t, p.s - .05, p.s + .16)); return `<span style="color:${p.k ? k : base};opacity:${.16 + .84 * a};transform:translateY(${(1 - a) * 16}px)">${p.w}</span>`; }).join("");
+}
+
+/* ===== Piezas ===== */
+const defs = (osc) => `<defs>
+  <radialGradient id="halo"><stop offset="0" stop-color="${M}" stop-opacity=".42"/><stop offset="1" stop-color="${M}" stop-opacity="0"/></radialGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f7f5"/><stop offset=".45" stop-color="#c4c7c9"/><stop offset=".6" stop-color="#e9ebec"/><stop offset="1" stop-color="#9ea3a6"/></linearGradient>
+  <linearGradient id="blanco" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe1e0"/></linearGradient>
+  <linearGradient id="negro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${osc ? "#8b918e" : "#4a4e4c"}"/><stop offset=".5" stop-color="${osc ? "#4e5451" : "#262a28"}"/><stop offset="1" stop-color="${osc ? "#2c312e" : "#141615"}"/></linearGradient>
+  <linearGradient id="pant" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c3b2b"/><stop offset=".55" stop-color="#00875A"/><stop offset="1" stop-color="#7FD1B0"/></linearGradient>
+  <linearGradient id="noche" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18324a"/><stop offset="1" stop-color="#0d1720"/></linearGradient>
+  <linearGradient id="oro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2d06b"/><stop offset="1" stop-color="#c0902a"/></linearGradient>
+  <radialGradient id="lente"><stop offset="0" stop-color="#7fb7d6"/><stop offset=".35" stop-color="#1d3b52"/><stop offset="1" stop-color="#060a0d"/></radialGradient>
+  <filter id="sombra" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#000" flood-opacity=".24"/></filter></defs>`;
+const mono = (x, y, s, c, op = 1, tam = 26, an = "middle", ls = 3) => `<text x="${x}" y="${y}" text-anchor="${an}" font-family="JetBrains Mono" font-weight="700" font-size="${tam}" letter-spacing="${ls}" fill="${c}" opacity="${op}">${s}</text>`;
+const grande = (x, y, s, c, op = 1, tam = 120, an = "middle", ls = -4) => `<text x="${x}" y="${y}" text-anchor="${an}" font-family="Inter Tight" font-weight="900" font-size="${tam}" letter-spacing="${ls}" fill="${c}" opacity="${op}">${s}</text>`;
+const pildora = (x, y, s, fondo, color, k, tam = 40, borde = "") => { if (k <= 0) return ""; const w = s.length * tam * .56 + 76, z = lerp(.6, 1, rebote(k));
+  return `<g opacity="${out(k * 2)}" transform="translate(${x} ${y}) scale(${z})"><rect x="${-w / 2}" y="${-tam * .95}" width="${w}" height="${tam * 1.9}" rx="${tam * .95}" fill="${fondo}" ${borde ? `stroke="${borde}" stroke-width="3"` : ""}/><text y="${tam * .35}" text-anchor="middle" font-family="Inter Tight" font-weight="800" font-size="${tam}" letter-spacing="-.5" fill="${color}">${s}</text></g>`; };
+const rr = (x, y, w, h, r, f, x2 = "") => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${x2}/>`;
+const ondas = (t, r0, r1, c, n = 3, vel = .45, w = 5) => Array.from({ length: n }, (_, i) => { const u = (t * vel + i / n) % 1; return `<circle r="${lerp(r0, r1, u)}" fill="none" stroke="${c}" stroke-width="${w}" opacity="${(1 - u) * .6 * Math.min(1, u * 6)}"/>`; }).join("");
+
+/* ===== Las 10 ilustraciones (centradas en 0,0; caben en ±310 × ±280) ===== */
+const llave = (rot, c) => `<g transform="rotate(${rot})"><circle cy="92" r="42" fill="none" stroke="${c}" stroke-width="20"/><rect x="-10" y="130" width="20" height="130" rx="6" fill="${c}"/><rect x="8" y="206" width="30" height="16" rx="4" fill="${c}"/><rect x="8" y="234" width="22" height="16" rx="4" fill="${c}"/></g>`;
+const DIB = [
+  // 1. Localizador en un llavero
+  (t, c) => `<g transform="translate(40 -60)">${ondas(t, 150, 330, c.ac, 3, .4)}</g>
+    <g transform="translate(-110 20) rotate(${Math.sin(t * 1.7) * 5})">${llave(34, "url(#oro)")}${llave(-6, "#8f9698")}<circle r="66" fill="none" stroke="#7b8285" stroke-width="13"/></g>
+    <g transform="translate(40 -60) rotate(${Math.sin(t * 1.3) * 4})" filter="url(#sombra)"><path d="M-150 60 q-50 40 -10 -10" stroke="#6b4a2f" stroke-width="26" fill="none"/><circle r="152" fill="url(#blanco)"/><circle r="152" fill="none" stroke="#cfd2d1" stroke-width="3"/><circle r="112" fill="url(#metal)"/><circle r="112" fill="none" stroke="#a9aeb0" stroke-width="2"/><path d="M-78 -48 A92 92 0 0 1 20 -90" stroke="#fff" stroke-width="12" stroke-linecap="round" fill="none" opacity=".75"/>
+      <path d="M0 40 c-30 -38 -40 -50 -40 -70 a40 40 0 0 1 80 0 c0 20 -10 32 -40 70z" fill="${V}"/><circle cy="-30" r="15" fill="#fff"/></g>`,
+  // 2. Control extensible con el celular en medio
+  (t, c, k) => { const e = lerp(60, 0, ease(tramo(k, .5, 1.5))), rgb = `hsl(${(t * 60) % 360} 85% 60%)`, x = Math.sin(t * 2.2) * 60;
+    const mango = (s) => `<g transform="translate(${s * (200 - e)} 0) scale(${s} 1)"><path d="M-20 -118 h70 q66 0 70 74 l6 120 q2 62 -48 62 q-34 0 -46 -50 l-52 -10z" fill="url(#negro)"/><path d="M36 -112 q62 4 68 68 l6 116" stroke="${rgb}" stroke-width="7" fill="none" stroke-linecap="round"/></g>`;
+    return `<g filter="url(#sombra)">${rr(-190 + e, 60, 380 - 2 * e, 34, 10, "#2f3432")}${mango(-1)}${mango(1)}${rr(-196 + e * .6, -108, 392 - e * 1.2, 190, 22, "#0b0d0c", `stroke="#5a605d" stroke-width="4"`)}
+      <svg x="${-182 + e * .6}" y="-96" width="${364 - e * 1.2}" height="166" viewBox="-182 -83 364 166" preserveAspectRatio="xMidYMid slice">${rr(-182, -83, 364, 166, 12, "url(#noche)")}<circle cx="110" cy="-42" r="20" fill="#f2d06b"/>${[0, 1, 2, 3, 4].map((i) => rr(-200 + ((i * 100 - t * 90) % 500 + 500) % 500, 44, 70, 60, 6, "#00875A")).join("")}<path transform="translate(${x * .5 - 40} ${-10 - Math.abs(Math.sin(t * 4)) * 34})" d="M-16 40 v-28 a16 16 0 0 1 32 0 v28z" fill="#fff"/></svg></g>
+      <g transform="translate(${-246 + e} -40)"><circle r="32" fill="#0d0f0e"/><circle cx="${Math.sin(t * 3) * 7}" cy="${Math.cos(t * 2.3) * 6}" r="22" fill="#5d6461"/></g><g transform="translate(${-246 + e} 42)">${rr(-8, -25, 16, 50, 4, "#5d6461")}${rr(-25, -8, 50, 16, 4, "#5d6461")}</g>
+      <g transform="translate(${246 - e} -40)">${[[0, -22, "#e3b23c"], [22, 0, "#ff7a6b"], [0, 22, "#7fd1b0"], [-22, 0, "#9db8e8"]].map(([a, b, f], i) => `<circle cx="${a}" cy="${b}" r="${11 + (Math.floor(t * 4) % 4 === i ? 3 : 0)}" fill="${f}"/>`).join("")}</g><g transform="translate(${246 - e} 42)"><circle r="30" fill="#0d0f0e"/><circle cx="${Math.cos(t * 2.6) * 7}" cy="${Math.sin(t * 3.1) * 6}" r="20" fill="#5d6461"/></g>`; },
+  // 3. Reproductor que vuelve inteligente un televisor viejo
+  (t, c, k) => { const on = ease(tramo(k, 1.3, 2.1)), col = ["#C0392B", "#2F5DBA", "#E3B23C", "#00875A", "#8A4FB5", "#E07B2A"];
+    let ruido = ""; for (let i = 0; i < 90; i++) { const a = Math.sin(i * 91.7 + Math.floor(t * 20) * 13.3) * 43758.5, b = Math.sin(i * 47.1 + Math.floor(t * 20) * 7.7) * 24634.6; ruido += `<rect x="${-196 + (a - Math.floor(a)) * 372}" y="${-170 + (b - Math.floor(b)) * 236}" width="22" height="5" fill="#fff" opacity=".35"/>`; }
+    return `<g filter="url(#sombra)"><path d="M-60 -218 L-120 -290 M60 -218 L130 -286" stroke="#8a8f8c" stroke-width="8" stroke-linecap="round"/>${rr(-250, -220, 500, 340, 34, "#7a5236")}${rr(-250, -220, 500, 340, 34, "none", `stroke="#5d3d27" stroke-width="6"`)}${rr(-218, -188, 416, 276, 26, "#0c0e0d")}</g>
+      <g opacity="${1 - on}">${ruido}</g><g opacity="${on}">${col.map((f, i) => { const q = out(tramo(k, 1.6 + i * .09, 2.1 + i * .09)); return `<g opacity="${q}" transform="translate(${-140 + (i % 3) * 130} ${-116 + Math.floor(i / 3) * 124}) scale(${lerp(.7, 1, q)})">${rr(-56, -48, 112, 96, 14, f)}<path d="M-13 -19 l34 19 l-34 19z" fill="#fff" opacity=".9"/></g>`; }).join("")}</g>
+      <circle cx="224" cy="-120" r="13" fill="#3d281a"/><circle cx="224" cy="-76" r="13" fill="#3d281a"/><path d="M0 120 C0 170 40 150 40 190" stroke="#3b3f3d" stroke-width="8" fill="none"/>
+      <g filter="url(#sombra)">${rr(-60, 186, 200, 54, 16, "url(#negro)")}<circle cx="116" cy="213" r="6" fill="${on > .5 ? "#fff" : "#777"}"/></g><g transform="translate(-160 206) rotate(-14)" filter="url(#sombra)">${rr(-26, -76, 52, 152, 22, "url(#negro)")}<circle cy="-34" r="16" fill="#7a4fb0"/><circle cy="4" r="6" fill="#8a8f8c"/><circle cy="26" r="6" fill="#8a8f8c"/></g>`; },
+  // 4. Reloj cuadrado
+  (t, c, k) => { const an = (r, f, col) => { const L = 2 * Math.PI * r; return `<circle r="${r}" fill="none" stroke="${col}" stroke-opacity=".22" stroke-width="19"/><circle r="${r}" fill="none" stroke="${col}" stroke-width="19" stroke-linecap="round" transform="rotate(-90)" stroke-dasharray="${L * f * out(tramo(k, .5, 2))} ${L}"/>`; };
+    return `<g transform="rotate(${Math.sin(t) * 3})" filter="url(#sombra)"><path d="M-92 -150 l16 -140 h152 l16 140z" fill="${c.ac === M ? "#565c59" : "#2b302d"}"/><path d="M-92 150 l16 140 h152 l16 -140z" fill="${c.ac === M ? "#565c59" : "#2b302d"}"/>${[-262, -232, 232, 262].map((y) => rr(-26, y - 4, 52, 8, 4, "#4c524f")).join("")}
+      ${rr(-140, -172, 280, 344, 66, "url(#metal)")}${rr(138, -40, 16, 62, 7, "#9ea3a6")}${rr(-126, -158, 252, 316, 54, "#070908")}
+      <g transform="translate(0 38)">${an(88, .86, "#7FD1B0")}${an(63, .68, "#E3B23C")}${an(38, .52, "#FF7A6B")}</g><text y="-88" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="66" fill="#fff" letter-spacing="-2">10<tspan opacity="${Math.sin(t * 6) > 0 ? 1 : .35}">:</tspan>24</text></g>`; },
+  // 5. Audífonos de diadema
+  (t, c, k) => { let on = ""; for (const s of [-1, 1]) { let d = ""; const cal = ease(tramo(k, 2.6, 4)); for (let x = 0; x <= 110; x += 5) d += `${x ? "L" : "M"}${s * (206 + x)} ${60 + Math.sin(x * .16 - t * 9) * lerp(46, 3, cal) * Math.sin(x / 110 * Math.PI)}`; on += `<path d="${d}" stroke="${c.ac}" stroke-width="7" fill="none" stroke-linecap="round" opacity=".75"/>`; }
+    const copa = (s) => `<g transform="translate(${s * 150} 66) rotate(${s * -6})">${rr(-54, -108, 108, 216, 52, "url(#negro)")}<ellipse cx="${s * 16}" rx="34" ry="82" fill="#3b403e"/><ellipse cx="${s * 16}" rx="34" ry="82" fill="none" stroke="#6b726f" stroke-width="2"/><rect x="${s > 0 ? -66 : 38}" y="-92" width="28" height="184" rx="14" fill="#0e100f"/></g>`;
+    return `${on}<g transform="rotate(${Math.sin(t * .9) * 2})" filter="url(#sombra)"><path d="M-158 6 C-176 -300 176 -300 158 6" fill="none" stroke="#1b1e1d" stroke-width="40" stroke-linecap="round"/><path d="M-158 6 C-176 -300 176 -300 158 6" fill="none" stroke="#565c59" stroke-width="5" transform="translate(0 -13)"/><path d="M-96 -196 C-40 -232 40 -232 96 -196" fill="none" stroke="#3a3f3d" stroke-width="30" stroke-linecap="round" transform="translate(0 16)"/>${copa(-1)}${copa(1)}</g>`; },
+  // 6. Caja para el televisor con su control
+  (t, c, k) => { const on = out(tramo(k, .5, 1.3)); return `<g filter="url(#sombra)">${rr(-300, -260, 600, 336, 18, "#0c0e0d", `stroke="#4a4f4c" stroke-width="4"`)}</g><g opacity="${on}">${rr(-286, -246, 572, 308, 8, "url(#noche)")}<path d="M-286 62 V0 L-170 -96 L-70 -14 L50 -140 L190 -10 L286 -70 V62z" fill="#00875A"/><path d="M-286 62 V34 L-120 -30 L30 36 L170 -20 L286 30 V62z" fill="#0a5c40"/><circle cx="${lerp(-210, -120, (Math.sin(t * .5) + 1) / 2)}" cy="-170" r="34" fill="#f2d06b"/></g>
+      <g opacity="${on}" transform="translate(196 -188) scale(${lerp(1.5, 1, rebote(tramo(k, .9, 1.5)))})">${rr(-62, -36, 124, 72, 14, "#fff")}<text y="19" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="54" fill="#111" letter-spacing="-1">4K</text></g>
+      <g transform="translate(-70 186)" filter="url(#sombra)">${rr(-130, -56, 260, 112, 38, "url(#negro)")}<path d="M-96 -46 h192" stroke="#6b726f" stroke-width="3" opacity=".7"/><circle cx="96" cy="30" r="6" fill="#fff" opacity="${.5 + .5 * Math.sin(t * 4)}"/></g>
+      <g transform="translate(178 176) rotate(12)" filter="url(#sombra)">${rr(-32, -92, 64, 184, 26, "url(#metal)")}<circle cy="-46" r="24" fill="#1b1e1d"/><circle cy="-46" r="10" fill="#3b403e"/><circle cx="-12" cy="0" r="8" fill="#1b1e1d"/><circle cx="12" cy="0" r="8" fill="#1b1e1d"/>${rr(4, 18, 16, 40, 8, "#1b1e1d")}<circle cx="-12" cy="26" r="8" fill="#1b1e1d"/></g>`; },
+  // 7. Tableta grande
+  (t, c, k) => { const q = tramo(k, .8, 3.4), d = "M-196 70 C-150 -80 -100 -90 -70 10 S0 110 40 0 S110 -110 150 -20 S200 60 220 20"; const L = 900;
+    return `<g transform="rotate(${-5 + Math.sin(t * .9) * 1.5})" filter="url(#sombra)">${rr(-310, -212, 620, 424, 34, "url(#metal)")}${rr(-300, -202, 600, 404, 26, "#0b0d0c")}${rr(-280, -182, 560, 364, 10, "#fbfbf9")}
+      ${rr(-280, -182, 560, 52, 10, "#ECECE8")}${["#C0392B", "#E3B23C", "#00875A", "#2F5DBA"].map((f, i) => `<circle cx="${-246 + i * 40}" cy="-156" r="12" fill="${f}"/>`).join("")}${rr(140, -166, 116, 20, 10, "#d3d3ce")}
+      ${[-90, -30, 30, 90, 150].map((y) => `<path d="M-280 ${y} h560" stroke="#ECECE8" stroke-width="3"/>`).join("")}<path d="${d}" pathLength="${L}" stroke-dasharray="${L * ease(q)} ${L}" fill="none" stroke="${V}" stroke-width="13" stroke-linecap="round"/><circle cy="-192" r="4" fill="#444"/></g>
+      <g opacity="${out(tramo(k, 1.4, 2))}" transform="translate(214 208)">${rr(-92, -38, 184, 76, 38, V)}<text y="18" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="48" fill="#fff" letter-spacing="-1">12,1″</text></g>`; },
+  // 8. Parlante con asa
+  (t, c) => { const g = 1 + Math.max(0, Math.sin(t * 12.3)) * .012; let p = ""; for (let y = 0; y < 9; y++) for (let x = 0; x < 25; x++) p += `<circle cx="${-252 + x * 21}" cy="${-66 + y * 24}" r="4.6" fill="#0a0c0b"/>`;
+    return `<g transform="translate(0 30)"><g opacity=".9">${[0, 1, 2].map((i) => { const u = (t * .7 + i / 3) % 1; return [-1, 1].map((s) => `<path d="M${s * (296 + u * 90)} ${-70 - u * 40} Q${s * (330 + u * 110)} 30 ${s * (296 + u * 90)} ${130 + u * 40}" fill="none" stroke="${c.ac}" stroke-width="7" stroke-linecap="round" opacity="${(1 - u) * .8}"/>`).join(""); }).join("")}</g>
+      <g transform="scale(${g})" filter="url(#sombra)"><path d="M-220 -92 C-210 -226 210 -226 220 -92" fill="none" stroke="#2a2f2c" stroke-width="30" stroke-linecap="round"/><path d="M-220 -92 C-210 -226 210 -226 220 -92" fill="none" stroke="#6b726f" stroke-width="30" stroke-dasharray="5 15" opacity=".55"/>${rr(-290, -104, 580, 268, 74, "url(#negro)")}${rr(-274, -88, 548, 236, 60, c.ac === M ? "#3f4542" : "#2c312f")}${p}<circle cx="-226" cy="-94" r="13" fill="#7b8285"/><circle cx="226" cy="-94" r="13" fill="#7b8285"/></g></g>`; },
+  // 9. Dron con control y tres baterías
+  (t, c, k) => { const he = (x, y) => `<g transform="translate(${x} ${y})"><ellipse rx="96" ry="36" fill="none" stroke="#aeb4b2" stroke-width="9"/><ellipse rx="84" ry="29" fill="${c.ac}" opacity=".16"/><path d="M${-80 * Math.cos(t * 31)} ${-26 * Math.sin(t * 31)} L${80 * Math.cos(t * 31)} ${26 * Math.sin(t * 31)}" stroke="#5d6461" stroke-width="9" stroke-linecap="round"/><circle r="12" fill="#3b403e"/></g>`;
+    const bat = [0, 1, 2].map((i) => { const q = out(tramo(k, 1.6 + i * .18, 2.2 + i * .18)); return `<g opacity="${q}" transform="translate(${88 + i * 84} ${206 + (1 - q) * 60})">${rr(-32, -44, 64, 92, 12, "#dfe1e0")}${rr(-14, -54, 28, 12, 4, "#8a8f8c")}${[0, 1, 2].map((j) => rr(-20, 24 - j * 24, 40, 15, 4, V)).join("")}</g>`; }).join("");
+    const q = out(tramo(k, 1.1, 1.8));
+    return `<g transform="translate(0 ${-110 + Math.sin(t * 2) * 14}) rotate(${Math.sin(t * 1.4) * 4})" filter="url(#sombra)">${he(-170, -56)}${he(170, -56)}<path d="M-170 -50 L-50 6 M170 -50 L50 6 M-196 62 L-50 20 M196 62 L50 20" stroke="#c4c7c9" stroke-width="18" stroke-linecap="round"/>${rr(-92, -44, 184, 108, 44, "url(#blanco)")}<circle cy="28" r="33" fill="#1b1e1d"/><circle cy="28" r="22" fill="url(#lente)"/><circle cx="-7" cy="21" r="6" fill="#fff" opacity=".8"/>${rr(-52, -28, 104, 12, 6, "#c9cccb")}${he(-196, 66)}${he(196, 66)}</g>
+      <ellipse cx="0" cy="110" rx="${150 - Math.sin(t * 2) * 14}" ry="13" fill="#000" opacity=".16"/>
+      <g opacity="${q}" transform="translate(-150 ${206 + (1 - q) * 60})" filter="url(#sombra)">${rr(-128, -50, 256, 110, 40, "url(#blanco)")}<circle cx="-68" cy="2" r="25" fill="#3b403e"/><circle cx="${-68 + Math.sin(t * 2) * 6}" cy="${2 + Math.cos(t * 2) * 5}" r="15" fill="#8a8f8c"/><circle cx="68" cy="2" r="25" fill="#3b403e"/><circle cx="${68 + Math.cos(t * 1.7) * 6}" cy="2" r="15" fill="#8a8f8c"/>${rr(-24, -10, 48, 20, 10, V)}</g>${bat}`; },
+  // 10. Cámara de bolsillo con estabilizador
+  (t, c, k) => { const g = Math.sin(t * 1.5) * 12; return `<g transform="translate(-40 0) rotate(${Math.sin(t * 1.1) * 5})" filter="url(#sombra)">${rr(-74, -76, 148, 356, 34, "url(#negro)")}${rr(-60, -58, 120, 196, 14, "#0a0c0b")}<svg x="-54" y="-52" width="108" height="184" viewBox="-54 -92 108 184">${rr(-54, -92, 108, 184, 10, "url(#pant)")}<circle cx="${Math.sin(t * 1.5) * 12}" cy="-14" r="21" fill="#fff"/><path d="M${-36 + Math.sin(t * 1.5) * 12} 92 v-52 a36 36 0 0 1 72 0 v52z" fill="#fff"/><path d="M-42 -66 v-14 h14 M42 -66 v-14 h-14" stroke="#fff" stroke-width="4" fill="none"/></svg>
+        <circle cx="-22" cy="190" r="20" fill="#3b403e"/><circle cx="28" cy="190" r="17" fill="${R}" opacity="${.65 + .35 * Math.sin(t * 5)}"/>${rr(-24, -120, 48, 50, 12, "#3b403e")}
+        <g transform="translate(0 -168) rotate(${-g})">${rr(50, -58, 30, 112, 14, "#3b403e")}${rr(-74, -66, 134, 126, 40, "url(#negro)")}<circle cx="-8" cy="-3" r="46" fill="#0a0c0b"/><circle cx="-8" cy="-3" r="36" fill="url(#lente)"/><circle cx="-20" cy="-16" r="9" fill="#fff" opacity=".85"/></g></g>
+      <g opacity="${out(tramo(k, 1.2, 1.8))}" transform="translate(190 70)" filter="url(#sombra)">${rr(-40, -64, 80, 116, 24, "url(#negro)")}<circle cy="-28" r="18" fill="#3b403e"/>${[0, 1, 2, 3].map((i) => rr(-24 + i * 14, 24 - 12 - Math.abs(Math.sin(t * 7 + i)) * 12, 7, 6 + Math.abs(Math.sin(t * 7 + i)) * 24, 3, M)).join("")}</g>`; }
+];
+
+/* El sello Tecnocríticos: se estampa como un sello de tinta. */
+const CHIP = `<circle cx="33" cy="24.5" r="5.9" fill="#C8553D" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="24.5" r="5.9" fill="#E3B23C" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="24.5" r="5.9" fill="#8E1B2C" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="41.5" r="5.9" fill="#1E9E5A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="41.5" r="5.9" fill="#2F5DBA" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="41.5" r="5.9" fill="#E9EEF2" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="58.5" r="5.9" fill="#E07B2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="58.5" r="5.9" fill="#9A8878" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="58.5" r="5.9" fill="#8A4FB5" stroke="#C9A227" stroke-width="1.7"/><circle cx="33" cy="75.5" r="5.9" fill="#6FC3C9" stroke="#C9A227" stroke-width="1.7"/><circle cx="50" cy="75.5" r="5.9" fill="#2A2A2A" stroke="#C9A227" stroke-width="1.7"/><circle cx="67" cy="75.5" r="5.9" fill="#A0522D" stroke="#C9A227" stroke-width="1.7"/>`;
+const sello = (x, y, k, esc = 1) => { if (k <= 0) return ""; const z = lerp(2.7, 1, ease(cl(k * 1.0 / .42))), op = cl(k * 6), g = tramo(k, .42, 1.3);
+  return `<g transform="translate(${x} ${y}) scale(${esc})">${g > 0 && g < 1 ? `<circle r="${lerp(165, 330, out(g))}" fill="none" stroke="${V}" stroke-width="${lerp(20, 1, g)}" opacity="${1 - g}"/>` : ""}<g opacity="${op}" transform="rotate(${lerp(-40, -12, ease(cl(k / .42)))}) scale(${z})">
+    <path d="${Array.from({ length: 48 }, (_, i) => { const a = i / 48 * 2 * Math.PI, r = i % 2 ? 165 : 180; return `${i ? "L" : "M"}${(Math.cos(a) * r).toFixed(1)} ${(Math.sin(a) * r).toFixed(1)}`; }).join("")}Z" fill="${V}" stroke="${V}" stroke-width="8" stroke-linejoin="round"/><circle r="152" fill="none" stroke="#fff" stroke-width="4"/><circle r="98" fill="#fff"/>
+    <path id="arcoA" d="M-117 0 A117 117 0 0 1 117 0" fill="none"/><path id="arcoB" d="M-135 0 A135 135 0 0 0 135 0" fill="none"/>
+    <text font-family="Inter Tight" font-weight="900" font-size="31" letter-spacing="1.5" fill="#fff"><textPath href="#arcoA" startOffset="50%" text-anchor="middle">SELLO TECNOCRÍTICOS</textPath></text><text font-family="JetBrains Mono" font-weight="700" font-size="21" letter-spacing="3" fill="#fff"><textPath href="#arcoB" startOffset="50%" text-anchor="middle">RECOMENDADO</textPath></text>
+    <svg x="-53" y="-66" width="106" height="132" viewBox="14.25 5.75 71.5 88.5"><rect x="16.75" y="8.25" width="66.5" height="83.5" rx="16.25" fill="none" stroke="${V}" stroke-width="5"/>${CHIP}</svg></g></g>`; };
+
+const nieve = (t, c, op) => { let s = ""; for (let i = 0; i < 34; i++) { const a = Math.abs(Math.sin(i * 127.1) * 43758.5) % 1, b = Math.abs(Math.sin(i * 311.7) * 24634.6) % 1; s += `<circle cx="${a * 1080 + Math.sin(t * .8 + i) * 24}" cy="${((b + t * (.03 + .035 * a)) % 1) * 1960 - 20}" r="${2.5 + 5 * b}" fill="${c}" opacity="${op * (.25 + .5 * a)}"/>`; } return s; };
+
+function escena(t) {
+  const i = escenaDe(t), ini = INI[i], k = t - ini, sig = INI[i + 1] ?? DUR + 1, sale = ease(tramo(t, sig - .3, sig)), tema = temaDe(i);
+  const cc = { ac: tema === "clara" ? V : M, tx: tema === "clara" ? T : "#fff", gr: tema === "clara" ? "#737373" : "#a9aeab" };
+  let g = "", zoom = 1 + .012 * Math.sin(t * .5), dx = 0;
+  if (tema === "oscura") g += nieve(t, "#fff", .55 * (1 - sale)); else if (tema === "verde") g += nieve(t, "#fff", .5);
+  if (i === 0) { // La caja de regalo se abre y salen los 10
+    const ab = tramo(k, .55, 1.15), cx = 540, cy = 1230, ta = out(ab);
+    g += `<circle cx="540" cy="960" r="560" fill="url(#halo)" opacity="${ta}"/>`;
+    const orden = [4, 0, 8, 3, 9, 1, 6, 5, 7, 2];
+    orden.forEach((q, j) => { const u = tramo(k, .8 + j * .11, 1.9 + j * .11); if (u <= 0) return; const e = out(u), col = j < 3 ? [230 + j * 310, 880] : j < 7 ? [150 + (j - 3) * 260, 1110] : [230 + (j - 7) * 310, 1340];
+      const x = lerp(cx, col[0], e), y = lerp(cy - 60, col[1], e) - Math.sin(u * Math.PI) * 30 + flotar(t, j), z = lerp(.05, .32, rebote(u)) * (1 - sale * .6);
+      g += `<g opacity="${cl(u * 4) * (1 - sale)}" transform="translate(${x} ${y}) rotate(${(1 - e) * 60 * (j % 2 ? 1 : -1)}) scale(${z})">${DIB[q](t, cc, 9)}</g>`; });
+    const bo = 1 - ease(tramo(k, 1.9, 2.5)), s = 1 + Math.sin(k * 16) * .02 * (1 - ab) * (k < .6 ? 1 : 0);
+    g += `<g opacity="${bo}" transform="translate(${cx} ${cy + 60 + (1 - bo) * 240}) scale(${s * lerp(.6, 1, bo)})" filter="url(#sombra)">${rr(-170, -90, 340, 200, 18, V)}${rr(-28, -90, 56, 200, 0, "url(#oro)")}${rr(-170, -90, 340, 34, 0, "#000", 'opacity=".16"')}<g transform="translate(${ta * 215} ${-ta * 60 + ta * ta * 60}) rotate(${ta * 38} 190 -90)">${rr(-190, -140, 380, 62, 16, "#0a9a67")}${rr(-30, -140, 60, 62, 0, "url(#oro)")}<path d="M0 -140 C-30 -220 -120 -210 -96 -160 C-86 -140 -40 -138 0 -140 C40 -138 86 -140 96 -160 C120 -210 30 -220 0 -140z" fill="url(#oro)"/><circle cy="-146" r="16" fill="#b98a26"/></g></g>`;
+  } else if (i <= 10) {
+    const r = REG[i - 1], e = rebote(tramo(k, .1, .75)), sony = i === 5;
+    const kSello = sony ? t - pal(5, "sello", ini + 1) - .02 : -1; if (sony && kSello > .4 && kSello < .75) dx = Math.sin(kSello * 90) * 12 * (1 - tramo(kSello, .4, .75));
+    g += `<circle cx="540" cy="780" r="480" fill="url(#halo)" opacity="${(tema === "clara" ? .75 : .9) * out(tramo(k, 0, .8)) * (1 - sale)}"/>`;
+    g += `<g opacity="${cl(tramo(k, .1, .3)) * (1 - sale)}" transform="translate(${540 - sale * 260} ${(r.tit.length > 21 ? 792 : 772) + flotar(t, i, 8)}) scale(${lerp(.55, r.a ? .9 : 1.04, e)}) rotate(${lerp(-14, 0, e)})">${DIB[i - 1](t, cc, k)}</g>`;
+    const tp = pal(i, r.dicho, ini + 2), kp = tramo(t, tp - .05, tp + .9), op = 1 - sale;
+    let P = "";
+    if (kp > 0) { const z = lerp(.7, 1, rebote(tramo(t, tp - .05, tp + .4))); P += `<g opacity="${out(kp * 3)}" transform="translate(540 1304) scale(${z})">${grande(0, 0, "$" + fmt(kp >= 1 ? r.p : r.p * (.4 + .6 * out(kp))), cc.tx, 1, r.p > 999999 ? 158 : 176, "middle", -7)}</g>`; }
+    if (r.a) { const ta = pal(i, "antes", tp + .75), ka = tramo(t, ta, ta + .6); if (ka > 0) { const s = "Antes $" + fmt(r.a), w = s.length * 25.5; P += `<g opacity="${out(ka * 2)}" transform="translate(540 ${1136 + (1 - out(ka)) * 20})"><text text-anchor="middle" font-family="Inter Tight" font-weight="700" font-size="50" letter-spacing="-1" fill="${cc.gr}">${s}</text><path d="M${-w / 2 + 134} -16 H${lerp(-w / 2 + 134, w / 2 + 4, ease(tramo(t, ta + .25, ta + .6)))}" stroke="${tema === "clara" ? R : RL}" stroke-width="6" stroke-linecap="round" opacity="${ka > .4 ? 1 : 0}"/></g>`; } }
+    const tt = pal(i, r.t.split(" ")[0], tp), kt = tramo(t, tt - .05, tt + .5); // la tienda
+    P += pildora(540, 1390, r.t, tema === "clara" ? V : M, tema === "clara" ? "#fff" : T, kt, 46);
+    if (r.ext) { const tx = r.sinVoz ? tt + .3 : pal(i, "externo", tt + .7); P += pildora(540, 1488, "Lo vende un vendedor externo", tema === "clara" ? "#fff" : "#1d2120", cc.tx, tramo(t, tx - .3, tx + .2), 30, tema === "clara" ? "#c9c9c4" : "#4c524f"); }
+    if (r.nota) { const tn = pal(i, r.cuando, tt + .8); P += pildora(540, 1488, r.nota, tema === "clara" ? "#fff" : "#1d2120", cc.tx, tramo(t, tn - .05, tn + .45), 30, tema === "clara" ? R : RL); }
+    g += `<g opacity="${op}">${P}${sony ? sello(812, 600, kSello, 1) : ""}</g>`;
+  } else { // Cierre verde: quién vende, cinco días y la guía
+    const t2 = pal(11, "y", ini + 4) - .15, t3 = pal(11, "la", 0) , tG = PALABRAS.filter((q) => q.b === 11 && q.w === "La")[0].s - .15;
+    const a = out(tramo(t, ini + .1, ini + .7)) * (1 - ease(tramo(t, t2 - .1, t2 + .25))), b = out(tramo(t, t2 + .1, t2 + .6)) * (1 - ease(tramo(t, tG - .1, tG + .25))), c = out(tramo(t, tG + .1, tG + .6));
+    if (a > 0) { const kv = tramo(t, pal(11, "quién", ini) - .1, pal(11, "quién", ini) + .5), lx = lerp(330, 110, out(kv)), ex = tramo(t, pal(11, "externo", ini + 2) - .1, pal(11, "externo", ini + 2) + .4), ga = tramo(t, pal(11, "garantía", ini + 3) - .1, pal(11, "garantía", ini + 3) + .4);
+      g += `<g opacity="${a}" transform="translate(540 ${900 + (1 - a) * 60})"><g filter="url(#sombra)">${rr(-370, -330, 740, 560, 40, "#fff")}</g>${rr(-320, -280, 220, 220, 26, "#F4F4F1")}<g transform="translate(-210 -170) scale(.32)">${DIB[8](t, { ac: V }, 9)}</g>${rr(-60, -262, 360, 30, 15, "#dededa")}${rr(-60, -212, 260, 30, 15, "#ECECE8")}${grande(-62, -104, "$ ···", T, 1, 72, "start", -2)}
+        ${mono(-320, 20, "VENDIDO POR", "#737373", 1, 28, "start")}<text x="-320" y="92" font-family="Inter Tight" font-weight="900" font-size="62" letter-spacing="-2" fill="${ex > 0 ? R : T}">${ex > 0 ? "Un vendedor externo" : "¿La tienda u otro?"}</text>${rr(-320, 130, 640, 60, 18, ga > 0 ? V : "#ECECE8")}<text y="171" text-anchor="middle" font-family="Inter Tight" font-weight="800" font-size="34" fill="${ga > 0 ? "#fff" : "#9a9a94"}">${ga > 0 ? "✓ Pregunta por la garantía" : "Comprar"}</text>
+        <g transform="translate(${lx} ${lerp(300, 78, out(kv))})" opacity="${1 - out(ex)}"><circle r="92" fill="#fff" fill-opacity=".18" stroke="${T}" stroke-width="16"/><path d="M66 66 L150 150" stroke="${T}" stroke-width="28" stroke-linecap="round"/></g></g>`; }
+    if (b > 0) { const td = pal(11, "5", t2 + 1); g += `<g opacity="${b}" transform="translate(540 ${900 + (1 - b) * 60})">${["L", "M", "M", "J", "V"].map((d, j) => { const q = tramo(t, td - .2 + j * .2, td + .25 + j * .2), z = lerp(.8, 1, rebote(q)); return `<g transform="translate(${-364 + j * 182} -120) scale(${z})" filter="url(#sombra)">${rr(-80, -110, 160, 220, 24, "#fff")}${rr(-80, -110, 160, 58, 24, T)}${rr(-80, -76, 160, 24, 0, T)}<text y="-68" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="32" fill="#fff">${d}</text>${q > 0 ? `<path d="M-34 28 l24 26 l48 -56" pathLength="1" stroke-dasharray="${out(q)} 1" fill="none" stroke="${V}" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>` : grande(0, 50, j + 1, "#d3d3ce", 1, 84)}</g>`; }).join("")}
+        ${grande(0, 200, "5 días hábiles", "#fff", out(tramo(t, td, td + .4)), 116)}${mono(0, 268, "PARA ARREPENTIRTE · LEY 1480, ART. 47", "#d6f5e8", out(tramo(t, td + .3, td + .8)), 27)}</g>`; }
+    if (c > 0) { const tu = pal(11, "tecnocriticos", tG + 1), ku = tramo(t, tu - .2, tu + .5), z = lerp(.7, 1, rebote(ku));
+      [4, 0, 3, 8, 9].forEach((q, j) => { const e = rebote(tramo(t, tG + .1 + j * .08, tG + .7 + j * .08)); g += `<g opacity="${c}" transform="translate(${140 + j * 200} ${800 + (j % 2 ? 60 : -30) + flotar(t, j, 10)}) scale(${.36 * e})">${DIB[q](t, { ac: "#fff" }, 9)}</g>`; });
+      if (ku > 0) g += `<g opacity="${out(ku * 2)}" transform="translate(540 1170) scale(${z})" filter="url(#sombra)">${rr(-420, -82, 840, 164, 82, T)}<text y="28" text-anchor="middle" font-family="Inter Tight" font-weight="900" font-size="82" letter-spacing="-2.5" fill="#fff">tecnocriticos.com</text></g>`; }
+  }
+  const pie = tema === "clara" ? "#737373" : tema === "verde" ? "#d6f5e8" : "#8f9592";
+  if (i) g += mono(540, 1832, "PRECIOS DEL 21 DE DICIEMBRE DE 2026 · PUEDEN CAMBIAR", pie, 1, 22);
+  if (i && i < 11) for (let j = 0; j < 10; j++) g += `<rect x="${540 - 245 + j * 50}" y="1766" width="40" height="10" rx="5" fill="${j < i ? cc.ac : tema === "clara" ? "#dededa" : "#353a38"}"/>`;
+  return defs(tema !== "clara") + `<g transform="translate(${540 + dx} 960) scale(${zoom}) translate(-540 -960)">${g}</g>`;
+}
+const flotar = (t, f = 0, a = 7) => Math.sin(t * 1.5 + f * 1.7) * a;
+
+window.render = (t) => {
+  const i = escenaDe(t), tema = temaDe(i), clara = tema === "clara", verde = tema === "verde", ini = INI[i], sig = INI[i + 1];
+  const peso = (q) => INI.reduce((a, s, j) => a + (temaDe(j) === q ? ease(tramo(t, s - .3, s + .05)) * (1 - ease(tramo(t, (INI[j + 1] ?? DUR + 9) - .3, (INI[j + 1] ?? DUR + 9) + .05))) : 0), 0);
+  const $ = (x) => document.getElementById(x);
+  $("f-cla").style.opacity = cl(peso("clara")); $("f-ver").style.opacity = cl(peso("verde")); $("esc").innerHTML = escena(t);
+  const mitad = sig && t > sig - .13 ? temaDe(i + 1) : tema;
+  $("logo").style.color = mitad === "clara" ? T : "#fff"; $("chipborde").setAttribute("stroke", mitad === "verde" ? "#fff" : V);
+  const color = clara ? V : verde ? "#fff" : M, tag = $("tag"); tag.style.color = mitad === "clara" ? V : mitad === "verde" ? "#fff" : M; tag.textContent = verde ? "La mirada crítica" : "Regalos";
+  const t2 = pal(11, "y", 0) - .15, tG = PALABRAS.filter((q) => q.b === 11 && q.w === "La")[0].s - .15, fase = verde ? (t >= tG ? 2 : t >= t2 ? 1 : 0) : 0, base = verde ? [ini, t2, tG][fase] : ini;
+  $("cab").style.opacity = sig ? 1 - ease(tramo(t, sig - .35, sig - .08)) : 1;
+  $("kick").textContent = i === 0 ? "Navidad 2026 · Colombia" : verde ? ["Antes de pagar", "Si compras en línea", "La guía completa"][fase] : `${i} de 10`;
+  $("kick").style.color = verde ? "#d6f5e8" : color; $("kick").style.opacity = out(tramo(t, base + .02, base + .35));
+  const tit = $("tit"); tit.className = "tit" + (i === 0 ? " h1" : ""); tit.style.color = clara ? T : "#fff";
+  const s = i === 0 ? "10 regalos tecnológicos | y dónde conseguirlos" : verde ? ["Mira quién vende", "Te puedes arrepentir", "Encuéntrala en el sitio"][fase] : REG[i - 1].tit; let menta = false, j = 0;
+  tit.innerHTML = s.split(" ").map((w) => { if (w === "|") { menta = true; return ""; } const a = i === 0 ? out(tramo(t, -.3 + j * .1, .12 + j * .1)) : out(tramo(t, base + .08 + j * .06, base + .4 + j * .06)); j++;
+    return `<span style="opacity:${a};transform:translateY(${(1 - a) * 30}px);${menta ? `color:${M}` : ""}">${w}</span>`; }).join("");
+  $("sub").innerHTML = subtitulos(t, tema); $("turb").setAttribute("seed", String(Math.floor(t * 24) % 97));
+  $("barra").style.width = (t / DUR * 100) + "%"; $("barra").style.background = verde ? "#fff" : V;
+};
+window.render(0);
+</script>
+</body>
+</html>

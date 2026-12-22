@@ -1,6 +1,70 @@
 {
   "infografias": [
     {
+      "id": "2026-12-21-regalos-tecnologicos",
+      "fecha": "2026-12-21",
+      "seccion": "IA y tecnología",
+      "titulo": "Regalos tecnológicos: cuáles valen la pena y cuáles no",
+      "entradilla": "Los 10 regalos de nuestro video, de $99.000 a $2.079.900, con la tienda donde conseguirlos y el sello Tecnocríticos; 18 opciones más por presupuesto, qué revisar en cada una, una calculadora para armar tu lista, cuánto cambia el precio según el vendedor y tus derechos si algo sale mal.",
+      "archivo": "img/infografias/2026-12-21-regalos-tecnologicos.jpg",
+      "alt": "Guía de regalos tecnológicos con precios en Colombia en diciembre de 2026. Los 10 del video: AirTag (99.000 pesos, iShop), control Q101 (134.900, Falabella), Roku Express (211.990, Falabella), Huawei Watch Fit 4 (499.900, Falabella), Sony WH-1000XM6 con el sello Tecnocríticos (1.299.900, Alkosto), Apple TV 4K (1.419.000, Mac Center), Lenovo Idea Tab Plus (1.599.070, Alkosto), Bose SoundLink Max (1.859.000, Mac Center), DJI Neo 2 en combo (2.049.900, Falabella) y DJI Pocket 3 combo creadores (2.079.900, Alkosto). 18 opciones más. Hasta 150.000 pesos: audífonos Redmi Buds 6 Play (59.900), Galaxy Buds Core y Sony WH-CH520 (99.900), batería Anker Zolo 10K (99.900) y reloj Redmi Watch 6 Active (149.900). De 150.000 a 400.000: parlante JBL Grip (189.900), Xiaomi Smart Band 10 (239.900), parlante Sony ULT Field 1 (279.900), audífonos Sony WF-C710N (299.900) e Instax Mini 13 (349.900). De 400.000 a 1 millón: Galaxy Tab A11 (509.900), AirPods 5 (569.900), Redmi Pad (599.900) y Kindle (619.900). Más de 1 millón: Sony WH-1000XM6 (1.199.900), Switch 2 (2.255.900; con Mario Kart, 2.499.900) y PS5 Slim Digital (3.599.900, vendedor externo). Ojo con el vendedor: el mismo Fire TV Stick 4K Max costaba entre 319.900 y 606.900 pesos. Derechos de la Ley 1480: garantía legal de un año si no se indica otra, cinco días hábiles de retracto en compras a distancia y cinco para pedir la reversión del pago. Al final, la mirada crítica y las fuentes.",
+      "ancho": 1080,
+      "alto": 2437,
+      "interactiva": {
+        "html": "infografias/regalos-2026/app.html",
+        "css": [
+          "infografias/drones-2026/app.css",
+          "infografias/electricos-2026/app.css",
+          "infografias/gasolina-electrico-2026/app.css",
+          "infografias/regalos-2026/app.css"
+        ],
+        "js": [
+          "infografias/regalos-2026/datos.js",
+          "infografias/regalos-2026/app.js"
+        ]
+      },
+      "texto": [
+        "## Cómo leer esta guía",
+        "La guía abre con los 10 regalos de nuestro video, escogidos por la dirección, con precios revisados el 21 de diciembre de 2026 en Falabella, Alkosto, Mac Center e iShop. Además, escogimos 18 regalos de marcas conocidas en cuatro presupuestos y consultamos sus precios en falabella.com.co el 20 de diciembre de 2026, con el vendedor de cada uno. Son ejemplos para orientar, no un ranking, y los precios cambian a diario.",
+        "## Los 10 del video",
+        "AirTag de segunda generación, $99.000 en iShop; control Q101 Bluetooth, $134.900 en Falabella; Roku Express, $211.990 en Falabella; Huawei Watch Fit 4, $499.900 en Falabella; Sony WH-1000XM6, con el sello Tecnocríticos, $1.299.900 en Alkosto; Apple TV 4K, $1.419.000 en Mac Center; Lenovo Idea Tab Plus, $1.599.070 en Alkosto; Bose SoundLink Max, $1.859.000 en Mac Center; DJI Neo 2 Fly More Combo, $2.049.900 en Falabella, y DJI Pocket 3 combo creadores, $2.079.900 en Alkosto. Los cuatro de Falabella los venden vendedores externos.",
+        "## Por presupuesto",
+        "Hasta $150.000: audífonos inalámbricos desde $59.900, unos audífonos de diadema Sony por $99.900, una batería portátil Anker por $99.900 y un reloj Xiaomi por $149.900. De $150.000 a $400.000: parlantes JBL y Sony, la pulsera Xiaomi Smart Band 10, audífonos Sony con cancelación de ruido por $299.900 y la cámara Instax Mini 13 por $349.900. De $400.000 a $1 millón: tabletas Samsung y Xiaomi, los AirPods 5 y un Kindle. Más de $1 millón: audífonos Sony WH-1000XM6 de color rosa, la Nintendo Switch 2 desde $2.255.900 y la PS5, que en esa tienda solo venden terceros.",
+        "## Ojo con el vendedor",
+        "En la misma tienda y el mismo día, un Fire TV Stick 4K Max costaba entre $319.900 y $606.900 según el vendedor: casi el doble. La PS5 Pro Digital de 2 TB, entre $6.650.000 y $7.999.999.",
+        "## Lo que no vale la pena",
+        "Pagar de más por el mismo producto, regalar una consola sin juego, comprar algo que no funciona bien con el celular de quien lo recibe y gastar en algo que no se va a usar.",
+        "## Tus derechos",
+        "Según la Ley 1480 de 2011: si la garantía no dice cuánto dura, es de un año para productos nuevos; en compras a distancia hay cinco días hábiles para retractarse, y si pagaste con tarjeta o PSE y el producto no llegó o llegó mal, cinco días hábiles para pedir la reversión del pago."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Falabella Colombia: precios y vendedores, 20 y 21 de diciembre de 2026",
+          "url": "https://www.falabella.com.co/falabella-co"
+        },
+        {
+          "nombre": "Alkosto: precios del 21 de diciembre de 2026",
+          "url": "https://www.alkosto.com/"
+        },
+        {
+          "nombre": "Mac Center: precios del 21 de diciembre de 2026",
+          "url": "https://mac-center.com/"
+        },
+        {
+          "nombre": "iShop Colombia: precios del 21 de diciembre de 2026",
+          "url": "https://co.tiendasishop.com/"
+        },
+        {
+          "nombre": "Ley 1480 de 2011, Estatuto del Consumidor (Secretaría del Senado)",
+          "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1480_2011.html"
+        }
+      ],
+      "relacionada": {
+        "titulo": "Mira el video: 10 regalos tecnológicos y dónde conseguirlos",
+        "url": "m/2026-12-21-10-regalos-tecnologicos-y-donde-conseguirlos.html"
+      }
+    },
+    {
       "id": "2026-12-16-futuro-del-empleo",
       "fecha": "2026-12-16",
       "seccion": "IA y tecnología",
