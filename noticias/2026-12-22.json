@@ -1,0 +1,47 @@
+{
+  "fecha": "2026-12-22",
+  "noticias": [
+    {
+      "id": "2026-12-22-emcali-atribuye-a-ataques-informaticos-las-fallas-de-internet-en-cali",
+      "seccion": "Colombia",
+      "titular": "Emcali atribuye a ataques informáticos las fallas de internet de 10.000 usuarios en Cali",
+      "entradilla": "La empresa dice que los ataques saturaron la red a través de los equipos que llevan la fibra a los hogares, que ya la estabilizó y que compensará a los afectados.",
+      "lead": "Emcali informó el 21 de diciembre que las fallas de internet de los últimos días en Cali y municipios vecinos se debieron a ataques informáticos, que afectaron a cerca de 10.000 de sus 90.000 clientes y ya están superadas.",
+      "cuerpo": [
+        "El gerente de Telecomunicaciones, Roberto Carlos Angulo, explicó que los ataques golpearon sobre todo las ONT, los equipos que conectan la fibra óptica con el internet de cada casa. Eso saturó la red y volvió intermitente el servicio. Los técnicos trabajan en el caso desde el jueves 17 de diciembre y tuvieron que dar una solución distinta a cada usuario.",
+        "Según la empresa, los hogares recibirán la compensación de forma automática, sin trámites. Emcali revisará las interrupciones completas, con una referencia de 48 a 72 horas para restablecer el servicio, y que la falla sea responsabilidad suya. A las empresas les aplicará lo pactado en cada contrato.",
+        "La norma de la CRC ordena compensar cuando el operador desconecta el servicio más de dos horas y media en un mismo mes, o cuando tarda más de 48 horas en restablecerlo, salvo fuerza mayor. El descuento equivale al valor por hora del plan multiplicado por las horas sin servicio. El usuario puede presentar una queja si no está de acuerdo con el tiempo reconocido."
+      ],
+      "mirada": "Emcali dice que resolvió la causa, pero no detalla qué falla aprovecharon los atacantes. Sin ese dato, nadie sabe si su equipo quedó protegido.",
+      "titular_corto": "Ataques a la red de Emcali",
+      "por_que_importa": "el equipo de internet de la casa también puede ser blanco de un ataque, y quien se quedó sin servicio tiene derecho a revisar su factura.",
+      "dato": {
+        "etiqueta": "Los afectados",
+        "texto": "Cerca de 10.000 de los 90.000 clientes de internet de Emcali, es decir, uno de cada nueve, según la empresa."
+      },
+      "publicado": "2026-12-22T10:01:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-22-emcali-atribuye-a-ataques-informaticos-las-fallas-de-internet-en-cali.jpg",
+        "alt": "Un técnico revisa conexiones de fibra óptica en un gabinete de red en Virginia, Estados Unidos (imagen ilustrativa)",
+        "autor": "USDA Rural Development",
+        "licencia": "Dominio público",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/usda-rd/46292533634/"
+      },
+      "fuentes": [
+        {
+          "nombre": "El País (Cali)",
+          "url": "https://www.elpais.com.co/cali/ataques-informaticos-afectaron-el-internet-de-10000-usuarios-en-cali-emcali-anuncia-compensaciones-2145.html"
+        },
+        {
+          "nombre": "CW+",
+          "url": "https://cwmas.com.co/suroccidente/cali/2026/12/21/internet-emcali-compensacion-usuarios/"
+        },
+        {
+          "nombre": "Resolución CRC 5050 de 2016 (normograma del MinTIC)",
+          "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/resolucion_crc_5050_2016.htm"
+        }
+      ]
+    }
+  ]
+}
