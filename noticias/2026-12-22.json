@@ -2,21 +2,69 @@
   "fecha": "2026-12-22",
   "noticias": [
     {
+      "id": "2026-12-22-el-congreso-de-ee-uu-aprueba-vetar-la-venta-de-chips-de-ia-avanzados-a-china",
+      "seccion": "IA y tecnología",
+      "titular": "El Congreso de EE. UU. aprueba prohibir la venta de los chips de IA más avanzados a China",
+      "entradilla": "La ley pasó por 331 votos contra 0 y queda en manos de Trump, que no ha dicho si la firmará. China promete represalias y Europa y Japón también se oponen.",
+      "lead": "La Cámara de Representantes aprobó el 21 de diciembre, por 331 votos contra 0, una ley que prohíbe vender a empresas en China los chips de inteligencia artificial más avanzados de Estados Unidos. Falta la firma del presidente Donald Trump.",
+      "cuerpo": [
+        "La norma crea dos categorías, según ABC News. Los chips restringidos, como los Blackwell de Nvidia, no tendrían licencia de exportación para empresas dentro de China. Los más antiguos, como los H200, sí podrían venderse, con aviso al Congreso 15 días antes. Los chips exportados deberán llevar tecnología para verificar su ubicación u otra medida contra el desvío, explica AP.",
+        "También presiona a los aliados. Si en 150 días no igualan sus controles sobre las máquinas para fabricar chips, Washington aplicará los suyos, según el Comité de Asuntos Exteriores de la Cámara. China anunció contramedidas si la ley avanza, y la Comisión Europea, Japón y Países Bajos la criticaron, reporta The Next Web. La neerlandesa ASML dijo que el voto no cambia por ahora su operación.",
+        "El Senado la había aprobado el domingo de forma unánime. Trump no ha dicho si la firmará. La ley también permite sancionar a actores extranjeros que copien modelos de IA estadounidenses.",
+        "Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, una empresa estadounidense de IA a la que esta ley puede beneficiar, en su trabajo editorial."
+      ],
+      "mirada": "La ley promete cerrar la puerta a China, pero hoy ya había controles y los chips llegaron igual. Sin quien vigile, otra prohibición no basta.",
+      "titular_corto": "EE. UU. cierra chips a China",
+      "por_que_importa": "los chips deciden quién puede crear la IA más potente, y China ya anunció contramedidas que pueden reabrir la guerra comercial.",
+      "dato": {
+        "etiqueta": "El plazo a los aliados",
+        "texto": "150 días para igualar los controles de EE. UU. sobre las máquinas que fabrican chips, según el comité de la Cámara."
+      },
+      "publicado": "2026-12-22T11:55:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-22-el-congreso-de-ee-uu-aprueba-vetar-la-venta-de-chips-de-ia-avanzados-a-china.jpg",
+        "alt": "El Capitolio, sede del Congreso de Estados Unidos, en Washington",
+        "autor": "Larry Lamsa",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/larry1732/8622535294/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Comité de Asuntos Exteriores de la Cámara de EE. UU.",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026"
+        },
+        {
+          "nombre": "AP",
+          "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7"
+        },
+        {
+          "nombre": "ABC News",
+          "url": "https://abc13.com/story/house-unanimously-passes-chip-export-control-package-nvidia-smuggling-hearings/20187527/"
+        },
+        {
+          "nombre": "The Next Web",
+          "url": "https://thenextweb.com/news/us-chip-curbs-china-eu-japan-asml-backlash"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-xbox-live-esta-caido-y-no-deja-iniciar-sesion-en-las-consolas",
       "seccion": "Videojuegos y series",
-      "titular": "Xbox Live está caído en todo el mundo y no deja iniciar sesión en las consolas",
-      "entradilla": "Microsoft reconoce una falla grave desde las 5:30 a. m. de Colombia, que afecta consolas, PC, celulares y juego en la nube. Aún no explica la causa.",
-      "lead": "Xbox Live sufre este 22 de diciembre una caída mundial que impide iniciar sesión en las consolas y bloquea la mayoría de los juegos. Microsoft la reconoce en su página de estado y admite que la solución tarda más de lo previsto.",
+      "titular": "Xbox Live vuelve tras una caída mundial que impidió entrar a las consolas",
+      "entradilla": "La falla empezó a las 5:30 a. m. de Colombia y afectó consolas, PC, celulares y juego en la nube. Microsoft la da por resuelta, sin explicar la causa.",
+      "lead": "Xbox Live volvió a funcionar este 22 de diciembre, tras una caída mundial de varias horas que impidió iniciar sesión en las consolas y bloqueó la mayoría de los juegos. Microsoft la da por resuelta en su página de estado.",
       "cuerpo": [
-        "Según esa página, la falla empezó a las 5:30 a. m., hora de Colombia, y afecta a Xbox Series X y S, Xbox One, Xbox 360, la aplicación de Windows, los celulares y el juego en la nube. Quien logra entrar puede ser desconectado, y lo que exige sesión, como la mayoría de los juegos y las aplicaciones, no está disponible.",
-        "PCMag reporta que las quejas en Downdetector, un sitio que reúne reportes de usuarios, bajaron tras la primera hora y media y luego volvieron a subir a más de 3.500. También aumentaron las de Minecraft, Fortnite, Roblox, Call of Duty y GTA VI, quizá porque los jugadores no logran entrar a Xbox.",
-        "Microsoft no ha explicado la causa ni ha dado una hora para el arreglo. Polygon señala que los juegos que exigen una cuenta de Xbox no funcionan y que por ahora solo queda el modo sin conexión. El mismo medio recuerda que otra caída grave, hace unos meses, dejó a los jugadores sin sus juegos digitales."
+        "Según esa página, la falla empezó a las 5:30 a. m., hora de Colombia, y afectó a Xbox Series X y S, Xbox One, Xbox 360, la aplicación de Windows, los celulares y el juego en la nube. Quien lograba entrar podía ser desconectado, y lo que exige sesión, como la mayoría de los juegos y las aplicaciones, no estaba disponible. Antes del mediodía, el problema ya aparecía como resuelto.",
+        "PCMag reportó que las quejas en Downdetector, un sitio que reúne reportes de usuarios, bajaron tras la primera hora y media y luego volvieron a subir a más de 3.500. También aumentaron las de Minecraft, Fortnite, Roblox, Call of Duty y GTA VI, quizá porque los jugadores no lograban entrar a Xbox.",
+        "En las notas y en la página oficial consultadas, Microsoft no explica la causa. Polygon señaló que durante la caída solo quedaba el modo sin conexión. El mismo medio recuerda que otra caída grave, hace unos meses, dejó a los jugadores sin sus juegos digitales.",
+        "Actualización: esta nota se publicó a las 10:24 a. m., cuando el servicio seguía caído, y se corrigió al confirmarse que volvió."
       ],
       "mirada": "Pagaste la consola y el juego, pero la llave la tiene un servidor de Microsoft: cuando se cae, lo tuyo deja de abrir.",
-      "titular_corto": "Xbox Live está caído",
-      "por_que_importa": "si tu Xbox no te deja entrar, lo más probable es que no sea tu consola ni tu internet, sino la falla que Microsoft ya reconoció.",
+      "titular_corto": "Xbox Live ya volvió",
+      "por_que_importa": "si tu Xbox no te dejó entrar en la mañana, no era tu consola ni tu internet: era una falla de Microsoft, y ya deberías poder iniciar sesión.",
       "dato": {
-        "etiqueta": "Desde cuándo",
+        "etiqueta": "Cuándo empezó",
         "texto": "5:30 a. m. de Colombia: la hora de inicio de la falla, según la página de estado de Xbox."
       },
       "publicado": "2026-12-22T10:24:00-05:00",
