@@ -2,6 +2,52 @@
   "fecha": "2026-12-22",
   "noticias": [
     {
+      "id": "2026-12-22-ee-uu-demanda-a-roblox-por-enganar-a-los-padres-sobre-la-seguridad-de-los-ninos",
+      "seccion": "Videojuegos y series",
+      "titular": "EE. UU. demanda a Roblox y lo acusa de engañar a los padres sobre la seguridad infantil",
+      "entradilla": "El regulador del comercio dice que la plataforma prometía protección mientras dejaba a los niños expuestos a adultos desconocidos. Roblox rechaza las acusaciones.",
+      "lead": "La Comisión Federal de Comercio de Estados Unidos (FTC), junto con Pensilvania y Utah, demandó el 21 de diciembre a Roblox y a su director, David Baszucki. Los acusa de prometer a los padres una seguridad para los niños que no existía.",
+      "cuerpo": [
+        "La demanda, de 122 páginas, sostiene que hasta noviembre de 2024 cualquier usuario, incluidos los adultos, podía escribirle por defecto a cualquier otro. También afirma que Roblox no filtra el texto en muchos lugares ni el chat de voz, pese a que Baszucki aseguró que todo el texto se filtraba. Para crear la cuenta de un menor de 13 años bastaba con marcar una casilla que decía que un padre estaba de acuerdo.",
+        "La FTC la acusa además de violar la ley que protege los datos de los niños, al no avisar a los padres ni pedirles permiso para recoger información de sus hijos. Pide multas y una orden judicial permanente. Es una demanda, no una condena: decidirá un tribunal de Utah.",
+        "Roblox responde que las acusaciones tienen fallas, que está certificada por un programa de privacidad infantil aprobado por la propia FTC y que hoy exige verificar la edad antes de chatear. Baszucki sostiene que restringir una sola plataforma empuja a los niños a otras con menos protección."
+      ],
+      "mirada": "Roblox defiende la verificación de edad que exige hoy, pero, según la demanda, tuvo el chat abierto a cualquiera hasta 2024. La protección llegó tarde.",
+      "titular_corto": "EE. UU. demanda a Roblox",
+      "por_que_importa": "si tu hijo juega Roblox, conviene revisar hoy con quién puede chatear y qué controles parentales tiene activos.",
+      "dato": {
+        "etiqueta": "El tamaño de Roblox",
+        "texto": "Al menos 130 millones de usuarios activos al día, según la empresa, citada por ABC News. Admite niños desde los 5 años."
+      },
+      "publicado": "2026-12-22T16:11:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-22-ee-uu-demanda-a-roblox-por-enganar-a-los-padres-sobre-la-seguridad-de-los-ninos.jpg",
+        "alt": "Edificio Apex, sede de la Comisión Federal de Comercio de Estados Unidos, en Washington",
+        "autor": "Eli Pousson",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/elipousson/3889992556/"
+      },
+      "fuentes": [
+        {
+          "nombre": "ABC News",
+          "url": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121"
+        },
+        {
+          "nombre": "The Next Web",
+          "url": "https://thenextweb.com/news/ftc-sues-roblox-baszucki-child-safety-coppa"
+        },
+        {
+          "nombre": "The Record",
+          "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children"
+        },
+        {
+          "nombre": "Roblox (respuesta de David Baszucki)",
+          "url": "https://about.roblox.com/newsroom/2026/12/want-to-protect-kids-online-dont-push-them-off-the-safest-platforms"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-el-congreso-de-ee-uu-aprueba-vetar-la-venta-de-chips-de-ia-avanzados-a-china",
       "seccion": "IA y tecnología",
       "titular": "El Congreso de EE. UU. aprueba prohibir la venta de los chips de IA más avanzados a China",
