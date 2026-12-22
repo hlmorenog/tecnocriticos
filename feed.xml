@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Para jugar en línea, los operadores regionales le ganan a los grandes en 6 de 15 ciudades</title>
+   <link>https://tecnocriticos.com/n/2026-12-21-crc-mide-que-operador-da-mejor-internet-para-jugar-en-linea.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-21-crc-mide-que-operador-da-mejor-internet-para-jugar-en-linea.html</guid>
+   <pubDate>Mon, 21 Dec 2026 22:16:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>La CRC midió la calidad del internet fijo para videojuegos. Claro lidera en seis ciudades y Movistar en tres; en las otras seis gana un operador local. Por qué importa: quien juega en línea puede comparar operadores en su ciudad con un dato oficial, y descubrir que la opción local a veces le gana a las grandes.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-21-crc-mide-que-operador-da-mejor-internet-para-jugar-en-linea.jpg" length="118711" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Epic prohíbe entrenar IA con Fortnite y sus juegos, aunque dice apostarle todo a la IA</title>
    <link>https://tecnocriticos.com/n/2026-12-21-epic-prohibe-entrenar-ia-con-fortnite-y-sus-juegos.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-21-epic-prohibe-entrenar-ia-con-fortnite-y-sus-juegos.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Tue, 08 Dec 2026 12:23:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>La cifra subió desde el 9 % en un año, pero más de la mitad de quienes lo hacen dice encontrar información que cree inexacta. Por qué importa: si la gente se informa por resúmenes de IA, el medio que hizo la noticia puede quedar invisible, y los errores circulan sin firma.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-08-pew-15-de-los-estadounidenses-ya-se-informa-con-chatbots-de-ia.jpg" length="59892" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>The New York Times demanda a la IA de SpaceX por entrenar a Grok con sus artículos</title>
-   <link>https://tecnocriticos.com/n/2026-12-08-new-york-times-demanda-a-la-ia-de-spacex-por-entrenar-grok-con-sus-articulos.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-08-new-york-times-demanda-a-la-ia-de-spacex-por-entrenar-grok-con-sus-articulos.html</guid>
-   <pubDate>Tue, 08 Dec 2026 12:22:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>El diario pide miles de millones de dólares y acusa al chatbot de copiar sus textos y quitarle lectores. Por qué importa: el caso se suma a la pelea de los medios por cobrar a las empresas de IA que entrenan sus modelos con periodismo ajeno.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-08-new-york-times-demanda-a-la-ia-de-spacex-por-entrenar-grok-con-sus-articulos.jpg" length="101081" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

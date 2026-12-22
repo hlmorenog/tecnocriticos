@@ -2,6 +2,40 @@
   "fecha": "2026-12-21",
   "noticias": [
     {
+      "id": "2026-12-21-crc-mide-que-operador-da-mejor-internet-para-jugar-en-linea",
+      "seccion": "Colombia",
+      "titular": "Para jugar en línea, los operadores regionales le ganan a los grandes en 6 de 15 ciudades",
+      "entradilla": "La CRC midió la calidad del internet fijo para videojuegos. Claro lidera en seis ciudades y Movistar en tres; en las otras seis gana un operador local.",
+      "lead": "La Comisión de Regulación de Comunicaciones publicó el 21 de diciembre un índice que compara la calidad del internet fijo para jugar en línea en 15 ciudades, y en seis de ellas el mejor resultado fue de un operador regional.",
+      "cuerpo": [
+        "El índice, llamado Game Score, mide el desempeño de la conexión durante los juegos en línea, donde cuenta no solo la velocidad sino el retardo de la respuesta. Según la CRC, ETB ganó en Bogotá, EMCALI en Cali, SOMOS en Medellín, Intercaribe en Barranquilla, Tu Norte TV en Cúcuta e Intercol en Valledupar.",
+        "Claro obtuvo el mejor puntaje en Ibagué, Villavicencio, Bucaramanga, Tunja, Armenia y Neiva, y quedó segundo en Bogotá, Cali, Barranquilla, Pereira y Popayán. Movistar lideró en Pereira, Cartagena y Popayán. El puntaje más alto de las 15 ciudades fue el de SOMOS en Medellín, con 82,04, seguido de Intercol en Valledupar (81,73) e Intercaribe en Barranquilla (81,33).",
+        "Las mediciones tienen corte a junio de 2026 y se hicieron en las 15 ciudades con mejor índice de calidad de la experiencia. La CRC advierte que la experiencia en cada hogar puede variar. Tigo no quedó primero en ninguna de las 15 ciudades."
+      ],
+      "mirada": "Sirve para elegir, pero llega con seis meses de atraso y solo para 15 ciudades: el resto del país no tiene con qué comparar.",
+      "titular_corto": "El mejor internet para jugar",
+      "por_que_importa": "quien juega en línea puede comparar operadores en su ciudad con un dato oficial, y descubrir que la opción local a veces le gana a las grandes.",
+      "dato": {
+        "etiqueta": "El mejor puntaje",
+        "texto": "82,04 puntos: SOMOS en Medellín, el más alto de las 15 ciudades, según la CRC."
+      },
+      "publicado": "2026-12-21T22:16:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-21-crc-mide-que-operador-da-mejor-internet-para-jugar-en-linea.jpg",
+        "alt": "Un computador para videojuegos con dos monitores, teclado y mouse (imagen ilustrativa)",
+        "autor": "Tom Paton",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/192169799@N02/50951938888/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Comisión de Regulación de Comunicaciones (CRC)",
+          "url": "https://www.crcom.gov.co/es/noticias/comunicado-prensa/mejor-operador-internet-videojuegos-colombia"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-epic-prohibe-entrenar-ia-con-fortnite-y-sus-juegos",
       "seccion": "Videojuegos y series",
       "titular": "Epic prohíbe entrenar IA con Fortnite y sus juegos, aunque dice apostarle todo a la IA",

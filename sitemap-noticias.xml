@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-21-crc-mide-que-operador-da-mejor-internet-para-jugar-en-linea.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-21T22:16:00-05:00</news:publication_date><news:title>Para jugar en línea, los operadores regionales le ganan a los grandes en 6 de 15 ciudades</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-21-epic-prohibe-entrenar-ia-con-fortnite-y-sus-juegos.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-21T16:20:00-05:00</news:publication_date><news:title>Epic prohíbe entrenar IA con Fortnite y sus juegos, aunque dice apostarle todo a la IA</news:title>
@@ -19,21 +23,5 @@
   <url><loc>https://tecnocriticos.com/n/2026-12-20-nueva-york-veta-la-ley-contra-los-precios-segun-tus-datos-personales.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-20T12:28:00-05:00</news:publication_date><news:title>Nueva York veta la ley que prohibía cobrar precios distintos según tus datos personales</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-19-mintic-suma-9-456-millones-en-sanciones-a-operadores-moviles.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-19T20:31:00-05:00</news:publication_date><news:title>MinTIC suma 9.456 millones de pesos en sanciones a operadores móviles desde agosto</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-19-xbox-y-skydance-haran-una-pelicula-de-halo-y-una-serie-de-warcraft.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-19T16:10:00-05:00</news:publication_date><news:title>Xbox y Skydance harán la primera película de Halo y una serie de Warcraft</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-19-anthropic-bloqueara-en-claude-la-investigacion-para-entrenar-modelos-de-lenguaje.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-19T12:39:00-05:00</news:publication_date><news:title>Anthropic bloqueará en Claude la investigación para entrenar modelos de lenguaje</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-19-crc-bloqueo-llamadas-del-exterior-que-suplantan-numeros-colombianos.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-19T10:56:00-05:00</news:publication_date><news:title>La CRC fija cómo bloquear las llamadas del exterior que se hacen pasar por colombianas</news:title>
   </news:news></url>
 </urlset>
