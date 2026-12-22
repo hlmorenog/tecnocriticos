@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Xbox Live está caído en todo el mundo y no deja iniciar sesión en las consolas</title>
+   <link>https://tecnocriticos.com/n/2026-12-22-xbox-live-esta-caido-y-no-deja-iniciar-sesion-en-las-consolas.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-22-xbox-live-esta-caido-y-no-deja-iniciar-sesion-en-las-consolas.html</guid>
+   <pubDate>Tue, 22 Dec 2026 10:24:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>Microsoft reconoce una falla grave desde las 5:30 a. m. de Colombia, que afecta consolas, PC, celulares y juego en la nube. Aún no explica la causa. Por qué importa: si tu Xbox no te deja entrar, lo más probable es que no sea tu consola ni tu internet, sino la falla que Microsoft ya reconoció.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-22-xbox-live-esta-caido-y-no-deja-iniciar-sesion-en-las-consolas.jpg" length="47389" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Emcali atribuye a ataques informáticos las fallas de internet de 10.000 usuarios en Cali</title>
    <link>https://tecnocriticos.com/n/2026-12-22-emcali-atribuye-a-ataques-informaticos-las-fallas-de-internet-en-cali.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-22-emcali-atribuye-a-ataques-informaticos-las-fallas-de-internet-en-cali.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Tue, 08 Dec 2026 20:22:00 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>Microsoft lleva a la nube el que llama el juego más vendido en un lanzamiento en la historia de Xbox, en plena escasez de consolas. Por qué importa: jugar sin comprar consola reduce la barrera de entrada, pero traslada la exigencia a la calidad del internet de cada hogar.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-08-gta-vi-llega-a-televisores-samsung-sin-consola-por-la-nube-de-xbox.jpg" length="47389" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Reddit limitará en todo el mundo las cuentas que su modelo crea de adolescentes</title>
-   <link>https://tecnocriticos.com/n/2026-12-08-reddit-restringe-a-adolescentes-en-todo-el-mundo-con-prediccion-de-edad.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-08-reddit-restringe-a-adolescentes-en-todo-el-mundo-con-prediccion-de-edad.html</guid>
-   <pubDate>Tue, 08 Dec 2026 15:50:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>La red social usará un modelo que estima la edad de cada cuenta y restringirá el chat, los perfiles públicos y el contenido para adultos a quienes crea menores de 18. Por qué importa: la regla aplica también en Colombia, y muestra cómo las redes empiezan a usar IA para decidir quién es menor sin pedir documentos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-08-reddit-restringe-a-adolescentes-en-todo-el-mundo-con-prediccion-de-edad.jpg" length="31521" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

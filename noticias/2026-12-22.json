@@ -2,6 +2,46 @@
   "fecha": "2026-12-22",
   "noticias": [
     {
+      "id": "2026-12-22-xbox-live-esta-caido-y-no-deja-iniciar-sesion-en-las-consolas",
+      "seccion": "Videojuegos y series",
+      "titular": "Xbox Live está caído en todo el mundo y no deja iniciar sesión en las consolas",
+      "entradilla": "Microsoft reconoce una falla grave desde las 5:30 a. m. de Colombia, que afecta consolas, PC, celulares y juego en la nube. Aún no explica la causa.",
+      "lead": "Xbox Live sufre este 22 de diciembre una caída mundial que impide iniciar sesión en las consolas y bloquea la mayoría de los juegos. Microsoft la reconoce en su página de estado y admite que la solución tarda más de lo previsto.",
+      "cuerpo": [
+        "Según esa página, la falla empezó a las 5:30 a. m., hora de Colombia, y afecta a Xbox Series X y S, Xbox One, Xbox 360, la aplicación de Windows, los celulares y el juego en la nube. Quien logra entrar puede ser desconectado, y lo que exige sesión, como la mayoría de los juegos y las aplicaciones, no está disponible.",
+        "PCMag reporta que las quejas en Downdetector, un sitio que reúne reportes de usuarios, bajaron tras la primera hora y media y luego volvieron a subir a más de 3.500. También aumentaron las de Minecraft, Fortnite, Roblox, Call of Duty y GTA VI, quizá porque los jugadores no logran entrar a Xbox.",
+        "Microsoft no ha explicado la causa ni ha dado una hora para el arreglo. Polygon señala que los juegos que exigen una cuenta de Xbox no funcionan y que por ahora solo queda el modo sin conexión. El mismo medio recuerda que otra caída grave, hace unos meses, dejó a los jugadores sin sus juegos digitales."
+      ],
+      "mirada": "Pagaste la consola y el juego, pero la llave la tiene un servidor de Microsoft: cuando se cae, lo tuyo deja de abrir.",
+      "titular_corto": "Xbox Live está caído",
+      "por_que_importa": "si tu Xbox no te deja entrar, lo más probable es que no sea tu consola ni tu internet, sino la falla que Microsoft ya reconoció.",
+      "dato": {
+        "etiqueta": "Desde cuándo",
+        "texto": "5:30 a. m. de Colombia: la hora de inicio de la falla, según la página de estado de Xbox."
+      },
+      "publicado": "2026-12-22T10:24:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-22-xbox-live-esta-caido-y-no-deja-iniciar-sesion-en-las-consolas.jpg",
+        "alt": "Control inalámbrico Xbox Elite Series 2 sobre su base de carga (imagen ilustrativa)",
+        "autor": "Helmuhd Moreno",
+        "fuente": "Tecnocríticos"
+      },
+      "fuentes": [
+        {
+          "nombre": "Estado de Xbox (página oficial)",
+          "url": "https://support.xbox.com/en-US/xbox-live-status"
+        },
+        {
+          "nombre": "PCMag",
+          "url": "https://www.pcmag.com/news/is-xbox-down-major-outage-locks-players-out-of-their-favorite-games"
+        },
+        {
+          "nombre": "Polygon",
+          "url": "https://www.polygon.com/xbox-live-down-sign-in-issues/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-emcali-atribuye-a-ataques-informaticos-las-fallas-de-internet-en-cali",
       "seccion": "Colombia",
       "titular": "Emcali atribuye a ataques informáticos las fallas de internet de 10.000 usuarios en Cali",
