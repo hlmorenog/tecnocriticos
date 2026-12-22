@@ -9,12 +9,20 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
-   <title>Xbox Live está caído en todo el mundo y no deja iniciar sesión en las consolas</title>
+   <title>El Congreso de EE. UU. aprueba prohibir la venta de los chips de IA más avanzados a China</title>
+   <link>https://tecnocriticos.com/n/2026-12-22-el-congreso-de-ee-uu-aprueba-vetar-la-venta-de-chips-de-ia-avanzados-a-china.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-22-el-congreso-de-ee-uu-aprueba-vetar-la-venta-de-chips-de-ia-avanzados-a-china.html</guid>
+   <pubDate>Tue, 22 Dec 2026 11:55:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>La ley pasó por 331 votos contra 0 y queda en manos de Trump, que no ha dicho si la firmará. China promete represalias y Europa y Japón también se oponen. Por qué importa: los chips deciden quién puede crear la IA más potente, y China ya anunció contramedidas que pueden reabrir la guerra comercial.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-22-el-congreso-de-ee-uu-aprueba-vetar-la-venta-de-chips-de-ia-avanzados-a-china.jpg" length="151744" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Xbox Live vuelve tras una caída mundial que impidió entrar a las consolas</title>
    <link>https://tecnocriticos.com/n/2026-12-22-xbox-live-esta-caido-y-no-deja-iniciar-sesion-en-las-consolas.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-22-xbox-live-esta-caido-y-no-deja-iniciar-sesion-en-las-consolas.html</guid>
    <pubDate>Tue, 22 Dec 2026 10:24:00 -0500</pubDate>
    <category>Videojuegos y series</category>
-   <description>Microsoft reconoce una falla grave desde las 5:30 a. m. de Colombia, que afecta consolas, PC, celulares y juego en la nube. Aún no explica la causa. Por qué importa: si tu Xbox no te deja entrar, lo más probable es que no sea tu consola ni tu internet, sino la falla que Microsoft ya reconoció.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-22-xbox-live-esta-caido-y-no-deja-iniciar-sesion-en-las-consolas.jpg" length="47389" type="image/jpeg"/>
+   <description>La falla empezó a las 5:30 a. m. de Colombia y afectó consolas, PC, celulares y juego en la nube. Microsoft la da por resuelta, sin explicar la causa. Por qué importa: si tu Xbox no te dejó entrar en la mañana, no era tu consola ni tu internet: era una falla de Microsoft, y ya deberías poder iniciar sesión.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-22-xbox-live-esta-caido-y-no-deja-iniciar-sesion-en-las-consolas.jpg" length="47389" type="image/jpeg"/>
   </item>
   <item>
    <title>Emcali atribuye a ataques informáticos las fallas de internet de 10.000 usuarios en Cali</title>
@@ -399,14 +407,6 @@
    <pubDate>Wed, 09 Dec 2026 11:40:00 -0500</pubDate>
    <category>Colombia</category>
    <description>Un radar está fuera de servicio y el otro funciona con capacidad reducida, según un informe técnico citado por la entidad. Por qué importa: de esos radares depende cuántos vuelos pueden aterrizar y despegar por hora en El Dorado, y con eso las demoras de miles de viajeros.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-09-sic-indaga-contratos-de-mantenimiento-de-radares-de-el-dorado.jpg" length="133318" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>GTA VI ya se puede jugar sin consola en televisores Samsung por la nube de Xbox</title>
-   <link>https://tecnocriticos.com/n/2026-12-08-gta-vi-llega-a-televisores-samsung-sin-consola-por-la-nube-de-xbox.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-08-gta-vi-llega-a-televisores-samsung-sin-consola-por-la-nube-de-xbox.html</guid>
-   <pubDate>Tue, 08 Dec 2026 20:22:00 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>Microsoft lleva a la nube el que llama el juego más vendido en un lanzamiento en la historia de Xbox, en plena escasez de consolas. Por qué importa: jugar sin comprar consola reduce la barrera de entrada, pero traslada la exigencia a la calidad del internet de cada hogar.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-08-gta-vi-llega-a-televisores-samsung-sin-consola-por-la-nube-de-xbox.jpg" length="47389" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

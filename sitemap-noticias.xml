@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-22-el-congreso-de-ee-uu-aprueba-vetar-la-venta-de-chips-de-ia-avanzados-a-china.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-22T11:55:00-05:00</news:publication_date><news:title>El Congreso de EE. UU. aprueba prohibir la venta de los chips de IA más avanzados a China</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-22-xbox-live-esta-caido-y-no-deja-iniciar-sesion-en-las-consolas.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-22T10:24:00-05:00</news:publication_date><news:title>Xbox Live está caído en todo el mundo y no deja iniciar sesión en las consolas</news:title>
+    <news:publication_date>2026-12-22T10:24:00-05:00</news:publication_date><news:title>Xbox Live vuelve tras una caída mundial que impidió entrar a las consolas</news:title>
   </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-22-emcali-atribuye-a-ataques-informaticos-las-fallas-de-internet-en-cali.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
