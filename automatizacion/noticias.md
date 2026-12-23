@@ -46,6 +46,7 @@ Tecnocríticos es un medio serio. Estas reglas están por encima de cualquier cu
 3. **Cada cifra, contra su origen.** Antes de mostrar la propuesta, se verifica cada número en la fuente original o se atribuye con precisión a quien lo reporta («según Bain, citado por CNBC»). No se presenta una cifra fuera de su contexto (por ejemplo, un dato global o de otro periodo como si fuera del día). Si no se puede confirmar, se quita.
 4. **Las normas del manual se cumplen antes de mostrar la propuesta:** titular de hasta 90 caracteres, lead de 25 a 45 palabras, mirada crítica de máximo 25 palabras.
 5. **Solo temas a la altura del medio.** No se proponen curiosidades ni notas menores para llenar un espacio.
+6. **Decir qué quedó por fuera** (regla del 22 de diciembre de 2026). Cada propuesta termina con «Quedaron por fuera»: dos o tres noticias que se vieron y no se eligieron, con una línea cada una (qué pasó y por qué no se eligió). Así la dirección puede cambiar la elección. Si solo se leyó el titular, se dice. Si no hubo otras opciones, también se dice.
 
 ## Cómo escribir
 

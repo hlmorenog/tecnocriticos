@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Musk y SpaceX regalan acciones a 9,2 millones de niños que no podrán venderlas pronto](https://tecnocriticos.com/n/2026-12-22-musk-y-spacex-dan-acciones-a-millones-de-ninos-de-ee-uu.html): Cada niño recibió dos acciones, por algo más de 300 dólares, en las cuentas de inversión que creó el gobierno de Trump. El regalo es real, pero tiene letra pequeña.
 - [EE. UU. demanda a Roblox y lo acusa de engañar a los padres sobre la seguridad infantil](https://tecnocriticos.com/n/2026-12-22-ee-uu-demanda-a-roblox-por-enganar-a-los-padres-sobre-la-seguridad-de-los-ninos.html): El regulador del comercio dice que la plataforma prometía protección mientras dejaba a los niños expuestos a adultos desconocidos. Roblox rechaza las acusaciones.
 - [El Congreso de EE. UU. aprueba prohibir la venta de los chips de IA más avanzados a China](https://tecnocriticos.com/n/2026-12-22-el-congreso-de-ee-uu-aprueba-vetar-la-venta-de-chips-de-ia-avanzados-a-china.html): La ley pasó por 331 votos contra 0 y queda en manos de Trump, que no ha dicho si la firmará. China promete represalias y Europa y Japón también se oponen.
 - [Xbox Live vuelve tras una caída mundial que impidió entrar a las consolas](https://tecnocriticos.com/n/2026-12-22-xbox-live-esta-caido-y-no-deja-iniciar-sesion-en-las-consolas.html): La falla empezó a las 5:30 a. m. de Colombia y afectó consolas, PC, celulares y juego en la nube. Microsoft la da por resuelta, sin explicar la causa.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [TP-Link Systems cambia su nombre a Arqorem para separarse de la TP-Link china](https://tecnocriticos.com/n/2026-12-18-tp-link-systems-cambia-su-nombre-a-arqorem.html): Los routers seguirán con la marca TP-Link; lo que cambia es la empresa estadounidense que los vende, en medio de la presión de EE. UU. sobre los equipos chinos.
 - [Avengers: Doomsday arranca con 101 millones de dólares y bate récords, también en Colombia](https://tecnocriticos.com/n/2026-12-18-avengers-doomsday-arranca-con-101-millones-en-su-primer-dia.html): La nueva película de los Vengadores llega hoy a Estados Unidos con proyecciones de más de 900 millones de dólares en su primer fin de semana.
 - [Lutnick anuncia que los chips de IA deberán verificar su ubicación contra el contrabando](https://tecnocriticos.com/n/2026-12-17-lutnick-anuncia-que-los-chips-de-ia-deberan-verificar-su-ubicacion.html): El secretario de Comercio de EE. UU. compareció ante el Senado por los chips de Nvidia que llegaron a China y culpó a otros miembros del Gobierno.
-- [GTA VI y Zelda llevan el gasto en videojuegos de EE. UU. a un récord de noviembre](https://tecnocriticos.com/n/2026-12-17-gta-vi-y-zelda-llevan-el-gasto-en-videojuegos-de-ee-uu-a-un-record.html): El mes más flojo en tres décadas, el de 2025, dio paso un año después a la mejor cifra de noviembre de la historia en ese mercado.
 
 ## Datos
 
