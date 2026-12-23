@@ -59,6 +59,9 @@ MESA_OPCIONES = [("si", "Sí"), ("no", "No"), ("tv", "Tal vez")]
 # Columnas de opinión, de la más reciente a la más antigua. La primera se publica en columna.html;
 # las anteriores quedan en c/<slug>.html. El cuerpo de cada una está en herramientas/columnas/<slug>.html.
 COLUMNAS = [
+    {"slug": "2026-12-23-tranquilos-la-ia-es-una-moda", "titulo": "Tranquilos, la IA es una moda (como lo fue internet)",
+     "resumen": "La noticia no es quién pierde el puesto. Es quién decidió, con toda la calma del mundo, no aprender nada nuevo.",
+     "fecha": "2026-12-23", "semana": "Semana 52 · 23 de diciembre"},
     {"slug": "2026-12-17-marvel-raspa-el-fondo-de-la-olla", "titulo": "Marvel raspa el fondo de la olla",
      "resumen": "Después de servir el mejor plato de su historia, Marvel decidió vivir de raspar el fondo de la olla. Y sabe que lo está haciendo.",
      "fecha": "2026-12-17", "semana": "Semana 51 · 17 de diciembre"},
