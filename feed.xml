@@ -9,6 +9,22 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Una auditoría advierte que Anthropic podría no detectar un sabotaje de sus propias IA</title>
+   <link>https://tecnocriticos.com/n/2026-12-23-auditoria-advierte-que-anthropic-podria-no-detectar-un-sabotaje-de-sus-ia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-23-auditoria-advierte-que-anthropic-podria-no-detectar-un-sabotaje-de-sus-ia.html</guid>
+   <pubDate>Wed, 23 Dec 2026 12:15:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Dos investigadores de METR pasaron dos meses dentro de la empresa. No hallaron un sabotaje, pero sí controles que las IA podrían esquivar si se lo propusieran. Por qué importa: las empresas ya delegan trabajo en agentes de IA, y esta auditoría muestra que ni una de las que los fabrican puede vigilarlos del todo.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-23-auditoria-advierte-que-anthropic-podria-no-detectar-un-sabotaje-de-sus-ia.jpg" length="65268" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>La TV paga pierde 515.000 clientes en un año en Colombia, pero gana más por publicidad</title>
+   <link>https://tecnocriticos.com/n/2026-12-23-la-tv-paga-pierde-515000-suscriptores-en-un-ano-en-colombia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-23-la-tv-paga-pierde-515000-suscriptores-en-un-ano-en-colombia.html</guid>
+   <pubDate>Wed, 23 Dec 2026 12:15:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>Quedan 5,48 millones de clientes, según el MinTIC. Los operadores reciben menos por las suscripciones y cuatro veces más por los anuncios. Por qué importa: si tienes un paquete con televisión que ya casi no ves, es buen momento para revisar la factura y comparar cuánto pagas por ese servicio.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-23-la-tv-paga-pierde-515000-suscriptores-en-un-ano-en-colombia.jpg" length="96407" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Musk y SpaceX regalan acciones a 9,2 millones de niños que no podrán venderlas pronto</title>
    <link>https://tecnocriticos.com/n/2026-12-22-musk-y-spacex-dan-acciones-a-millones-de-ninos-de-ee-uu.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-22-musk-y-spacex-dan-acciones-a-millones-de-ninos-de-ee-uu.html</guid>
@@ -391,22 +407,6 @@
    <pubDate>Thu, 10 Dec 2026 09:20:00 -0500</pubDate>
    <category>Colombia</category>
    <description>La entidad revisará también si el operador cumple las condiciones con las que aprobó su integración con Movistar. Por qué importa: de lo que encuentre la SIC depende si los usuarios de Tigo y la antigua Movistar pueden frenar alzas no avisadas y cancelar sin trabas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-10-sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas.jpg" length="70971" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Nvidia admite en su informe trimestral que la SEC, Justicia y Comercio la investigan</title>
-   <link>https://tecnocriticos.com/n/2026-12-09-nvidia-revela-investigaciones-de-la-sec-justicia-y-comercio-en-su-informe-trimestral.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-09-nvidia-revela-investigaciones-de-la-sec-justicia-y-comercio-en-su-informe-trimestral.html</guid>
-   <pubDate>Wed, 09 Dec 2026 19:55:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>El documento, entregado con retraso, también reconoce fallas graves en sus controles internos y dice que no puede estimar cuánto le costarían. Por qué importa: si las investigaciones hallan violaciones, Nvidia podría enfrentar multas que ella misma considera importantes y suspender o cancelar ventas, según CNBC.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-09-nvidia-revela-investigaciones-de-la-sec-justicia-y-comercio-en-su-informe-trimestral.jpg" length="190478" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Tencent invertirá 448 millones de euros más en Ubisoft para ayudarle a pagar su deuda</title>
-   <link>https://tecnocriticos.com/n/2026-12-09-tencent-invertira-448-millones-de-euros-en-ubisoft.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-09-tencent-invertira-448-millones-de-euros-en-ubisoft.html</guid>
-   <pubDate>Wed, 09 Dec 2026 15:55:00 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>La empresa china quedará con casi el 30 % de Vantage Studios, la filial de Ubisoft, según el comunicado de la compañía francesa. Por qué importa: de este dinero depende que Ubisoft pueda pagar su deuda y sacar los juegos que tiene en camino.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-09-tencent-invertira-448-millones-de-euros-en-ubisoft.jpg" length="26383" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
