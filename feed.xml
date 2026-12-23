@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Un streamer copió con IA, en vivo y en 20 minutos, un videojuego que aún no ha salido</title>
+   <link>https://tecnocriticos.com/n/2026-12-23-un-streamer-copio-con-ia-un-videojuego-que-aun-no-sale.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-23-un-streamer-copio-con-ia-un-videojuego-que-aun-no-sale.html</guid>
+   <pubDate>Wed, 23 Dec 2026 16:22:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>xQc usó Claude para imitar Basement to the Sky, el proyecto de una sola persona. Dice que no lo publicará, pero en la industria crece el miedo a mostrar demos. Por qué importa: las demos gratis son la forma en que los estudios pequeños se dan a conocer; si publicarlas es arriesgarse a una copia, tendrás menos juegos para probar.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-23-un-streamer-copio-con-ia-un-videojuego-que-aun-no-sale.jpg" length="114138" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Una auditoría advierte que Anthropic podría no detectar un sabotaje de sus propias IA</title>
    <link>https://tecnocriticos.com/n/2026-12-23-auditoria-advierte-que-anthropic-podria-no-detectar-un-sabotaje-de-sus-ia.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-23-auditoria-advierte-que-anthropic-podria-no-detectar-un-sabotaje-de-sus-ia.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Thu, 10 Dec 2026 12:31:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>La revista lo presenta como la figura que más marcó el año en la IA, y como alguien que encarna sus contradicciones. Por qué importa: por segundo año seguido, Time pone a la IA en el centro del año, y esta vez elige a quien más habla de sus riesgos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-10-time-elige-a-dario-amodei-de-anthropic-persona-del-ano.jpg" length="55970" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>La SIC ordena una inspección a Tigo por las alzas en sus planes y las trabas para cancelar</title>
-   <link>https://tecnocriticos.com/n/2026-12-10-sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-10-sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas.html</guid>
-   <pubDate>Thu, 10 Dec 2026 09:20:00 -0500</pubDate>
-   <category>Colombia</category>
-   <description>La entidad revisará también si el operador cumple las condiciones con las que aprobó su integración con Movistar. Por qué importa: de lo que encuentre la SIC depende si los usuarios de Tigo y la antigua Movistar pueden frenar alzas no avisadas y cancelar sin trabas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-10-sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas.jpg" length="70971" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
