@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Un streamer copió con IA, en vivo y en 20 minutos, un videojuego que aún no ha salido](https://tecnocriticos.com/n/2026-12-23-un-streamer-copio-con-ia-un-videojuego-que-aun-no-sale.html): xQc usó Claude para imitar Basement to the Sky, el proyecto de una sola persona. Dice que no lo publicará, pero en la industria crece el miedo a mostrar demos.
 - [Una auditoría advierte que Anthropic podría no detectar un sabotaje de sus propias IA](https://tecnocriticos.com/n/2026-12-23-auditoria-advierte-que-anthropic-podria-no-detectar-un-sabotaje-de-sus-ia.html): Dos investigadores de METR pasaron dos meses dentro de la empresa. No hallaron un sabotaje, pero sí controles que las IA podrían esquivar si se lo propusieran.
 - [La TV paga pierde 515.000 clientes en un año en Colombia, pero gana más por publicidad](https://tecnocriticos.com/n/2026-12-23-la-tv-paga-pierde-515000-suscriptores-en-un-ano-en-colombia.html): Quedan 5,48 millones de clientes, según el MinTIC. Los operadores reciben menos por las suscripciones y cuatro veces más por los anuncios.
 - [Musk y SpaceX regalan acciones a 9,2 millones de niños que no podrán venderlas pronto](https://tecnocriticos.com/n/2026-12-22-musk-y-spacex-dan-acciones-a-millones-de-ninos-de-ee-uu.html): Cada niño recibió dos acciones, por algo más de 300 dólares, en las cuentas de inversión que creó el gobierno de Trump. El regalo es real, pero tiene letra pequeña.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [La CRC fija cómo bloquear las llamadas del exterior que se hacen pasar por colombianas](https://tecnocriticos.com/n/2026-12-19-crc-bloqueo-llamadas-del-exterior-que-suplantan-numeros-colombianos.html): Los operadores móviles tendrán tres meses para cortar las llamadas internacionales que usan números colombianos para estafar, sin afectar a quienes viajan con roaming.
 - [Bogotá empezará el 15 de enero a retirar en masa los cables abandonados de sus postes](https://tecnocriticos.com/n/2026-12-18-bogota-empieza-a-retirar-los-cables-abandonados-de-sus-postes.html): Enel y los operadores de telecomunicaciones trabajarán por zonas durante todo 2027. Hasta 7 de cada 10 cables revisados este año no tenían dueño identificable.
 - [Paradox, la creadora de Crusader Kings, obliga a su personal a usar IA generativa](https://tecnocriticos.com/n/2026-12-18-paradox-obliga-a-su-personal-a-usar-ia-generativa.html): Una presentación interna dijo que no usarla tendrá consecuencias. La empresa admitió que el tono fue agresivo, pero mantiene que quiere que sus equipos la usen.
-- [TP-Link Systems cambia su nombre a Arqorem para separarse de la TP-Link china](https://tecnocriticos.com/n/2026-12-18-tp-link-systems-cambia-su-nombre-a-arqorem.html): Los routers seguirán con la marca TP-Link; lo que cambia es la empresa estadounidense que los vende, en medio de la presión de EE. UU. sobre los equipos chinos.
 
 ## Datos
 

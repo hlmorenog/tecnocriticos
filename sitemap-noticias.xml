@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-23-un-streamer-copio-con-ia-un-videojuego-que-aun-no-sale.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-23T16:22:00-05:00</news:publication_date><news:title>Un streamer copió con IA, en vivo y en 20 minutos, un videojuego que aún no ha salido</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-23-auditoria-advierte-que-anthropic-podria-no-detectar-un-sabotaje-de-sus-ia.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-23T12:15:00-05:00</news:publication_date><news:title>Una auditoría advierte que Anthropic podría no detectar un sabotaje de sus propias IA</news:title>

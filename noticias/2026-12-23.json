@@ -2,6 +2,53 @@
   "fecha": "2026-12-23",
   "noticias": [
     {
+      "id": "2026-12-23-un-streamer-copio-con-ia-un-videojuego-que-aun-no-sale",
+      "seccion": "Videojuegos y series",
+      "titular": "Un streamer copió con IA, en vivo y en 20 minutos, un videojuego que aún no ha salido",
+      "entradilla": "xQc usó Claude para imitar Basement to the Sky, el proyecto de una sola persona. Dice que no lo publicará, pero en la industria crece el miedo a mostrar demos.",
+      "lead": "El streamer xQc recreó en vivo el 21 de diciembre, con la inteligencia artificial Claude y en unos 20 minutos, la idea de Basement to the Sky, un videojuego independiente que saldrá en 2027. Quien lo desarrolla lleva más de un año trabajando en él.",
+      "cuerpo": [
+        "xQc, con más de 12 millones de seguidores en Twitch, abrió la página del juego, preguntó a su audiencia qué pasaría si robaba la idea y pidió a Claude algo muy parecido. El resultado fue un prototipo tosco, que solo imita el comienzo: armar y lanzar cohetes caseros. Asegura que no lo publicará y que nunca le pidió a la IA copiar otro juego.",
+        "June, de 25 años, que firma como Orange3000K, reconoce que las ideas no tienen derechos de autor y que legalmente no puede hacer nada. Teme que otros sigan el ejemplo y publiquen copias antes que el original, y ha pedido que nadie acose al streamer. Su demo también usó IA en la música, la traducción y algunas texturas; dice que la reemplazará en el juego final.",
+        "No es un caso aislado. Según IGN, Needle in a Haystack Simulator ya fue copiado, otros estudios prefieren no publicar demos y Steam canceló su festival de febrero por la avalancha de juegos hechos con IA de poca calidad.",
+        "Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, entre ellas Claude, la IA que usó el streamer, en su trabajo editorial."
+      ],
+      "mirada": "Copiar la idea tomó 20 minutos; crear el juego, más de un año. Si mostrar una demo sale tan caro, los pequeños dejarán de mostrarlas.",
+      "titular_corto": "Copian un juego con IA",
+      "por_que_importa": "las demos gratis son la forma en que los estudios pequeños se dan a conocer; si publicarlas es arriesgarse a una copia, tendrás menos juegos para probar.",
+      "dato": {
+        "etiqueta": "La diferencia",
+        "texto": "20 minutos para la copia y más de un año para el original, según IGN."
+      },
+      "publicado": "2026-12-23T16:22:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-23-un-streamer-copio-con-ia-un-videojuego-que-aun-no-sale.jpg",
+        "alt": "Un portátil con un programa de desarrollo de videojuegos en la pantalla (imagen ilustrativa)",
+        "autor": "I G (qubodup)",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/qubodup/16029859582/"
+      },
+      "fuentes": [
+        {
+          "nombre": "IGN",
+          "url": "https://www.ign.com/articles/solo-dev-reacts-to-streamer-xqc-cloning-game-with-ai"
+        },
+        {
+          "nombre": "God is a Geek",
+          "url": "https://godisageek.com/2026/12/xqc-claude-basement-to-the-sky-clone/"
+        },
+        {
+          "nombre": "Eurogamer",
+          "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky"
+        },
+        {
+          "nombre": "Game Rant",
+          "url": "https://gamerant.com/xqc-basement-sky-steam-ai-game-response/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-auditoria-advierte-que-anthropic-podria-no-detectar-un-sabotaje-de-sus-ia",
       "seccion": "IA y tecnología",
       "titular": "Una auditoría advierte que Anthropic podría no detectar un sabotaje de sus propias IA",
