@@ -2,53 +2,6 @@
   "fecha": "2026-12-22",
   "noticias": [
     {
-      "id": "2026-12-22-musk-y-spacex-dan-acciones-a-millones-de-ninos-de-ee-uu",
-      "seccion": "IA y tecnología",
-      "titular": "Musk y SpaceX regalan acciones a 9,2 millones de niños que no podrán venderlas pronto",
-      "entradilla": "Cada niño recibió dos acciones, por algo más de 300 dólares, en las cuentas de inversión que creó el gobierno de Trump. El regalo es real, pero tiene letra pequeña.",
-      "lead": "Elon Musk y SpaceX entregaron el 21 de diciembre dos acciones de la empresa a cada una de 9,2 millones de cuentas de inversión de niños en Estados Unidos. Valían algo más de 300 dólares, pero en general no podrán venderlas en cinco años.",
-      "cuerpo": [
-        "SpaceX informó que puso una acción por cuenta y que Musk aportó otra de las suyas. Van a las Trump Accounts, cuentas que el gobierno abre a menores de 18 años con número de Seguro Social. Solo las recibieron las que un padre o tutor había activado hasta el 17 de diciembre. Hay más de 70 millones de cuentas creadas; la empresa dice que los nacidos hasta el 31 de diciembre de 2026 tienen plazo hasta diciembre de 2028.",
-        "Las acciones deben quedarse en la cuenta cinco años o hasta que el niño cumpla 18, lo que ocurra primero, según The Philadelphia Inquirer. Estas cuentas eran solo para fondos que reparten el dinero entre muchas empresas. En septiembre, el Tesoro permitió donar acciones individuales y reconoció que eso concentra más el riesgo, reporta NPR.",
-        "El mismo medio recuerda que Musk donó 276 millones de dólares a candidatos republicanos en las elecciones de noviembre. Si se activaran todas las cuentas, el regalo superaría los 20.000 millones de dólares, calcula el Inquirer.",
-        "Nota de transparencia: Tecnocríticos usa herramientas de Anthropic en su trabajo editorial. Tom Brown, cofundador de esa empresa, también prometió donar acciones a estas cuentas. Además, SpaceX compite con Anthropic en inteligencia artificial."
-      ],
-      "mirada": "El regalo es real, pero ata parte del ahorro de millones de niños a una sola empresa: la misma que dirige quien lo da.",
-      "titular_corto": "Musk regala acciones a niños",
-      "por_que_importa": "un ahorro para el futuro suele repartirse entre muchas empresas para bajar el riesgo; aquí, una parte depende de cómo le vaya a una sola.",
-      "dato": {
-        "etiqueta": "Cuántos la recibieron",
-        "texto": "9,2 millones de cuentas, de más de 70 millones creadas: cerca de una de cada ocho, según SpaceX."
-      },
-      "publicado": "2026-12-23T07:21:00-05:00",
-      "imagen": {
-        "archivo": "img/noticias/2026-12-22-musk-y-spacex-dan-acciones-a-millones-de-ninos-de-ee-uu.jpg",
-        "alt": "Elon Musk en la conferencia conservadora CPAC de 2025, en Maryland, Estados Unidos",
-        "autor": "Gage Skidmore",
-        "licencia": "CC BY-SA 2.0",
-        "fuente": "Flickr",
-        "url": "https://www.flickr.com/photos/gageskidmore/54349799839/"
-      },
-      "fuentes": [
-        {
-          "nombre": "SpaceX (comunicado)",
-          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx"
-        },
-        {
-          "nombre": "NPR",
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children"
-        },
-        {
-          "nombre": "The Philadelphia Inquirer",
-          "url": "https://www.inquirer.com/news/nation-world/tump-accounts-children-musk-spacex-stock-donation-20261222.html"
-        },
-        {
-          "nombre": "IRS",
-          "url": "https://www.irs.gov/trumpaccounts"
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-ee-uu-demanda-a-roblox-por-enganar-a-los-padres-sobre-la-seguridad-de-los-ninos",
       "seccion": "Videojuegos y series",
       "titular": "EE. UU. demanda a Roblox y lo acusa de engañar a los padres sobre la seguridad infantil",
