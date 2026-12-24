@@ -2,6 +2,60 @@
   "fecha": "2026-12-24",
   "noticias": [
     {
+      "id": "2026-12-24-la-nueva-serie-de-harry-potter-llega-esta-madrugada",
+      "seccion": "Videojuegos y series",
+      "titular": "La nueva serie de Harry Potter llega esta madrugada a Colombia: a qué hora y cómo sigue",
+      "entradilla": "Los dos primeros episodios salen a las 3:00 a. m. del 25 de diciembre por HBO y HBO Max. Los otros seis, cada domingo.",
+      "lead": "Harry Potter vuelve a empezar, ahora como serie. Los dos primeros episodios de «Harry Potter y la piedra filosofal» se estrenan en Colombia este viernes 25 de diciembre a las 3:00 a. m., por HBO y HBO Max.",
+      "cuerpo": [
+        "El estreno doble dura 2 horas y 8 minutos. La temporada tiene ocho episodios y cubre solo el primer libro: los seis restantes saldrán los domingos a las 8:00 p. m., hora de Colombia, del 3 de enero al 7 de febrero. La segunda temporada, sobre «La cámara secreta», ya está en marcha, aunque sin fecha.",
+        "El elenco es nuevo. Dominic McLaughlin es Harry; Arabella Stanton, Hermione, y Alastair Stout, Ron, elegidos entre unos 40.000 aspirantes. John Lithgow hace de Dumbledore. Francesca Gardiner, que trabajó en «Succession», está al frente de la serie.",
+        "A los invitados al estreno en Londres les pidieron guardar sus reseñas hasta la mañana de Navidad. Las primeras impresiones son en su mayoría entusiastas, aunque un editor de GamesRadar+ duda de que hiciera falta otra versión. J. K. Rowling es productora ejecutiva, y algunos seguidores no la verán por sus posturas sobre las personas trans; ella niega ser transfóbica."
+      ],
+      "mirada": "Las reseñas formales salen casi al tiempo con la serie. Si vas a pagar la suscripción solo por Harry, espera unas horas y léelas primero.",
+      "titular_corto": "Harry Potter vuelve como serie",
+      "por_que_importa": "si pagas HBO Max solo por la serie, la temporada completa se reparte entre diciembre y febrero: conviene saberlo antes de suscribirte.",
+      "dato": {
+        "etiqueta": "Para agendar",
+        "texto": "Episodios 1 y 2: viernes 25 de diciembre, 3:00 a. m. Del 3 al 8: domingos, 8:00 p. m., hasta el 7 de febrero."
+      },
+      "publicado": "2026-12-24T17:04:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-24-la-nueva-serie-de-harry-potter-llega-esta-madrugada.jpg",
+        "alt": "Maqueta del castillo de Hogwarts usada en las películas, en los estudios de Warner Bros. en Londres (imagen ilustrativa)",
+        "autor": "Rob Young",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/rob-young/7119191451/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Minuto60",
+          "url": "https://www.minuto60.com/entretenimiento-cultura/nueva-serie-harry-potter-hbo-max-hora-estreno-como-verla-gratis/21623"
+        },
+        {
+          "nombre": "Polygon",
+          "url": "https://www.polygon.com/harry-potter-tv-series-hbo-release-date-time/"
+        },
+        {
+          "nombre": "El Comercio (Perú)",
+          "url": "https://elcomercio.pe/respuestas/a-que-hora/harry-potter-y-la-piedra-filosofal-capitulos-1-y-2-hora-de-estreno-confirmada-hbo-max-tdpe-noticia/"
+        },
+        {
+          "nombre": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-actors-interview-tv-series-dominic-mclaughlin-1236778255/"
+        },
+        {
+          "nombre": "Kursiv Media",
+          "url": "https://uz.kursiv.media/en/2026-12-24/hbo-harry-potter-tv-reviews/"
+        },
+        {
+          "nombre": "Tecnogus",
+          "url": "https://www.tecnogus.com.co/harry-potter-piedra-filosofal-estreno-hbo-max-2/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-un-tribunal-de-paises-bajos-prohibe-vender-las-gafas-de-meta",
       "seccion": "IA y tecnología",
       "titular": "Un tribunal prohíbe vender las gafas de Meta en Países Bajos por grabar sin aviso claro",
