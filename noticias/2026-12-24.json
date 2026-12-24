@@ -1,0 +1,101 @@
+{
+  "fecha": "2026-12-24",
+  "noticias": [
+    {
+      "id": "2026-12-24-la-sic-ordena-a-tesla-cambiar-su-politica-de-garantias-en-colombia",
+      "seccion": "Colombia",
+      "titular": "La SIC ordena a Tesla cambiar su garantía en Colombia y probar que cumplió las entregas",
+      "entradilla": "Hay cláusulas que podrían limitar el derecho a reparación, cambio o devolución del dinero. También debe probar que cumplió con las entregas atrasadas.",
+      "lead": "La Superintendencia de Industria y Comercio ordenó a Tesla modificar cláusulas de su garantía en Colombia que podrían restringir los derechos de los compradores cuando el carro falla varias veces. La decisión se conoció este 24 de diciembre.",
+      "cuerpo": [
+        "Las cláusulas tienen que ver con la reparación, el cambio del vehículo y la devolución del dinero, y con las que podrían limitar la responsabilidad que comparten el fabricante y el vendedor. La política corregida deberá publicarse y comunicarse a quienes reservaron o compraron un Tesla, incluso si ya lo recibieron.",
+        "El caso viene de mayo, cuando la SIC le dio órdenes por los retrasos en las entregas. Tesla reportó 3.691 vehículos entregados, pero la entidad dice que los soportes no le permitieron verificar del todo el cumplimiento. Ahora debe demostrarlo y acreditar las soluciones que aceptaron los clientes afectados.",
+        "La empresa también debe ajustar la información sobre los sistemas de seguridad de sus carros, probar la existencia y el funcionamiento de los puntos de carga Supercharger que anuncia y facilitar los canales de quejas. Es una orden, no una multa. En los medios consultados no aparece una respuesta de Tesla."
+      ],
+      "mirada": "El Model Y es el carro más matriculado del año en Colombia. Quien vende así no debería necesitar que la SIC le explique la garantía.",
+      "titular_corto": "La SIC le ordena a Tesla",
+      "por_que_importa": "si compraste o reservaste un Tesla, tu garantía podría cambiar a tu favor: la empresa debe avisarte cuando publique la nueva política.",
+      "dato": {
+        "etiqueta": "Las entregas",
+        "texto": "3.691 vehículos reportó Tesla a la SIC, que pidió más pruebas para verificar el cumplimiento."
+      },
+      "publicado": "2026-12-24T09:35:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-24-la-sic-ordena-a-tesla-cambiar-su-politica-de-garantias-en-colombia.jpg",
+        "alt": "Un Tesla Model Y gris estacionado en Australia, con la placa difuminada (imagen ilustrativa)",
+        "autor": "Peugeot206fanboy",
+        "licencia": "Dominio público",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/204745411@N06/55523386623/"
+      },
+      "fuentes": [
+        {
+          "nombre": "La FM",
+          "url": "https://www.lafm.com.co/economia/sic-ordena-cambios-a-tesla-y-exige-respuestas-a-ferrari-421205"
+        },
+        {
+          "nombre": "Caracol Radio",
+          "url": "https://caracol.com.co/2026/12/24/sic-ordena-a-tesla-cambiar-politicas-de-garantia-por-fallas-y-demostrar-que-cumplio-con-entregas/"
+        },
+        {
+          "nombre": "Minuto30",
+          "url": "https://www.minuto30.com/sic-ordena-tesla-cambiar-politica-garantias-colombia/2466261/"
+        },
+        {
+          "nombre": "Infobae (matrículas del Model Y)",
+          "url": "https://www.infobae.com/colombia/2026/12/03/ventas-de-carros-hibridos-y-electricos-se-dispararon-en-colombia-tesla-model-y-y-suzuki-dzire-lideraron-el-mercado/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-la-registraduria-denuncia-374-millones-de-intentos-de-ataque-en-las-elecciones",
+      "seccion": "Colombia",
+      "titular": "La Registraduría denuncia 374 millones de intentos de ataque en las elecciones de 2026",
+      "entradilla": "Asegura que los contuvo y que no afectaron los resultados. La mayoría son peticiones a sus sistemas, no 374 millones de ataques distintos.",
+      "lead": "El registrador nacional, Hernán Penagos, informó el 22 de diciembre que la entidad registró más de 374 millones de intentos de ataque informático durante las elecciones de 2026. La Registraduría asegura que fueron contenidos y que no alteraron los resultados.",
+      "cuerpo": [
+        "El conteo suma cosas muy distintas. Según el reporte de la entidad, citado por El Nuevo Siglo, sus defensas bloquearon 243,2 millones de peticiones maliciosas, 113 millones de eventos para saturar los servidores y 20,5 millones de acciones de bots. En un ataque de saturación, un solo atacante puede enviar millones de peticiones.",
+        "También hubo más de 4.000 copias falsas de la página de la entidad. Penagos dice que los atacantes buscaban alterar datos electorales y llegar a las bases de identificación, que guardan cerca de 1.000 millones de huellas y más de 60 millones de fotos. Sostiene que fue algo organizado, que costaría millones de dólares, pero no señala responsables.",
+        "La Fiscalía tiene los informes e investiga quién está detrás. Penagos reportó conexiones desde Rusia, China, India, Corea, Estados Unidos y Colombia, aunque aclaró que quien ataca puede simular su ubicación. Las elecciones regionales serán el 31 de octubre de 2027."
+      ],
+      "mirada": "Un número enorme impresiona, pero no prueba qué tan protegidos estuvimos. Para eso hace falta una auditoría independiente y pública, antes de 2027.",
+      "titular_corto": "Ataques a la Registraduría",
+      "por_que_importa": "la Registraduría guarda tus huellas, tu foto y tu cédula: a diferencia de una clave, si se filtran no las puedes cambiar.",
+      "dato": {
+        "etiqueta": "Lo que protege",
+        "texto": "Cerca de 1.000 millones de huellas dactilares y más de 60 millones de fotos, según el registrador."
+      },
+      "publicado": "2026-12-24T09:35:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-24-la-registraduria-denuncia-374-millones-de-intentos-de-ataque-en-las-elecciones.jpg",
+        "alt": "Servidores en un centro de datos (imagen ilustrativa)",
+        "autor": "Open Grid Scheduler / Grid Engine",
+        "licencia": "CC0 1.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/opengridscheduler/26655728191/"
+      },
+      "fuentes": [
+        {
+          "nombre": "El Nuevo Siglo",
+          "url": "https://www.elnuevosiglo.com.co/politica/hubo-ataque-sistematico-de-hackers-para-apoderarse-de-bases-de-datos-penagos"
+        },
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/colombia/hernan-penagos-denuncia-mas-de-374-millones-ataques-informaticos-contra-registraduria-elecciones-2026-FG45167615"
+        },
+        {
+          "nombre": "La FM",
+          "url": "https://www.lafm.com.co/politica/registrador-nacional-ataques-ciberneticos-elecciones-organizacion-criminal-421024"
+        },
+        {
+          "nombre": "Minuto30",
+          "url": "https://www.minuto30.com/registraduria-reporto-374-millones-de-ataques-ciberneticos-en-el-ano-electoral/2466148/"
+        },
+        {
+          "nombre": "Vanguardia",
+          "url": "https://www.vanguardia.com/politica/2026/12/22/mas-de-374-millones-de-ataques-a-la-registraduria-en-plenas-elecciones-presidenciales/"
+        }
+      ]
+    }
+  ]
+}

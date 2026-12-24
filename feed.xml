@@ -5,9 +5,25 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Wed, 23 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>La SIC ordena a Tesla cambiar su garantía en Colombia y probar que cumplió las entregas</title>
+   <link>https://tecnocriticos.com/n/2026-12-24-la-sic-ordena-a-tesla-cambiar-su-politica-de-garantias-en-colombia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-24-la-sic-ordena-a-tesla-cambiar-su-politica-de-garantias-en-colombia.html</guid>
+   <pubDate>Thu, 24 Dec 2026 09:35:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>Hay cláusulas que podrían limitar el derecho a reparación, cambio o devolución del dinero. También debe probar que cumplió con las entregas atrasadas. Por qué importa: si compraste o reservaste un Tesla, tu garantía podría cambiar a tu favor: la empresa debe avisarte cuando publique la nueva política.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-24-la-sic-ordena-a-tesla-cambiar-su-politica-de-garantias-en-colombia.jpg" length="146857" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>La Registraduría denuncia 374 millones de intentos de ataque en las elecciones de 2026</title>
+   <link>https://tecnocriticos.com/n/2026-12-24-la-registraduria-denuncia-374-millones-de-intentos-de-ataque-en-las-elecciones.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-24-la-registraduria-denuncia-374-millones-de-intentos-de-ataque-en-las-elecciones.html</guid>
+   <pubDate>Thu, 24 Dec 2026 09:35:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>Asegura que los contuvo y que no afectaron los resultados. La mayoría son peticiones a sus sistemas, no 374 millones de ataques distintos. Por qué importa: la Registraduría guarda tus huellas, tu foto y tu cédula: a diferencia de una clave, si se filtran no las puedes cambiar.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-24-la-registraduria-denuncia-374-millones-de-intentos-de-ataque-en-las-elecciones.jpg" length="172924" type="image/jpeg"/>
+  </item>
   <item>
    <title>Un streamer copió con IA, en vivo y en 20 minutos, un videojuego que aún no ha salido</title>
    <link>https://tecnocriticos.com/n/2026-12-23-un-streamer-copio-con-ia-un-videojuego-que-aun-no-sale.html</link>
@@ -391,22 +407,6 @@
    <pubDate>Fri, 11 Dec 2026 09:44:00 -0500</pubDate>
    <category>Colombia</category>
    <description>Es un proyecto en consulta pública hasta el 29 de diciembre. También obligaría a dar acceso directo a un asesor humano. Por qué importa: la permanencia mínima frena el cambio de proveedor de internet, y el número celular, según la CRC, ya es una llave de acceso a cuentas bancarias.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-11-crc-propone-quitar-la-permanencia-minima-y-proteger-la-sim.jpg" length="76401" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>GTA VI gana el Juego del Año en The Game Awards y se lleva 8 premios</title>
-   <link>https://tecnocriticos.com/n/2026-12-11-gta-vi-gana-el-juego-del-ano-en-the-game-awards-2026.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-11-gta-vi-gana-el-juego-del-ano-en-the-game-awards-2026.html</guid>
-   <pubDate>Fri, 11 Dec 2026 09:43:00 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>El juego de Rockstar ganó 8 de sus 9 nominaciones. Solo perdió dirección de arte, frente al remake de Zelda: Ocarina of Time. Por qué importa: por primera vez, Rockstar gana el máximo premio de la industria, con el juego que vendió 3.790 millones de dólares en su primer día, según Take-Two.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-11-gta-vi-gana-el-juego-del-ano-en-the-game-awards-2026.jpg" length="233505" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Time elige a Dario Amodei, el jefe de Anthropic, como Persona del Año 2026</title>
-   <link>https://tecnocriticos.com/n/2026-12-10-time-elige-a-dario-amodei-de-anthropic-persona-del-ano.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-10-time-elige-a-dario-amodei-de-anthropic-persona-del-ano.html</guid>
-   <pubDate>Thu, 10 Dec 2026 12:31:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>La revista lo presenta como la figura que más marcó el año en la IA, y como alguien que encarna sus contradicciones. Por qué importa: por segundo año seguido, Time pone a la IA en el centro del año, y esta vez elige a quien más habla de sus riesgos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-10-time-elige-a-dario-amodei-de-anthropic-persona-del-ano.jpg" length="55970" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
