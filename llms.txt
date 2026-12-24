@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Un tribunal prohíbe vender las gafas de Meta en Países Bajos por grabar sin aviso claro](https://tecnocriticos.com/n/2026-12-24-un-tribunal-de-paises-bajos-prohibe-vender-las-gafas-de-meta.html): El juez dice que es demasiado fácil filmar a alguien sin que lo note. En Colombia se venden desde julio.
 - [La SIC ordena a Tesla cambiar su garantía en Colombia y probar que cumplió las entregas](https://tecnocriticos.com/n/2026-12-24-la-sic-ordena-a-tesla-cambiar-su-politica-de-garantias-en-colombia.html): Hay cláusulas que podrían limitar el derecho a reparación, cambio o devolución del dinero. También debe probar que cumplió con las entregas atrasadas.
 - [La Registraduría denuncia 374 millones de intentos de ataque en las elecciones de 2026](https://tecnocriticos.com/n/2026-12-24-la-registraduria-denuncia-374-millones-de-intentos-de-ataque-en-las-elecciones.html): Asegura que los contuvo y que no afectaron los resultados. La mayoría son peticiones a sus sistemas, no 374 millones de ataques distintos.
 - [Un streamer copió con IA, en vivo y en 20 minutos, un videojuego que aún no ha salido](https://tecnocriticos.com/n/2026-12-23-un-streamer-copio-con-ia-un-videojuego-que-aun-no-sale.html): xQc usó Claude para imitar Basement to the Sky, el proyecto de una sola persona. Dice que no lo publicará, pero en la industria crece el miedo a mostrar demos.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [MinTIC suma 9.456 millones de pesos en sanciones a operadores móviles desde agosto](https://tecnocriticos.com/n/2026-12-19-mintic-suma-9-456-millones-en-sanciones-a-operadores-moviles.html): El Ministerio no dijo cuánto le tocó a cada empresa. La CRC, por su parte, ha pedido explicaciones por las caídas cinco veces a Tigo y dos a Claro.
 - [Xbox y Skydance harán la primera película de Halo y una serie de Warcraft](https://tecnocriticos.com/n/2026-12-19-xbox-y-skydance-haran-una-pelicula-de-halo-y-una-serie-de-warcraft.html): La serie de Warcraft la producirán los creadores de la de Fallout. Ninguno de los dos proyectos tiene fecha de estreno.
 - [Anthropic bloqueará en Claude la investigación para entrenar modelos de lenguaje](https://tecnocriticos.com/n/2026-12-19-anthropic-bloqueara-en-claude-la-investigacion-para-entrenar-modelos-de-lenguaje.html): Desde su próximo modelo Opus, Claude no ayudará con el preentrenamiento de modelos como él. Los modelos internos de la empresa no tendrán ese límite.
-- [La CRC fija cómo bloquear las llamadas del exterior que se hacen pasar por colombianas](https://tecnocriticos.com/n/2026-12-19-crc-bloqueo-llamadas-del-exterior-que-suplantan-numeros-colombianos.html): Los operadores móviles tendrán tres meses para cortar las llamadas internacionales que usan números colombianos para estafar, sin afectar a quienes viajan con roaming.
 
 ## Datos
 
