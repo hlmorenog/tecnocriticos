@@ -2,6 +2,56 @@
   "fecha": "2026-12-24",
   "noticias": [
     {
+      "id": "2026-12-24-un-tribunal-de-paises-bajos-prohibe-vender-las-gafas-de-meta",
+      "seccion": "IA y tecnología",
+      "titular": "Un tribunal prohíbe vender las gafas de Meta en Países Bajos por grabar sin aviso claro",
+      "entradilla": "El juez dice que es demasiado fácil filmar a alguien sin que lo note. En Colombia se venden desde julio.",
+      "lead": "Un tribunal de Ámsterdam ordenó este 24 de diciembre a Meta dejar de vender de inmediato sus gafas con cámara en Países Bajos. Considera que permiten grabar a otras personas sin que lo noten y que la empresa incumple las normas europeas de datos.",
+      "cuerpo": [
+        "El juez concluyó que la luz que se enciende al grabar no advierte lo suficiente, y que un diseño igual al de unas gafas comunes obliga a los demás a adivinar si los están filmando. También prohibió a Meta usar imágenes y sonido de residentes en ese país para entrenar inteligencia artificial, mientras no tenga una base legal.",
+        "Meta alegó que el mal uso es culpa de quien lleva las gafas. El tribunal respondió que los usuarios responden por sus actos, pero que la empresa las vende sin protecciones eficaces. Si no cumple, pagará 100.000 euros al día desde el 18 de enero, hasta 10 millones. Meta rechaza el fallo, dice que cumple las normas y apelará.",
+        "Es una decisión provisional, vale solo en Países Bajos y no prohíbe usar las gafas ya compradas. La demanda es de la asociación de consumidores Consumentenbond y las organizaciones Offlimits y The Firewall. En Colombia, las Ray-Ban Meta y las Oakley Meta se venden desde julio."
+      ],
+      "mirada": "La cámara va en la cara de otro, pero la privacidad que se pierde es la tuya. En Colombia también se venden: falta ese debate.",
+      "titular_corto": "Prohíben vender gafas de Meta",
+      "por_que_importa": "quien aparece en la grabación no compró las gafas ni aceptó nada; y como se venden en Colombia, también puede pasarte aquí.",
+      "dato": {
+        "etiqueta": "Lo que arriesga Meta",
+        "texto": "100.000 euros al día desde el 18 de enero de 2027, con un máximo de 10 millones, si no cumple."
+      },
+      "publicado": "2026-12-24T12:33:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-24-un-tribunal-de-paises-bajos-prohibe-vender-las-gafas-de-meta.jpg",
+        "alt": "Antiguo letrero de Facebook en la sede de Meta, en el 1 de Hacker Way, Menlo Park, California (imagen ilustrativa)",
+        "autor": "Anthony Quintano",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/quintanomedia/34066751192/"
+      },
+      "fuentes": [
+        {
+          "nombre": "CNN",
+          "url": "https://www.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+        },
+        {
+          "nombre": "ITdaily (en neerlandés)",
+          "url": "https://itdaily.be/nieuws/werkplek/verbod-verkoop-meta-bril-nederland/"
+        },
+        {
+          "nombre": "PetaPixel",
+          "url": "https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/"
+        },
+        {
+          "nombre": "Enter.co (venta en Colombia)",
+          "url": "https://www.enter.co/chips-bits/gadgets/ray-ban-meta-y-oakley-meta-ya-estan-en-colombia-precios-funciones-y-donde-comprarlas/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-la-sic-ordena-a-tesla-cambiar-su-politica-de-garantias-en-colombia",
       "seccion": "Colombia",
       "titular": "La SIC ordena a Tesla cambiar su garantía en Colombia y probar que cumplió las entregas",
