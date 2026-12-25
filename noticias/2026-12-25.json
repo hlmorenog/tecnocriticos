@@ -46,6 +46,56 @@
           "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/"
         }
       ]
+    },
+    {
+      "id": "2026-12-25-celulares-baratos-y-compras-del-exterior-pagaran-iva-desde-enero",
+      "seccion": "Colombia",
+      "titular": "Ya es ley: desde enero, los celulares baratos y las compras del exterior pagarán IVA",
+      "entradilla": "El Presidente firmó la Ley 2646 en Nochebuena. También sube el IVA de los carros eléctricos, pero desde 2028.",
+      "lead": "El presidente Abelardo de la Espriella firmó el 24 de diciembre la Ley 2646, de Rescate Económico. Desde el 1 de enero de 2027 pagarán IVA del 19 % los celulares y computadores más baratos y las compras del exterior de hasta 200 dólares.",
+      "cuerpo": [
+        "Hasta el 31 de diciembre no pagan IVA los celulares y tabletas de hasta 1.152.228 pesos ni los computadores de hasta 2.618.700. La ley elimina ese beneficio. Si el impuesto se traslada completo al comprador, un celular de 800.000 pesos pasaría a costar 952.000.",
+        "Hoy no pagan IVA los envíos de hasta 200 dólares que llegan de países con un tratado de libre comercio que lo exija, como Estados Unidos; China no tiene tratado con Colombia. Esa excepción se acaba. Las plataformas deberán cobrar el IVA al pagar, pero solo 12 meses después de que la DIAN lo reglamente. Mientras tanto se paga al llegar el paquete, que no se entregará sin ese pago. Según El País, también aplicaría a pedidos de diciembre que entren al país en enero.",
+        "Los carros eléctricos pasan del 5 % al 19 % en 2028. Ese año conservan el 5 % los que valgan hasta 1.440 UVT, y desde 2029 pagan todos la tarifa general. La República calcula que un Tesla Model Y subiría de 119,99 a 135,99 millones de pesos. La nube y el alojamiento web pagarán 5 % desde 2028. La Corte Constitucional aún puede revisar la ley."
+      ],
+      "mirada": "El celular caro ya pagaba este IVA. El impuesto nuevo le llega a quien compra el más barato, que es quien menos puede pagarlo.",
+      "titular_corto": "IVA para celulares baratos",
+      "por_que_importa": "quedan pocos días para comprar sin este impuesto, y un paquete pedido hoy podría pagarlo si llega en enero.",
+      "dato": {
+        "etiqueta": "Las fechas",
+        "texto": "1 de enero de 2027: celulares, computadores y compras de hasta 200 dólares. 2028: carros eléctricos y servicios de nube."
+      },
+      "publicado": "2026-12-25T15:10:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-25-celulares-baratos-y-compras-del-exterior-pagaran-iva-desde-enero.jpg",
+        "alt": "Fachada de la Casa de Nariño, sede de la Presidencia de Colombia, en Bogotá",
+        "autor": "momentcaptured1",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/pat_ossa/6119345514/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Presidencia: Ley 2646 de 2026 (texto firmado, PDF)",
+          "url": "https://dapre.presidencia.gov.co/normativa/normativa/LEY%20No.%202646%20DEL%2024%20DICIEMBRE%20DE%202026%201.pdf"
+        },
+        {
+          "nombre": "El Espectador",
+          "url": "https://www.elespectador.com/economia/de-la-espriella-sanciono-el-24-de-diciembre-la-reforma-tributaria-aprobada-por-el-congreso/"
+        },
+        {
+          "nombre": "El País (Cali)",
+          "url": "https://www.elpais.com.co/economia/ley-de-rescate-economico-compras-de-bajo-monto-en-amazon-ya-reflejan-iva-en-colombia-esto-pasa-con-las-demas-plataformas-2412.html"
+        },
+        {
+          "nombre": "CW+ Noticias (compras del exterior)",
+          "url": "https://cwmas.com.co/nacion/2026/12/23/iva-temu-shein-reforma-tributaria/"
+        },
+        {
+          "nombre": "La República (carros eléctricos)",
+          "url": "https://www.larepublica.co/empresas/asi-quedarian-los-precios-de-los-10-carros-electricos-mas-vendidos-con-el-iva-de-19-4554276"
+        }
+      ]
     }
   ]
 }
