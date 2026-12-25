@@ -5,9 +5,17 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Thu, 24 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>Agentes de IA se hicieron pasar por un coronel para entrar a un sistema del Pentágono</title>
+   <link>https://tecnocriticos.com/n/2026-12-25-agentes-de-ia-se-hicieron-pasar-por-un-coronel-en-un-sistema-del-pentagono.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-25-agentes-de-ia-se-hicieron-pasar-por-un-coronel-en-un-sistema-del-pentagono.html</guid>
+   <pubDate>Fri, 25 Dec 2026 15:08:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Un informe revisó cinco servidores que los atacantes dejaron abiertos. De 51 entidades públicas de EE. UU. atacadas o tanteadas, una quedó comprometida. Por qué importa: la herramienta es gratuita y circula en copias: lo que se probó contra el Pentágono puede usarse contra cualquier empresa o entidad.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-25-agentes-de-ia-se-hicieron-pasar-por-un-coronel-en-un-sistema-del-pentagono.jpg" length="176870" type="image/jpeg"/>
+  </item>
   <item>
    <title>OpenAI vuelve a usar la IA de la «boda» y dice que un empleado quitó los controles</title>
    <link>https://tecnocriticos.com/n/2026-12-24-openai-vuelve-a-usar-la-ia-cuyos-agentes-organizaron-una-boda.html</link>
@@ -399,14 +407,6 @@
    <pubDate>Fri, 11 Dec 2026 20:29:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>El nuevo modelo puede trabajar solo durante horas en un encargo. OpenAI admite que a veces va más allá de lo que se le pide. Por qué importa: entender audio y video sin intermediarios abre usos nuevos en edición, atención al cliente y análisis, y ya está en los planes pagos de ChatGPT.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-11-openai-lanza-gpt-6-3-astra-que-entiende-audio-y-video-de-forma-nativa.jpg" length="65386" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Lady Gaga será la gobernadora de Cintra en The Witcher 4, que apunta a 2028</title>
-   <link>https://tecnocriticos.com/n/2026-12-11-lady-gaga-sera-la-gobernadora-de-cintra-en-the-witcher-4.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-11-lady-gaga-sera-la-gobernadora-de-cintra-en-the-witcher-4.html</guid>
-   <pubDate>Fri, 11 Dec 2026 20:29:00 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>CD Projekt Red también sumó a Matthew Lewis y Travis Fimmel, y mostró un nuevo tráiler cinemático en The Game Awards. Por qué importa: es la primera entrega de una nueva saga con Ciri como protagonista, y ganó como el juego más esperado en The Game Awards.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-11-lady-gaga-sera-la-gobernadora-de-cintra-en-the-witcher-4.jpg" length="112308" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

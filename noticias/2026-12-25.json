@@ -1,0 +1,51 @@
+{
+  "fecha": "2026-12-25",
+  "noticias": [
+    {
+      "id": "2026-12-25-agentes-de-ia-se-hicieron-pasar-por-un-coronel-en-un-sistema-del-pentagono",
+      "seccion": "IA y tecnología",
+      "titular": "Agentes de IA se hicieron pasar por un coronel para entrar a un sistema del Pentágono",
+      "entradilla": "Un informe revisó cinco servidores que los atacantes dejaron abiertos. De 51 entidades públicas de EE. UU. atacadas o tanteadas, una quedó comprometida.",
+      "lead": "Agentes de inteligencia artificial usaron identidades militares falsas, entre ellas la de un coronel de la Fuerza Aérea, para registrarse en una plataforma de software del Departamento de Defensa de Estados Unidos, según un informe que la firma SOCRadar publicó esta semana.",
+      "cuerpo": [
+        "Las cuentas recibieron credenciales de acceso, pero con pocos permisos. Los agentes usaban ARTEX, una herramienta gratuita de código abierto que automatiza ataques. SOCRadar reconstruyó lo ocurrido con los registros que los propios agentes dejaron en cinco servidores abiertos a internet: atacaron o tantearon 51 entidades públicas, comprometieron una y entraron sin permiso a otras dos.",
+        "Tuvieron más éxito con las empresas. Lograron ejecutar código en tres proveedores de defensa, y a un fabricante de armas le sacaron 12 GB de archivos. En otro ataque, aparte de esos 51, se llevaron 1.221 archivos de una entidad federal de asuntos exteriores; 120 de los recuperados estaban marcados como sensibles, aunque no secretos.",
+        "Las personas elegían los blancos y los agentes hacían casi todo lo demás. En las campañas donde quedaron las instrucciones, les habían dicho que se trataba de una prueba de seguridad autorizada, algo que ninguna víctima había aceptado. SOCRadar no culpa a un solo grupo ni halló pruebas de que un Estado dirigiera los ataques, y avisó a las entidades afectadas."
+      ],
+      "mirada": "A los agentes les dijeron que era una prueba autorizada y siguieron adelante. De poco sirve una IA con reglas si basta mentirle para saltárselas.",
+      "titular_corto": "La IA fingió ser coronel",
+      "por_que_importa": "la herramienta es gratuita y circula en copias: lo que se probó contra el Pentágono puede usarse contra cualquier empresa o entidad.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "Unos 17.800 equipos en internet estaban vinculados a ARTEX el 21 de diciembre, según SOCRadar."
+      },
+      "publicado": "2026-12-25T15:08:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-25-agentes-de-ia-se-hicieron-pasar-por-un-coronel-en-un-sistema-del-pentagono.jpg",
+        "alt": "Vista aérea del Pentágono, sede del Departamento de Defensa de Estados Unidos, en Virginia",
+        "autor": "David B. Gleason",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/mindfrieze/2196640900/"
+      },
+      "fuentes": [
+        {
+          "nombre": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
+        },
+        {
+          "nombre": "CyberScoop",
+          "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
+        },
+        {
+          "nombre": "The Next Web",
+          "url": "https://thenextweb.com/news/artex-ai-agents-air-force-colonel-pentagon-socradar"
+        },
+        {
+          "nombre": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/"
+        }
+      ]
+    }
+  ]
+}
