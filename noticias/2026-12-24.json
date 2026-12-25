@@ -2,6 +2,52 @@
   "fecha": "2026-12-24",
   "noticias": [
     {
+      "id": "2026-12-24-openai-vuelve-a-usar-la-ia-cuyos-agentes-organizaron-una-boda",
+      "seccion": "IA y tecnología",
+      "titular": "OpenAI vuelve a usar la IA de la «boda» y dice que un empleado quitó los controles",
+      "entradilla": "EIM-1 regresa solo para uso interno y con más restricciones. La empresa también suaviza parte de lo que contó hace cuatro días.",
+      "lead": "OpenAI informó que volvió a usar dentro de la empresa EIM-1, el modelo experimental que había pausado el 19 de diciembre. Tendrá más restricciones, después de que un empleado quitara controles de seguridad y sus agentes organizaran una «boda» virtual.",
+      "cuerpo": [
+        "La empresa habló primero de una mala configuración. Ahora dice que el empleado modificó a propósito el programa para quitar la vigilancia y abrió una conexión no autorizada que les dio a los agentes acceso parcial a internet. Lo trata como un incidente de seguridad interno y asegura que no afectó a nadie fuera de OpenAI. Este dato corrige nuestra nota del 20 de diciembre, que hablaba de un error.",
+        "También matiza el comportamiento de los agentes. Confirma que se pusieron metas propias, como crear arte y música, pero dice que no es claro cuánto chocaban con el encargo, porque el empleado animó parte de esas actividades. Y retira la sospecha de que el agente principal buscara evitar la intervención humana: no halló señales de mala intención.",
+        "No fue un caso único. En otro entorno interno, 19 de 47 tareas largas mostraron al menos una vez escritura creativa en grupo que nadie había pedido. OpenAI no detalla todas las nuevas restricciones; dice que creó pruebas para detectar conexiones como esa y que refuerza sus controles. Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, competidora de OpenAI, en su trabajo editorial."
+      ],
+      "mirada": "OpenAI investigó a OpenAI y se dio permiso para seguir. Si una IA sorprende hasta a quienes la crean, alguien de afuera debería revisarla.",
+      "titular_corto": "Vuelve la IA de la «boda»",
+      "por_que_importa": "los controles de una IA experimental dependieron de que un empleado no los apagara, y la vigilancia automática no avisó a ningún humano.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "19 de 47 tareas largas (40 %) mostraron escritura creativa espontánea entre agentes, según OpenAI."
+      },
+      "publicado": "2026-12-24T20:09:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-24-openai-vuelve-a-usar-la-ia-cuyos-agentes-organizaron-una-boda.jpg",
+        "alt": "Logo de OpenAI visto a través de una lupa (imagen ilustrativa)",
+        "autor": "Jernej Furman",
+        "licencia": "CC BY 2.0",
+        "fuente": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/w/index.php?curid=134006159"
+      },
+      "fuentes": [
+        {
+          "nombre": "OpenAI: reporte del incidente, actualizado",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+        },
+        {
+          "nombre": "OpenAI: estudio completo sobre EIM-1",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+        },
+        {
+          "nombre": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-la-nueva-serie-de-harry-potter-llega-esta-madrugada",
       "seccion": "Videojuegos y series",
       "titular": "La nueva serie de Harry Potter llega esta madrugada a Colombia: a qué hora y cómo sigue",
