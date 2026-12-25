@@ -2,6 +2,60 @@
   "fecha": "2026-12-25",
   "noticias": [
     {
+      "id": "2026-12-25-la-serie-de-harry-potter-convence-a-la-mayoria-de-la-critica",
+      "seccion": "Videojuegos y series",
+      "titular": "La serie de Harry Potter convence al 83 % de la crítica, que solo vio dos episodios",
+      "entradilla": "HBO dejó a los críticos fuera de los pases previos. Las primeras notas van de las cinco estrellas a las dos.",
+      "lead": "Llegaron las reseñas de la nueva serie de Harry Potter, estrenada este 25 de diciembre en HBO Max. En Rotten Tomatoes, 19 de 23 críticas son positivas, un 83 %. En Metacritic tiene 71 puntos de 100, con 14 reseñas.",
+      "cuerpo": [
+        "Las opiniones chocan. The Guardian le dio la nota máxima: la ve más divertida que las películas y más fiel a los libros. Variety elogia el detalle con que recrea ese mundo. En cambio, The Independent le puso dos estrellas y la considera un relanzamiento sin sentido, y The Telegraph, con tres, echa de menos el asombro de la primera película.",
+        "Hay un dato clave para leer esas notas: según Variety, HBO mostró cuatro episodios a periodistas que preparaban reportajes, pero excluyó a los críticos, que tuvieron que ver los dos primeros el mismo día del estreno. La temporada tiene ocho, así que nadie ha calificado aún la historia completa.",
+        "Entre el público, el 77 % de las calificaciones en Rotten Tomatoes es positivo, con más de 100 votos. Como referencia, la película de 2001 tiene allí un 80 % de la crítica, según Collider. El tercer episodio sale el domingo 3 de enero. Todas las cifras son de la tarde del 25 de diciembre y pueden cambiar."
+      ],
+      "mirada": "HBO no les mostró la serie a los críticos antes del estreno. Ese 83 % califica un buen comienzo, no una temporada: tómalo con calma.",
+      "titular_corto": "Harry Potter divide a críticos",
+      "por_que_importa": "si dudas en pagar la suscripción, ya hay reseñas para decidir, pero solo cubren la cuarta parte de la temporada.",
+      "dato": {
+        "etiqueta": "Las notas",
+        "texto": "Rotten Tomatoes: 83 % de la crítica y 77 % del público. Metacritic: 71 de 100."
+      },
+      "publicado": "2026-12-25T15:57:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-25-la-serie-de-harry-potter-convence-a-la-mayoria-de-la-critica.jpg",
+        "alt": "Decorado del Gran Comedor de Hogwarts usado en las películas, en los estudios de Warner Bros. en Londres (imagen ilustrativa)",
+        "autor": "Mark",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/61798879@N00/14113994872/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Rotten Tomatoes",
+          "url": "https://www.rottentomatoes.com/tv/harry_potter_and_the_philosophers_stone/s01"
+        },
+        {
+          "nombre": "Metacritic",
+          "url": "https://www.metacritic.com/tv/harry-potter/"
+        },
+        {
+          "nombre": "Variety (en Yahoo)",
+          "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/harry-potter-review-hbo-delivers-165722015.html"
+        },
+        {
+          "nombre": "The Guardian",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review"
+        },
+        {
+          "nombre": "Deadline",
+          "url": "https://deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396/"
+        },
+        {
+          "nombre": "Collider",
+          "url": "https://collider.com/harry-potter-hbo-series-rotten-tomatoes-score/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-agentes-de-ia-se-hicieron-pasar-por-un-coronel-en-un-sistema-del-pentagono",
       "seccion": "IA y tecnología",
       "titular": "Agentes de IA se hicieron pasar por un coronel para entrar a un sistema del Pentágono",
