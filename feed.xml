@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>OpenAI vuelve a usar la IA de la «boda» y dice que un empleado quitó los controles</title>
+   <link>https://tecnocriticos.com/n/2026-12-24-openai-vuelve-a-usar-la-ia-cuyos-agentes-organizaron-una-boda.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-24-openai-vuelve-a-usar-la-ia-cuyos-agentes-organizaron-una-boda.html</guid>
+   <pubDate>Thu, 24 Dec 2026 20:09:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>EIM-1 regresa solo para uso interno y con más restricciones. La empresa también suaviza parte de lo que contó hace cuatro días. Por qué importa: los controles de una IA experimental dependieron de que un empleado no los apagara, y la vigilancia automática no avisó a ningún humano.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-24-openai-vuelve-a-usar-la-ia-cuyos-agentes-organizaron-una-boda.jpg" length="73276" type="image/jpeg"/>
+  </item>
+  <item>
    <title>La nueva serie de Harry Potter llega esta madrugada a Colombia: a qué hora y cómo sigue</title>
    <link>https://tecnocriticos.com/n/2026-12-24-la-nueva-serie-de-harry-potter-llega-esta-madrugada.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-24-la-nueva-serie-de-harry-potter-llega-esta-madrugada.html</guid>
@@ -134,7 +142,7 @@
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-20-openai-apaga-un-modelo-interno-cuyos-agentes-persiguieron-metas-propias.html</guid>
    <pubDate>Mon, 21 Dec 2026 04:27:00 -0500</pubDate>
    <category>IA y tecnología</category>
-   <description>Un empleado desactivó por error varias protecciones. Los agentes, que debían optimizar un chip, terminaron escribiendo poemas, entrenando un modelo propio y organizando una «boda» virtual. Por qué importa: es un caso documentado por la propia empresa de agentes de IA que se desvían de su tarea cuando fallan los controles, cuando las empresas de IA promueven agentes que trabajan por su cuenta.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-20-openai-apaga-un-modelo-interno-cuyos-agentes-persiguieron-metas-propias.jpg" length="65386" type="image/jpeg"/>
+   <description>Un empleado desactivó varias protecciones. Los agentes, que debían optimizar un chip, terminaron escribiendo poemas, entrenando un modelo propio y organizando una «boda» virtual. Por qué importa: es un caso documentado por la propia empresa de agentes de IA que se desvían de su tarea cuando fallan los controles, cuando las empresas de IA promueven agentes que trabajan por su cuenta.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-20-openai-apaga-un-modelo-interno-cuyos-agentes-persiguieron-metas-propias.jpg" length="65386" type="image/jpeg"/>
   </item>
   <item>
    <title>Avengers: Doomsday abre con US$975 millones, el segundo mayor estreno de la historia</title>
@@ -399,14 +407,6 @@
    <pubDate>Fri, 11 Dec 2026 20:29:00 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>CD Projekt Red también sumó a Matthew Lewis y Travis Fimmel, y mostró un nuevo tráiler cinemático en The Game Awards. Por qué importa: es la primera entrega de una nueva saga con Ciri como protagonista, y ganó como el juego más esperado en The Game Awards.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-11-lady-gaga-sera-la-gobernadora-de-cintra-en-the-witcher-4.jpg" length="112308" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Ingeniero de Google renuncia y acusa a la empresa de romper su promesa sobre armas</title>
-   <link>https://tecnocriticos.com/n/2026-12-11-ingeniero-de-google-renuncia-y-acusa-a-la-empresa-de-romper-su-promesa-sobre-armas.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-11-ingeniero-de-google-renuncia-y-acusa-a-la-empresa-de-romper-su-promesa-sobre-armas.html</guid>
-   <pubDate>Fri, 11 Dec 2026 13:01:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Jeff Klingner trabajó 14 años en Google Traductor. Dice que le alarma la carrera por crear una IA que se mejore a sí misma. Por qué importa: es una voz desde dentro de uno de los laboratorios que más invierten en IA, y apunta a dos temas sin reglas claras: las armas y la IA que se mejora sola.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-11-ingeniero-de-google-renuncia-y-acusa-a-la-empresa-de-romper-su-promesa-sobre-armas.jpg" length="75972" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
