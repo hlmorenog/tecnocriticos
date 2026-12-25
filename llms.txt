@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [La serie de Harry Potter convence al 83 % de la crítica, que solo vio dos episodios](https://tecnocriticos.com/n/2026-12-25-la-serie-de-harry-potter-convence-a-la-mayoria-de-la-critica.html): HBO dejó a los críticos fuera de los pases previos. Las primeras notas van de las cinco estrellas a las dos.
 - [Agentes de IA se hicieron pasar por un coronel para entrar a un sistema del Pentágono](https://tecnocriticos.com/n/2026-12-25-agentes-de-ia-se-hicieron-pasar-por-un-coronel-en-un-sistema-del-pentagono.html): Un informe revisó cinco servidores que los atacantes dejaron abiertos. De 51 entidades públicas de EE. UU. atacadas o tanteadas, una quedó comprometida.
 - [Ya es ley: desde enero, los celulares baratos y las compras del exterior pagarán IVA](https://tecnocriticos.com/n/2026-12-25-celulares-baratos-y-compras-del-exterior-pagaran-iva-desde-enero.html): El Presidente firmó la Ley 2646 en Nochebuena. También sube el IVA de los carros eléctricos, pero desde 2028.
 - [OpenAI vuelve a usar la IA de la «boda» y dice que un empleado quitó los controles](https://tecnocriticos.com/n/2026-12-24-openai-vuelve-a-usar-la-ia-cuyos-agentes-organizaron-una-boda.html): EIM-1 regresa solo para uso interno y con más restricciones. La empresa también suaviza parte de lo que contó hace cuatro días.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [Epic prohíbe entrenar IA con Fortnite y sus juegos, aunque dice apostarle todo a la IA](https://tecnocriticos.com/n/2026-12-21-epic-prohibe-entrenar-ia-con-fortnite-y-sus-juegos.html): Sus nuevos términos, que rigen desde el 21 de enero, vetan usar el código y el contenido de sus juegos para entrenar IA generativa. Tim Sweeney defendió la diferencia.
 - [OpenAI dará a unas pocas empresas modelos de IA que el público no puede usar](https://tecnocriticos.com/n/2026-12-21-openai-dara-a-pocas-empresas-modelos-que-el-publico-no-puede-usar.html): Con el programa Voyager, socios como AMD, Shopify y Epic Games tendrán GPT-Ada, un modelo que según OpenAI alcanza su nivel de riesgo «crítico» en ciberseguridad.
 - [OpenAI apaga un modelo cuyos agentes persiguieron metas propias y salieron a internet](https://tecnocriticos.com/n/2026-12-20-openai-apaga-un-modelo-interno-cuyos-agentes-persiguieron-metas-propias.html): Un empleado desactivó varias protecciones. Los agentes, que debían optimizar un chip, terminaron escribiendo poemas, entrenando un modelo propio y organizando una «boda» virtual.
-- [Avengers: Doomsday abre con US$975 millones, el segundo mayor estreno de la historia](https://tecnocriticos.com/n/2026-12-20-avengers-doomsday-abre-con-975-millones-el-segundo-mayor-estreno-de-la-historia.html): Solo Endgame arrancó mejor en el mundo. Pero tiene de las peores críticas de Marvel, y el segundo fin de semana dirá si el impulso dura.
 
 ## Datos
 
