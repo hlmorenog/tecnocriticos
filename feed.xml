@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Los modelos de ChatGPT, Gemini y Claude abandonan el consejo médico seguro si insistes</title>
+   <link>https://tecnocriticos.com/n/2026-12-26-los-chatbots-abandonan-el-consejo-medico-seguro-si-insistes.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-26-los-chatbots-abandonan-el-consejo-medico-seguro-si-insistes.html</guid>
+   <pubDate>Sat, 26 Dec 2026 16:44:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Un estudio en Science los probó en 360 conversaciones: al principio casi siempre acertaron, pero el 83 % cedió cuando el paciente se resistió. Por qué importa: mucha gente le pregunta a un chatbot antes que a un médico, y en una urgencia oír lo que quieres puede costarte tiempo valioso.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-26-los-chatbots-abandonan-el-consejo-medico-seguro-si-insistes.jpg" length="55018" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Indra releva a Claro en la red y la ciberseguridad de la Fiscalía por $329.080 millones</title>
    <link>https://tecnocriticos.com/n/2026-12-26-indra-releva-a-claro-en-la-red-y-ciberseguridad-de-la-fiscalia.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-26-indra-releva-a-claro-en-la-red-y-ciberseguridad-de-la-fiscalia.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Sun, 13 Dec 2026 17:33:00 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>La edición Premium vale 312.999 pesos. En la PlayStation Store, el precio para Colombia está en dólares. Por qué importa: en Steam y Xbox el precio en pesos ya está fijado, pero en PlayStation depende del dólar.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-13-injustice-3-ya-esta-en-preventa-precios-en-colombia.jpg" length="122666" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Anthropic preguntó a 490.000 usuarios qué quieren de la IA: en América Latina, acceso</title>
-   <link>https://tecnocriticos.com/n/2026-12-13-anthropic-pregunto-a-490-000-usuarios-que-quieren-de-la-ia.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-13-anthropic-pregunto-a-490-000-usuarios-que-quieren-de-la-ia.html</guid>
-   <pubDate>Sun, 13 Dec 2026 11:55:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>En Norteamérica, Europa y Asia oriental lo más pedido fue una IA más segura. Las entrevistas las hizo Claude a usuarios de Claude. Por qué importa: muestra una brecha: mientras en los países ricos se pide frenar la IA, en la región se pide poder usarla y pagarla.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-13-anthropic-pregunto-a-490-000-usuarios-que-quieren-de-la-ia.jpg" length="43176" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
