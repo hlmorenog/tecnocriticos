@@ -1,0 +1,55 @@
+{
+  "fecha": "2026-12-26",
+  "noticias": [
+    {
+      "id": "2026-12-26-banco-caja-social-y-colmena-seguros-confirman-un-ciberataque",
+      "seccion": "Colombia",
+      "titular": "Banco Caja Social y Colmena Seguros sufren un ciberataque con acceso a datos de clientes",
+      "entradilla": "El ataque se detectó el 22 de diciembre. La Fundación Grupo Social dice que las claves están a salvo, pero no qué datos vieron.",
+      "lead": "La Fundación Grupo Social, dueña del Banco Caja Social y de Colmena Seguros, confirmó un ciberataque detectado el 22 de diciembre. Los atacantes entraron sin autorización a bases con algunos datos de clientes de las dos empresas.",
+      "cuerpo": [
+        "El comunicado lleva fecha del 24 de diciembre y se difundió ampliamente el 25. La organización asegura que no quedaron comprometidas las claves ni las credenciales, que los canales presenciales y digitales funcionan con normalidad y que los productos se pueden usar sin restricciones. También dice que avisó a las autoridades y que investiga con especialistas.",
+        "Falta lo más importante para el cliente: no ha dicho cuántas personas están afectadas, qué datos quedaron expuestos ni si alguien los copió. Tampoco quién está detrás o si pidieron dinero. El banco tiene unos 2,39 millones de clientes activos y la aseguradora protege a más de 3 millones de personas, según El Espectador; eso no significa que todos estén afectados.",
+        "Las dos empresas prometen informar directamente a sus clientes. Mientras tanto, lo prudente es desconfiar de llamadas, mensajes o correos que mencionen el ataque y pidan claves, códigos o abrir un enlace. Si tienes dudas, cuelga y llama tú al número oficial."
+      ],
+      "mirada": "Saber que tu clave está a salvo tranquiliza a medias. Sin decir qué datos vieron, el cliente no sabe de qué estafa debe cuidarse.",
+      "titular_corto": "Ciberataque a Banco Caja Social",
+      "por_que_importa": "con datos reales de un cliente, un estafador puede hacer una llamada mucho más creíble, aunque no tenga la clave.",
+      "dato": {
+        "etiqueta": "Las fechas",
+        "texto": "Detectado el 22 de diciembre y comunicado el 24, según la Fundación Grupo Social y El Espectador."
+      },
+      "publicado": "2026-12-26T08:32:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-26-banco-caja-social-y-colmena-seguros-confirman-un-ciberataque.jpg",
+        "alt": "Oficina del Banco Caja Social en el centro comercial Unicentro de Cúcuta (imagen de archivo)",
+        "autor": "EEIM",
+        "licencia": "CC BY-SA 3.0",
+        "fuente": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Sede_Banco_Caja_social_Unicentro_C%C3%BAcuta.jpeg"
+      },
+      "fuentes": [
+        {
+          "nombre": "Fundación Grupo Social: comunicado",
+          "url": "https://www.fundaciongruposocial.co/fundacion-grupo-social-informa-sobre-incidente-de-ciberseguridad"
+        },
+        {
+          "nombre": "El Espectador",
+          "url": "https://www.elespectador.com/economia/empresas/hackeo-a-banco-caja-social-y-colmena-seguros-esto-se-sabe-hasta-ahora/"
+        },
+        {
+          "nombre": "Noticias Caracol",
+          "url": "https://www.noticiascaracol.com/colombia/hackearon-al-banco-caja-social-y-a-colmena-seguros-que-datos-de-clientes-estan-en-riesgo-rg10"
+        },
+        {
+          "nombre": "La FM",
+          "url": "https://www.lafm.com.co/orden-publico/banco-caja-social-colmena-seguros-hackeo-datos-clientes-colombia-421309"
+        },
+        {
+          "nombre": "Vanguardia",
+          "url": "https://www.vanguardia.com/colombia/2026/12/25/banco-caja-social-y-colmena-seguros-fueron-hackeados-no-se-afectaron-operaciones/"
+        }
+      ]
+    }
+  ]
+}
