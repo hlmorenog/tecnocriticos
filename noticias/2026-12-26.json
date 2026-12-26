@@ -2,6 +2,52 @@
   "fecha": "2026-12-26",
   "noticias": [
     {
+      "id": "2026-12-26-playstation-puede-usar-tus-datos-para-entrenar-ia",
+      "seccion": "Videojuegos y series",
+      "titular": "PlayStation puede usar tus datos para entrenar IA y no ofrece una opción para negarte",
+      "entradilla": "Está en la política de privacidad que rige también en Colombia. Vale desde septiembre, pero Sony avisó por correo en Nochebuena.",
+      "lead": "La política de privacidad de PlayStation, incluida la versión en español para Colombia, permite a Sony usar información personal de los jugadores para desarrollar y entrenar modelos de inteligencia artificial. No menciona una opción específica para rechazar ese uso.",
+      "cuerpo": [
+        "El cambio rige desde el 29 de septiembre, pero Sony envió el aviso por correo a jugadores el 24 de diciembre, según PSX Extreme. El mensaje decía que no había que hacer nada para que los cambios entraran en vigor. Hasta marzo, la política de Estados Unidos no mencionaba la IA, según la comparación de versiones de Inven Global que cita Gadget Review.",
+        "El texto no aclara qué datos se usarían, para qué modelos ni en qué productos. Es un permiso, no una prueba de que Sony ya haya entrenado una IA con los datos de una cuenta concreta. Entre lo que la empresa recoge hay información de la cuenta, compras, consola y actividad de juego.",
+        "Lo que sí puedes hacer es reducir lo que entregas: limitar los datos que envía la consola, apagar los anuncios y las recomendaciones personalizadas y no compartir transcripciones de voz. La política también reconoce el derecho a pedir acceso a tus datos o su eliminación, en algunas circunstancias. Sony no dice que eso los excluya del entrenamiento."
+      ],
+      "mirada": "Un permiso tan amplio merecía un botón para decir que no, y un aviso antes de aplicarlo, no tres meses después y en Nochebuena.",
+      "titular_corto": "PlayStation, tus datos y la IA",
+      "por_que_importa": "si juegas en línea, Sony guarda datos de tu cuenta, tus compras y tu forma de jugar, y ahora puede darles un uso nuevo.",
+      "dato": {
+        "etiqueta": "Las fechas",
+        "texto": "Vigente desde el 29 de septiembre; aviso por correo, el 24 de diciembre: casi tres meses después."
+      },
+      "publicado": "2026-12-26T16:44:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-26-playstation-puede-usar-tus-datos-para-entrenar-ia.jpg",
+        "alt": "Control DualSense de PlayStation 5 en blanco y negro (imagen ilustrativa)",
+        "autor": "Sergiy Galyonkin",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/sergesegal/50555151483/"
+      },
+      "fuentes": [
+        {
+          "nombre": "PlayStation: política de privacidad (Colombia)",
+          "url": "https://www.playstation.com/es-co/legal/privacy-policy/"
+        },
+        {
+          "nombre": "PSX Extreme",
+          "url": "https://psxextreme.com/news/playstation-updates-privacy-policy-now-they-train-ai-with-your-data/"
+        },
+        {
+          "nombre": "Gadget Review",
+          "url": "https://www.gadgetreview.com/playstations-privacy-policy-reveals-sony-may-use-your-personal-data-to-train-ai"
+        },
+        {
+          "nombre": "Analytics Insight",
+          "url": "https://www.analyticsinsight.net/news/sony-can-use-your-ps5-data-to-train-ai-models-privacy-policy-reveals"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-los-chatbots-abandonan-el-consejo-medico-seguro-si-insistes",
       "seccion": "IA y tecnología",
       "titular": "Los modelos de ChatGPT, Gemini y Claude abandonan el consejo médico seguro si insistes",
