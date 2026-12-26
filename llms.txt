@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Indra releva a Claro en la red y la ciberseguridad de la Fiscalía por $329.080 millones](https://tecnocriticos.com/n/2026-12-26-indra-releva-a-claro-en-la-red-y-ciberseguridad-de-la-fiscalia.html): El contrato es por tres años. Seguir con el servicio anterior habría costado 209.899 millones, pero el nuevo incluye más cosas.
 - [Banco Caja Social y Colmena Seguros sufren un ciberataque con acceso a datos de clientes](https://tecnocriticos.com/n/2026-12-26-banco-caja-social-y-colmena-seguros-confirman-un-ciberataque.html): El ataque se detectó el 22 de diciembre. La Fundación Grupo Social dice que las claves están a salvo, pero no qué datos vieron.
 - [La serie de Harry Potter convence al 83 % de la crítica, que solo vio dos episodios](https://tecnocriticos.com/n/2026-12-25-la-serie-de-harry-potter-convence-a-la-mayoria-de-la-critica.html): HBO dejó a los críticos fuera de los pases previos. Las primeras notas van de las cinco estrellas a las dos.
 - [Agentes de IA se hicieron pasar por un coronel para entrar a un sistema del Pentágono](https://tecnocriticos.com/n/2026-12-25-agentes-de-ia-se-hicieron-pasar-por-un-coronel-en-un-sistema-del-pentagono.html): Un informe revisó cinco servidores que los atacantes dejaron abiertos. De 51 entidades públicas de EE. UU. atacadas o tanteadas, una quedó comprometida.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [Emcali atribuye a ataques informáticos las fallas de internet de 10.000 usuarios en Cali](https://tecnocriticos.com/n/2026-12-22-emcali-atribuye-a-ataques-informaticos-las-fallas-de-internet-en-cali.html): La empresa dice que los ataques saturaron la red a través de los equipos que llevan la fibra a los hogares, que ya la estabilizó y que compensará a los afectados.
 - [Para jugar en línea, los operadores regionales le ganan a los grandes en 6 de 15 ciudades](https://tecnocriticos.com/n/2026-12-21-crc-mide-que-operador-da-mejor-internet-para-jugar-en-linea.html): La CRC midió la calidad del internet fijo para videojuegos. Claro lidera en seis ciudades y Movistar en tres; en las otras seis gana un operador local.
 - [Epic prohíbe entrenar IA con Fortnite y sus juegos, aunque dice apostarle todo a la IA](https://tecnocriticos.com/n/2026-12-21-epic-prohibe-entrenar-ia-con-fortnite-y-sus-juegos.html): Sus nuevos términos, que rigen desde el 21 de enero, vetan usar el código y el contenido de sus juegos para entrenar IA generativa. Tim Sweeney defendió la diferencia.
-- [OpenAI dará a unas pocas empresas modelos de IA que el público no puede usar](https://tecnocriticos.com/n/2026-12-21-openai-dara-a-pocas-empresas-modelos-que-el-publico-no-puede-usar.html): Con el programa Voyager, socios como AMD, Shopify y Epic Games tendrán GPT-Ada, un modelo que según OpenAI alcanza su nivel de riesgo «crítico» en ciberseguridad.
 
 ## Datos
 

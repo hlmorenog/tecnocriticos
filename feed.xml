@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Indra releva a Claro en la red y la ciberseguridad de la Fiscalía por $329.080 millones</title>
+   <link>https://tecnocriticos.com/n/2026-12-26-indra-releva-a-claro-en-la-red-y-ciberseguridad-de-la-fiscalia.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-26-indra-releva-a-claro-en-la-red-y-ciberseguridad-de-la-fiscalia.html</guid>
+   <pubDate>Sat, 26 Dec 2026 16:43:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>El contrato es por tres años. Seguir con el servicio anterior habría costado 209.899 millones, pero el nuevo incluye más cosas. Por qué importa: es la red que conecta las sedes de la Fiscalía y sostiene las audiencias virtuales; si falla o la atacan, la justicia penal se frena.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-26-indra-releva-a-claro-en-la-red-y-ciberseguridad-de-la-fiscalia.jpg" length="112219" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Banco Caja Social y Colmena Seguros sufren un ciberataque con acceso a datos de clientes</title>
    <link>https://tecnocriticos.com/n/2026-12-26-banco-caja-social-y-colmena-seguros-confirman-un-ciberataque.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-26-banco-caja-social-y-colmena-seguros-confirman-un-ciberataque.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Sun, 13 Dec 2026 11:55:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>En Norteamérica, Europa y Asia oriental lo más pedido fue una IA más segura. Las entrevistas las hizo Claude a usuarios de Claude. Por qué importa: muestra una brecha: mientras en los países ricos se pide frenar la IA, en la región se pide poder usarla y pagarla.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-13-anthropic-pregunto-a-490-000-usuarios-que-quieren-de-la-ia.jpg" length="43176" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Filtración en Apexx, que procesa pagos, expone datos de 500.000 pasajeros de Ryanair</title>
-   <link>https://tecnocriticos.com/n/2026-12-12-filtracion-en-apexx-expone-datos-de-500-000-pasajeros-de-ryanair.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-12-filtracion-en-apexx-expone-datos-de-500-000-pasajeros-de-ryanair.html</guid>
-   <pubDate>Sat, 12 Dec 2026 15:53:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Jet2 y Virgin Atlantic también tienen clientes afectados. En 23 casos de Jet2 se accedió a datos de pago. Por qué importa: los datos de un viajero pueden quedar expuestos por un proveedor del que nunca ha oído hablar, y eso abre la puerta a estafas con reservas reales.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-12-filtracion-en-apexx-expone-datos-de-500-000-pasajeros-de-ryanair.jpg" length="92345" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
