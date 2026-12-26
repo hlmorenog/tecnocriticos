@@ -2,6 +2,52 @@
   "fecha": "2026-12-26",
   "noticias": [
     {
+      "id": "2026-12-26-indra-releva-a-claro-en-la-red-y-ciberseguridad-de-la-fiscalia",
+      "seccion": "Colombia",
+      "titular": "Indra releva a Claro en la red y la ciberseguridad de la Fiscalía por $329.080 millones",
+      "entradilla": "El contrato es por tres años. Seguir con el servicio anterior habría costado 209.899 millones, pero el nuevo incluye más cosas.",
+      "lead": "La Fiscalía firmó el 23 de diciembre un contrato por 329.080 millones de pesos para su red de datos, su seguridad informática y su videoconferencia durante tres años. Lo ganó un grupo de empresas liderado por Indra, según los datos abiertos del SECOP.",
+      "cuerpo": [
+        "Dos empresas de Indra suman el 72 % de la unión temporal ganadora; las acompañan Dextera, con 23 %, e Hispasat, con 5 %. Reemplaza al grupo que prestaba el servicio desde 2022, en el que Comcel, la empresa de Claro, tenía casi el 70 %. Fue una licitación pública con cuatro ofertas, y el valor quedó 1,8 % por debajo del presupuesto oficial.",
+        "La Fiscalía calculó que mantener el servicio actual durante los mismos 36 meses habría costado 209.899 millones, según Más Colombia, que revisó los estudios del proceso. El nuevo cuesta 57 % más, pero no son iguales: agrega un centro que vigila amenazas las 24 horas, conexión satelital donde no llega la fibra y una red con respaldo entre Bogotá y Cali.",
+        "De esa red dependen las audiencias virtuales y servicios críticos como el sistema penal oral acusatorio. El contrato va hasta diciembre de 2029, se paga con el presupuesto nacional y todavía no registra pagos. El anterior terminó el 23 de diciembre con un valor de 250.099 millones, después de varias prórrogas y adiciones."
+      ],
+      "mirada": "Hubo licitación y cuatro ofertas. Ahora importa que ese 57 % adicional se note: en audiencias que no se caigan y datos mejor protegidos.",
+      "titular_corto": "Indra reemplaza a Claro en Fiscalía",
+      "por_que_importa": "es la red que conecta las sedes de la Fiscalía y sostiene las audiencias virtuales; si falla o la atacan, la justicia penal se frena.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "329.079.571.636 pesos por 36 meses: unos 9.141 millones al mes (cálculo de Tecnocríticos con datos del SECOP)."
+      },
+      "publicado": "2026-12-26T16:43:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-26-indra-releva-a-claro-en-la-red-y-ciberseguridad-de-la-fiscalia.jpg",
+        "alt": "Cables de red azules conectados en un centro de datos (imagen ilustrativa)",
+        "autor": "Andrew Hart",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/andrewfhart/8106189987/"
+      },
+      "fuentes": [
+        {
+          "nombre": "SECOP II: proceso y contrato FGN-NC-0501-2026",
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11193470"
+        },
+        {
+          "nombre": "Datos abiertos: integrantes de uniones temporales en SECOP II",
+          "url": "https://www.datos.gov.co/d/ceth-n4bn"
+        },
+        {
+          "nombre": "SECOP II: contrato anterior, de 2022",
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.3466910"
+        },
+        {
+          "nombre": "Más Colombia",
+          "url": "https://mascolombia.com/fiscalia-contrato-red-seguridad-informatica/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-banco-caja-social-y-colmena-seguros-confirman-un-ciberataque",
       "seccion": "Colombia",
       "titular": "Banco Caja Social y Colmena Seguros sufren un ciberataque con acceso a datos de clientes",
