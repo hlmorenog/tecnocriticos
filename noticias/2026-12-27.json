@@ -2,6 +2,52 @@
   "fecha": "2026-12-27",
   "noticias": [
     {
+      "id": "2026-12-27-avengers-doomsday-cae-68-por-ciento-en-su-segundo-fin-de-semana",
+      "seccion": "Videojuegos y series",
+      "titular": "Avengers: Doomsday cae 68 % en su segundo fin de semana y ya va detrás de Spider-Man",
+      "entradilla": "La caída es en Norteamérica. Sigue de primera y ya suma US$1.540 millones en el mundo, pero su ritmo se frenó.",
+      "lead": "Avengers: Doomsday recaudó 118 millones de dólares en Norteamérica en su segundo fin de semana, un 68 % menos que en el estreno. Es una caída fuerte para cualquier superproducción, según Variety, aunque la película sigue de primera en la taquilla.",
+      "cuerpo": [
+        "En el mundo sumó otros 262 millones y llegó a 1.540 millones de dólares, según las estimaciones de este domingo. Frente a los 975 millones del estreno, la caída global es del 73 %. Doomsday había abierto por encima de Spider-Man: Brand New Day, la película más taquillera del año, pero ya quedó atrás: a la misma altura, la de Spider-Man llevaba 1.665 millones, según IGN.",
+        "Son cifras enormes, y aun así dicen algo: mucha gente corrió a verla en los primeros días y menos gente llegó después, a pesar de la Navidad. El estreno vino con malas críticas y una calificación B del público en CinemaScore. Parte de la caída también se explica por el tamaño del arranque, el mayor de la historia en Norteamérica, con 365 millones, y por los estrenos navideños: Jumanji: Open World abrió con 56 millones.",
+        "También nos toca revisar nuestra cuenta. En el video del 18 de diciembre, Tecnocríticos proyectó que Doomsday terminaría entre 2.207 y 2.453 millones. Para llegar al piso de ese rango le faltan unos 667 millones, y con esta caída nuestra proyección se ve alta."
+      ],
+      "mirada": "El nombre de Marvel llena el primer fin de semana. El segundo depende de quienes ya la vieron, y no la están recomendando igual.",
+      "titular_corto": "Doomsday se frena en taquilla",
+      "por_que_importa": "el segundo fin de semana mide si el público recomienda la película, y Marvel estrena Avengers: Secret Wars en un año.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "De 365 a 118 millones de dólares en Norteamérica, de un fin de semana al siguiente."
+      },
+      "publicado": "2026-12-27T15:58:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-27-avengers-doomsday-cae-68-por-ciento-en-su-segundo-fin-de-semana.jpg",
+        "alt": "Baldes de crispetas en la confitería de un cine (imagen ilustrativa)",
+        "autor": "Dan",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/estudiante/2206468371/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Variety",
+          "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/"
+        },
+        {
+          "nombre": "IGN",
+          "url": "https://www.ign.com/articles/avengers-doomsday-keeps-top-spot-in-theaters-at-15-billion-total-but-falls-behind-spider-man-in-weekend-2-at-the-box-office"
+        },
+        {
+          "nombre": "Boston Herald",
+          "url": "https://www.bostonherald.com/2026/12/27/box-office-booming-avengers-doomsday-fights-off-newcomers/"
+        },
+        {
+          "nombre": "Tecnocríticos (nuestra proyección del 18 de diciembre)",
+          "url": "https://tecnocriticos.com/m/2026-12-18-entra-avengers-doomsday-al-top-10-de-la-taquilla.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-openai-dice-que-su-ia-resolvio-otro-gran-problema-matematico",
       "seccion": "IA y tecnología",
       "titular": "OpenAI dice que su IA resolvió un gran problema matemático; falta la revisión externa",
