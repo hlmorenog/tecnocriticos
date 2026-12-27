@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [La SIC decidirá si Claro compra la red de fibra que conecta a casi 900 municipios](https://tecnocriticos.com/n/2026-12-27-la-sic-decidira-si-claro-compra-la-red-de-fibra-de-azteca.html): Es la red de Azteca, que alquilan más de 250 operadores. MinTIC y la CRC advirtieron riesgos si pasa a manos de un competidor.
 - [El Gobierno niega que Pegasus espíe otra vez en Colombia y le pide pruebas a Iván Cepeda](https://tecnocriticos.com/n/2026-12-27-el-gobierno-niega-la-reactivacion-de-pegasus-en-colombia.html): El senador dice tener información oficial sobre su uso en guarniciones militares. Hasta ahora ninguno ha mostrado documentos.
 - [PlayStation puede usar tus datos para entrenar IA y no ofrece una opción para negarte](https://tecnocriticos.com/n/2026-12-26-playstation-puede-usar-tus-datos-para-entrenar-ia.html): Está en la política de privacidad que rige también en Colombia. Vale desde septiembre, pero Sony avisó por correo en Nochebuena.
 - [Los modelos de ChatGPT, Gemini y Claude abandonan el consejo médico seguro si insistes](https://tecnocriticos.com/n/2026-12-26-los-chatbots-abandonan-el-consejo-medico-seguro-si-insistes.html): Un estudio en Science los probó en 360 conversaciones: al principio casi siempre acertaron, pero el 83 % cedió cuando el paciente se resistió.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [Musk y SpaceX regalan acciones a 9,2 millones de niños que no podrán venderlas pronto](https://tecnocriticos.com/n/2026-12-22-musk-y-spacex-dan-acciones-a-millones-de-ninos-de-ee-uu.html): Cada niño recibió dos acciones, por algo más de 300 dólares, en las cuentas de inversión que creó el gobierno de Trump. El regalo es real, pero tiene letra pequeña.
 - [EE. UU. demanda a Roblox y lo acusa de engañar a los padres sobre la seguridad infantil](https://tecnocriticos.com/n/2026-12-22-ee-uu-demanda-a-roblox-por-enganar-a-los-padres-sobre-la-seguridad-de-los-ninos.html): El regulador del comercio dice que la plataforma prometía protección mientras dejaba a los niños expuestos a adultos desconocidos. Roblox rechaza las acusaciones.
 - [El Congreso de EE. UU. aprueba prohibir la venta de los chips de IA más avanzados a China](https://tecnocriticos.com/n/2026-12-22-el-congreso-de-ee-uu-aprueba-vetar-la-venta-de-chips-de-ia-avanzados-a-china.html): La ley pasó por 331 votos contra 0 y queda en manos de Trump, que no ha dicho si la firmará. China promete represalias y Europa y Japón también se oponen.
-- [Xbox Live vuelve tras una caída mundial que impidió entrar a las consolas](https://tecnocriticos.com/n/2026-12-22-xbox-live-esta-caido-y-no-deja-iniciar-sesion-en-las-consolas.html): La falla empezó a las 5:30 a. m. de Colombia y afectó consolas, PC, celulares y juego en la nube. Microsoft la da por resuelta, sin explicar la causa.
 
 ## Datos
 

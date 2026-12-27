@@ -2,6 +2,56 @@
   "fecha": "2026-12-27",
   "noticias": [
     {
+      "id": "2026-12-27-la-sic-decidira-si-claro-compra-la-red-de-fibra-de-azteca",
+      "seccion": "Colombia",
+      "titular": "La SIC decidirá si Claro compra la red de fibra que conecta a casi 900 municipios",
+      "entradilla": "Es la red de Azteca, que alquilan más de 250 operadores. MinTIC y la CRC advirtieron riesgos si pasa a manos de un competidor.",
+      "lead": "La Superintendencia de Industria y Comercio (SIC) decidirá en los próximos días si Claro puede quedarse con la red de Azteca Comunicaciones, que reúne cerca del 80 % de la fibra óptica del país y llega a unos 900 municipios, según El Espectador.",
+      "cuerpo": [
+        "Azteca no les vende internet a los hogares: les alquila su red, de unos 32.000 kilómetros, a más de 250 operadores grandes y pequeños que llevan el servicio a las regiones. Si la compra se aprueba, esa red pasaría a Claro, que compite con muchos de ellos. Según la Comisión de Regulación de Comunicaciones (CRC), Azteca es la única opción de fibra en 778 de las 874 rutas que analizó, el 89 %.",
+        "El MinTIC advirtió en septiembre que otros operadores podrían enfrentar costos más altos, menos capacidad o reparaciones más lentas, y pidió reglas verificables si se autoriza. También reconoció el otro lado: Azteca está en reorganización empresarial y la venta podría ayudar a que la red siga funcionando, aunque no sea la única salida.",
+        "El trámite tiene además un frente político. El 11 de diciembre, el representante a la Cámara Mauricio Toro pidió apartar del caso al superintendente delegado que lo estudia, al que le cuestiona su imparcialidad. Es una solicitud, no una decisión. Claro pidió la autorización en marzo, y un aval de la SIC no resolvería por sí solo la cesión del contrato público de fibra, que se analiza aparte."
+      ],
+      "mirada": "Salvar la red importa, pero quedaría en manos de quien compite con los que la alquilan. Sin reglas que se puedan verificar, pierde el usuario.",
+      "titular_corto": "Claro y la fibra de Azteca",
+      "por_que_importa": "en muchos municipios esa es la única fibra: de sus reglas depende que haya otros operadores, y a qué precio, aunque nunca hayas oído de Azteca.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "En 778 de 874 rutas, Azteca es el único proveedor de fibra óptica, según la CRC."
+      },
+      "publicado": "2026-12-27T11:13:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-27-la-sic-decidira-si-claro-compra-la-red-de-fibra-de-azteca.jpg",
+        "alt": "Hilos de fibra óptica iluminados en azul y violeta (imagen ilustrativa)",
+        "autor": "Groman123",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/pkirtz/16273399055/"
+      },
+      "fuentes": [
+        {
+          "nombre": "El Espectador",
+          "url": "https://www.elespectador.com/economia/empresas/una-posible-integracion-claro-azteca/"
+        },
+        {
+          "nombre": "Caracol Radio (concepto del MinTIC)",
+          "url": "https://caracol.com.co/2026/09/16/claro-busca-adquirir-red-de-azteca-y-mintic-alerta-a-la-sic-por-concentracion-de-infraestructura/"
+        },
+        {
+          "nombre": "Caracol Radio (recusación y datos de la CRC)",
+          "url": "https://caracol.com.co/2026/12/15/piden-apartar-a-funcionario-de-la-sic-que-estudia-integracion-de-claro-y-azteca/"
+        },
+        {
+          "nombre": "El Colombiano",
+          "url": "https://www.elcolombiano.com/tecnologia/mintic-advierte-riesgos-competencia-operacion-claro-azteca-por-que-JF41115396"
+        },
+        {
+          "nombre": "Cambio (columna, con datos de la red)",
+          "url": "https://cambiocolombia.com/los-danieles/articulo/2026/12/que-fibra-guey"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-el-gobierno-niega-la-reactivacion-de-pegasus-en-colombia",
       "seccion": "Colombia",
       "titular": "El Gobierno niega que Pegasus espíe otra vez en Colombia y le pide pruebas a Iván Cepeda",
