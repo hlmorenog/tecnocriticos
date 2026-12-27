@@ -2,6 +2,53 @@
   "fecha": "2026-12-27",
   "noticias": [
     {
+      "id": "2026-12-27-openai-dice-que-su-ia-resolvio-otro-gran-problema-matematico",
+      "seccion": "IA y tecnología",
+      "titular": "OpenAI dice que su IA resolvió un gran problema matemático; falta la revisión externa",
+      "entradilla": "Son 2.478 páginas sobre la conjetura de Birch y Swinnerton-Dyer. Traen código para comprobarlas por computador, pero aún no hay revisión independiente.",
+      "lead": "OpenAI publicó este 27 de diciembre lo que presenta como la demostración completa de la conjetura de Birch y Swinnerton-Dyer, uno de los siete problemas del milenio en matemáticas. Son 2.478 páginas hechas con inteligencia artificial, todavía sin revisión independiente.",
+      "cuerpo": [
+        "La conjetura habla de las curvas elípticas, un tipo de ecuación. Propone que una función asociada a cada curva permite saber si la ecuación tiene un número finito o infinito de soluciones racionales, es decir, enteras o fraccionarias. Hace ocho días OpenAI anunció la prueba de esa parte, que es la ligada al premio de un millón de dólares del Instituto Clay. Lo nuevo es la versión fuerte: una fórmula exacta que relaciona esa función con otras propiedades de la curva.",
+        "Las dos pruebas no están en el mismo punto. Ambas incluyen código en Lean, un lenguaje con el que un computador puede comprobar cada paso. El de la primera pasó las 48 verificaciones de Andrew Sutherland, matemático del MIT, según el portal CASRAI. De la segunda no hay todavía una comprobación externa conocida. OpenAI la atribuye a un modelo interno sin nombre y advierte que su repositorio reúne datos de investigación en bruto, no artículos pulidos.",
+        "El premio tampoco es inmediato. Según CASRAI, el Instituto Clay dijo el 23 de diciembre que las pruebas hechas con IA deben alcanzar una comprensión humana rigurosa, y sus reglas piden publicación y al menos dos años de espera. ¿Cambia algo para ti? Por ahora no: las curvas elípticas se usan para cifrar mensajes y pagos, pero Scientific American explicó, sobre la primera prueba, que no se le conocen consecuencias inmediatas para la criptografía.",
+        "Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, competidor de OpenAI, en su trabajo editorial."
+      ],
+      "mirada": "La IA ya escribe demostraciones más rápido de lo que los humanos alcanzan a leerlas. Que un computador las apruebe ayuda; falta entenderlas.",
+      "titular_corto": "La IA y el problema matemático",
+      "por_que_importa": "muestra el nuevo cuello de botella de la ciencia con IA: ya no es producir respuestas, sino tener quién las compruebe y las entienda.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "2.478 páginas suman los manuscritos de la prueba, según CASRAI."
+      },
+      "publicado": "2026-12-27T13:21:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-27-openai-dice-que-su-ia-resolvio-otro-gran-problema-matematico.jpg",
+        "alt": "Fórmulas matemáticas escritas con tiza en un tablero (imagen ilustrativa)",
+        "autor": "Eric Wüstenhagen",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/eriwst/2421129047/"
+      },
+      "fuentes": [
+        {
+          "nombre": "OpenAI (repositorio con la demostración)",
+          "url": "https://github.com/openai/math/pull/11"
+        },
+        {
+          "nombre": "CASRAI",
+          "url": "https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026"
+        },
+        {
+          "nombre": "The Decoder",
+          "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+        },
+        {
+          "nombre": "Scientific American, en Yahoo (la primera prueba)",
+          "url": "https://www.yahoo.com/news/science/articles/openai-solves-million-dollar-math-143000078.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-la-sic-decidira-si-claro-compra-la-red-de-fibra-de-azteca",
       "seccion": "Colombia",
       "titular": "La SIC decidirá si Claro compra la red de fibra que conecta a casi 900 municipios",
