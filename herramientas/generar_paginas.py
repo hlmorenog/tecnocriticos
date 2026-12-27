@@ -17,6 +17,12 @@ from pathlib import Path
 import hashlib
 from datetime import datetime, timezone
 
+def fecha_video(p):
+    """Fecha con hora y zona de Colombia, como la pide Google en los datos de video.
+    Sin `publicado`, se usa el comienzo del día de `fecha`."""
+    return p.get("publicado") or f"{p['fecha']}T00:00:00-05:00"
+
+
 # Versión de estilos y scripts: cambia cuando cambia el archivo, para que los navegadores
 # (sobre todo Safari) no sigan usando una copia vieja.
 def _version(nombre):
@@ -781,7 +787,7 @@ def pagina_episodio(p):
     mas_eps = (f'<div class="hyv-banda__eps hyv-otros">{"".join(tarjeta_episodio(e, {x["id"]: x for x in temas}) for e in otros)}</div>' if otros else "")
 
     datos = {"@type": "VideoObject", "name": p["titulo"], "description": p.get("descripcion") or p.get("entradilla", ""),
-             "uploadDate": p.get("publicado") or p["fecha"], "duration": f"PT{dur // 60}M{dur % 60}S",
+             "uploadDate": fecha_video(p), "duration": f"PT{dur // 60}M{dur % 60}S",
              "thumbnailUrl": [f"{SITIO}/{v['poster']}"], "contentUrl": f"{SITIO}/{v['archivo']}", "inLanguage": "es-CO",
              "width": v.get("ancho", 1920), "height": v.get("alto", 1080),
              "hasPart": [{"@type": "Clip", "name": c["titulo"], "startOffset": int(c["t"]),
@@ -851,7 +857,7 @@ def pagina_pieza(p):
     fuentes = "".join(f'<li><a href="{esc(f["url"])}" target="_blank" rel="noopener">{esc(f.get("nombre") or f["url"])}</a></li>' for f in p.get("fuentes", []))
     rel = p.get("relacionada")
     relacionada = f'<p class="mmx__rel">Relacionado: <a href="{resolver_enlace(rel["url"])}">{esc(rel["titulo"])}</a></p>' if rel else ""
-    datos = {"@type": "VideoObject", "name": p["titulo"], "description": p.get("entradilla", ""), "uploadDate": p["fecha"],
+    datos = {"@type": "VideoObject", "name": p["titulo"], "description": p.get("entradilla", ""), "uploadDate": fecha_video(p),
              "thumbnailUrl": [f"{SITIO}/{v.get('poster', '')}"], "contentUrl": f"{SITIO}/{v.get('archivo', '')}", "inLanguage": "es-CO",
              "publisher": {k: x for k, x in ORGANIZACION.items() if k in ("@type", "@id", "name", "url", "logo")}}
     imagen = (v["poster"], 720, 1280, esc(p["titulo"])) if v.get("poster") else None
