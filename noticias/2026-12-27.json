@@ -1,0 +1,55 @@
+{
+  "fecha": "2026-12-27",
+  "noticias": [
+    {
+      "id": "2026-12-27-el-gobierno-niega-la-reactivacion-de-pegasus-en-colombia",
+      "seccion": "Colombia",
+      "titular": "El Gobierno niega que Pegasus espíe otra vez en Colombia y le pide pruebas a Iván Cepeda",
+      "entradilla": "El senador dice tener información oficial sobre su uso en guarniciones militares. Hasta ahora ninguno ha mostrado documentos.",
+      "lead": "La Presidencia negó este 26 de diciembre que el programa espía Pegasus esté activo de nuevo en Colombia y le pidió pruebas al senador Iván Cepeda, que denunció su posible uso contra la oposición desde instalaciones militares de Bogotá y Barranquilla.",
+      "cuerpo": [
+        "Cepeda, del Pacto Histórico, hizo la denuncia el 17 de diciembre. Dijo tener información oficial, sin precisar la fuente, y la relacionó con la visita de una delegación del Ministerio de Defensa de Israel a finales de noviembre. El vocero presidencial, Miller Soto, respondió que esa agenda trató de drones y cooperación en defensa, y preguntó dónde están el contrato y el pago.",
+        "Para Cepeda, la respuesta es evasiva y tardía: sostiene que no aclara si el programa se usa hoy ni por qué asistió un exoficial israelí que, según él, participó en 2021 en reuniones para instalarlo. Presentó un derecho de petición y espera una respuesta oficial. No hay confirmación independiente de que Pegasus haya vuelto.",
+        "Lo que sí está reconocido es el pasado: en enero, el entonces ministro de Defensa, Pedro Sánchez, informó que se usó en el país en 2021 y 2022, y que ya no lo tenían ni las Fuerzas Militares ni la Policía. Pegasus es de la empresa israelí NSO Group, y Citizen Lab, un laboratorio de la Universidad de Toronto, ha documentado versiones que infectan un teléfono sin que el dueño toque nada."
+      ],
+      "mirada": "Una acusación así necesita pruebas, y una negativa así, verificación. Que Cepeda muestre las suyas y que alguien independiente revise los equipos.",
+      "titular_corto": "Gobierno niega regreso de Pegasus",
+      "por_que_importa": "se trata de un programa que puede entrar a un teléfono sin que su dueño lo note: saber si el Estado lo usa, y contra quién, nos toca a todos.",
+      "dato": {
+        "etiqueta": "Lo reconocido",
+        "texto": "Pegasus se usó en Colombia en 2021 y 2022, según informó en enero de 2026 el entonces ministro de Defensa."
+      },
+      "publicado": "2026-12-27T08:23:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-27-el-gobierno-niega-la-reactivacion-de-pegasus-en-colombia.jpg",
+        "alt": "La Casa de Nariño, sede de la Presidencia de Colombia, en Bogotá",
+        "autor": "Iván Erre Jota",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/15072398@N00/5050312315/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Blu Radio",
+          "url": "https://www.bluradio.com/nacion/gobierno-niega-reactivacion-de-pegasus-en-colombia-y-exige-pruebas-sobre-denuncias-de-espionaje-rg10"
+        },
+        {
+          "nombre": "Caracol Radio",
+          "url": "https://caracol.com.co/2026/12/26/cepeda-tilda-de-evasiva-y-tardia-la-respuesta-del-gobierno-sobre-pegasus-y-pide-respuesta-formal/"
+        },
+        {
+          "nombre": "La FM",
+          "url": "https://www.lafm.com.co/politica/pegasus-colombia-miller-soto-responde-ivan-cepeda-421342"
+        },
+        {
+          "nombre": "Agencia de Periodismo Investigativo",
+          "url": "https://www.agenciapi.co/noticia/gobierno/gobierno-niega-que-pegasus-haya-sido-reactivado-y-pide-pruebas-ivan-cepeda-sobre-presunto-espionaje-militar"
+        },
+        {
+          "nombre": "Citizen Lab (sobre Pegasus)",
+          "url": "https://citizenlab.ca/tag/pegasus/"
+        }
+      ]
+    }
+  ]
+}

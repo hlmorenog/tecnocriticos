@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-27-el-gobierno-niega-la-reactivacion-de-pegasus-en-colombia.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-27T08:23:00-05:00</news:publication_date><news:title>El Gobierno niega que Pegasus espíe otra vez en Colombia y le pide pruebas a Iván Cepeda</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-26-playstation-puede-usar-tus-datos-para-entrenar-ia.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-26T16:44:00-05:00</news:publication_date><news:title>PlayStation puede usar tus datos para entrenar IA y no ofrece una opción para negarte</news:title>
@@ -27,25 +31,5 @@
   <url><loc>https://tecnocriticos.com/n/2026-12-25-celulares-baratos-y-compras-del-exterior-pagaran-iva-desde-enero.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-25T15:10:00-05:00</news:publication_date><news:title>Ya es ley: desde enero, los celulares baratos y las compras del exterior pagarán IVA</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-24-openai-vuelve-a-usar-la-ia-cuyos-agentes-organizaron-una-boda.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-24T20:09:00-05:00</news:publication_date><news:title>OpenAI vuelve a usar la IA de la «boda» y dice que un empleado quitó los controles</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-24-la-nueva-serie-de-harry-potter-llega-esta-madrugada.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-24T17:04:00-05:00</news:publication_date><news:title>La nueva serie de Harry Potter llega esta madrugada a Colombia: a qué hora y cómo sigue</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-24-un-tribunal-de-paises-bajos-prohibe-vender-las-gafas-de-meta.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-24T12:33:00-05:00</news:publication_date><news:title>Un tribunal prohíbe vender las gafas de Meta en Países Bajos por grabar sin aviso claro</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-24-la-sic-ordena-a-tesla-cambiar-su-politica-de-garantias-en-colombia.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-24T09:35:00-05:00</news:publication_date><news:title>La SIC ordena a Tesla cambiar su garantía en Colombia y probar que cumplió las entregas</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-24-la-registraduria-denuncia-374-millones-de-intentos-de-ataque-en-las-elecciones.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-24T09:35:00-05:00</news:publication_date><news:title>La Registraduría denuncia 374 millones de intentos de ataque en las elecciones de 2026</news:title>
   </news:news></url>
 </urlset>

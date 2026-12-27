@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [El Gobierno niega que Pegasus espíe otra vez en Colombia y le pide pruebas a Iván Cepeda](https://tecnocriticos.com/n/2026-12-27-el-gobierno-niega-la-reactivacion-de-pegasus-en-colombia.html): El senador dice tener información oficial sobre su uso en guarniciones militares. Hasta ahora ninguno ha mostrado documentos.
 - [PlayStation puede usar tus datos para entrenar IA y no ofrece una opción para negarte](https://tecnocriticos.com/n/2026-12-26-playstation-puede-usar-tus-datos-para-entrenar-ia.html): Está en la política de privacidad que rige también en Colombia. Vale desde septiembre, pero Sony avisó por correo en Nochebuena.
 - [Los modelos de ChatGPT, Gemini y Claude abandonan el consejo médico seguro si insistes](https://tecnocriticos.com/n/2026-12-26-los-chatbots-abandonan-el-consejo-medico-seguro-si-insistes.html): Un estudio en Science los probó en 360 conversaciones: al principio casi siempre acertaron, pero el 83 % cedió cuando el paciente se resistió.
 - [Indra releva a Claro en la red y la ciberseguridad de la Fiscalía por $329.080 millones](https://tecnocriticos.com/n/2026-12-26-indra-releva-a-claro-en-la-red-y-ciberseguridad-de-la-fiscalia.html): El contrato es por tres años. Seguir con el servicio anterior habría costado 209.899 millones, pero el nuevo incluye más cosas.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [EE. UU. demanda a Roblox y lo acusa de engañar a los padres sobre la seguridad infantil](https://tecnocriticos.com/n/2026-12-22-ee-uu-demanda-a-roblox-por-enganar-a-los-padres-sobre-la-seguridad-de-los-ninos.html): El regulador del comercio dice que la plataforma prometía protección mientras dejaba a los niños expuestos a adultos desconocidos. Roblox rechaza las acusaciones.
 - [El Congreso de EE. UU. aprueba prohibir la venta de los chips de IA más avanzados a China](https://tecnocriticos.com/n/2026-12-22-el-congreso-de-ee-uu-aprueba-vetar-la-venta-de-chips-de-ia-avanzados-a-china.html): La ley pasó por 331 votos contra 0 y queda en manos de Trump, que no ha dicho si la firmará. China promete represalias y Europa y Japón también se oponen.
 - [Xbox Live vuelve tras una caída mundial que impidió entrar a las consolas](https://tecnocriticos.com/n/2026-12-22-xbox-live-esta-caido-y-no-deja-iniciar-sesion-en-las-consolas.html): La falla empezó a las 5:30 a. m. de Colombia y afectó consolas, PC, celulares y juego en la nube. Microsoft la da por resuelta, sin explicar la causa.
-- [Emcali atribuye a ataques informáticos las fallas de internet de 10.000 usuarios en Cali](https://tecnocriticos.com/n/2026-12-22-emcali-atribuye-a-ataques-informaticos-las-fallas-de-internet-en-cali.html): La empresa dice que los ataques saturaron la red a través de los equipos que llevan la fibra a los hogares, que ya la estabilizó y que compensará a los afectados.
 
 ## Datos
 
