@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Avengers: Doomsday cae 68 % en su segundo fin de semana y ya va detrás de Spider-Man</title>
+   <link>https://tecnocriticos.com/n/2026-12-27-avengers-doomsday-cae-68-por-ciento-en-su-segundo-fin-de-semana.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-27-avengers-doomsday-cae-68-por-ciento-en-su-segundo-fin-de-semana.html</guid>
+   <pubDate>Sun, 27 Dec 2026 15:58:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>La caída es en Norteamérica. Sigue de primera y ya suma US$1.540 millones en el mundo, pero su ritmo se frenó. Por qué importa: el segundo fin de semana mide si el público recomienda la película, y Marvel estrena Avengers: Secret Wars en un año.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-27-avengers-doomsday-cae-68-por-ciento-en-su-segundo-fin-de-semana.jpg" length="135502" type="image/jpeg"/>
+  </item>
+  <item>
    <title>OpenAI dice que su IA resolvió un gran problema matemático; falta la revisión externa</title>
    <link>https://tecnocriticos.com/n/2026-12-27-openai-dice-que-su-ia-resolvio-otro-gran-problema-matematico.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-27-openai-dice-que-su-ia-resolvio-otro-gran-problema-matematico.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Tue, 15 Dec 2026 11:29:00 -0500</pubDate>
    <category>Colombia</category>
    <description>Usuarios de la fintech de pagos a trabajadores remotos reportaron varios días sin poder disponer de su dinero. Por qué importa: muchos trabajadores remotos reciben su sueldo por plataformas como esta, y un bloqueo los deja sin acceso a su dinero.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-15-ontop-reabre-por-etapas-tras-bloquear-el-acceso-a-fondos.jpg" length="38695" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>DeepSeek lanza un modelo abierto entrenado con chips de Nvidia y de Huawei</title>
-   <link>https://tecnocriticos.com/n/2026-12-14-deepseek-lanza-un-modelo-abierto-entrenado-con-chips-de-nvidia-y-huawei.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-14-deepseek-lanza-un-modelo-abierto-entrenado-con-chips-de-nvidia-y-huawei.html</guid>
-   <pubDate>Mon, 14 Dec 2026 21:32:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>El dato de los chips de Huawei está en el comunicado en chino; la versión en inglés no lo menciona. Por qué importa: muestra que China ya entrena modelos de punta con chips propios, aunque todavía mezclados con los de Nvidia.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-14-deepseek-lanza-un-modelo-abierto-entrenado-con-chips-de-nvidia-y-huawei.jpg" length="27321" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
