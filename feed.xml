@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>OpenAI dice que su IA resolvió un gran problema matemático; falta la revisión externa</title>
+   <link>https://tecnocriticos.com/n/2026-12-27-openai-dice-que-su-ia-resolvio-otro-gran-problema-matematico.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-27-openai-dice-que-su-ia-resolvio-otro-gran-problema-matematico.html</guid>
+   <pubDate>Sun, 27 Dec 2026 13:21:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Son 2.478 páginas sobre la conjetura de Birch y Swinnerton-Dyer. Traen código para comprobarlas por computador, pero aún no hay revisión independiente. Por qué importa: muestra el nuevo cuello de botella de la ciencia con IA: ya no es producir respuestas, sino tener quién las compruebe y las entienda.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-27-openai-dice-que-su-ia-resolvio-otro-gran-problema-matematico.jpg" length="85849" type="image/jpeg"/>
+  </item>
+  <item>
    <title>La SIC decidirá si Claro compra la red de fibra que conecta a casi 900 municipios</title>
    <link>https://tecnocriticos.com/n/2026-12-27-la-sic-decidira-si-claro-compra-la-red-de-fibra-de-azteca.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-27-la-sic-decidira-si-claro-compra-la-red-de-fibra-de-azteca.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Mon, 14 Dec 2026 21:32:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>El dato de los chips de Huawei está en el comunicado en chino; la versión en inglés no lo menciona. Por qué importa: muestra que China ya entrena modelos de punta con chips propios, aunque todavía mezclados con los de Nvidia.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-14-deepseek-lanza-un-modelo-abierto-entrenado-con-chips-de-nvidia-y-huawei.jpg" length="27321" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>El streaming factura más que la TV paga por primera vez en el mundo, según Ampere</title>
-   <link>https://tecnocriticos.com/n/2026-12-14-el-streaming-supera-a-la-tv-paga-segun-ampere.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-14-el-streaming-supera-a-la-tv-paga-segun-ampere.html</guid>
-   <pubDate>Mon, 14 Dec 2026 15:56:00 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>Los planes baratos con publicidad explican el 78 % del crecimiento de las suscripciones en los últimos dos años. Por qué importa: confirma que el negocio del streaming ahora depende de los anuncios: el plan barato es el que más crece.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-14-el-streaming-supera-a-la-tv-paga-segun-ampere.jpg" length="65614" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
