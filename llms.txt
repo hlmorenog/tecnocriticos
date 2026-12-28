@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Los grandes operadores deberán reportar cuánto pagas de verdad por el internet de tu casa](https://tecnocriticos.com/n/2026-12-28-los-operadores-deberan-reportar-cuanto-pagas-de-verdad-por-internet.html): La CRC quiere ver descuentos, promociones y lo que cobran cuando se acaban. No controla precios y el reporte no empieza ya.
 - [La DIAN investiga un ataque a uno de sus portales y no sabe aún si le robaron datos](https://tecnocriticos.com/n/2026-12-27-la-dian-investiga-un-ataque-a-uno-de-sus-portales.html): El afectado es el de Certificados de Origen, que usan los exportadores. Versiones preliminares hablan de 321 GB robados; la entidad no lo confirma.
 - [Avengers: Doomsday cae 68 % en su segundo fin de semana y ya va detrás de Spider-Man](https://tecnocriticos.com/n/2026-12-27-avengers-doomsday-cae-68-por-ciento-en-su-segundo-fin-de-semana.html): La caída es en Norteamérica. Sigue de primera y ya suma US$1.540 millones en el mundo, pero su ritmo se frenó.
 - [OpenAI dice que su IA resolvió un gran problema matemático; falta la revisión externa](https://tecnocriticos.com/n/2026-12-27-openai-dice-que-su-ia-resolvio-otro-gran-problema-matematico.html): Son 2.478 páginas sobre la conjetura de Birch y Swinnerton-Dyer. Traen código para comprobarlas por computador, pero aún no hay revisión independiente.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [La Registraduría denuncia 374 millones de intentos de ataque en las elecciones de 2026](https://tecnocriticos.com/n/2026-12-24-la-registraduria-denuncia-374-millones-de-intentos-de-ataque-en-las-elecciones.html): Asegura que los contuvo y que no afectaron los resultados. La mayoría son peticiones a sus sistemas, no 374 millones de ataques distintos.
 - [Un streamer copió con IA, en vivo y en 20 minutos, un videojuego que aún no ha salido](https://tecnocriticos.com/n/2026-12-23-un-streamer-copio-con-ia-un-videojuego-que-aun-no-sale.html): xQc usó Claude para imitar Basement to the Sky, el proyecto de una sola persona. Dice que no lo publicará, pero en la industria crece el miedo a mostrar demos.
 - [Una auditoría advierte que Anthropic podría no detectar un sabotaje de sus propias IA](https://tecnocriticos.com/n/2026-12-23-auditoria-advierte-que-anthropic-podria-no-detectar-un-sabotaje-de-sus-ia.html): Dos investigadores de METR pasaron dos meses dentro de la empresa. No hallaron un sabotaje, pero sí controles que las IA podrían esquivar si se lo propusieran.
-- [La TV paga pierde 515.000 clientes en un año en Colombia, pero gana más por publicidad](https://tecnocriticos.com/n/2026-12-23-la-tv-paga-pierde-515000-suscriptores-en-un-ano-en-colombia.html): Quedan 5,48 millones de clientes, según el MinTIC. Los operadores reciben menos por las suscripciones y cuatro veces más por los anuncios.
 
 ## Datos
 

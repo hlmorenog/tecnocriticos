@@ -1,0 +1,47 @@
+{
+  "fecha": "2026-12-28",
+  "noticias": [
+    {
+      "id": "2026-12-28-los-operadores-deberan-reportar-cuanto-pagas-de-verdad-por-internet",
+      "seccion": "Colombia",
+      "titular": "Los grandes operadores deberán reportar cuánto pagas de verdad por el internet de tu casa",
+      "entradilla": "La CRC quiere ver descuentos, promociones y lo que cobran cuando se acaban. No controla precios y el reporte no empieza ya.",
+      "lead": "La Comisión de Regulación de Comunicaciones (CRC) ordenó a los operadores de internet fijo con más peso en el mercado entregarle cada mes los datos de cada factura de los hogares: cuánto cobran, qué descuentos aplican y qué pasa cuando terminan.",
+      "cuerpo": [
+        "La Resolución 8465, firmada el 24 de diciembre, pide también las velocidades contratadas y las condiciones para cambiar o cancelar el plan. Hoy el precio que se anuncia no siempre es el que se paga: depende de promociones, paquetes y de cuánto duran. La obligación es para empresas o grupos con más de 30.000 conexiones y al menos el 40 % del mercado en algún municipio, entre otros requisitos.",
+        "La CRC dice que lo necesita para detectar dónde falta competencia. Identificó 241 municipios con problemas o riesgos: en 179 las señales son persistentes, en 54 hay condiciones que podrían facilitar que los operadores actúen de forma coordinada y en 18, posibles distorsiones ligadas a los precios que la SIC fijó por la integración de Tigo y Movistar. Diez aparecen en más de un grupo. No significa que haya sanciones.",
+        "¿Cambia tu factura? Por ahora, no. La norma no fija ni controla precios, y el reporte mensual tomará tiempo: las especificaciones técnicas pueden salir hasta el 31 de julio de 2027 y desde ahí los operadores tendrán 90 días para adaptarse. Mientras tanto, conviene preguntar por escrito cuánto costará tu plan cuando acabe la promoción."
+      ],
+      "mirada": "Saber cuánto pagamos es el primer paso, no el último. Ojalá la CRC publique lo que encuentre, para que también podamos comparar los usuarios.",
+      "titular_corto": "La factura real del internet",
+      "por_que_importa": "hay 9,8 millones de conexiones de internet fijo en hogares, y sin precios reales es difícil saber quién cobra de más.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "241 municipios tienen problemas o riesgos de competencia en internet fijo para hogares, según la CRC."
+      },
+      "publicado": "2026-12-28T13:25:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-28-los-operadores-deberan-reportar-cuanto-pagas-de-verdad-por-internet.jpg",
+        "alt": "Luces encendidas de un módem de internet (imagen ilustrativa)",
+        "autor": "nrkbeta",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/nrkbeta/2255171925/"
+      },
+      "fuentes": [
+        {
+          "nombre": "CRC (comunicado)",
+          "url": "https://www.crcom.gov.co/es/noticias/proyectos-regulatorios/crc-fortalece-seguimiento-lo-pagan-hogares-colombianos-por-internet"
+        },
+        {
+          "nombre": "CRC (Resolución 8465 de 2026)",
+          "url": "https://www.crcom.gov.co/sites/default/files/normatividad/00008465.pdf"
+        },
+        {
+          "nombre": "ENTER.CO",
+          "url": "https://www.enter.co/chips-bits/la-crc-vigilara-cuanto-paga-de-verdad-cada-hogar-por-internet-fijo/"
+        }
+      ]
+    }
+  ]
+}

@@ -5,9 +5,17 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Sun, 27 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>Los grandes operadores deberán reportar cuánto pagas de verdad por el internet de tu casa</title>
+   <link>https://tecnocriticos.com/n/2026-12-28-los-operadores-deberan-reportar-cuanto-pagas-de-verdad-por-internet.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-28-los-operadores-deberan-reportar-cuanto-pagas-de-verdad-por-internet.html</guid>
+   <pubDate>Mon, 28 Dec 2026 13:25:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>La CRC quiere ver descuentos, promociones y lo que cobran cuando se acaban. No controla precios y el reporte no empieza ya. Por qué importa: hay 9,8 millones de conexiones de internet fijo en hogares, y sin precios reales es difícil saber quién cobra de más.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-28-los-operadores-deberan-reportar-cuanto-pagas-de-verdad-por-internet.jpg" length="38463" type="image/jpeg"/>
+  </item>
   <item>
    <title>La DIAN investiga un ataque a uno de sus portales y no sabe aún si le robaron datos</title>
    <link>https://tecnocriticos.com/n/2026-12-27-la-dian-investiga-un-ataque-a-uno-de-sus-portales.html</link>
@@ -399,14 +407,6 @@
    <pubDate>Tue, 15 Dec 2026 15:54:00 -0500</pubDate>
    <category>Videojuegos y series</category>
    <description>Las nuevas reglas aplican también a los juegos que ya están a la venta, y podrían cerrar la cuenta de quien las incumpla. Por qué importa: los compradores de Switch se quejan de copias y juegos de relleno que tapan a los buenos en la tienda.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-15-nintendo-endurece-su-tienda-contra-juegos-basura-y-copiados.jpg" length="136724" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>The New York Times licencia su periodismo a Google para entrenar y alimentar su IA</title>
-   <link>https://tecnocriticos.com/n/2026-12-15-the-new-york-times-licencia-su-periodismo-a-google-para-ia.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-15-the-new-york-times-licencia-su-periodismo-a-google-para-ia.html</guid>
-   <pubDate>Tue, 15 Dec 2026 12:09:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>El mismo diario que demanda a OpenAI, Microsoft, Perplexity y la empresa de Grok ahora le cobra a otra tecnológica por sus textos. Por qué importa: muestra que el periodismo se volvió materia prima pagada de la IA y que los grandes medios negocian uno a uno.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-15-the-new-york-times-licencia-su-periodismo-a-google-para-ia.jpg" length="101081" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
