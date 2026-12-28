@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Anthropic retira de Claude un módulo oculto que podía revisar a fondo tu computador</title>
+   <link>https://tecnocriticos.com/n/2026-12-28-anthropic-retira-de-claude-un-modulo-oculto-que-podia-revisar-tu-computador.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-28-anthropic-retira-de-claude-un-modulo-oculto-que-podia-revisar-tu-computador.html</guid>
+   <pubDate>Mon, 28 Dec 2026 13:25:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Lo descubrieron desarrolladores externos. La empresa dice que era una prueba contra la reventa de cuentas y que no leía los chats. Por qué importa: los asistentes de IA piden cada vez más acceso a tu computador, y casi nadie puede ver qué más hacen allí.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-28-anthropic-retira-de-claude-un-modulo-oculto-que-podia-revisar-tu-computador.jpg" length="90701" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Los grandes operadores deberán reportar cuánto pagas de verdad por el internet de tu casa</title>
    <link>https://tecnocriticos.com/n/2026-12-28-los-operadores-deberan-reportar-cuanto-pagas-de-verdad-por-internet.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-28-los-operadores-deberan-reportar-cuanto-pagas-de-verdad-por-internet.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Tue, 15 Dec 2026 20:05:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Ofrecía trabajos civiles a hombres pobres de 20 países, entre ellos Ecuador, y su plan era mandarlos al frente en Ucrania. Por qué importa: muestra que la IA ya sirve para montar engaños a escala contra gente pobre, también en América Latina.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-15-red-rusa-uso-ia-para-reclutar-soldados-con-falsas-ofertas.jpg" length="109842" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Nintendo endurecerá su tienda contra los juegos basura y copiados desde enero</title>
-   <link>https://tecnocriticos.com/n/2026-12-15-nintendo-endurece-su-tienda-contra-juegos-basura-y-copiados.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-15-nintendo-endurece-su-tienda-contra-juegos-basura-y-copiados.html</guid>
-   <pubDate>Tue, 15 Dec 2026 15:54:00 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>Las nuevas reglas aplican también a los juegos que ya están a la venta, y podrían cerrar la cuenta de quien las incumpla. Por qué importa: los compradores de Switch se quejan de copias y juegos de relleno que tapan a los buenos en la tienda.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-15-nintendo-endurece-su-tienda-contra-juegos-basura-y-copiados.jpg" length="136724" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
