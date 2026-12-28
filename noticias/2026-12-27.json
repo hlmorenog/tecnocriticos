@@ -2,6 +2,64 @@
   "fecha": "2026-12-27",
   "noticias": [
     {
+      "id": "2026-12-27-la-dian-investiga-un-ataque-a-uno-de-sus-portales",
+      "seccion": "Colombia",
+      "titular": "La DIAN investiga un ataque a uno de sus portales y no sabe aún si le robaron datos",
+      "entradilla": "El afectado es el de Certificados de Origen, que usan los exportadores. Versiones preliminares hablan de 321 GB robados; la entidad no lo confirma.",
+      "lead": "La DIAN activó este domingo sus protocolos de ciberseguridad por una alerta en su portal de Certificados de Origen, el que usan las empresas que exportan. La entidad dice que no tiene elementos concluyentes para confirmar un robo de información.",
+      "cuerpo": [
+        "En la madrugada apareció en ese portal un mensaje atribuido a los atacantes, según Semana. Las primeras versiones que recoge esa revista hablan de 321 gigabytes de información extraída y de un rescate de 7.000 dólares. La DIAN no ha confirmado ninguna de esas cifras ni ha señalado responsables. Según La FM, que cita fuentes de la entidad, los atacantes intentarían extorsionarla con datos filtrados tiempo atrás. En la tarde el portal seguía caído, con un aviso de mantenimiento, según El Espectador.",
+        "No es el primer episodio del año. En marzo, un ataque a la plataforma externa de citas de la DIAN expuso datos personales de usuarios. La entidad aseguró entonces que la información tributaria y las contraseñas no se vieron afectadas. Y el 21 de diciembre suspendió por precaución el agendamiento de citas y el Normograma, su página de consulta de normas, para hacer revisiones de seguridad. No ha dicho que esa medida tenga relación con lo de hoy.",
+        "¿Qué puedes hacer? El comunicado no les pide nada a los contribuyentes, pero estas noticias suelen servir de gancho para estafas. Desconfía de correos, mensajes o llamadas a nombre de la DIAN que te pidan claves, pagos o datos personales, y entra a sus servicios escribiendo tú mismo la dirección dian.gov.co."
+      ],
+      "mirada": "La DIAN sabe cuánto ganas, qué tienes y cuánto debes. Quien guarda tanto de todos debería explicar pronto y con detalle qué pasó.",
+      "titular_corto": "Ataque a portal de la DIAN",
+      "por_que_importa": "la DIAN guarda la información tributaria de personas y empresas de todo el país, y este es al menos su segundo incidente del año.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "321 gigabytes habrían extraído los atacantes, según versiones preliminares citadas por Semana. La DIAN no lo confirma."
+      },
+      "publicado": "2026-12-27T20:00:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-27-la-dian-investiga-un-ataque-a-uno-de-sus-portales.jpg",
+        "alt": "Contenedores de carga apilados en un puerto (imagen ilustrativa)",
+        "autor": "Håkan Dahlström",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/dahlstroms/3144199355/"
+      },
+      "fuentes": [
+        {
+          "nombre": "DIAN (Comunicado de Prensa 154)",
+          "url": "https://www.dian.gov.co/Prensa/Paginas/NG-Comunicado-de-Prensa-154-2026.aspx"
+        },
+        {
+          "nombre": "El Espectador",
+          "url": "https://www.elespectador.com/economia/que-paso-en-la-dian-portal-de-certificados-de-origen-esta-caido/"
+        },
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/economia/articulo/alerta-por-nuevo-ataque-digital-contra-la-dian-la-entidad-analiza-el-alcance-de-los-delincuentes/202617/"
+        },
+        {
+          "nombre": "La FM",
+          "url": "https://www.lafm.com.co/actualidad/dian-alerta-ciberseguridad-portal-certificados-origen-421408"
+        },
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/27/la-dian-activo-protocolos-tras-una-alerta-de-seguridad-en-uno-de-sus-portales-la-entidad-revisa-un-posible-acceso-a-informacion/"
+        },
+        {
+          "nombre": "Caracol Radio",
+          "url": "https://caracol.com.co/2026/12/27/dian-fue-victima-de-nuevo-ataque-cibernetico-servicios-siguen-funcionando/"
+        },
+        {
+          "nombre": "Latitud 435",
+          "url": "https://latitud435.com/2026/12/hackean-un-portal-de-la-dian/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-avengers-doomsday-cae-68-por-ciento-en-su-segundo-fin-de-semana",
       "seccion": "Videojuegos y series",
       "titular": "Avengers: Doomsday cae 68 % en su segundo fin de semana y ya va detrás de Spider-Man",
