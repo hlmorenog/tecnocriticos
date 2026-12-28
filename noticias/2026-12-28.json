@@ -2,6 +2,48 @@
   "fecha": "2026-12-28",
   "noticias": [
     {
+      "id": "2026-12-28-harry-potter-logra-el-mayor-estreno-de-hbo",
+      "seccion": "Videojuegos y series",
+      "titular": "Harry Potter logra el mayor estreno de HBO, con 46,8 millones de espectadores en 3 días",
+      "entradilla": "Supera por 18 millones a La casa del dragón. La cifra la entrega la propia empresa, y la nota de la crítica bajó desde el estreno.",
+      "lead": "El primer episodio de la serie de Harry Potter sumó 46,8 millones de espectadores en el mundo en sus tres primeros días, según informó HBO este lunes. Es su mejor estreno de una serie: La casa del dragón tenía el récord, con 28,8 millones.",
+      "cuerpo": [
+        "El segundo episodio, que salió el mismo 25 de diciembre, llegó a 43,1 millones: un 8 % menos. La empresa dice además que tuvo su mayor número de suscripciones nuevas en 24 horas y que las ocho películas originales vivieron su mejor semana en HBO Max. No encontramos una cifra para Colombia.",
+        "El número hay que leerlo con cuidado. Según Variety, combina las mediciones de la firma Nielsen para el canal de televisión con el conteo propio de la empresa en HBO Max, que no tiene una verificación externa conocida. Y no se puede comparar sin más con el final de Juego de tronos: esa temporada promedió 44,2 millones, pero solo en Estados Unidos y en 90 días, según The Hollywood Reporter.",
+        "La crítica, mientras tanto, se enfrió. El 25 de diciembre contamos que la serie tenía un 83 % de reseñas positivas en Rotten Tomatoes; este lunes va en 75 %, con 28 reseñas, según Variety. El tercer episodio sale el domingo 3 de enero a las 8:00 p. m., hora de Colombia."
+      ],
+      "mirada": "El estreno mide la curiosidad; los domingos de enero medirán si la serie gusta. Y un récord que calcula el propio dueño siempre merece asterisco.",
+      "titular_corto": "El récord de Harry Potter",
+      "por_que_importa": "es una historia ya conocida que se vuelve a contar, y el resultado puede animar a otros estudios a rehacer clásicos antes que probar ideas nuevas.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "46,8 millones de espectadores en tres días, frente a los 28,8 millones de La casa del dragón en 2022."
+      },
+      "publicado": "2026-12-28T16:03:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-28-harry-potter-logra-el-mayor-estreno-de-hbo.jpg",
+        "alt": "Castillo de Hogwarts en un parque temático (imagen ilustrativa)",
+        "autor": "HarshLight",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/harshlight/43281949792/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Variety, en Yahoo",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/harry-potter-hbo-series-hits-200347340.html"
+        },
+        {
+          "nombre": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-premiere-hbo-max-ratings-1236786380/"
+        },
+        {
+          "nombre": "Collider",
+          "url": "https://collider.com/harry-potter-series-hbo-max-biggest-premiere-ever-viewership-record/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-anthropic-retira-de-claude-un-modulo-oculto-que-podia-revisar-tu-computador",
       "seccion": "IA y tecnología",
       "titular": "Anthropic retira de Claude un módulo oculto que podía revisar a fondo tu computador",
