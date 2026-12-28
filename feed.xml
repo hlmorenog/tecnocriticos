@@ -9,6 +9,14 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Harry Potter logra el mayor estreno de HBO, con 46,8 millones de espectadores en 3 días</title>
+   <link>https://tecnocriticos.com/n/2026-12-28-harry-potter-logra-el-mayor-estreno-de-hbo.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-28-harry-potter-logra-el-mayor-estreno-de-hbo.html</guid>
+   <pubDate>Mon, 28 Dec 2026 16:03:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>Supera por 18 millones a La casa del dragón. La cifra la entrega la propia empresa, y la nota de la crítica bajó desde el estreno. Por qué importa: es una historia ya conocida que se vuelve a contar, y el resultado puede animar a otros estudios a rehacer clásicos antes que probar ideas nuevas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-28-harry-potter-logra-el-mayor-estreno-de-hbo.jpg" length="131808" type="image/jpeg"/>
+  </item>
+  <item>
    <title>Anthropic retira de Claude un módulo oculto que podía revisar a fondo tu computador</title>
    <link>https://tecnocriticos.com/n/2026-12-28-anthropic-retira-de-claude-un-modulo-oculto-que-podia-revisar-tu-computador.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-28-anthropic-retira-de-claude-un-modulo-oculto-que-podia-revisar-tu-computador.html</guid>
@@ -399,14 +407,6 @@
    <pubDate>Wed, 16 Dec 2026 08:59:00 -0500</pubDate>
    <category>Colombia</category>
    <description>Es la segunda falla masiva del mes en la red que comparten las dos marcas, y la empresa aún no explica qué pasó. Por qué importa: una sola red atiende ahora a los clientes de dos grandes operadores, así que una falla deja sin servicio a muchos hogares a la vez.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-16-nueva-caida-de-tigo-y-movistar-la-crc-pide-explicaciones.jpg" length="183442" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Anthropic, OpenAI y Meta destapan una red rusa que usó su IA para reclutar soldados</title>
-   <link>https://tecnocriticos.com/n/2026-12-15-red-rusa-uso-ia-para-reclutar-soldados-con-falsas-ofertas.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-15-red-rusa-uso-ia-para-reclutar-soldados-con-falsas-ofertas.html</guid>
-   <pubDate>Tue, 15 Dec 2026 20:05:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Ofrecía trabajos civiles a hombres pobres de 20 países, entre ellos Ecuador, y su plan era mandarlos al frente en Ucrania. Por qué importa: muestra que la IA ya sirve para montar engaños a escala contra gente pobre, también en América Latina.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-15-red-rusa-uso-ia-para-reclutar-soldados-con-falsas-ofertas.jpg" length="109842" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
