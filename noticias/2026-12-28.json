@@ -2,6 +2,53 @@
   "fecha": "2026-12-28",
   "noticias": [
     {
+      "id": "2026-12-28-anthropic-retira-de-claude-un-modulo-oculto-que-podia-revisar-tu-computador",
+      "seccion": "IA y tecnología",
+      "titular": "Anthropic retira de Claude un módulo oculto que podía revisar a fondo tu computador",
+      "entradilla": "Lo descubrieron desarrolladores externos. La empresa dice que era una prueba contra la reventa de cuentas y que no leía los chats.",
+      "lead": "Anthropic desactivó y retiró de Claude Desktop, su aplicación para computador, un módulo cifrado que podía hacer un perfil detallado del equipo. No lo había anunciado: lo descubrieron desarrolladores externos, y la empresa confirmó este domingo que era una prueba.",
+      "cuerpo": [
+        "El módulo se llamaba Umber Finch y se activaba a distancia. Al ejecutarlo por su cuenta en un Windows, los desarrolladores vieron que hacía 153 consultas y armaba un informe de 136 campos: identificadores del equipo, nombres de usuario, estado del antivirus, puertos de red abiertos y cuántas veces se usaba el teclado o el ratón en cinco segundos, sin registrar qué teclas. Esa lista muestra lo que el código podía pedir, no lo que envió desde usuarios reales. Tampoco encontraron consultas al texto de los chats ni un ajuste para apagarlo.",
+        "Addy Osmani, de Anthropic, explicó en X que la prueba corrió en algunas cuentas para detectar granjas de cuentas y a quienes revenden el acceso a Claude, y que no leyó conversaciones. No dijo cuántas personas estuvieron incluidas, qué datos se recogieron ni cuánto tiempo se guardan. En julio, la empresa ya había retirado un código de rastreo oculto de otra de sus herramientas, Claude Code, según The Next Web.",
+        "Si usas Claude Desktop, actualízalo: la versión 20.3155.1, del 24 de diciembre, todavía trae el archivo, y las que salieron este lunes (20.3155.2 y 19.39161.8) ya no. El caso es sobre la aplicación de computador; las fuentes no mencionan la página web ni el celular.",
+        "Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, la empresa de esta noticia, en su trabajo editorial."
+      ],
+      "mirada": "Combatir el fraude es legítimo. Hacerlo a escondidas en el computador del usuario, no. Quien vende confianza debe avisar antes, no cuando lo descubren.",
+      "titular_corto": "El módulo oculto de Claude",
+      "por_que_importa": "los asistentes de IA piden cada vez más acceso a tu computador, y casi nadie puede ver qué más hacen allí.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "136 campos tenía el informe que el módulo podía armar sobre un computador, según los desarrolladores que lo analizaron."
+      },
+      "publicado": "2026-12-28T13:25:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-28-anthropic-retira-de-claude-un-modulo-oculto-que-podia-revisar-tu-computador.jpg",
+        "alt": "Portátil en la oscuridad con el teclado iluminado (imagen ilustrativa)",
+        "autor": "Dylan",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/newchaos/1436061771/"
+      },
+      "fuentes": [
+        {
+          "nombre": "The Next Web",
+          "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
+        },
+        {
+          "nombre": "CyberInsider",
+          "url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/"
+        },
+        {
+          "nombre": "Business Insider",
+          "url": "https://www.businessinsider.com/anthropic-claude-desktop-app-test-privacy-backlash-2026-12"
+        },
+        {
+          "nombre": "Cybernews",
+          "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-los-operadores-deberan-reportar-cuanto-pagas-de-verdad-por-internet",
       "seccion": "Colombia",
       "titular": "Los grandes operadores deberán reportar cuánto pagas de verdad por el internet de tu casa",
