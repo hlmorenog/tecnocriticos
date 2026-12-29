@@ -52,7 +52,8 @@
       "cuerpo": [
         "El módulo se llamaba Umber Finch y se activaba a distancia. Al ejecutarlo por su cuenta en un Windows, los desarrolladores vieron que hacía 153 consultas y armaba un informe de 136 campos: identificadores del equipo, nombres de usuario, estado del antivirus, puertos de red abiertos y cuántas veces se usaba el teclado o el ratón en cinco segundos, sin registrar qué teclas. Esa lista muestra lo que el código podía pedir, no lo que envió desde usuarios reales. Tampoco encontraron consultas al texto de los chats ni un ajuste para apagarlo.",
         "Addy Osmani, de Anthropic, explicó en X que la prueba corrió en algunas cuentas para detectar granjas de cuentas y a quienes revenden el acceso a Claude, y que no leyó conversaciones. No dijo cuántas personas estuvieron incluidas, qué datos se recogieron ni cuánto tiempo se guardan. En julio, la empresa ya había retirado un código de rastreo oculto de otra de sus herramientas, Claude Code, según The Next Web.",
-        "Si usas Claude Desktop, actualízalo: la versión 20.3155.1, del 24 de diciembre, todavía trae el archivo, y las que salieron este lunes (20.3155.2 y 19.39161.8) ya no. El caso es sobre la aplicación de computador; las fuentes no mencionan la página web ni el celular.",
+        "Si usas Claude Desktop, actualízalo: la versión 20.3155.1, del 24 de diciembre, todavía trae el archivo, y las que salieron este lunes (20.3155.2 y 19.39161.8) ya no.",
+        "Actualización del 29 de diciembre: Anthropic publicó el alcance de la prueba. Corrió del 15 al 27 de diciembre en menos del 10 % de las cuentas personales que usan Claude Desktop y recogió, entre otros datos, identificadores del equipo, el estado del antivirus y si se usaba una VPN. También reconoció que el código era más amplio de lo necesario y que las aplicaciones de iPhone y Android tenían código de una prueba similar, ya apagada. Dice que está borrando los datos, salvo los que la ley le obligue a conservar.",
         "Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, la empresa de esta noticia, en su trabajo editorial."
       ],
       "mirada": "Combatir el fraude es legítimo. Hacerlo a escondidas en el computador del usuario, no. Quien vende confianza debe avisar antes, no cuando lo descubren.",
@@ -72,6 +73,10 @@
         "url": "https://www.flickr.com/photos/newchaos/1436061771/"
       },
       "fuentes": [
+        {
+          "nombre": "Anthropic (explicación oficial)",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
         {
           "nombre": "The Next Web",
           "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
