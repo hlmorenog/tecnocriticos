@@ -2,6 +2,44 @@
   "fecha": "2026-12-29",
   "noticias": [
     {
+      "id": "2026-12-29-claro-pone-casi-6-de-cada-10-pesos-de-la-inversion-en-telecomunicaciones",
+      "seccion": "Colombia",
+      "titular": "Claro pone casi 6 de cada 10 pesos que invierten los operadores, en un año de caída",
+      "entradilla": "La inversión en telecomunicaciones bajó 17 % en 2025, sobre todo porque no hubo subasta de espectro. En redes físicas casi no cambió.",
+      "lead": "La inversión en telecomunicaciones en Colombia fue de $6,48 billones en 2025, un 17 % menos que en 2024 descontando la inflación, según la Comisión de Regulación de Comunicaciones (CRC). Claro aportó el 59,4 % de lo que pusieron los operadores.",
+      "cuerpo": [
+        "La caída tiene una explicación. En 2024 las cuentas incluyeron el espectro asignado para el 5G, es decir, el derecho a usar las frecuencias por donde viaja la señal; en 2025 no hubo subasta. Por eso los activos intangibles bajaron 44,2 %. Lo que se invirtió en cosas físicas, como redes y equipos, bajó 3,6 % descontando la inflación.",
+        "Claro invirtió $3,72 billones. Le siguen Tigo-UNE, con $943.480 millones; Telefónica, con $760.980 millones, y ETB, con $306.879 millones. Tigo y Telefónica subieron frente a 2024; Claro y ETB bajaron. La CRC pide cuidado al comparar a Tigo y Telefónica, porque en 2025 pasaron sus permisos de espectro a una unión temporal en fechas distintas, y eso movió sus pagos.",
+        "El dato llega mientras la Superintendencia de Industria y Comercio (SIC) decide si Claro puede quedarse con la red de fibra de Azteca, que alquilan más de 250 operadores. La inversión pública también cayó: el Ministerio TIC destinó $219.000 millones, un 56,7 % menos que en 2024."
+      ],
+      "mirada": "Que Claro invierta es bueno. Que más de la mitad dependa de una sola empresa, no tanto: sin rivales fuertes, el usuario elige menos.",
+      "titular_corto": "Quién invierte en las redes",
+      "por_que_importa": "de esa plata dependen la cobertura y la velocidad que tendrás en unos años, y cuántas opciones habrá para escoger operador.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "$3,72 billones invirtió Claro en 2025, casi cuatro veces lo que puso Tigo-UNE, el segundo."
+      },
+      "publicado": "2026-12-29T10:12:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-29-claro-pone-casi-6-de-cada-10-pesos-de-la-inversion-en-telecomunicaciones.jpg",
+        "alt": "Torre de telefonía celular al atardecer (imagen ilustrativa)",
+        "autor": "Mike Mozart",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/jeepersmedia/48672913246/"
+      },
+      "fuentes": [
+        {
+          "nombre": "CRC (comunicado)",
+          "url": "https://www.crcom.gov.co/es/noticias/comunicado-prensa/en-2025-operadores-invirtieron-648-billones-en-telecomunicaciones"
+        },
+        {
+          "nombre": "Tecnocríticos (Claro y la fibra de Azteca)",
+          "url": "https://tecnocriticos.com/n/2026-12-27-la-sic-decidira-si-claro-compra-la-red-de-fibra-de-azteca.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-la-sic-inspecciona-al-ejercito-por-compras-de-drones",
       "seccion": "Colombia",
       "titular": "La SIC inspecciona al Ejército por compras de drones de más de $110.750 millones",
