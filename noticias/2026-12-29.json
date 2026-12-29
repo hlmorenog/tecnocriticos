@@ -2,6 +2,53 @@
   "fecha": "2026-12-29",
   "noticias": [
     {
+      "id": "2026-12-29-google-confirma-el-robo-de-codigo-de-dos-modelos-gemini",
+      "seccion": "IA y tecnología",
+      "titular": "Google confirma el robo de código de dos modelos Gemini y no aclara cuánto se llevaron",
+      "entradilla": "El ataque fue el 24 y 25 de diciembre. La empresa dice que no hay señales de acceso a datos de usuarios.",
+      "lead": "Google informó este martes que un atacante entró a un entorno de pruebas en la nube y copió código de dos de sus modelos de inteligencia artificial, Gemini 4 Hydrogen y Gemini 4 Carbon. Usó una falla relacionada con la credencial de un empleado.",
+      "cuerpo": [
+        "La intrusión fue el 24 y el 25 de diciembre. Google dice que bloqueó el acceso y que no ve señales de que hayan alterado los modelos, de que alguien de adentro participara ni de que tocaran datos de clientes, de usuarios o de entrenamiento. Tampoco de que llegaran a los modelos que aún no ha lanzado. Trabaja con las autoridades para identificar al responsable.",
+        "Lo que no dice es tan importante como lo que dice. No explicó la falla ni cuánto código se llevaron, según BleepingComputer. Tampoco precisó si el atacante obtuvo la arquitectura de los modelos, según Engadget. La diferencia es grande: con algunas partes del código se aprende cómo trabaja Google; con el modelo completo, alguien podría intentar usarlo sin sus controles.",
+        "El caso llega dos días después de que Google anunciara más controles para que Carbon y otro modelo, Neon, no ayuden a romper los cifrados más usados. No ha dicho si los atacantes usaron inteligencia artificial. Si usas Gemini, por ahora no tienes que hacer nada: la empresa asegura que sus productos funcionan con normalidad y que no hay señales de acceso a los datos de usuarios.",
+        "Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, competidor de Google, en su trabajo editorial."
+      ],
+      "mirada": "Las empresas de IA piden confianza para cuidar modelos muy potentes. Si una credencial basta para copiar código, deben contar qué salió y qué falló.",
+      "titular_corto": "Roban código de Gemini",
+      "por_que_importa": "los modelos de IA se volvieron un botín: quien los copie puede quedarse con años de trabajo, y quizá sin los frenos de seguridad.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "2 modelos afectados, Gemini 4 Hydrogen y Carbon, en un ataque que ocurrió el 24 y 25 de diciembre."
+      },
+      "publicado": "2026-12-29T12:13:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-29-google-confirma-el-robo-de-codigo-de-dos-modelos-gemini.jpg",
+        "alt": "Edificio de la sede de Google en Mountain View, California",
+        "autor": "Luis Villa del Campo",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/maguisso/6102161229/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Google (comunicado)",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "nombre": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+        },
+        {
+          "nombre": "Engadget",
+          "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+        },
+        {
+          "nombre": "CBS News",
+          "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-claro-pone-casi-6-de-cada-10-pesos-de-la-inversion-en-telecomunicaciones",
       "seccion": "Colombia",
       "titular": "Claro pone casi 6 de cada 10 pesos que invierten los operadores, en un año de caída",
