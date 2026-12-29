@@ -1,0 +1,51 @@
+{
+  "fecha": "2026-12-29",
+  "noticias": [
+    {
+      "id": "2026-12-29-la-sic-inspecciona-al-ejercito-por-compras-de-drones",
+      "seccion": "Colombia",
+      "titular": "La SIC inspecciona al Ejército por compras de drones de más de $110.750 millones",
+      "entradilla": "Quiere saber por qué se descartaron 20 de 27 cotizaciones. Es una indagación preliminar: no hay acusados ni sanciones.",
+      "lead": "La Superintendencia de Industria y Comercio (SIC) inspeccionó este lunes las instalaciones del Ejército por tres procesos para comprar drones y sistemas antidrones. Busca establecer si hubo acuerdos para favorecer a unas empresas y dejar por fuera a otras.",
+      "cuerpo": [
+        "Los procesos son los 072, 074 y 078 de 2026, con un presupuesto conjunto de más de $110.750 millones. En uno, el Ejército recibió siete cotizaciones y tuvo en cuenta una sola: la empresa que la presentó hizo parte después del consorcio que ganó el contrato, por $44.988 millones, según la SIC. En otro consideró tres de once, y esas tres empresas compitieron luego por el contrato.",
+        "La entidad también revisará los cambios en los requisitos hechos entre cuatro y cinco días antes del cierre, y si algún proveedor influyó en los precios de referencia. Por ahora reúne documentos para decidir si abre una investigación formal; nadie ha sido declarado responsable.",
+        "El caso venía de antes. El 14 de diciembre, la Procuraduría pidió suspender el proceso 072, para cuatro drones de ala fija por $38.695 millones, y el Ejército lo suspendió el 23. El presidente Abelardo de la Espriella ordenó auditar los tres, y el director de Adquisiciones del Ejército fue retirado, según Semana. La compra responde a una necesidad real: los ataques con drones contra la fuerza pública y la población civil en regiones como Cauca y Norte de Santander."
+      ],
+      "mirada": "Defenderse de los drones es urgente, y por eso conviene comprar bien. El Ejército debería explicar en público por qué descartó 20 de 27 cotizaciones.",
+      "titular_corto": "Las compras de drones del Ejército",
+      "por_que_importa": "son equipos que protegen vidas y se pagan con plata pública: si no hay competencia real, se puede pagar más por algo peor.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "20 de las 27 cotizaciones recibidas en los tres procesos fueron descartadas, según la SIC."
+      },
+      "publicado": "2026-12-29T01:01:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-29-la-sic-inspecciona-al-ejercito-por-compras-de-drones.jpg",
+        "alt": "Dron de varias hélices en vuelo (imagen ilustrativa)",
+        "autor": "RL GNZLZ",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/juanelo242a/15764178423/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/nacion/articulo/sic-inspecciona-presuntas-irregularidades-en-contratos-de-drones-del-ejercito-por-mas-de-110750-millones/202646/"
+        },
+        {
+          "nombre": "Cambio",
+          "url": "https://cambiocolombia.com/poder/articulo/2026/12/superintendencia-inspecciona-instalaciones-del-ejercito-por-presuntas-irregularidades-en-contratos-de-drones"
+        },
+        {
+          "nombre": "Caracol Radio",
+          "url": "https://caracol.com.co/2026/12/28/sic-inspecciona-a-ejercito-por-posibles-irregularidades-en-compra-de-drones-por-110750-millones/"
+        },
+        {
+          "nombre": "La FM",
+          "url": "https://www.lafm.com.co/actualidad/sic-investiga-posibles-irregularidades-ejercito-compra-drones-sistemas-antidrones-contratos-2026-421479"
+        }
+      ]
+    }
+  ]
+}

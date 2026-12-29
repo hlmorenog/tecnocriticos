@@ -5,9 +5,17 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Mon, 28 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>La SIC inspecciona al Ejército por compras de drones de más de $110.750 millones</title>
+   <link>https://tecnocriticos.com/n/2026-12-29-la-sic-inspecciona-al-ejercito-por-compras-de-drones.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-29-la-sic-inspecciona-al-ejercito-por-compras-de-drones.html</guid>
+   <pubDate>Tue, 29 Dec 2026 01:01:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>Quiere saber por qué se descartaron 20 de 27 cotizaciones. Es una indagación preliminar: no hay acusados ni sanciones. Por qué importa: son equipos que protegen vidas y se pagan con plata pública: si no hay competencia real, se puede pagar más por algo peor.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-29-la-sic-inspecciona-al-ejercito-por-compras-de-drones.jpg" length="36770" type="image/jpeg"/>
+  </item>
   <item>
    <title>Harry Potter logra el mayor estreno de HBO, con 46,8 millones de espectadores en 3 días</title>
    <link>https://tecnocriticos.com/n/2026-12-28-harry-potter-logra-el-mayor-estreno-de-hbo.html</link>
@@ -399,14 +407,6 @@
    <pubDate>Wed, 16 Dec 2026 12:16:00 -0500</pubDate>
    <category>IA y tecnología</category>
    <description>Los estados de EE. UU. pasan de vigilar los chatbots a llevar ante un juez los riesgos más extremos de la IA. Por qué importa: si un juez acepta la medida, la IA más avanzada tendría por primera vez un control externo obligatorio antes de salir al público.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-16-cuatro-estados-demandan-a-openai-anthropic-google-y-meta-por-ia-de-alto-riesgo.jpg" length="172410" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Nueva caída de Tigo y Movistar en 12 días: la CRC pide explicaciones al operador</title>
-   <link>https://tecnocriticos.com/n/2026-12-16-nueva-caida-de-tigo-y-movistar-la-crc-pide-explicaciones.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-16-nueva-caida-de-tigo-y-movistar-la-crc-pide-explicaciones.html</guid>
-   <pubDate>Wed, 16 Dec 2026 08:59:00 -0500</pubDate>
-   <category>Colombia</category>
-   <description>Es la segunda falla masiva del mes en la red que comparten las dos marcas, y la empresa aún no explica qué pasó. Por qué importa: una sola red atiende ahora a los clientes de dos grandes operadores, así que una falla deja sin servicio a muchos hogares a la vez.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-16-nueva-caida-de-tigo-y-movistar-la-crc-pide-explicaciones.jpg" length="183442" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

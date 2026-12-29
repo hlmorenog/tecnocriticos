@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [La SIC inspecciona al Ejército por compras de drones de más de $110.750 millones](https://tecnocriticos.com/n/2026-12-29-la-sic-inspecciona-al-ejercito-por-compras-de-drones.html): Quiere saber por qué se descartaron 20 de 27 cotizaciones. Es una indagación preliminar: no hay acusados ni sanciones.
 - [Harry Potter logra el mayor estreno de HBO, con 46,8 millones de espectadores en 3 días](https://tecnocriticos.com/n/2026-12-28-harry-potter-logra-el-mayor-estreno-de-hbo.html): Supera por 18 millones a La casa del dragón. La cifra la entrega la propia empresa, y la nota de la crítica bajó desde el estreno.
 - [Anthropic retira de Claude un módulo oculto que podía revisar a fondo tu computador](https://tecnocriticos.com/n/2026-12-28-anthropic-retira-de-claude-un-modulo-oculto-que-podia-revisar-tu-computador.html): Lo descubrieron desarrolladores externos. La empresa dice que era una prueba contra la reventa de cuentas y que no leía los chats.
 - [Los grandes operadores deberán reportar cuánto pagas de verdad por el internet de tu casa](https://tecnocriticos.com/n/2026-12-28-los-operadores-deberan-reportar-cuanto-pagas-de-verdad-por-internet.html): La CRC quiere ver descuentos, promociones y lo que cobran cuando se acaban. No controla precios y el reporte no empieza ya.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [La nueva serie de Harry Potter llega esta madrugada a Colombia: a qué hora y cómo sigue](https://tecnocriticos.com/n/2026-12-24-la-nueva-serie-de-harry-potter-llega-esta-madrugada.html): Los dos primeros episodios salen a las 3:00 a. m. del 25 de diciembre por HBO y HBO Max. Los otros seis, cada domingo.
 - [Un tribunal prohíbe vender las gafas de Meta en Países Bajos por grabar sin aviso claro](https://tecnocriticos.com/n/2026-12-24-un-tribunal-de-paises-bajos-prohibe-vender-las-gafas-de-meta.html): El juez dice que es demasiado fácil filmar a alguien sin que lo note. En Colombia se venden desde julio.
 - [La SIC ordena a Tesla cambiar su garantía en Colombia y probar que cumplió las entregas](https://tecnocriticos.com/n/2026-12-24-la-sic-ordena-a-tesla-cambiar-su-politica-de-garantias-en-colombia.html): Hay cláusulas que podrían limitar el derecho a reparación, cambio o devolución del dinero. También debe probar que cumplió con las entregas atrasadas.
-- [La Registraduría denuncia 374 millones de intentos de ataque en las elecciones de 2026](https://tecnocriticos.com/n/2026-12-24-la-registraduria-denuncia-374-millones-de-intentos-de-ataque-en-las-elecciones.html): Asegura que los contuvo y que no afectaron los resultados. La mayoría son peticiones a sus sistemas, no 374 millones de ataques distintos.
 
 ## Datos
 
