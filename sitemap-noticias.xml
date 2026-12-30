@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://tecnocriticos.com/n/2026-12-29-un-actor-demanda-a-los-creadores-de-gta-vi-por-su-cara.html</loc><news:news>
+    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
+    <news:publication_date>2026-12-29T19:54:00-05:00</news:publication_date><news:title>Un actor demanda a los creadores de GTA VI: dice que usaron su cara en un personaje</news:title>
+  </news:news></url>
   <url><loc>https://tecnocriticos.com/n/2026-12-29-google-confirma-el-robo-de-codigo-de-dos-modelos-gemini.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-29T12:13:00-05:00</news:publication_date><news:title>Google confirma el robo de código de dos modelos Gemini y no aclara cuánto se llevaron</news:title>
@@ -23,25 +27,5 @@
   <url><loc>https://tecnocriticos.com/n/2026-12-28-los-operadores-deberan-reportar-cuanto-pagas-de-verdad-por-internet.html</loc><news:news>
     <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
     <news:publication_date>2026-12-28T13:25:00-05:00</news:publication_date><news:title>Los grandes operadores deberán reportar cuánto pagas de verdad por el internet de tu casa</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-27-la-dian-investiga-un-ataque-a-uno-de-sus-portales.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-27T20:00:00-05:00</news:publication_date><news:title>La DIAN investiga un ataque a uno de sus portales y no sabe aún si le robaron datos</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-27-avengers-doomsday-cae-68-por-ciento-en-su-segundo-fin-de-semana.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-27T15:58:00-05:00</news:publication_date><news:title>Avengers: Doomsday cae 68 % en su segundo fin de semana y ya va detrás de Spider-Man</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-27-openai-dice-que-su-ia-resolvio-otro-gran-problema-matematico.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-27T13:21:00-05:00</news:publication_date><news:title>OpenAI dice que su IA resolvió un gran problema matemático; falta la revisión externa</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-27-la-sic-decidira-si-claro-compra-la-red-de-fibra-de-azteca.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-27T11:13:00-05:00</news:publication_date><news:title>La SIC decidirá si Claro compra la red de fibra que conecta a casi 900 municipios</news:title>
-  </news:news></url>
-  <url><loc>https://tecnocriticos.com/n/2026-12-27-el-gobierno-niega-la-reactivacion-de-pegasus-en-colombia.html</loc><news:news>
-    <news:publication><news:name>Tecnocríticos</news:name><news:language>es</news:language></news:publication>
-    <news:publication_date>2026-12-27T08:23:00-05:00</news:publication_date><news:title>El Gobierno niega que Pegasus espíe otra vez en Colombia y le pide pruebas a Iván Cepeda</news:title>
   </news:news></url>
 </urlset>

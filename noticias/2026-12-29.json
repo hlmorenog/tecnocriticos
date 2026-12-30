@@ -2,6 +2,48 @@
   "fecha": "2026-12-29",
   "noticias": [
     {
+      "id": "2026-12-29-un-actor-demanda-a-los-creadores-de-gta-vi-por-su-cara",
+      "seccion": "Videojuegos y series",
+      "titular": "Un actor demanda a los creadores de GTA VI: dice que usaron su cara en un personaje",
+      "entradilla": "Trabajó en el juego, pero asegura que su contrato no cubría su rostro. Otro actor figura en los créditos como el personaje.",
+      "lead": "El actor George Anthony Richardson demandó en Nueva York a Rockstar Games y a Take-Two, los creadores de GTA VI. Sostiene que usaron su rostro y su forma de actuar, sin permiso, para crear a Boobie Ike, uno de los personajes de la portada.",
+      "cuerpo": [
+        "Richardson trabajó en el juego con voz y captura de movimiento, la técnica que graba los gestos de una persona para dárselos a un personaje. Dice que le pagaron por eso, pero que sus contratos, de 2022 y 2023, no permitían usar su apariencia. La demanda, del 22 de diciembre, alega incumplimiento de contrato y violación de la ley de privacidad de Nueva York, entre otros puntos. Se representa a sí mismo y pide un juicio con jurado.",
+        "Del otro lado hay argumentos fuertes. Según la propia demanda, la directora de reparto le respondió que en el proyecto solo estaba su voz y que nunca le escanearon la cara. Quien aparece en los créditos como Boobie Ike es otro actor, Mike Forbs, que contó en noviembre que grabó sus gestos rodeado de unas 100 cámaras. En X, Forbs insistió en que el personaje es él.",
+        "Rockstar y Take-Two no han comentado el caso en público. Es una demanda, no una decisión: ningún juez ha dicho quién tiene la razón. Hay un antecedente: la actriz Lindsay Lohan demandó a la empresa por un personaje de GTA V y el caso fue desestimado en 2016, según IGN."
+      ],
+      "mirada": "Gane quien gane, la pregunta queda: cuando te graban para un juego, ¿qué parte de ti estás vendiendo? El contrato debería decirlo sin letra pequeña.",
+      "titular_corto": "Demanda por una cara en GTA",
+      "por_que_importa": "cada vez es más fácil copiar una cara o una voz, y casos como este ayudan a definir hasta dónde llega el permiso.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "Richardson figura entre más de 1.100 intérpretes acreditados como población local del juego."
+      },
+      "publicado": "2026-12-29T19:54:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-29-un-actor-demanda-a-los-creadores-de-gta-vi-por-su-cara.jpg",
+        "alt": "Mazo judicial junto a libros de derecho (imagen ilustrativa)",
+        "autor": "wp paarz",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/141290938@N03/26682691294/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Yahoo Entertainment",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/gta-6-actor-sues-rockstar-200054133.html"
+        },
+        {
+          "nombre": "IGN",
+          "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie"
+        },
+        {
+          "nombre": "Dexerto",
+          "url": "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-google-confirma-el-robo-de-codigo-de-dos-modelos-gemini",
       "seccion": "IA y tecnología",
       "titular": "Google confirma el robo de código de dos modelos Gemini y no aclara cuánto se llevaron",
