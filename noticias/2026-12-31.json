@@ -1,0 +1,228 @@
+{
+  "fecha": "2026-12-31",
+  "noticias": [
+    {
+      "id": "2026-12-31-la-dian-reconoce-el-ciberataque-y-vuelve-al-tramite-manual",
+      "seccion": "Colombia",
+      "titular": "La DIAN reconoce el ciberataque, admite sistemas obsoletos y vuelve al trámite manual",
+      "entradilla": "No confirma si se llevaron información. En un foro, alguien dice tener datos de 20,8 millones de personas, sin que esté verificado.",
+      "lead": "La DIAN confirmó el 30 de diciembre que fue víctima de un ciberataque y que recibió algunos sistemas con obsolescencia tecnológica. Desde ese día, los certificados de origen que necesitan los exportadores se tramitan a mano, hasta que el portal vuelva a funcionar.",
+      "cuerpo": [
+        "El domingo hablaba de una alerta; ahora habla de un ataque que afectó servicios aduaneros. La entidad aisló el sistema, bloqueó accesos, cambió credenciales y guardó evidencia. Con ColCERT, la Fiscalía y la Policía busca a los responsables e investiga si hubo alguna afectación a la confidencialidad o integridad de la información. Es decir, el robo de datos no está confirmado ni descartado.",
+        "Hay un reclamo que preocupa. ThreatMon, una firma que rastrea amenazas digitales, encontró un mensaje en un foro clandestino en el que alguien asegura tener datos de unos 20,8 millones de personas: cédulas, nombres, teléfonos, correos, direcciones y fechas de nacimiento. Es la afirmación de un desconocido, no una prueba, y la DIAN no la ha confirmado.",
+        "El comunicado también cuenta una historia larga. La DIAN planeó desde 2021 un centro de operación de seguridad, el equipo que vigila los sistemas a toda hora, con recursos de un préstamo del BID. El proceso se canceló en 2023, volvió a empezar y se canceló otra vez en 2025, y se reabrió en marzo de 2026. La administración actual lo revisó, concluyó que no respondía a los riesgos de hoy y quiere contratar uno nuevo, con inteligencia artificial, en 2027.",
+        "Si exportas o importas, los formatos y requisitos están en el portal de la DIAN: los certificados se piden en la Dirección Seccional y conviene guardar todos los soportes. Si eres contribuyente, por precaución desconfía de quien te llame o escriba con tus datos correctos: eso no prueba que sea la DIAN. No entregues claves ni pagos."
+      ],
+      "mirada": "Cinco años planeando un centro de seguridad y dos cancelaciones después, llegó el ataque. La responsabilidad es de varios gobiernos; el riesgo es de todos.",
+      "titular_corto": "La DIAN vuelve al papel",
+      "por_que_importa": "la DIAN guarda los datos tributarios del país, y su propio comunicado muestra que la protección lleva años aplazada.",
+      "dato": {
+        "etiqueta": "El dato",
+        "texto": "Desde 2021 la DIAN planea contratar un centro de operación de seguridad. Todavía no lo tiene."
+      },
+      "publicado": "2026-12-31T09:19:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-31-la-dian-reconoce-el-ciberataque-y-vuelve-al-tramite-manual.jpg",
+        "alt": "Bolígrafo sobre documentos en papel (imagen ilustrativa)",
+        "autor": "Blogtrepreneur",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/143601516@N03/28108832021/"
+      },
+      "fuentes": [
+        {
+          "nombre": "DIAN (Comunicado de Prensa 156)",
+          "url": "https://www.dian.gov.co/Prensa/Paginas/NG-Comunicado-de-Prensa-156-2026.aspx"
+        },
+        {
+          "nombre": "Blu Radio",
+          "url": "https://www.bluradio.com/nacion/dian-reconoce-la-obsolescencia-tecnologica-de-algunos-de-sus-sistemas-tras-ciberataque-so35"
+        },
+        {
+          "nombre": "Zona Cero (reporte de ThreatMon)",
+          "url": "https://zonacero.com/generales/ciberataque-habria-expuesto-datos-de-208-millones-de-contribuyentes-en-sistemas-de-la"
+        },
+        {
+          "nombre": "Tecnocríticos (nuestra nota del 27 de diciembre)",
+          "url": "https://tecnocriticos.com/n/2026-12-27-la-dian-investiga-un-ataque-a-uno-de-sus-portales.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-claro-probara-satelites-de-orbita-baja-en-la-chorrera-amazonas",
+      "seccion": "Colombia",
+      "titular": "Claro probará satélites más cercanos para mejorar el 4G en La Chorrera, Amazonas",
+      "entradilla": "La prueba dura seis meses y no amplía la cobertura. Starlink también tiene permiso para ensayar antenas nuevas en cinco municipios.",
+      "lead": "La Comisión de Regulación de Comunicaciones (CRC) autorizó a Claro a probar satélites de órbita baja en La Chorrera, Amazonas, para ver si mejoran la voz y los datos móviles en una zona a la que es muy difícil llevar redes por tierra.",
+      "cuerpo": [
+        "Hoy la antena 4G de La Chorrera se conecta con el resto del país con satélites que están a unos 36.000 kilómetros de la Tierra. Con los de Eutelsat OneWeb, mucho más cercanos, la señal tardaría menos en ir y volver, y eso se nota en videollamadas, clases virtuales y telemedicina. La gente seguirá con su mismo celular, y también se incluye a usuarios de otros operadores que usan esa antena.",
+        "Serán tres meses de preparación, dos de prueba y uno de cierre, cuando las autorizaciones queden en firme. La CRC revisará cada 15 días, y si el servicio falla Claro deberá volver al satélite de respaldo. Todavía no hay servicio nuevo a la venta. Tampoco habrá señal donde hoy no la hay: el ensayo cambia el enlace de una antena que ya funciona, según Impacto TIC.",
+        "El MinTIC habilitó además a Starlink para ensayar estaciones terrenas, las antenas que unen sus satélites con internet, en Funza, Gachancipá, Fusagasugá, Ibagué y La Dorada. La empresa dice que cada una transmitiría unas seis veces más datos que las anteriores, una cifra suya que nadie ha verificado de forma independiente."
+      ],
+      "mirada": "Probar primero y regular después, con datos, es una buena forma de decidir. Falta que los resultados se publiquen y que lleguen a más pueblos.",
+      "titular_corto": "Satélites para el Amazonas",
+      "por_que_importa": "la ANE calcula que unos 3,5 millones de personas vivirían sin cobertura móvil en 2027, y para muchas el satélite es la única opción a la vista.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "Unas 1.335 líneas móviles tiene Claro en La Chorrera, según Impacto TIC."
+      },
+      "publicado": "2026-12-31T09:19:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-31-claro-probara-satelites-de-orbita-baja-en-la-chorrera-amazonas.jpg",
+        "alt": "Vista aérea de un río en la selva amazónica (imagen ilustrativa)",
+        "autor": "Alliance of Bioversity International and CIAT",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/ciat/5641587148/"
+      },
+      "fuentes": [
+        {
+          "nombre": "CRC (comunicado)",
+          "url": "https://www.crcom.gov.co/es/noticias/sandbox-regulatorio/autorizadas-pruebas-satelites-orbita-baja-mejoras-conectividad-movil-amazonas"
+        },
+        {
+          "nombre": "Impacto TIC",
+          "url": "https://impactotic.co/tecnologia/conectividad-en-la-amazonia-chorrera-satelites-orbita-baja/"
+        },
+        {
+          "nombre": "IFM Noticias",
+          "url": "https://ifmnoticias.com/tecnologia/claro-probara-satelites-de-orbita-baja-para-mejorar-el-4g-en-la-chorrera-amazona/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-rusia-veta-al-estudio-de-los-juegos-metro",
+      "seccion": "Videojuegos y series",
+      "titular": "Rusia veta al estudio de los juegos Metro, y comprar el próximo allí puede ser un riesgo",
+      "entradilla": "Declaró a 4A Games «organización indeseable», cinco semanas antes de Metro 2039. No explicó por qué.",
+      "lead": "Rusia declaró «organización indeseable» a 4A Games, el estudio fundado en Ucrania que hace los videojuegos Metro. Quien trabaje con él se expone a hasta cuatro años de cárcel, y comprar o transmitir sus juegos nuevos puede traer problemas legales en ese país.",
+      "cuerpo": [
+        "La decisión es del 17 de diciembre y apareció en el registro del Ministerio de Justicia el 29, según el medio independiente ruso Mediazona, citado por PlayFront. Las autoridades no dieron razones. Abogados consultados por el diario ruso RBC explican que tener los juegos viejos no es delito, pero que comprar uno nuevo podría verse como financiar al estudio, si se prueba que esa era la intención. No se conocen casos de jugadores procesados solo por comprar.",
+        "4A Games nació en Kiev en 2005, se mudó a Malta en 2014 y tiene a buena parte de su equipo en Ucrania. Sus juegos cuentan cómo la gente sobrevive en el metro de Moscú después de una guerra nuclear, y se basan en las novelas de Dmitry Glukhovsky, un escritor ruso en el exilio, condenado en ausencia a ocho años por criticar la invasión de Ucrania.",
+        "Glukhovsky señaló en X la ironía: la saga habla de dictaduras que ocultan la verdad. No es el primer caso: en 2025 Rusia le puso la misma etiqueta al estudio de Stalker, también ucraniano. Fuera de Rusia nada cambia, y Metro 2039 sigue previsto para el 4 de febrero de 2027."
+      ],
+      "mirada": "Un gobierno que le teme a un videojuego termina haciéndole publicidad. Lo grave es otra cosa: que jugar o transmitir una historia sea un riesgo.",
+      "titular_corto": "Rusia veta los juegos Metro",
+      "por_que_importa": "los videojuegos ya cuentan historias políticas, y este caso muestra hasta dónde puede llegar un Estado para que no circulen.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "Más de 50 millones de copias ha vendido la saga Metro, según IGN."
+      },
+      "publicado": "2026-12-31T09:19:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-31-rusia-veta-al-estudio-de-los-juegos-metro.jpg",
+        "alt": "Estación casi vacía del metro de Moscú (imagen ilustrativa)",
+        "autor": "Andrew Currie",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/andrewcurrie/4593202680/"
+      },
+      "fuentes": [
+        {
+          "nombre": "IGN",
+          "url": "https://www.ign.com/articles/metro-4a-games-designated-undesirable-russian-justice-ministry"
+        },
+        {
+          "nombre": "PlayFront",
+          "url": "https://playfront.de/en/metro-2039-russland-geht-gegen-entwickler-vor-spielern-drohen-rechtliche-konsequenzen/"
+        },
+        {
+          "nombre": "Tech4Gamers",
+          "url": "https://tech4gamers.com/russia-blacklists-metro-2039-developers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-snapchat-limitara-a-90-minutos-diarios-a-los-menores-en-ee-uu",
+      "seccion": "IA y tecnología",
+      "titular": "Snapchat pagará hasta US$500 millones y pondrá tope de 90 minutos a menores en EE. UU.",
+      "entradilla": "Cierra un caso con 38 fiscales, que la acusan de enganchar a los jóvenes. Los cambios no cubren a Colombia.",
+      "lead": "Snap, la dueña de Snapchat, pagará hasta 500 millones de dólares y cambiará la aplicación para los menores de 18 años en Estados Unidos. Así cierra una investigación de una coalición de 38 fiscales generales, que la acusa de diseñarla para crear adicción.",
+      "cuerpo": [
+        "Los menores tendrán, por defecto, un tope de 90 minutos al día, sin contar los mensajes, y una pausa obligada a los 60. No podrán usar la mayor parte de la aplicación entre la medianoche y las 6:00 a. m., recibirán menos avisos en horario escolar y podrán escoger contenidos sin algoritmo. Ellos y sus padres podrán apagar las rachas, el contador que premia escribirse todos los días.",
+        "También habrá verificación de edad, cuentas privadas por defecto y un sistema que difumina las fotos con posibles desnudos. Según la fiscalía de Nueva York, Snapchat facilitó conductas de riesgo porque los mensajes desaparecen y dan una falsa sensación de seguridad. Snap dice que el acuerdo da más protección a los adolescentes y más control a los padres, y no admite responsabilidad, según ENTER.CO.",
+        "El pago inicial es de 337 millones de dólares, según la fiscalía, y puede subir si se suman más estados. El acuerdo entraría en vigor el 1 de febrero y necesita aprobación judicial. Los cambios son para Estados Unidos y sus territorios; no encontramos anuncios para Colombia. Meta firmó en agosto un acuerdo parecido por más de 17.000 millones."
+      ],
+      "mirada": "Si limitar el tiempo y apagar las rachas se puede hacer allá, también se puede acá. ¿Por qué esperar a que un fiscal lo exija?",
+      "titular_corto": "Snapchat pone límites a los menores",
+      "por_que_importa": "los adolescentes colombianos usan la misma aplicación, pero el acuerdo solo obliga a Snapchat en Estados Unidos.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "90 minutos al día será el tope de Snapchat para los menores en Estados Unidos, sin contar los mensajes."
+      },
+      "publicado": "2026-12-31T09:19:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-31-snapchat-limitara-a-90-minutos-diarios-a-los-menores-en-ee-uu.jpg",
+        "alt": "Ícono de Snapchat en la pantalla de un celular",
+        "autor": "Ivan Radic",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/26344495@N05/51203382543/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Fiscalía General de Nueva York (comunicado)",
+          "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-337-million-snap-and-reforms-protect-children"
+        },
+        {
+          "nombre": "Fiscalía General de Washington (comunicado)",
+          "url": "https://www.atg.wa.gov/news/news-releases/ag-brown-joins-bipartisan-national-settlement-snapchat-over-youth-safety"
+        },
+        {
+          "nombre": "ENTER.CO",
+          "url": "https://www.enter.co/chips-bits/apps-software/snapchat-acuerdo-adolescentes-limite-puerto-rico/"
+        },
+        {
+          "nombre": "CBS News",
+          "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-la-sic-ordena-a-booking-revisar-12559-anuncios",
+      "seccion": "Colombia",
+      "titular": "La SIC ordena a Booking revisar 12.559 anuncios de alojamientos por fallas en el registro",
+      "entradilla": "Es casi la mitad de los que examinó. La plataforma tiene hasta marzo y no puede cancelarte una reserva ya confirmada.",
+      "lead": "La Superintendencia de Industria y Comercio (SIC) ordenó el 29 de diciembre a Booking.com revisar 12.559 anuncios de alojamientos en Colombia y retirar los que no tengan un Registro Nacional de Turismo (RNT) activo y que corresponda al lugar que ofrecen.",
+      "cuerpo": [
+        "La entidad examinó 27.294 anuncios y encontró problemas en cerca del 46 %: registros cancelados, suspendidos o inexistentes, anuncios sin número de RNT y datos que no coincidían con el alojamiento. Eso no significa que todos sean falsos. La orden es preventiva, no una multa ni una sanción, y el plazo va hasta el 31 de marzo de 2027.",
+        "Si ya tienes una reserva confirmada en un anuncio que vayan a retirar, Booking no puede cancelártela. Debe dejarte escoger, sin penalidad, entre mantener lo pactado, pasarte a otro alojamiento o cancelar con reembolso total. También tiene que abrir un canal de quejas y evitar que se publiquen anuncios nuevos que incumplan. La empresa respondió que revisará la decisión, que cumplirá la ley colombiana y que las reservas confirmadas siguen vigentes.",
+        "Como el plazo llega hasta marzo, en estas vacaciones puede haber anuncios sin revisar. Antes de pagar, busca o pide el número de RNT y consúltalo gratis en rnt.confecamaras.co/establecimientos: debe estar activo, y el nombre y la dirección deben coincidir. Guarda el comprobante de pago y los mensajes. Si te incumplen, puedes acudir a la justicia o a la Delegatura para Asuntos Jurisdiccionales de la SIC."
+      ],
+      "mirada": "Si la SIC pudo revisar 27.294 anuncios en un registro público, Booking también podía. Verificar debería ir antes de publicar, no después.",
+      "titular_corto": "Booking y los alojamientos sin registro",
+      "por_que_importa": "en plena temporada, reservar en un sitio sin registro válido te deja con menos respaldo si algo sale mal.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "12.559 de 27.294 anuncios revisados por la SIC tenían fallas en el registro: cerca del 46 %."
+      },
+      "publicado": "2026-12-31T09:19:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-31-la-sic-ordena-a-booking-revisar-12559-anuncios.jpg",
+        "alt": "Habitación de hotel con cama y sofá (imagen ilustrativa)",
+        "autor": "Kent Slade",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/8003324@N02/29109586415/"
+      },
+      "fuentes": [
+        {
+          "nombre": "El Colombiano, en Yahoo (respuesta de Booking)",
+          "url": "https://es-us.noticias.yahoo.com/booking-responde-sic-12-559-224712978.html"
+        },
+        {
+          "nombre": "Semana",
+          "url": "https://www.semana.com/economia/empresas/articulo/la-sic-da-ultimatum-a-booking-por-mas-de-12000-alojamientos-con-presuntas-fallas-en-el-rnt/202621/"
+        },
+        {
+          "nombre": "Caracol Radio",
+          "url": "https://caracol.com.co/2026/12/29/sic-ordena-a-bookingcom-retirar-anuncios-que-no-cumplan-requisitos-que-pasa-si-tiene-reserva/"
+        },
+        {
+          "nombre": "ENTER.CO",
+          "url": "https://www.enter.co/empresas/sic-booking-anuncios-alojamiento-rnt/"
+        }
+      ]
+    }
+  ]
+}
