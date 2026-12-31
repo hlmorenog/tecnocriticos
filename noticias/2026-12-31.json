@@ -2,6 +2,107 @@
   "fecha": "2026-12-31",
   "noticias": [
     {
+      "id": "2026-12-31-bogotown-el-videojuego-gratis-que-recrea-bogota",
+      "seccion": "Videojuegos y series",
+      "titular": "Un bogotano recreó Bogotá en un videojuego gratis, hecho en gran parte con IA",
+      "entradilla": "Se llama Bogotown, corre en el navegador y no pide cuenta. Su creador dice que ya lo jugaron más de 150.000 personas.",
+      "lead": "Puedes caminar por la Plaza de Bolívar, manejar un taxi o subirte a TransMilenio sin salir del navegador. Bogotown es un juego gratuito de mundo abierto que Julián Núñez, un bogotano que vive en San Francisco, publicó el 24 de diciembre.",
+      "cuerpo": [
+        "No hay que descargar nada ni crear una cuenta, y funciona en computador y celular. Puedes andar en carro, moto, bicicleta o avioneta, hacer domicilios y jugar con amigos. El creador dice que más de 150.000 personas lo abrieron en cuatro días y medio, según El Tiempo, citado por ENTER.CO. Es una cifra suya, que nadie ha verificado de forma independiente.",
+        "Gran parte del código se hizo con Claude, la inteligencia artificial de Anthropic: aparece como coautora en 374 de los 459 cambios registrados hasta el 29 de diciembre, según Impacto TIC. Pero el parecido con la ciudad viene de datos públicos: edificios de Catastro, árboles registrados por el Jardín Botánico, rutas de TransMilenio y calles de OpenStreetMap. Núñez aclaró que no basta con pedirle Bogotá a una IA: hay que revisarla cuadra por cuadra.",
+        "Dos cosas antes de jugar. La página oficial es bogo.town: ya hay otras con nombres parecidos que no son del creador, y si alguna te pide descargar un archivo, desconfía, porque el juego no lo necesita. Y si es para niños, ten en cuenta que hay peleas y armas. El código es abierto, así que cualquiera puede revisarlo o proponer mejoras.",
+        "Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, la empresa creadora de Claude, en su trabajo editorial."
+      ],
+      "mirada": "La IA puso la velocidad; los datos públicos, la ciudad. Cuando el Estado abre su información, sirve hasta para jugar. Ojalá más ciudades lo hagan.",
+      "titular_corto": "Bogotá ya tiene su videojuego",
+      "por_que_importa": "muestra lo que una sola persona ya puede construir con IA y con datos que pagamos todos.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "Unos 371 kilómetros cuadrados de Bogotá cubre el mapa, según el proyecto."
+      },
+      "publicado": "2026-12-31T15:56:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-31-bogotown-el-videojuego-gratis-que-recrea-bogota.jpg",
+        "alt": "Plaza de Bolívar de Bogotá, uno de los lugares que recrea el juego (imagen ilustrativa)",
+        "autor": "Justin Sovich",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/sovichjl/4651833388/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Bogotown (sitio oficial)",
+          "url": "https://bogo.town/"
+        },
+        {
+          "nombre": "ENTER.CO",
+          "url": "https://www.enter.co/cultura-digital/videojuegos/bogotown-juego-gratis-bogota-3d/"
+        },
+        {
+          "nombre": "Impacto TIC",
+          "url": "https://impactotic.co/inteligencia-artificial/bogotown-proyectos-colombianos-inteligencia-artificial/"
+        },
+        {
+          "nombre": "Colombia.com",
+          "url": "https://www.colombia.com/tecnologia/noticias/bogotown-para-descargar-como-se-juega-en-celular-y-en-el-pc-618811"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-whatsapp-dejara-de-funcionar-en-los-iphone-sin-actualizar",
+      "seccion": "IA y tecnología",
+      "titular": "WhatsApp dejará de funcionar desde enero en los iPhone que no estén actualizados",
+      "entradilla": "La medida responde a un programa malicioso que entra con solo abrir una página web. Actualizar WhatsApp no sirve: hay que actualizar el iPhone.",
+      "lead": "Si tienes un iPhone con una versión insegura de iOS, su sistema operativo, WhatsApp dejará de funcionarte a partir de enero hasta que lo actualices. La empresa detectó un programa malicioso que infecta esos teléfonos con solo visitar una página web.",
+      "cuerpo": [
+        "WhatsApp aclara que la falla está en iOS y no en su aplicación. Una vez dentro, los atacantes pueden tomar el control de cualquier app del teléfono. El riesgo no es teórico: la firma de seguridad ReconX dice que, tras ampliar su búsqueda, ya halló ese tipo de código, o instrucciones que llevan a él, en más de 25.000 sitios web. Al menos 10.000 son de apuestas, contenido adulto, piratería o criptomonedas, pero más de 500 son de bancos, colegios, hospitales, medios, empresas y entidades públicas. No se sabe cuántos iPhone están infectados.",
+        "WhatsApp no dice qué día de enero empieza ni publica la lista de versiones inseguras. Lo prudente es instalar la última que ofrezca tu modelo: iOS 27.3.1 del iPhone 11 en adelante; 18.7.13 para XS, XS Max y XR; 16.7.16 para iPhone 8, 8 Plus y X; y 15.8.8 para 6s, 7 y el primer SE. En los modelos más viejos, WhatsApp no confirma si con eso bastará.",
+        "Haz primero una copia de tus chats. Luego entra a Configuración, General y Actualización de software. Si no te cabe, borra fotos, videos u otras apps, pero no WhatsApp: podrías perder tus conversaciones. Y si no puedes actualizar, Apple recomienda activar el modo hermético, que protege de estos ataques, aunque WhatsApp no dice que así vaya a seguir funcionando. El aviso no menciona a los Android."
+      ],
+      "mirada": "Obligar a actualizar protege. Pero anunciar un bloqueo sin fecha ni lista de versiones deja a la gente adivinando si mañana tendrá WhatsApp.",
+      "titular_corto": "WhatsApp y los iPhone desactualizados",
+      "por_que_importa": "un iPhone infectado no solo expone tus chats: según WhatsApp, los atacantes pueden apoderarse de cualquier app que tengas.",
+      "dato": {
+        "etiqueta": "Qué hacer",
+        "texto": "Configuración, General, Actualización de software. Actualizar solo WhatsApp no resuelve el problema."
+      },
+      "publicado": "2026-12-31T15:56:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-31-whatsapp-dejara-de-funcionar-en-los-iphone-sin-actualizar.jpg",
+        "alt": "Ícono de WhatsApp en la pantalla de un iPhone (imagen ilustrativa)",
+        "autor": "Tim Reckmann",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/foto_db/16001304955/"
+      },
+      "fuentes": [
+        {
+          "nombre": "WhatsApp (Centro de ayuda)",
+          "url": "https://faq.whatsapp.com/2360246068136496/?locale=es_LA"
+        },
+        {
+          "nombre": "Apple (ataques web)",
+          "url": "https://support.apple.com/es-lamr/126776"
+        },
+        {
+          "nombre": "ReconX (investigación)",
+          "url": "https://reconx.io/research/darksword-iphone-hack-infected-websites"
+        },
+        {
+          "nombre": "Nextgov/FCW",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/roll-call-and-other-us-websites-infected-code-linked-iphone-hacking-tools-research-says/418019/"
+        },
+        {
+          "nombre": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/WhatsApp-to-block-iPhones-on-outdated-iOS-How-to-check-yours.1492753.0.html"
+        },
+        {
+          "nombre": "gHacks",
+          "url": "https://www.ghacks.net/2026/12/31/whatsapp-vulnerable-ios-january-block/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-la-dian-reconoce-el-ciberataque-y-vuelve-al-tramite-manual",
       "seccion": "Colombia",
       "titular": "La DIAN reconoce el ciberataque, admite sistemas obsoletos y vuelve al trámite manual",

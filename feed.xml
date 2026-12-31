@@ -9,6 +9,22 @@
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
   <item>
+   <title>Un bogotano recreó Bogotá en un videojuego gratis, hecho en gran parte con IA</title>
+   <link>https://tecnocriticos.com/n/2026-12-31-bogotown-el-videojuego-gratis-que-recrea-bogota.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-31-bogotown-el-videojuego-gratis-que-recrea-bogota.html</guid>
+   <pubDate>Thu, 31 Dec 2026 15:56:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>Se llama Bogotown, corre en el navegador y no pide cuenta. Su creador dice que ya lo jugaron más de 150.000 personas. Por qué importa: muestra lo que una sola persona ya puede construir con IA y con datos que pagamos todos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-31-bogotown-el-videojuego-gratis-que-recrea-bogota.jpg" length="165020" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>WhatsApp dejará de funcionar desde enero en los iPhone que no estén actualizados</title>
+   <link>https://tecnocriticos.com/n/2026-12-31-whatsapp-dejara-de-funcionar-en-los-iphone-sin-actualizar.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-31-whatsapp-dejara-de-funcionar-en-los-iphone-sin-actualizar.html</guid>
+   <pubDate>Thu, 31 Dec 2026 15:56:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>La medida responde a un programa malicioso que entra con solo abrir una página web. Actualizar WhatsApp no sirve: hay que actualizar el iPhone. Por qué importa: un iPhone infectado no solo expone tus chats: según WhatsApp, los atacantes pueden apoderarse de cualquier app que tengas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-31-whatsapp-dejara-de-funcionar-en-los-iphone-sin-actualizar.jpg" length="73208" type="image/jpeg"/>
+  </item>
+  <item>
    <title>La DIAN reconoce el ciberataque, admite sistemas obsoletos y vuelve al trámite manual</title>
    <link>https://tecnocriticos.com/n/2026-12-31-la-dian-reconoce-el-ciberataque-y-vuelve-al-tramite-manual.html</link>
    <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-31-la-dian-reconoce-el-ciberataque-y-vuelve-al-tramite-manual.html</guid>
@@ -391,22 +407,6 @@
    <pubDate>Fri, 18 Dec 2026 19:55:00 -0500</pubDate>
    <category>Colombia</category>
    <description>Enel y los operadores de telecomunicaciones trabajarán por zonas durante todo 2027. Hasta 7 de cada 10 cables revisados este año no tenían dueño identificable. Por qué importa: los cables sin uso se acumulan en el espacio público de toda la ciudad, y la mayoría no tiene un responsable que responda por ellos.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-18-bogota-empieza-a-retirar-los-cables-abandonados-de-sus-postes.jpg" length="138041" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Paradox, la creadora de Crusader Kings, obliga a su personal a usar IA generativa</title>
-   <link>https://tecnocriticos.com/n/2026-12-18-paradox-obliga-a-su-personal-a-usar-ia-generativa.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-18-paradox-obliga-a-su-personal-a-usar-ia-generativa.html</guid>
-   <pubDate>Fri, 18 Dec 2026 17:12:00 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>Una presentación interna dijo que no usarla tendrá consecuencias. La empresa admitió que el tono fue agresivo, pero mantiene que quiere que sus equipos la usen. Por qué importa: es una de las primeras empresas de videojuegos en convertir el uso de la IA en una exigencia laboral, justo cuando sus jugadores rechazan los contenidos hechos con ella.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-18-paradox-obliga-a-su-personal-a-usar-ia-generativa.jpg" length="91744" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>TP-Link Systems cambia su nombre a Arqorem para separarse de la TP-Link china</title>
-   <link>https://tecnocriticos.com/n/2026-12-18-tp-link-systems-cambia-su-nombre-a-arqorem.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-18-tp-link-systems-cambia-su-nombre-a-arqorem.html</guid>
-   <pubDate>Fri, 18 Dec 2026 12:17:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Los routers seguirán con la marca TP-Link; lo que cambia es la empresa estadounidense que los vende, en medio de la presión de EE. UU. sobre los equipos chinos. Por qué importa: los routers TP-Link están en muchos hogares, también en Colombia, y la empresa que los vende busca alejarse de China mientras EE. UU. endurece las reglas.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-18-tp-link-systems-cambia-su-nombre-a-arqorem.jpg" length="76401" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
