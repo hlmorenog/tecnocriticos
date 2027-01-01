@@ -5,9 +5,33 @@
   <link>https://tecnocriticos.com/</link>
   <description>Noticias de tecnología en Colombia, IA, videojuegos y series, con contexto y mirada crítica.</description>
   <language>es-co</language>
-  <lastBuildDate>Thu, 31 Dec 2026 06:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://tecnocriticos.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://tecnocriticos.com/img/logo-tecnocriticos.png</url><title>Tecnocríticos</title><link>https://tecnocriticos.com/</link></image>
+  <item>
+   <title>El Drácula y el Frankenstein del cine clásico ya son de todos en Estados Unidos</title>
+   <link>https://tecnocriticos.com/n/2027-01-01-dracula-y-frankenstein-de-1931-entran-al-dominio-publico.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2027-01-01-dracula-y-frankenstein-de-1931-entran-al-dominio-publico.html</guid>
+   <pubDate>Fri, 01 Jan 2027 16:59:00 -0500</pubDate>
+   <category>Videojuegos y series</category>
+   <description>Las películas de 1931 entraron hoy al dominio público allá. En Colombia las reglas son otras, y conviene conocerlas. Por qué importa: abre la puerta a nuevas películas, videojuegos y videos con esos monstruos, sin pedir permiso allá.</description><enclosure url="https://tecnocriticos.com/img/noticias/2027-01-01-dracula-y-frankenstein-de-1931-entran-al-dominio-publico.jpg" length="103994" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Claude envió por más de dos años títulos de chats de sus usuarios a una empresa externa</title>
+   <link>https://tecnocriticos.com/n/2027-01-01-claude-envio-los-titulos-de-tus-chats-a-una-empresa-externa.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2027-01-01-claude-envio-los-titulos-de-tus-chats-a-una-empresa-externa.html</guid>
+   <pubDate>Fri, 01 Jan 2027 16:59:00 -0500</pubDate>
+   <category>IA y tecnología</category>
+   <description>Anthropic admite el error y pide disculpas. En algunos casos también compartió la ubicación del celular. Por qué importa: el título de un chat puede revelar una enfermedad, una deuda o un plan de trabajo, aunque nadie lea la conversación.</description><enclosure url="https://tecnocriticos.com/img/noticias/2027-01-01-claude-envio-los-titulos-de-tus-chats-a-una-empresa-externa.jpg" length="61236" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Las compras del exterior pagan IVA desde hoy, y las de China podrían sumar un arancel</title>
+   <link>https://tecnocriticos.com/n/2027-01-01-las-compras-del-exterior-pagan-iva-desde-hoy.html</link>
+   <guid isPermaLink="true">https://tecnocriticos.com/n/2027-01-01-las-compras-del-exterior-pagan-iva-desde-hoy.html</guid>
+   <pubDate>Fri, 01 Jan 2027 16:59:00 -0500</pubDate>
+   <category>Colombia</category>
+   <description>La DIAN explicó quién cobra el 19 % y qué pasa con tu paquete. El arancel no es automático: depende del Gobierno. Por qué importa: un pedido de 100.000 pesos puede costarte 119.000, y quizá te enteres cuando llegue el paquete.</description><enclosure url="https://tecnocriticos.com/img/noticias/2027-01-01-las-compras-del-exterior-pagan-iva-desde-hoy.jpg" length="94203" type="image/jpeg"/>
+  </item>
   <item>
    <title>Atrapado en una red de estafas, usó Gemini para buscar víctimas y ChatGPT para escapar</title>
    <link>https://tecnocriticos.com/n/2026-12-31-gemini-y-chatgpt-en-un-centro-de-estafas-de-camboya.html</link>
@@ -383,30 +407,6 @@
    <pubDate>Sat, 19 Dec 2026 20:31:00 -0500</pubDate>
    <category>Colombia</category>
    <description>El Ministerio no dijo cuánto le tocó a cada empresa. La CRC, por su parte, ha pedido explicaciones por las caídas cinco veces a Tigo y dos a Claro. Por qué importa: las caídas de la telefonía móvil se repiten este año, y el Gobierno empieza a mostrar sanciones, aunque sin decir a quién.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-19-mintic-suma-9-456-millones-en-sanciones-a-operadores-moviles.jpg" length="70971" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Xbox y Skydance harán la primera película de Halo y una serie de Warcraft</title>
-   <link>https://tecnocriticos.com/n/2026-12-19-xbox-y-skydance-haran-una-pelicula-de-halo-y-una-serie-de-warcraft.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-19-xbox-y-skydance-haran-una-pelicula-de-halo-y-una-serie-de-warcraft.html</guid>
-   <pubDate>Sat, 19 Dec 2026 16:10:00 -0500</pubDate>
-   <category>Videojuegos y series</category>
-   <description>La serie de Warcraft la producirán los creadores de la de Fallout. Ninguno de los dos proyectos tiene fecha de estreno. Por qué importa: las sagas más conocidas de Xbox pasan al cine y la televisión, un negocio que ya le dio éxitos con Minecraft y Fallout.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-19-xbox-y-skydance-haran-una-pelicula-de-halo-y-una-serie-de-warcraft.jpg" length="123565" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Anthropic bloqueará en Claude la investigación para entrenar modelos de lenguaje</title>
-   <link>https://tecnocriticos.com/n/2026-12-19-anthropic-bloqueara-en-claude-la-investigacion-para-entrenar-modelos-de-lenguaje.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-19-anthropic-bloqueara-en-claude-la-investigacion-para-entrenar-modelos-de-lenguaje.html</guid>
-   <pubDate>Sat, 19 Dec 2026 12:39:00 -0500</pubDate>
-   <category>IA y tecnología</category>
-   <description>Desde su próximo modelo Opus, Claude no ayudará con el preentrenamiento de modelos como él. Los modelos internos de la empresa no tendrán ese límite. Por qué importa: quienes usan Claude para investigar o programar con IA podrán toparse con bloqueos, y es una empresa privada la que decide qué investigación se puede hacer con su herramienta.</description><enclosure url="https://tecnocriticos.com/img/noticias/2026-12-19-anthropic-bloqueara-en-claude-la-investigacion-para-entrenar-modelos-de-lenguaje.jpg" length="39604" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>La CRC fija cómo bloquear las llamadas del exterior que se hacen pasar por colombianas</title>
-   <link>https://tecnocriticos.com/n/2026-12-19-crc-bloqueo-llamadas-del-exterior-que-suplantan-numeros-colombianos.html</link>
-   <guid isPermaLink="true">https://tecnocriticos.com/n/2026-12-19-crc-bloqueo-llamadas-del-exterior-que-suplantan-numeros-colombianos.html</guid>
-   <pubDate>Sat, 19 Dec 2026 10:56:00 -0500</pubDate>
-   <category>Colombia</category>
-   <description>Los operadores móviles tendrán tres meses para cortar las llamadas internacionales que usan números colombianos para estafar, sin afectar a quienes viajan con roaming. Por qué importa: muchas estafas telefónicas llegan desde el exterior con números que parecen nacionales, y hoy el usuario no tiene cómo distinguirlas.</description>
   </item>
  </channel>
 </rss>
