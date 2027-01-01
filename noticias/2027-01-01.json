@@ -1,0 +1,144 @@
+{
+  "fecha": "2027-01-01",
+  "noticias": [
+    {
+      "id": "2027-01-01-dracula-y-frankenstein-de-1931-entran-al-dominio-publico",
+      "seccion": "Videojuegos y series",
+      "titular": "El Drácula y el Frankenstein del cine clásico ya son de todos en Estados Unidos",
+      "entradilla": "Las películas de 1931 entraron hoy al dominio público allá. En Colombia las reglas son otras, y conviene conocerlas.",
+      "lead": "Desde hoy, cualquiera puede copiar, compartir o adaptar en Estados Unidos las películas Drácula y Frankenstein de 1931, las de Bela Lugosi y Boris Karloff. Con ellas pasaron al dominio público miles de obras de ese año, según la Universidad de Duke.",
+      "cuerpo": [
+        "Las novelas ya eran libres desde hace tiempo. Lo nuevo es lo que aportó el cine, como el acento y la mirada de Lugosi o la escena del laboratorio en la que el doctor grita que la criatura está viva. También se liberan Luces de la ciudad, de Charles Chaplin; M, de Fritz Lang; el libro donde apareció el elefante Babar y las grabaciones de sonido de 1926. El pato Donald, en cambio, tendrá que esperar hasta 2030.",
+        "Eso no significa que todo valga. Solo se liberan las versiones de 1931, no las secuelas ni los cambios posteriores. Empresas como Universal conservan sus marcas registradas: no pueden frenar una adaptación de la obra, pero sí usos que hagan creer que ellas la hicieron o la respaldan, según explica el abogado Aaron Moss, citado por Dod Magazine.",
+        "¿Y en Colombia? Cada país tiene sus plazos. Aquí, cuando el derecho pertenece a una empresa, dura 70 años desde el final del año en que se publicó la obra, según la Ley 1915 de 2018; cuando es de una persona, la regla general es su vida y 80 años más. Si quieres usar una obra en un video, un juego o un libro que se vea en varios países, revisa cada caso antes de publicar."
+      ],
+      "mirada": "Estas películas tomaron historias que ya eran de todos y tardaron 95 años en devolverlas. La cultura crece cuando se comparte, no cuando se guarda.",
+      "titular_corto": "Drácula ya es de todos",
+      "por_que_importa": "abre la puerta a nuevas películas, videojuegos y videos con esos monstruos, sin pedir permiso allá.",
+      "dato": {
+        "etiqueta": "La regla",
+        "texto": "En Estados Unidos, las obras publicadas en 1931 estuvieron protegidas 95 años: hasta el 31 de diciembre de 2026."
+      },
+      "publicado": "2027-01-01T16:59:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2027-01-01-dracula-y-frankenstein-de-1931-entran-al-dominio-publico.jpg",
+        "alt": "Escena de la película Frankenstein, de 1931: la criatura y una niña junto a un lago",
+        "autor": "Universal Pictures (1931), vía Insomnia Cured Here",
+        "licencia": "Dominio público en EE. UU.",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/tom-margie/1538943238/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Universidad de Duke (Centro para el Estudio del Dominio Público)",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2027/"
+        },
+        {
+          "nombre": "Dod Magazine",
+          "url": "https://www.dodmagazine.es/dracula-y-frankenstein-entran-en-el-dominio-publico-en-ee-uu/"
+        },
+        {
+          "nombre": "Ley 1915 de 2018",
+          "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1915_2018.html"
+        },
+        {
+          "nombre": "Ley 23 de 1982",
+          "url": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_0023_1982.htm"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-claude-envio-los-titulos-de-tus-chats-a-una-empresa-externa",
+      "seccion": "IA y tecnología",
+      "titular": "Claude envió por más de dos años títulos de chats de sus usuarios a una empresa externa",
+      "entradilla": "Anthropic admite el error y pide disculpas. En algunos casos también compartió la ubicación del celular.",
+      "lead": "Anthropic reconoció que envió los títulos de las conversaciones con Claude a Sift, una empresa que detecta fraudes, entre junio de 2024 y diciembre de 2026. Afectó la versión web y la de computador en todos los planes, también los de empresas.",
+      "cuerpo": [
+        "La compañía dice que fue sin intención, que Sift no necesitaba esos datos y que no debió enviarlos. Los títulos suelen ser resúmenes que escribe Claude, pero a veces repiten palabra por palabra lo que pediste. También salieron nombres de proyectos y documentos y, en casos limitados, la ubicación de quienes se la permitieron a la aplicación del celular. Según Anthropic, no se compartieron conversaciones completas.",
+        "El hallazgo no fue de la empresa: lo hizo público el investigador David Bellamy. Anthropic asegura que Sift no usa los títulos para entrenar sus modelos y que trabajan en borrarlos, pero no ha dicho cuántas personas están afectadas ni si les avisará una por una. Es su segundo caso en pocos días, después del módulo oculto de Claude Desktop que contamos el 28 de diciembre. Rahul Patil, su jefe de tecnología, pidió disculpas y prometió auditar a los proveedores y recoger menos datos.",
+        "Si usas Claude, recarga las pestañas abiertas y reinicia la aplicación del computador. En el celular, comprueba que tengas la versión 1.260709 o una posterior y revisa si le diste permiso de ubicación. Cambiar hoy el título de un chat no borra lo que ya se envió.",
+        "Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, la empresa de esta noticia, en su trabajo editorial."
+      ],
+      "mirada": "Dos casos en menos de un mes, y los dos los descubrieron personas de afuera. Más que disculpas, falta avisarle a cada afectado.",
+      "titular_corto": "Claude compartió títulos de chats",
+      "por_que_importa": "el título de un chat puede revelar una enfermedad, una deuda o un plan de trabajo, aunque nadie lea la conversación.",
+      "dato": {
+        "etiqueta": "Qué hacer",
+        "texto": "Recarga Claude en el navegador, reinicia la aplicación y revisa el permiso de ubicación en tu celular."
+      },
+      "publicado": "2027-01-01T16:59:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2027-01-01-claude-envio-los-titulos-de-tus-chats-a-una-empresa-externa.jpg",
+        "alt": "Manos de una persona sobre el teclado de un computador portátil, en la penumbra (imagen ilustrativa)",
+        "autor": "Nenad Stojkovic",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/202780880@N02/54552358896/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Anthropic (Centro de ayuda de Claude)",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "nombre": "El Mundo",
+          "url": "https://www.elmundo.es/tecnologia/2027/01/01/6b37d2f9e4d4d80d558b4597.html"
+        },
+        {
+          "nombre": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+        },
+        {
+          "nombre": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/anthropic-apology-chat-titles-sift/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-las-compras-del-exterior-pagan-iva-desde-hoy",
+      "seccion": "Colombia",
+      "titular": "Las compras del exterior pagan IVA desde hoy, y las de China podrían sumar un arancel",
+      "entradilla": "La DIAN explicó quién cobra el 19 % y qué pasa con tu paquete. El arancel no es automático: depende del Gobierno.",
+      "lead": "Desde hoy, 1 de enero, se acaba la regla que dejaba sin IVA muchas compras del exterior de hasta 200 dólares. La DIAN explicó que, por ahora, el 19 % se cobrará cuando el paquete entre al país, no necesariamente al pagar en la plataforma.",
+      "cuerpo": [
+        "Temu, Shein, Amazon y otras deberán cobrar el IVA en el momento de la compra, pero solo 12 meses después de que la DIAN expida la resolución con el procedimiento. Mientras tanto pueden hacerlo de forma voluntaria. Si no lo cobran, lo pagarás al llegar el pedido, y la empresa de envíos debe verificar ese pago antes de entregártelo. Si ya lo pagaste en la plataforma y está acreditado, no te lo pueden cobrar otra vez.",
+        "Lo que falta por definir es el arancel, un impuesto distinto. La Ley 2646 le da al Gobierno tres meses para decidir si quita el arancel del 0 % a los envíos de hasta 200 dólares originarios de países sin tratado comercial con Colombia, como China. La DIAN aclara que no es automático ni hay un porcentaje fijado. Cuenta el origen del producto, no solo la tienda donde compras.",
+        "¿Y si pediste en diciembre? Según IFM Noticias, lo que cuenta es la fecha en que el paquete entra al país, y el IVA se calcula sobre el producto, el flete y el seguro. Antes de comprar, mira si el precio final ya incluye el impuesto y guarda el comprobante. Y si te llega un mensaje para pagar el IVA de un paquete, no abras el enlace: consulta el pedido en la página o la aplicación oficial."
+      ],
+      "mirada": "La DIAN explicó las reglas la víspera de que empezaran. Si el impuesto ya se cobra, el procedimiento para las plataformas no debería seguir pendiente.",
+      "titular_corto": "IVA para compras del exterior",
+      "por_que_importa": "un pedido de 100.000 pesos puede costarte 119.000, y quizá te enteres cuando llegue el paquete.",
+      "dato": {
+        "etiqueta": "La fecha",
+        "texto": "El Gobierno tiene tres meses, desde que entró en vigencia la ley, para decidir sobre el arancel."
+      },
+      "publicado": "2027-01-01T16:59:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2027-01-01-las-compras-del-exterior-pagan-iva-desde-hoy.jpg",
+        "alt": "Un paquete de cartón en la entrada de una casa (imagen ilustrativa)",
+        "autor": "The Bag N Box Man LTD",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/meanwellpackaging/52159853896/"
+      },
+      "fuentes": [
+        {
+          "nombre": "DIAN (comunicado 157)",
+          "url": "https://www.dian.gov.co/Prensa/Paginas/NG-Comunicado-de-Prensa-157-2026.aspx"
+        },
+        {
+          "nombre": "Ley 2646 de 2026",
+          "url": "https://dapre.presidencia.gov.co/normativa/normativa/LEY%20No.%202646%20DEL%2024%20DICIEMBRE%20DE%202026%201.pdf"
+        },
+        {
+          "nombre": "IFM Noticias",
+          "url": "https://ifmnoticias.com/economicas/impacto-del-iva-en-compras-internacionales-a-partir-de-enero/"
+        },
+        {
+          "nombre": "Infobae Colombia",
+          "url": "https://www.infobae.com/colombia/2027/01/01/la-dian-detallo-como-seran-los-cambios-para-compras-en-plataformas-digitales-como-shein-y-temu-a-partir-de-2027-dependeran-del-origen/"
+        }
+      ]
+    }
+  ]
+}
