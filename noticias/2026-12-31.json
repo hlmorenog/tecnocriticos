@@ -2,6 +2,53 @@
   "fecha": "2026-12-31",
   "noticias": [
     {
+      "id": "2026-12-31-gemini-y-chatgpt-en-un-centro-de-estafas-de-camboya",
+      "seccion": "IA y tecnología",
+      "titular": "Atrapado en una red de estafas, usó Gemini para buscar víctimas y ChatGPT para escapar",
+      "entradilla": "AP analizó sus chats y más de 250.000 archivos. La Policía identificó a más de 100 colombianos explotados en centros parecidos.",
+      "lead": "Un hombre chino atrapado en un centro de estafas en Camboya usó Gemini, la IA de Google, para encontrar personas vulnerables, y ChatGPT para buscar cómo salir. Lo revela una investigación de la agencia AP y FRONTLINE publicada el 31 de diciembre.",
+      "cuerpo": [
+        "Cheng, el único nombre que se publicó por su seguridad, fue por voluntad propia a estafar y terminó preso de una deuda. ChatGPT se negó a ayudarle con las cuentas del fraude, pero sí le describió qué grupos son más vulnerables. Él llevó esos perfiles a Gemini, que los clasificó según su punto débil y le sugirió cómo acercarse. Google dice que es difícil evaluar si se violaron sus normas, porque la petición parecía un estudio de mercado.",
+        "Para escapar, ChatGPT le recomendó organizaciones de ayuda con información que no era cierta, pero también le sugirió escribirle a AP, que lo conectó con un defensor. Salió en enero de 2026, cuando la empresa se disolvió antes de una redada. AP repitió las preguntas en diciembre y Gemini añadió una advertencia sobre privacidad, pero volvió a dar consejos parecidos.",
+        "Esto también toca a Colombia. En noviembre, la Policía informó que identificó a más de 100 colombianos que habrían sido explotados en Camboya, atraídos con falsos empleos en centros de llamadas. Los obligaban a llamar a compatriotas haciéndose pasar por la Registraduría, con el cuento de la cédula digital, para que instalaran aplicaciones maliciosas. Hubo tres capturas en Bogotá y dos detenciones en España, todas de presuntos integrantes de la red.",
+        "Nota de transparencia: Tecnocríticos usa herramientas de Anthropic, competidora de OpenAI y Google, en su trabajo editorial."
+      ],
+      "mirada": "Una IA que reconoce a una persona sola y explica cómo abordarla no hace un estudio de mercado. Ponerle otro nombre no debería bastar.",
+      "titular_corto": "La IA en las estafas",
+      "por_que_importa": "detrás de un mensaje de estafa puede haber otra víctima, y la IA ayuda a escoger a quién le llega.",
+      "dato": {
+        "etiqueta": "Ojo con esto",
+        "texto": "Desconfía de ofertas en el exterior con sueldos altos y sin requisitos, y no instales aplicaciones que te pidan por teléfono."
+      },
+      "publicado": "2026-12-31T20:03:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2026-12-31-gemini-y-chatgpt-en-un-centro-de-estafas-de-camboya.jpg",
+        "alt": "Una mano toca la pantalla de un celular en la oscuridad (imagen ilustrativa)",
+        "autor": "Japanexperterna.se",
+        "licencia": "CC BY-SA 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/japanexperterna/17471462035/"
+      },
+      "fuentes": [
+        {
+          "nombre": "AP y FRONTLINE (la historia)",
+          "url": "https://www.pbs.org/wgbh/frontline/article/scam-compound-cambodia-chatgpt/"
+        },
+        {
+          "nombre": "AP y FRONTLINE (el disco del computador)",
+          "url": "https://www.pbs.org/wgbh/frontline/article/scammer-computer-drive-revealed/"
+        },
+        {
+          "nombre": "Policía Nacional",
+          "url": "https://www.policia.gov.co/noticia/policia-nacional-desarticula-red-transnacional-trata-personas-que-explotaba-colombianos-en"
+        },
+        {
+          "nombre": "ENTER.CO",
+          "url": "https://www.enter.co/especiales/dev/colombianos-trata-camboya-centros-estafa/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-bogotown-el-videojuego-gratis-que-recrea-bogota",
       "seccion": "Videojuegos y series",
       "titular": "Un bogotano recreó Bogotá en un videojuego gratis, hecho en gran parte con IA",
