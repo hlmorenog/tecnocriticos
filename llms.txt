@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Atrapado en una red de estafas, usó Gemini para buscar víctimas y ChatGPT para escapar](https://tecnocriticos.com/n/2026-12-31-gemini-y-chatgpt-en-un-centro-de-estafas-de-camboya.html): AP analizó sus chats y más de 250.000 archivos. La Policía identificó a más de 100 colombianos explotados en centros parecidos.
 - [Un bogotano recreó Bogotá en un videojuego gratis, hecho en gran parte con IA](https://tecnocriticos.com/n/2026-12-31-bogotown-el-videojuego-gratis-que-recrea-bogota.html): Se llama Bogotown, corre en el navegador y no pide cuenta. Su creador dice que ya lo jugaron más de 150.000 personas.
 - [WhatsApp dejará de funcionar desde enero en los iPhone que no estén actualizados](https://tecnocriticos.com/n/2026-12-31-whatsapp-dejara-de-funcionar-en-los-iphone-sin-actualizar.html): La medida responde a un programa malicioso que entra con solo abrir una página web. Actualizar WhatsApp no sirve: hay que actualizar el iPhone.
 - [La DIAN reconoce el ciberataque, admite sistemas obsoletos y vuelve al trámite manual](https://tecnocriticos.com/n/2026-12-31-la-dian-reconoce-el-ciberataque-y-vuelve-al-tramite-manual.html): No confirma si se llevaron información. En un foro, alguien dice tener datos de 20,8 millones de personas, sin que esté verificado.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [OpenAI dice que su IA resolvió un gran problema matemático; falta la revisión externa](https://tecnocriticos.com/n/2026-12-27-openai-dice-que-su-ia-resolvio-otro-gran-problema-matematico.html): Son 2.478 páginas sobre la conjetura de Birch y Swinnerton-Dyer. Traen código para comprobarlas por computador, pero aún no hay revisión independiente.
 - [La SIC decidirá si Claro compra la red de fibra que conecta a casi 900 municipios](https://tecnocriticos.com/n/2026-12-27-la-sic-decidira-si-claro-compra-la-red-de-fibra-de-azteca.html): Es la red de Azteca, que alquilan más de 250 operadores. MinTIC y la CRC advirtieron riesgos si pasa a manos de un competidor.
 - [El Gobierno niega que Pegasus espíe otra vez en Colombia y le pide pruebas a Iván Cepeda](https://tecnocriticos.com/n/2026-12-27-el-gobierno-niega-la-reactivacion-de-pegasus-en-colombia.html): El senador dice tener información oficial sobre su uso en guarniciones militares. Hasta ahora ninguno ha mostrado documentos.
-- [PlayStation puede usar tus datos para entrenar IA y no ofrece una opción para negarte](https://tecnocriticos.com/n/2026-12-26-playstation-puede-usar-tus-datos-para-entrenar-ia.html): Está en la política de privacidad que rige también en Colombia. Vale desde septiembre, pero Sony avisó por correo en Nochebuena.
 
 ## Datos
 
