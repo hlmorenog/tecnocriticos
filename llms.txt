@@ -14,6 +14,7 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 
 ## Últimas noticias
 
+- [Los delitos informáticos subieron 42 % en 2026 y casi ningún caso llega a juicio](https://tecnocriticos.com/n/2027-01-01-los-delitos-informaticos-subieron-42-por-ciento-en-2026.html): Más de la mitad son robos por medios digitales. Comprobamos las cifras en los datos abiertos del Gobierno y la Fiscalía.
 - [El Drácula y el Frankenstein del cine clásico ya son de todos en Estados Unidos](https://tecnocriticos.com/n/2027-01-01-dracula-y-frankenstein-de-1931-entran-al-dominio-publico.html): Las películas de 1931 entraron hoy al dominio público allá. En Colombia las reglas son otras, y conviene conocerlas.
 - [Claude envió por más de dos años títulos de chats de sus usuarios a una empresa externa](https://tecnocriticos.com/n/2027-01-01-claude-envio-los-titulos-de-tus-chats-a-una-empresa-externa.html): Anthropic admite el error y pide disculpas. En algunos casos también compartió la ubicación del celular.
 - [Las compras del exterior pagan IVA desde hoy, y las de China podrían sumar un arancel](https://tecnocriticos.com/n/2027-01-01-las-compras-del-exterior-pagan-iva-desde-hoy.html): La DIAN explicó quién cobra el 19 % y qué pasa con tu paquete. El arancel no es automático: depende del Gobierno.
@@ -33,7 +34,6 @@ Cada noticia tiene titular, entradilla, «por qué importa», cuerpo con fuentes
 - [Anthropic retira de Claude un módulo oculto que podía revisar a fondo tu computador](https://tecnocriticos.com/n/2026-12-28-anthropic-retira-de-claude-un-modulo-oculto-que-podia-revisar-tu-computador.html): Lo descubrieron desarrolladores externos. La empresa dice que era una prueba contra la reventa de cuentas y que no leía los chats.
 - [Los grandes operadores deberán reportar cuánto pagas de verdad por el internet de tu casa](https://tecnocriticos.com/n/2026-12-28-los-operadores-deberan-reportar-cuanto-pagas-de-verdad-por-internet.html): La CRC quiere ver descuentos, promociones y lo que cobran cuando se acaban. No controla precios y el reporte no empieza ya.
 - [La DIAN investiga un ataque a uno de sus portales y no sabe aún si le robaron datos](https://tecnocriticos.com/n/2026-12-27-la-dian-investiga-un-ataque-a-uno-de-sus-portales.html): El afectado es el de Certificados de Origen, que usan los exportadores. Versiones preliminares hablan de 321 GB robados; la entidad no lo confirma.
-- [Avengers: Doomsday cae 68 % en su segundo fin de semana y ya va detrás de Spider-Man](https://tecnocriticos.com/n/2026-12-27-avengers-doomsday-cae-68-por-ciento-en-su-segundo-fin-de-semana.html): La caída es en Norteamérica. Sigue de primera y ya suma US$1.540 millones en el mundo, pero su ritmo se frenó.
 
 ## Datos
 

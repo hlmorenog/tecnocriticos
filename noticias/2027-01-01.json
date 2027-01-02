@@ -2,6 +2,48 @@
   "fecha": "2027-01-01",
   "noticias": [
     {
+      "id": "2027-01-01-los-delitos-informaticos-subieron-42-por-ciento-en-2026",
+      "seccion": "Colombia",
+      "titular": "Los delitos informáticos subieron 42 % en 2026 y casi ningún caso llega a juicio",
+      "entradilla": "Más de la mitad son robos por medios digitales. Comprobamos las cifras en los datos abiertos del Gobierno y la Fiscalía.",
+      "lead": "Colombia registró 85.373 delitos informáticos entre enero y octubre de 2026, un 42 % más que en los mismos meses de 2025. Es la cifra más alta para ese periodo desde que hay datos, según los registros abiertos del Ministerio de Defensa.",
+      "cuerpo": [
+        "El más común es el hurto por medios informáticos, como sacar dinero de una cuenta ajena: 49.516 registros, 47 % más que un año antes. Le siguen el acceso abusivo a sistemas y la violación de datos personales. Bogotá concentra uno de cada tres registros y allí el aumento fue mayor, del 61 %. El alza puede reflejar más delitos, pero también que más personas denuncian.",
+        "La justicia no va a ese ritmo. De los casos que la Fiscalía abrió en 2023, solo 5 de cada 1.000 habían pasado de la indagación, la primera etapa, al 30 de noviembre de 2026. Son 347 de unos 70.000, y 122 llegaron a la ejecución de una pena. Cerca de ocho de cada diez seguían en indagación y figuraban como inactivos. El primero en publicar el cálculo fue ENTER.CO; lo repetimos con los mismos datos y nos dio igual.",
+        "Si te roban por esta vía, avísale de inmediato al banco para bloquear la cuenta, pide un número de radicado y guarda mensajes, comprobantes y números de teléfono. Después denuncia ante la Policía o la Fiscalía: sin denuncia, el caso ni siquiera aparece en estas cifras."
+      ],
+      "mirada": "Pedimos a la gente que denuncie, y debe hacerlo. Pero si 995 de cada 1.000 casos se quedan al comienzo, los ladrones lo saben.",
+      "titular_corto": "Delitos informáticos, en récord",
+      "por_que_importa": "el robo digital ya es más de la mitad de estos delitos, y quien lo sufre tiene muy pocas probabilidades de ver un responsable.",
+      "dato": {
+        "etiqueta": "La cifra",
+        "texto": "5 de cada 1.000 casos abiertos en 2023 habían pasado de la indagación al 30 de noviembre de 2026."
+      },
+      "publicado": "2027-01-01T20:04:00-05:00",
+      "imagen": {
+        "archivo": "img/noticias/2027-01-01-los-delitos-informaticos-subieron-42-por-ciento-en-2026.jpg",
+        "alt": "Palacio de Justicia, en la Plaza de Bolívar de Bogotá (imagen ilustrativa)",
+        "autor": "nigel burgher",
+        "licencia": "CC BY 2.0",
+        "fuente": "Flickr",
+        "url": "https://www.flickr.com/photos/nigel_sb/32212191401/"
+      },
+      "fuentes": [
+        {
+          "nombre": "Ministerio de Defensa (datos abiertos)",
+          "url": "https://www.datos.gov.co/d/4v6r-wu98"
+        },
+        {
+          "nombre": "Fiscalía (datos abiertos)",
+          "url": "https://www.datos.gov.co/d/dbdv-iihs"
+        },
+        {
+          "nombre": "ENTER.CO",
+          "url": "https://www.enter.co/empresas/seguridad/crimen-tecnologia-colombia-2026/"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-dracula-y-frankenstein-de-1931-entran-al-dominio-publico",
       "seccion": "Videojuegos y series",
       "titular": "El Drácula y el Frankenstein del cine clásico ya son de todos en Estados Unidos",
